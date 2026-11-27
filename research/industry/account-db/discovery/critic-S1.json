@@ -1,0 +1,70 @@
+{
+  "companies": [
+    {
+      "name": "Sudarshan Colorants India Limited (formerly Heubach Colorants India Limited, earlier Clariant Chemicals (India) Limited)",
+      "group": "A",
+      "legal_entity": "Sudarshan Colorants India Limited",
+      "exchange": "BSE/NSE",
+      "listing_code": "BSE 506390; NSE SUDARCOLOR",
+      "parent": "Heubach Group, acquired by Sudarshan Chemical Industries (Wikipedia: acquisition completed March 2025); promoter group holding 70.26% per Screener",
+      "product_chemistries": ["organic pigments", "high-performance pigments", "pigment preparations", "dyes"],
+      "india_footprint": "Listed Indian entity, separate from the already-listed Sudarshan Chemical Industries Limited. Name change to Sudarshan Colorants India effective December 2025 per Screener. No India R&D site confirmed from a fetched page.",
+      "evidence_url": "https://www.arihantcapital.com/company-information/about-company/119",
+      "evidence_quote": "The Company Limited is among the world's leading producers of organic pigments.",
+      "confidence": 75
+    },
+    {
+      "name": "artience Co., Ltd. (Toyo Ink India Pvt. Ltd.)",
+      "group": "B",
+      "legal_entity": "Toyo Ink India Pvt. Ltd.",
+      "parent": "artience Co., Ltd., Japan",
+      "product_chemistries": ["organic pigments (TOYOCOLOR)", "inkjet and plastics colorants", "LCD color-filter pigments", "inks, coatings, colour materials"],
+      "india_footprint": "artience Technology and Innovation Centre - India (aTIC-India) on the IISc campus, Bengaluru, inaugurated 4 February 2026; first research centre outside Japan; molecular-level materials research. The page does not say it covers dyes, pigments or OLED materials. Toyo Ink India CEO-level named contact not recorded.",
+      "evidence_url": "https://www.artiencegroup.com/ja/news/2026/26021201.html ; http://www.artiencegroup.com/en/products/organic-pigments/",
+      "evidence_quote": "Located on the IISc campus, the centre reflects artience Group's long-term commitment to India ... will focus on deep, molecular-level research to develop next-generation, sustainable, and high-performance materials. || TOYOCOLOR 's organic pigments are used in a variety of applications that require color",
+      "confidence": 70
+    },
+    {
+      "name": "Dyotechlife Pvt Ltd (LUMORA brand)",
+      "group": "A",
+      "legal_entity": "Dyotechlife Pvt",
+      "product_chemistries": ["OLED intermediates", "OLED stack materials", "TADF emitters"],
+      "india_footprint": "India-based; an OLED-Info directory page states only 'India-based'. Ahmednagar, Maharashtra address came from a search snippet and was not confirmed on a fetched page. Company website not verified.",
+      "evidence_url": "https://www.oled-info.com/dyotechlife",
+      "evidence_quote": "LUMORA offers a wide range of OLED intermediates, OLED stack materials, TADF emitters, and more.",
+      "confidence": 60
+    },
+    {
+      "name": "SSK Biosciences",
+      "group": "A",
+      "legal_entity": "SSK Biosciences",
+      "product_chemistries": ["OLED phosphorescent host materials", "ETL / HBL compounds", "fluorescent host compounds"],
+      "india_footprint": "Established 2013 in India; R&D and manufacturing of intermediates and APIs mostly for pharma and biotech, with OLED chemistry experience. Location within India not confirmed from a fetched page. Mostly pharma, so OLED is a side line.",
+      "evidence_url": "https://oled-info.com/ssk-biosciences",
+      "evidence_quote": "SSK offers chemical R&D services, and has experience in synthesizing OLED materials, including phosphorescent host materials, electron transport / hole blocking layer (ETL / HBL) compounds and fluorescent host compounds.",
+      "confidence": 50
+    },
+    {
+      "name": "Daikaffil Chemicals India Limited",
+      "group": "A",
+      "legal_entity": "Daikaffil Chemicals India Ltd",
+      "exchange": "BSE",
+      "listing_code": "BSE 530825",
+      "product_chemistries": ["optical brighteners (stilbene-based)", "naphthols", "organic dyes and intermediates"],
+      "india_footprint": "Small listed company, incorporated 1992; promoter holding 53.79% (Sep 2026, Screener). Screener shows no R&D mention; R&D status unknown.",
+      "evidence_url": "https://screener.in/company/530825",
+      "evidence_quote": "Incorporated in 1992, Daikaffil Chemicals India Ltd manufactures and trades Organic Dyes and Intermediaries",
+      "confidence": 55
+    }
+  ],
+  "gaps": [
+    "The WebSearch budget ran out partway through, so several leads were not checked: Sun Chemical India, Huntsman India, BASF India (Mumbai Creation Center lists pigment and dispersion application labs, but no dated fetched page), Lanxess India (Thane application centre, mainly rubber and coatings), Aarti Industries, Tatva Chintan, Ultramarine & Pigments, Vidhi Specialty Food Ingredients, Union Colours (UC Pigments India, Vapi technical centre from 2014-15, not current) and Sensient.",
+    "No fetched CIN, R&D spend or revenue for any of the five. Named people were left out because no filing, patent or company page that I fetched names the owner of these problems.",
+    "Dyotechlife: the company website redirected to an unrelated Korean domain (lamko.co.kr), so I did not follow it. Ownership, site and R&D scale are unverified.",
+    "SSK Biosciences: the guessed website domain did not resolve. Location, OLED scale and ownership are unverified.",
+    "Screener's Heubach and Sudarshan Colorants pages gave no R&D expenditure. The R&D pipeline sentence on GlobalData did not name a site.",
+    "Clariant AG was excluded: it sold its pigments business, now Heubach and Sudarshan Colorants India. Clariant's own India Regional Innovation Center (2014, Navi Mumbai/Thane) is not tied to dyes or pigments.",
+    "The Wikipedia page for Heubach Colorants India was fetched for the Sudarshan acquisition claim. The Sudarshan Colorants India row's evidence for the pigment business comes from Arihant Capital, a third-party broker page."
+  ],
+  "search_notes": "Searched for the missing dyes, pigments and OLED players across Indian listed companies, unlisted OLED materials makers and MNC India R&D centres. Five additions are returned, none of them a clear gap among the obvious majors. The most solid are Sudarshan Colorants India Limited, a separately listed pigment maker that is not the same legal entity as the already-listed Sudarshan Chemical, and artience/Toyo Ink India, with a 2026 research centre at IISc Bengaluru. Dyotechlife and SSK Biosciences are unlisted Indian OLED-materials suppliers, but both rest on single directory pages. Daikaffil is a small optical-brightener maker with no confirmed R&D. The search budget ran out before Sun Chemical India, Huntsman India, BASF India, Aarti Industries and Tatva Chintan could be checked, so the list may be incomplete."
+}

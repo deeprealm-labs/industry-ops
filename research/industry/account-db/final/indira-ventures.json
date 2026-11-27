@@ -1,0 +1,153 @@
+{
+  "company_id": "indira-ventures",
+  "canonical_name": "Indira Ventures",
+  "legal_entity": null,
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "Ethylhexyl Triazone (EHT, CAS 88122-99-0), UVB filter/UV absorber",
+        "Phenylbenzimidazole Sulfonic Acid (PBSA, 27503-81-7)",
+        "Benzophenone-3 (BP-3, 131-57-7)",
+        "Benzophenone-4 (BP-4, 4065-45-6)",
+        "Avobenzone, Homosalate, Octyl Methoxy Cinnamate, Octyl Salicylate (listed cosmetic UV filters)"
+      ],
+      "evidence": [
+        {
+          "url": "https://indiraventures.com/cosmetic-ingrediant/",
+          "quote": "From high-performance UV filters to specialized preservatives and active ingredients, our portfolio is engineered at our Nandesari facility",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on the cosmetic-ingredient page  ('manufacturing-driven' company, UV Filters table lists all 9 named CAS numbers), but the page is headed 'Supplier' and Avobenzone, EHT and Octyl Salicylate carry an unexplained asterisk that may mean traded rather than made."
+          }
+        },
+        {
+          "url": "https://indiraventures.com/ethylhexyl-triazone-eht/",
+          "quote": "Indira Ventures supplies high-quality Ethylhexyl Triazone suitable for",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Quote exists on the EHT page but says only 'supplies' (a supplier, not necessarily the maker); no statement that EHT is synthesised at Nandesari, although the about-us footer lists EHT among core products."
+          }
+        },
+        {
+          "url": "https://indiraventures.com/benzophenone-3-bp-3/",
+          "quote": "UV-absorbing agent in cosmetic, personal care, and polymer applications",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Quote is a generic description of BP-3 as a UV absorber; the page says Indira 'supplies' it, which does not prove in-house manufacture (about-us footer does list BP-3 as a product)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Integrated in-house R&D laboratory at the Nandesari commercial manufacturing facility",
+      "city": "Nandesari, Vadodara",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://indiraventures.com/about-us/",
+        "quote": "Integrated in-house R&D laboratory at the same location.",
+        "as_of": "2026-11-03 (site fetched; copyright 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About-us page states 'Integrated in-house R&D laboratory at the same location' as the Nandesari commercial manufacturing facility; no headcount given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Indira Ventures' (not completed: HTTP 429 free daily budget exhausted)",
+      "n_works_5y": null,
+      "url": "https://api.openalex.org/institutions?search=Indira+Ventures"
+    },
+    "researcher_db": {
+      "pattern": "Indira Ventures",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in 2026-06-04 snapshot; zero is weak evidence for a small unlisted firm"
+    },
+    "note": "Company site lists CRO/CDMO services (route scouting, process optimisation, stability evaluation) with no mention of computational chemistry or modelling. No job postings or papers checked beyond this; search budget exhausted."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Mr. Dhaval Thakkar",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://indiraventures.com/about-us/",
+        "quote": "Mr. Dhaval Thakkar Managing Director",
+        "as_of": "2026-11-03 (site fetched; copyright 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About-us page lists 'Mr. Dhaval Thakkar Managing Director' under Leadership; page footer copyright 2026 so plausibly current."
+      }
+    },
+    {
+      "name": "Dr. Dharmesh Mistry",
+      "role": "Senior Scientist (PhD, 20+ years industrial experience)",
+      "owns": "R&D (senior scientist; site lists no R&D head title)",
+      "evidence": {
+        "url": "https://indiraventures.com/about-us/",
+        "quote": "Dr. Dharmesh Mistry Senior Scientist (PhD, 20+ years industrial experience)",
+        "as_of": "2026-11-03 (site fetched; copyright 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About-us page lists 'Dr. Dharmesh Mistry Senior Scientist (PhD, 20+ years industrial experience)'; title matches, but the site gives no R&D head title so ownership of technical problems is an inference."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Legal entity name, CIN, incorporation status not stated on indiraventures.com; web search found no matching registry record; ownership/unlisted status unverified (no listing evidence found).",
+    "Revenue: null. No rating-agency rationale found (single web search; WebSearch budget then exhausted). Likely small or unrated.",
+    "R&D spend: null. Unlisted, no annual report; website gives no figure. DSIR lookup (Dec 2017 snapshot) found no match; not evidence of absence.",
+    "Technical problems: none evidenced. Website is marketing copy (product specs, CRO/CDMO capability lists) with no stated difficulties, no patents or papers found, no regulatory or product-quality documents found. Not inferred from marketing claims.",
+    "Segment S2: company is a supplier of UV filters (EHT, PBSA, BP-3, BP-4) per its own pages; the products are cosmetic UV filters, not photoinitiators; some CAS-listed items (e.g. Avobenzone) are asterisked without explanation and may be traded rather than manufactured. Other lines (aroma chemicals, API intermediates, peptides, preservatives) are outside the five segments. Also an exclusive distributor for Creative Aromatics Specialities Pvt Ltd.",
+    "Named people: only two named in a leadership section on /about-us/; others listed by first name only (Ms. Shashikala, Mr. Sumeet, Mr. Tushar, Mr. Firsdos) and not recorded. No CTO or head of R&D titled.",
+    "OpenAlex institution search blocked by 429 (daily budget exhausted); n_works_5y not obtained. Not worked around.",
+    "Trusted-node links: none found on the company site; no patents or papers searched.",
+    "Headcount of R&D lab not stated. Vitti Global is described as marketing arm under same ownership; not separately profiled."
+  ],
+  "sources_tried": [
+    "https://indiraventures.com/ (home, about-us, products, cosmetic-ingrediant, EHT/PBSA/BP-3/BP-4 pages, CRO, CDMO, API & intermediate, contact-us; fetched with curl)",
+    "WebSearch: Indira Ventures Vadodara Nandesari rating/CIN/director (no matching result)",
+    "researcher_db.py (0)",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (no match, 2017 snapshot)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 4,
+      "refuted": 0,
+      "unverifiable": 2,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Segment evidence is UV filters for cosmetics/sunscreen, not polymer photoinitiators; product pages say 'supplies', and asterisks on Avobenzone/EHT/Octyl Salicylate are unexplained so some may be traded, not made",
+      "Indira is also an exclusive distributor (flavours/fragrances for Creative Aromatics), so distribution vs manufacture must be checked per product",
+      "No R&D head named; Dr Mistry is Senior Scientist and 'owns R&D' is an inference",
+      "No financial figures were claimed or checked; small private firm"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

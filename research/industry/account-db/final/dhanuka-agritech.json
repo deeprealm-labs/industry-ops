@@ -1,0 +1,242 @@
+{
+  "company_id": "dhanuka-agritech",
+  "canonical_name": "Dhanuka Agritech Limited",
+  "legal_entity": "Dhanuka Agritech Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "507717",
+    "nse_symbol": "DHANUKA",
+    "cin": "L24219HR1985PLC122802",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Ipfencarbazone 25% SC (herbicide, with Hokko Chemical)",
+        "Iprovalicarb + Copper Oxychloride WG",
+        "Sulfentrazone / Pretilachlor / Clomazone herbicide formulations",
+        "Metolachlor, Pendimethalin + Imazethapyr herbicides",
+        "Bifenthrin, Acetamiprid, Acephate, Diafenthiuron insecticide formulations",
+        "Technical-grade fungicides registered for export: Iprovalicarb, Thiophanate Methyl, Propineb, Picoxystrobin, Epoxiconazole, Dimethomorph, Triadimenol",
+        "Ipufenoquin 20% SC, Sulfoxaflor 50% WG (new registrations FY2025-26)"
+      ],
+      "evidence": [
+        {
+          "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+          "quote": "Dhanuka Agritech Limited, is among India's leading agrochemical companies, with a long-standing commitment to advancing Indian agriculture through technology-driven crop solutions.",
+          "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in the AR; the report also states DAL manufactures herbicides, insecticides, fungicides with four manufacturing units, and the product list (Metolachlor, Pendimethalin+Imazethapyr, Sulfentrazone combos, Acephate, Diafenthiuron+Bifenthrin, Ipufenoquin 20% SC, Sulfoxaflor 50% WG, Dinkar/Ipfencarbazone) is in the AR, though the quoted sentence itself is generic."
+          }
+        },
+        {
+          "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+          "quote": "fungicide technicals including Iprovalicarb, Thiophanate Methyl, Propineb (80% and 85%), Picoxystrobin (93% and 97%), Epoxiconazole, Dimethomorph, and Triadimenol.",
+          "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote is in the AR (Section 9(3) TIM export-only technical registrations including Iprovalicarb, Thiophanate Methyl, Propineb, Picoxystrobin, Epoxiconazole, Dimethomorph, Triadimenol); these are export registrations, not proof of in-house technical production volumes."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2019.79,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+      "quote": "Revenue from Operations 24 2,01,978.96 2,03,515.18",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Statement of Profit & Loss, INR lakh"
+    },
+    "note": "Standalone Statement of Profit & Loss shows INR 2,01,978.96 lakh = INR 2,019.79 crore (FY2024-25: 2,03,515.18 lakh). The company states it has no subsidiary so no consolidated statements are prepared (standalone = whole company).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Standalone P&L shows Revenue from Operations 2,01,978.96 lakh (FY ended 31 Mar 2026), matching the Board report's Rs 2019.79 crore standalone figure; company has no subsidiary so standalone is the whole entity."
+    }
+  },
+  "rd_spend": {
+    "value": 8.01,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.39,
+    "evidence": {
+      "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+      "quote": "Capital 155.63 581.97 Recurring 645.61 87.20 Total 801.24 669.17",
+      "as_of": "FY2025-26, Board's Report Annexure B (Rule 8(3)), INR lakh"
+    },
+    "note": "Source figure INR 801.24 lakh (= INR 8.01 crore) total R&D expenditure, of which capital INR 155.63 lakh (1.56 crore) and recurring INR 645.61 lakh (6.46 crore); FY2024-25 was INR 669.17 lakh (capital 581.97, recurring 87.20). Company-reported 0.39% of total turnover. Annexure covers the whole company (no subsidiaries). Note-to-accounts line 'R&D expenses' is INR 195.24 lakh in P&L other expenses, a different (narrower) basis.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report table (Rs in Lacs) gives Total R&D 801.24 lakh = 8.01 crore for 2025-26 (capital 155.63 + recurring 645.61) and states 0.39% of turnover (801.24/201,978.96 = 0.397%, report truncates)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Dhanuka Agritech Research and Technology Centre (DART)",
+      "city": "Palwal (near Sihol Village)",
+      "state": "Haryana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "Dhanuka Agritech Research and Technology Centre (DART), located near Sihol Village, Palwal, Haryana, serves as the Company's flagship advanced R&D hub.",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR page 'DART' states the centre is near Sihol Village, Palwal, Haryana and is the flagship advanced R&D hub."
+      }
+    },
+    {
+      "site": "Keshwana Laboratory (NABL-accredited, at Keshwana manufacturing unit)",
+      "city": "Keshwana (Kotputli)",
+      "state": "Rajasthan",
+      "headcount": null,
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "Your Company's Keshwana Laboratory is NABL-accredited and successfully survived the surveillance audit.",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says 'Your Company's Keshwana Laboratory is NABL-accredited and successfully survived the surveillance audit'; Keshwana unit is at Kotputli, Rajasthan per the AR's plant listing."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Dhanuka Agritech",
+      "n_matches": 0,
+      "note": "0 rows in the researcher snapshot (2026-06-04) with this affiliation; 0 comp-chem. Zero rows is not evidence of absence."
+    },
+    "note": "Annual Report 2025-26 describes R&D as field/bioassay screening, formulation, registration and process work (organic synthesis, analytical, formulation, bioassay labs at DART); no mention of modelling software or a computational team. Company career page is a JavaScript job search and listed no retrievable postings. OpenAlex returned HTTP 429 (daily budget exhausted), so no works count."
+  },
+  "technical_problems": [
+    {
+      "problem": "Improving shelf-life (physical/chemical storage stability) of crop-protection formulations is named as an emerging research area",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "enhancing shelf-life are some of the fast-emerging areas",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote is in the Board report's 'Looking beyond' paragraph, but it is an industry-wide statement that enhancing shelf-life is a fast-emerging research area, not a Dhanuka-specific stated failure."
+      }
+    },
+    {
+      "problem": "Resistant weeds and pests require novel chemistries or modes of action; company relies on partner molecules (e.g. ipfencarbazone for resistant weeds in paddy)",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "novel chemistries or modes of actions to address resistance issues",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote 'novel chemistries or modes of actions to address resistance issues' is verbatim; AR also describes Dinkar (Ipfencarbazone, Hokko collaboration) for resistant weeds in paddy, supporting the partner-molecule reliance, though resistance is an agronomic/discovery problem rather than a barrier/stability one."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Vineet Singh",
+      "role": "Vice President- Research & Devlopement",
+      "owns": "R&D function",
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "Dr. Vineet Singh Vice President- Research & Devlopement",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Senior Management list as on 31 Mar 2026 (AR dated 19 May 2026) names Dr. Vineet Singh as Vice President- Research & Devlopement (source spelling)."
+      }
+    },
+    {
+      "name": "Mr. Deepak Shankar Panmand",
+      "role": "General Manager- Research & Developement",
+      "owns": "R&D function",
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "Mr. Deepak Shankar Panmand General Manager- Research & Developement",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same list names Mr. Deepak Shankar Panmand as General Manager- Research & Developement as on 31 Mar 2026."
+      }
+    },
+    {
+      "name": "Mr. Abu Khalid",
+      "role": "Senior General Manager- Quality Control",
+      "owns": "Quality control",
+      "evidence": {
+        "url": "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+        "quote": "Mr. Abu Khalid Senior General Manager- Quality Control",
+        "as_of": "Annual Report 2025-26 (Board's report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same list names Mr. Abu Khalid as Senior General Manager- Quality Control; a separate GM-Quality Control (Mr. Mahesh Sonawane) was appointed 15.12.2025, so QC ownership may be split."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Segment: only S3 (agrochemicals) evidenced. Company is largely a formulator/marketer with MNC collaborations (Nissan, Corteva, FMC, Syngenta, BASF, Hokko, Mitsui, Nippon Soda, Sumitomo, OAT Agrio) and registers imported technicals; own molecule discovery not evidenced. The discovery URL (screener.in) was not fetched; evidence is the Annual Report instead.",
+    "R&D spend is tiny (0.39% of turnover); source figure is INR 801.24 lakh stated as INR 8.01 crore (rounded). Annexure combines capital and recurring.",
+    "Technical problems: only generic stated items (shelf-life; resistance). No concall transcript, patent Background or product-quality incident was retrieved; WebSearch budget and Firecrawl credits were exhausted so patents (Google Patents/Lens) and concalls were not searched. Fewer than 6 problems and none barrier- or excited-state-specific.",
+    "Comp chem: no evidence of in-house team; OpenAlex blocked (HTTP 429 daily budget, institution lookup failed), so openalex is null. Career page is JS-rendered and showed no postings.",
+    "DSIR: local dsir_lookup (Dec 2017 directory) lists 'Dhanuka Agritech Ltd.' recognition TU/IV-RD/1259, R&D location Daultabad Road, Gurgaon, valid upto 31.03.2018 (historic only). AR 2025-26 says 'Company's R&D Centre is recognized by the Department of Science & Technology' (sic); current DSIR directory is blocked (403).",
+    "R&D site headcount not stated. Second R&D centre location per AR is described as two centres (applied chemistry/formulation; process technology for generics/late-stage patented products) without city; Keshwana lab and DART are the two named. Gurgaon (Gurugram) is the HQ/legacy DSIR address, not confirmed as an R&D site now.",
+    "Named people: AR senior management list gives names/roles only; no CTO or computational/digital R&D head found. Role titles copied as spelled in source (typos 'Devlopement').",
+    "Trusted-node links (NCL, ICT, IISc, IICT, IITs): none found. AR cites ICAR and State Agricultural Universities only; no co-patents or MoUs retrieved."
+  ],
+  "sources_tried": [
+    "https://api.dhanuka.com/images/2026/7/1783063801848-DHANUKA-AR-2025-26.pdf",
+    "https://www.dhanuka.com/investors",
+    "https://www.dhanuka.com/research-and-development",
+    "https://www.dhanuka.com/leadership-team",
+    "https://www.dhanuka.com/career",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (2017 snapshot)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 11,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D Rs 8.01 crore is total incl. capital spend of Rs 1.56 crore; recurring R&D is only Rs 6.46 crore (about 0.32% of revenue), and FY25 recurring was just Rs 0.87 crore (spend mix shifted sharply)",
+      "Revenue and R&D are standalone, and are the whole entity (no subsidiary, no consolidation), so no basis mismatch",
+      "Dhanuka is largely a formulator/marketer with partner molecules (Nissan, Hokko, FMC, etc.); technical-grade items are export registrations, not confirmed production",
+      "Both technical problems are generic Board-report statements (shelf-life is industry-wide, resistance is agronomic), not Dhanuka-specific chemistry pain points; no sign of in-house computational chemistry",
+      "Revenue fell about 0.8% YoY (2035.15 to 2019.79 crore)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

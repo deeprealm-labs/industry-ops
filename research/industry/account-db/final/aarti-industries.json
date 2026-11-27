@@ -1,0 +1,400 @@
+{
+  "company_id": "aarti-industries",
+  "canonical_name": "Aarti Industries Limited",
+  "legal_entity": "Aarti Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "524208",
+    "nse_symbol": "AARTIIND",
+    "cin": "L24110GJ1984PLC007301",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "agrochemical intermediates (aniline-based agrochemical, chlorotoluene value chain)",
+        "nitro-chlorobenzene and dichlorobenzene chains",
+        "ethylation (Dahej SEZ)"
+      ],
+      "evidence": [
+        {
+          "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+          "quote": "enabled the commercialisation of a new aniline-based agrochemical in 9 months",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in Human Capital section; company itself commercialised a new aniline-based agrochemical in 9 months (manufacturer, not distributor)."
+          }
+        },
+        {
+          "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+          "quote": "Zone IV, Jhagadia advances the chlorotoluene value chain, supporting agrochemical and pharma growth.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in capacity-expansion text next to Dahej SEZ ethylation unit expanded to 25-30 KTPA; Jhagadia Zone IV chlorotoluene chain."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "pharmaceutical intermediates and CDMO chemistries (fluorination/Halex, nitration, hydrogenation, ammonolysis)"
+      ],
+      "evidence": [
+        {
+          "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+          "quote": "Fluorination and Halex Entry into high-value fluorinated compounds for pharma and agro applications",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found in R&D innovation table (Fluorination and Halex - entry into high-value fluorinated compounds for pharma and agro applications); nitration/hydrogenation/ammonolysis are elsewhere in the report, not in this quote."
+          }
+        },
+        {
+          "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+          "quote": "strengthening our global CDMO position",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in R&D Objectives beyond FY26 ('strengthening our global CDMO position'); it is an objective, not proof of current CDMO revenue."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "intermediates for dyes and pigments (benzene/toluene-chain nitro and chloro aromatics)"
+      ],
+      "evidence": [
+        {
+          "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+          "quote": "Our portfolio spans agrochemicals, dyes and pigments, fuel additives, polymers, Pharmaceuticals, FMCG",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim ('Our portfolio spans agrochemicals, dyes and pigments...') with Nitro Chloro Benzene, Di-Chloro Benzene etc. value chains, so company makes these intermediates; evidence is portfolio-level and says nothing on OLED/pigment actives."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 8286.1,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended March 31, 2026)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+      "quote": "Net Revenue from Operations 8,286.10 7,269.42",
+      "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Consolidated Statement of Profit and Loss"
+    },
+    "note": "Net of GST. Gross revenue from operations consolidated 9,018.43. Standalone net revenue from operations is 8,422.39 (FY2025-26) vs 7,302.31 (FY2024-25).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated P&L (p.380 area) shows Net Revenue from Operations 8,286.10 (FY26) vs 7,269.42, in Rs crore, and the auditor's consolidated report says the same; standalone is 8,422.39."
+    }
+  },
+  "rd_spend": {
+    "value": 52.14,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended March 31, 2026)",
+    "basis": "unspecified",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+      "quote": "Total 52.14 20.52 85.24",
+      "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Technology Absorption annexure 'Expenditure incurred on Research and Development' (columns 2025-2026, 2024-2025, 2023-2024)"
+    },
+    "note": "Total = revenue expenditure 29.99 + capital expenditure (incl. product development expenses) 22.15, INR crore, FY2025-26 (prior years total 20.52 in FY2024-25 and 85.24 in FY2023-24; revenue-only 5.04 and 3.36). Table sits in the Board's Report of Aarti Industries Limited and is not labelled standalone or consolidated, presumed company-level. Separately the report's Intellectual Capital summary shows 'Investment in R&D ` 90 Crs' for FY26, a broader and undefined measure; not used. The prior seed value of 21 crore matches FY2024-25 total (20.52), not FY2025-26. As share of standalone net revenue 8,422.39 the FY26 total is about 0.62 percent (derived).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report annexure shows Total 52.14 (FY26) = revenue 29.99 + capital incl. product development 22.15; the total mixes capex with revenue spend and the table is not labelled standalone/consolidated."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Aarti Research & Technology Centre (ARTC), R&D Centre including Pilot Plant",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Plot No. A-94/1 & A-94/1/1, MIDC, TTC Industrial Area, Trans, Village Limits of Khairane Taluka, Navi Mumbai 400709",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Corporate Governance Report, R&D Centres (including Pilot Plant)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Corporate Governance Report heading 'R&D Centres (including Pilot Plant)' lists Plot A-94/1 & A-94/1/1, MIDC TTC Navi Mumbai; ARTC label is corroborated by an auditor-visit table at same address."
+      }
+    },
+    {
+      "site": "R&D Centre / Pilot Plant, GIDC Phase III and Pardi",
+      "city": "Vapi",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Plot No. 801/23, 806, 807, Phase III, GIDC, Vapi- 396195",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Corporate Governance Report, R&D Centres (including Pilot Plant)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Plot No. 801/23, 806, 807 Phase III GIDC Vapi is listed under 'R&D Centres (including Pilot Plant)' (Pardi plot 609/610 also listed there)."
+      }
+    },
+    {
+      "site": "R&D Centre / Pilot Plant, GIDC Estate Jhagadia",
+      "city": "Jhagadia, Dist. Bharuch",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Plot No 41/1, 41/2, 41/3/1, 41/3/2 & 41/3/3, GIDC Estate, Jhagadia, Dist. Bharuch, Gujarat",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Corporate Governance Report, R&D Centres (including Pilot Plant)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Plot 41/1 etc. GIDC Estate Jhagadia listed under 'R&D Centres (including Pilot Plant)'."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Integrated AI to predict reaction kinetics, drastically reducing the number of physical pilot trials and accelerating time-to-market",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found verbatim under 'AI-Driven Kinetic Modelling'; supports an AI kinetics-modelling claim only, not a named comp-chem team."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "AI-powered route prediction for complex molecules",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found verbatim under AI-Enabled R&D; a capability statement, not evidence of an in-house computational chemistry team."
+        }
+      },
+      {
+        "kind": "software_mention",
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Integrated advanced tools such as CFD, thermodynamic analysis, and GaBi software for life cycle assessment",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)",
+        "verification": {
+          "verdict": "refuted",
+          "note": "Quote exists, but CFD, thermodynamic analysis and GaBi (life cycle assessment) appear under engineering/sustainability and are not computational chemistry signals."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Aarti Industries' (no company institution id exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Aarti+Industries&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Aarti Industries | Aarti",
+      "n_matches": 0,
+      "note": "0 rows, 0 comp-chem; snapshot is academic-biased and zero rows is not evidence of absence"
+    },
+    "note": "Annual report mentions AI-driven kinetic modelling, AI route prediction, CFD and thermodynamic analysis, but names no computational chemistry team, role or quantum-chemistry software. First-party careers page (aarti-industries.com/career-opportunities) fetched 2026-11-03 showed no computational-chemist, molecular-modelling or cheminformatics posting in its static HTML; listings may be JS-rendered, so not conclusive. No OpenAlex company institution found."
+  },
+  "technical_problems": [
+    {
+      "problem": "Predicting reaction kinetics (rate barriers) to avoid physical pilot trials when scaling new processes",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Integrated AI to predict reaction kinetics, drastically reducing the number of physical pilot trials and accelerating time-to-market",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim; implies kinetics prediction is needed to cut pilot trials, which is a company-stated capability from which the problem is clearly implied."
+      }
+    },
+    {
+      "problem": "Thermal degradation and reaction hazards of energetic chemistries (nitration, Balz-Schiemann, vapour-phase) must be measured case by case in a process safety laboratory",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Process Safety Laboratory, which conducts sophisticated analyses on chemical reaction hazards, thermal degradation and powder safety.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Process Safety Laboratory quote found verbatim (reaction hazards, thermal degradation, powder safety); the named chemistries (nitration, Balz-Schiemann) come from other passages, and the 'case by case' wording is a mild paraphrase."
+      }
+    },
+    {
+      "problem": "Thermal screening (DSC, ARC, RC1) and vent sizing required for each new process; decomposition onset is an empirical bottleneck in scale-up",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aarti-industries.com/r-and-d",
+        "quote": "Thermal Screening (DSC, ARC, RC1)",
+        "as_of": "aarti-industries.com/r-and-d fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website lists Thermal Screening (DSC, ARC, RC1) and Vent Sizing at each stage; 'empirical bottleneck' is the extractor's inference, labelled inferred_from_product, not stated by Aarti."
+      }
+    },
+    {
+      "problem": "Long-term chemical storage stability of intermediates and products is tested experimentally",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "long-term chemical storage studies, powder handling studies and in-house data generation on chemical reaction hazards, fire hazards and explosion risks",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim ('long-term chemical storage studies...') in Process Safety team text; supports that storage stability is tested, weak as an unsolved problem."
+      }
+    },
+    {
+      "problem": "Scaling photochlorination and other photochemistry to plant scale (photochemical excited-state reactions)",
+      "wedge_property": "excited_state",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aarti-industries.com/r-and-d",
+        "quote": "new emerging chemistries like vapour phase, photochemistry, and fluorination",
+        "as_of": "aarti-industries.com/r-and-d fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website text 'new emerging chemistries like vapour phase, photochemistry, and fluorination' found and Photo Chlorination is listed under Pilot Scale Chemistries; plant-scale scaling and 'excited-state' framing are inference."
+      }
+    },
+    {
+      "problem": "Industrialising diazonium and Balz-Schiemann fluorination and nitration, where decomposition barriers and selectivity control safety and yield",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Industrialised complex processes including nitration, Balz-Schiemann chemistry, vapour phase reactions, and MPP",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote says Aarti has already industrialised these processes (an achievement), and decomposition barriers/selectivity as a current problem are not in the source."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Shri Prashant Potnis",
+      "role": "Chief Scientific Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Shri Prashant Potnis Chief Scientific Officer",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Senior Management Personnel as on March 31, 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Senior Management Personnel table (as on Mar 31, 2026) lists Shri Prashant Potnis, Chief Scientific Officer; AR dated mid-2026 so plausibly current; 'owns' is empty."
+      }
+    },
+    {
+      "name": "Shri Bhaskaran Rajagopalan",
+      "role": "Chief Technology Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Shri Bhaskaran Chief Technology Officer",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026), Senior Management Personnel as on March 31, 2026 (name wraps across lines as 'Shri Bhaskaran / Rajagopalan')"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Table lists Shri Bhaskaran Rajagopalan, Chief Technology Officer (name wraps across lines); as on Mar 31, 2026, plausibly current; 'owns' is empty."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in leadership bio: Chairman Emeritus and founder Chandrakant V. Gogri, ICT (formerly UDCT)",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "alumnus of ICT, formerly UDCT, with a degree in Chemical Engineering",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership bio of Shri Chandrakant V. Gogri, Chairman Emeritus: 'An alumnus of ICT, formerly UDCT, with a degree in Chemical Engineering'."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in leadership bio: Suyog K. Kotecha (CEO, appointed MD from Oct 1, 2026), UDCT Mumbai chemical engineer",
+      "evidence": {
+        "url": "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+        "quote": "Chemical Engineer from UDCT, Mumbai (1998-2002)",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's Report signed July 30, 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's report states Kotecha is a Chemical Engineer from UDCT, Mumbai (1998-2002) and appointed Managing Director and CEO effective October 1, 2026."
+      }
+    }
+  ],
+  "gaps": [
+    "Patent Background sections not obtained: web search budget was exhausted and Firecrawl credits ran out; website states 17 patents filed and annual report states 3 patent applications in FY26, but no patent text was read, so no inferred_from_patent problems.",
+    "Concall transcripts and registration documents not reviewed within budget; technical problems come from the annual report and website only, and several are inferred from product/process lists rather than stated as difficulties.",
+    "No DSIR hit in the Dec 2017 directory (dsir_lookup.py, partial and old); the FY2025-26 annual report states 'Department of Scientific and Industrial Research (DSIR)-recognised centres' (current recognition, centre list not given).",
+    "Revenue and R&D basis: R&D annexure not labelled standalone or consolidated; consolidated R&D, if different, not found. R&D pct of revenue left null.",
+    "Headcount by R&D site not stated; only company-wide '250+ scientists' and '4 R&D centres (including 2 pilot plants)' (website says 'two advanced research centres in Navi Mumbai and Vapi').",
+    "Shri Shyam Dhekekar (Chief Technical and Sustainability Officer) appears on the leadership page but multi-column text extraction gave no clean verbatim quote, so omitted. Heads of process development, analytical or digital R&D not named in sources read.",
+    "No named computational chemistry or modelling team found; careers page showed no relevant posting in static HTML (may be JS-rendered); LinkedIn not accessed per rules; OpenAlex has no Aarti Industries company institution; researcher_db 0 rows.",
+    "No co-patent, co-paper or MoU with CSIR-NCL, IISc, CSIR-IICT or IITs found in the annual report; only ICT alumni links in leadership bios.",
+    "Segment S1 evidence is a portfolio-level statement; S1 and S5 are weaker than S3 (agro intermediates)."
+  ],
+  "sources_tried": [
+    "https://d9bnjb3uan3b2.cloudfront.net/Integrated_Annual_Report_2025_26_c847afa307.pdf",
+    "https://www.aarti-industries.com/r-and-d",
+    "https://www.aarti-industries.com/career-opportunities",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "tools/annual_report.py fetch-url",
+    "WebSearch (annual report; careers; patents search blocked by budget)",
+    "Firecrawl search (out of credits)",
+    "eu_scoreboard.py not used (Group A)"
+  ],
+  "prior_seed": "{\"name\":\"Aarti Industries\",\"scrip\":\"524208\",\"rev_cr\":8286,\"rev_basis\":\"consolidated\",\"rd_cr\":21,\"rd_pct\":0.29,\"fy\":\"FY2025 for R&D\",\"note\":\"250+ scientists, 19 PhDs\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 21,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 52.14 crore is revenue 29.99 + capital 22.15 (incl. product development); revenue-only R&D is 29.99, and the table is not labelled standalone or consolidated",
+      "Revenue 8,286.10 crore is consolidated; standalone is 8,422.39, so R&D % depends on denominator (0.62% of standalone, 0.63% of consolidated on total)",
+      "Computational chemistry: only AI kinetics/route-prediction capability statements; GaBi/CFD evidence is LCA/engineering, not comp chem; no team or role found",
+      "technical_problems[5] is an achievement statement, not a stated problem; [2] and [4] are inferences, not company-stated difficulties",
+      "Named R&D owners (Potnis CSO, Rajagopalan CTO) have no stated problem ownership; Kotecha became MD and CEO on Oct 1, 2026"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

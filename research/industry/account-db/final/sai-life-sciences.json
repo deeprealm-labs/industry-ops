@@ -1,0 +1,311 @@
+{
+  "company_id": "sai-life-sciences",
+  "canonical_name": "Sai Life Sciences Limited",
+  "legal_entity": "Sai Life Sciences Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "544306",
+    "nse_symbol": "SAILIFE",
+    "cin": "L24110TG1999PLC030970",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "small-molecule APIs and intermediates (CRDMO)",
+        "veterinary APIs",
+        "peptides",
+        "antibody-drug conjugates",
+        "oligonucleotides",
+        "lipids"
+      ],
+      "evidence": [
+        {
+          "url": "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+          "quote": "The Company is engaged in providing CRDMO services to its innovator clients, therefore there is no technology acquired or imported from such customers.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote is real (Form B technology absorption) and confirms Sai is a CRDMO, but it is boilerplate that says nothing about specific chemistries; veterinary APIs (Unit VI, Bidar) and peptides/ADC/oligo/lipids are separately supported elsewhere in the AR."
+          }
+        },
+        {
+          "url": "https://sailife.com/our-capabilities/drug-substance-development/process-development/",
+          "quote": "Identification, characterization, and control of process- and product-related impurities to ensure consistent product quality and regulatory readiness.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on the process-development page; it shows impurity-control service work, which is weak evidence of manufacturing but consistent with CDMO membership."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2192,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+      "quote": "Revenue from Operations 2,192 1,695 29.4%",
+      "as_of": "FY2025-26 Integrated Report, Board approval 2026-08-06"
+    },
+    "note": "Consolidated revenue from operations INR 21,924.92 million (statement of profit and loss, year ended 31 March 2026; FY2024-25 16,945.70 million). Standalone revenue from operations is INR 21,532.26 million. CDMO INR 1,417 crore of the total. Prior seed (2192 consolidated) confirmed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR-26 MD&A key ratios row 'Revenue from Operations 2,192 1,695 29.4%' (INR crore) matches; Board's Report shows consolidated 21,924.92 mn (=2,192 cr) vs standalone 21,532.26 mn (=2,153 cr), so consolidated basis is correct."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Unit II - Integrated R&D Campus (Genome Valley)",
+      "city": "Hyderabad (Shameerpet)",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://sailife.com/facilities/hyderabad/",
+        "quote": "Sai Life Sciences’ 12-acre Integrated R&D Campus in Hyderabad brings together discovery science, development expertise, and early-phase manufacturing within a single connected environment.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Hyderabad facilities page states the 12-acre Integrated R&D Campus quote verbatim; the 'Unit II / Genome Valley / Shameerpet' labelling is not in the quoted text and was not checked."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://sailife.com/our-capabilities/discovery/cadd-structural-biology/",
+        "quote": "Our computational capabilities combine advanced physics-based modeling, AI/ML-enabled property and activity prediction, and ultra-large virtual screening across expansive chemical spaces.",
+        "as_of": "2026-11-03 (site fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "CADD page contains the quoted sentence on physics-based modeling, AI/ML prediction and ultra-large virtual screening."
+        }
+      },
+      {
+        "kind": "software_mention",
+        "url": "https://sailife.com/our-capabilities/discovery/cadd-structural-biology/",
+        "quote": "anchored by the Schrödinger drug discovery environment for conformational sampling, structure-based and covalent docking, QM/MM calculations (Jaguar), molecular dynamics (Desmond)",
+        "as_of": "2026-11-03 (site fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "CADD page states the Schrodinger environment (Jaguar QM/MM, Desmond MD) quote; AR also notes a Schrodinger strategic agreement in 2021 for a dedicated facility."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+        "quote": "computational chemistry, Computer-Aided Drug Design (CADD), biology,",
+        "as_of": "FY2025-26 Integrated Report, Board approval 2026-08-06",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR Business Overview says the CRO business spans computational chemistry and CADD, matching the quote."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+        "quote": "The successful delivery of AI-designed macrocyclic peptide libraries further reflects the growing integration of scientific innovation and advanced computational approaches within our research ecosystem.",
+        "as_of": "FY2025-26 Integrated Report, Board approval 2026-08-06",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR text (split across lines as 'AI-designed') contains the sentence on AI-designed macrocyclic peptide libraries; supports computational capacity, though peptide/biologic-leaning rather than small-molecule QM."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Sai Life | Sai Life Sciences",
+      "n_matches": 0,
+      "note": "0 rows in the researcher snapshot (2026-06-04); academic-biased, zero is not evidence of absence."
+    },
+    "note": "Computational chemistry/CADD is a named in-house discovery-services capability (Schrodinger suite incl. Jaguar QM/MM) sold to drug-discovery clients, aimed at binding/ADME, not process barriers or stability. No evidence found of QM work for process chemistry. No computational job postings found on first-party careers page (JS-rendered listing). OpenAlex query blocked by HTTP 429 (free daily budget exhausted); not counted."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermal stability and decomposition risk of reactions/intermediates during process development and scale-up must be assessed experimentally (reaction calorimetry, thermal hazard labs); a predicted decomposition barrier is a possible substitute.",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+        "quote": "thermal and reaction hazard assessments to evaluate reaction behavior, thermal stability, decomposition risks and critical operating parameters.",
+        "as_of": "FY2025-26 Integrated Report, Board approval 2026-08-06"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR process-safety passage says thermal and reaction hazard assessments evaluate reaction behavior, thermal stability and decomposition risks; the process-development page lists reaction calorimetry/thermal hazard assessment; the 'predicted barrier as substitute' is the preparer's inference, not stated."
+      }
+    },
+    {
+      "problem": "Degradation pathways, shelf-life and retest period of NCEs/APIs are determined by experiment (stability chambers, forced degradation) for client molecules.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://sailife.com/our-capabilities/drug-substance-development/analytical-development/",
+        "quote": "Degradation pathway analysis, shelf-life determination, and retest period assignment.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Analytical-development page lists 'Degradation pathway analysis, shelf-life determination, and retest period assignment' under Stress & Stability Studies."
+      }
+    },
+    {
+      "problem": "Developability risk screening of new chemical entities (solubility, stability, hygroscopicity) is done case by case; the company states it uses computational tools plus empirical data.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://sailife.com/our-capabilities/drug-substance-development/developability-pre-formulation/",
+        "quote": "Comprehensive characterization of solubility, stability, hygroscopicity, Log P, and pKa to assess molecular developability.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Developability page quote is verbatim, and the same page lists 'Predictive Modelling & Risk Assessment: use of computational tools and empirical data', supporting the summary."
+      }
+    },
+    {
+      "problem": "Process- and product-related impurity identification and control across route scouting and scale-up.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://sailife.com/our-capabilities/drug-substance-development/process-development/",
+        "quote": "Identification, characterization, and control of process- and product-related impurities to ensure consistent product quality and regulatory readiness.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim on process-development page under Impurity Profiling and Control Strategy; real chemistry service, though framed as a capability rather than an unsolved problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Tuneer Ghosh",
+      "role": "President of CMC Services",
+      "owns": "process development, scale-up and manufacturing strategy (CMC)",
+      "evidence": {
+        "url": "https://sailife.com/leadership/",
+        "quote": "Tuneer Ghosh is President of CMC (Chemistry, Manufacturing & Controls) Services at Sai Life Sciences. He leads process development, scale-up, and manufacturing strategy, integrating analytical and technical capabilities to support regulatory compliance and reliable supply.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Tuneer Ghosh President of CMC Services leading process development, scale-up and manufacturing strategy; page is undated live site fetched today."
+      }
+    },
+    {
+      "name": "John Pavey",
+      "role": "Senior Vice President, Process R&D",
+      "owns": "process R&D",
+      "evidence": {
+        "url": "https://sailife.com/leadership/",
+        "quote": "John Pavey holds a BA (Hons) in Chemistry from the University of Oxford, a PhD in Organic Chemistry from the University of Liverpool, and completed his postdoctoral research at the University of Cambridge.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists John Pavey as Senior Vice President, Process R&D; the quoted sentence is only an education bio and the role comes from the adjacent header, and the ownership of 'process R&D' is inferred from the title."
+      }
+    },
+    {
+      "name": "Damodharen M",
+      "role": "Chief Digital Officer",
+      "owns": "AI/ML adoption across drug discovery, R&D, tech transfer and manufacturing",
+      "evidence": {
+        "url": "https://sailife.com/leadership/",
+        "quote": "He leads the adoption of artificial intelligence and machine learning across drug discovery, research and development, technology transfer, and manufacturing.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Chief Digital Officer leading AI/ML adoption across discovery, R&D, tech transfer and manufacturing; the heading spells the name 'Damodharen M' but the bio says 'Dr. M. Damodharan'."
+      }
+    },
+    {
+      "name": "Maneesh Pingle",
+      "role": "President of Discovery Services",
+      "owns": "integrated discovery programs (chemistry, biology, DMPK, pharmacology); CADD sits within Discovery Services",
+      "evidence": {
+        "url": "https://sailife.com/leadership/",
+        "quote": "Maneesh Pingle serves as President of Discovery Services, leading integrated discovery programs across chemistry, biology, DMPK, and pharmacology.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Maneesh Pingle President of Discovery Services leading integrated discovery programs across chemistry, biology, DMPK and pharmacology; CADD sitting within Discovery is inferred from the CADD page being under discovery."
+      }
+    },
+    {
+      "name": "Sarma Bugga",
+      "role": "Senior Vice President, Discovery",
+      "owns": null,
+      "evidence": {
+        "url": "https://sailife.com/leadership/",
+        "quote": "Sarma Bugga is Senior Vice President of Discovery, providing scientific leadership across exploratory research programs.",
+        "as_of": "2026-11-03 (site fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Sarma Bugga as Senior Vice President, Discovery with scientific leadership of exploratory research; no ownership was claimed (owns: None)."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: null. The statutory Technology Absorption annexure (Form B) in the FY2025-26 Board's Report lists item (iv) 'the expenditure incurred on Research and Development' as not applicable because the company is a CRDMO; no R&D expenditure figure found elsewhere in the integrated report (grep of full text). Prior seed also had rd_cr null. R&D is the company's service revenue, not an internal cost centre.",
+    "DSIR: dsir_lookup.py finds 'Sai Life Sciences Ltd.' in the Dec 2017 directory (recognition TU/IV-RD/3419, valid upto 31.03.2018, R&D location Shameerpet/IKP Knowledge Park Hyderabad plus an industrial dev. area unit). Not shown as current; current directory blocked (403) per README.",
+    "Technical problems are all inferred_from_product from capability pages; no company-stated chemistry difficulties, concall transcript or patent background sections were read (patents and concalls not searched within budget; WebSearch quota exhausted and Firecrawl credits exhausted).",
+    "No named head of CADD/computational chemistry or analytical development found on first-party pages; named people are leadership-page entries only. Leadership page gives no emails and none are recorded.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT): none found in the annual report or leadership bios; not searched via patents/papers (search quotas exhausted).",
+    "R&D site headcount: not stated per site; company-wide 2,360 masters and 431 PhD scientists in the annual report, not recorded as site headcount. Unit III Bollaram and Unit IV Bidar are manufacturing; Boston and Manchester R&D are outside India.",
+    "OpenAlex institution lookup blocked by HTTP 429 (free daily budget exhausted); n_works_5y not obtained so openalex set to null. researcher_db: 0 matches.",
+    "Computational job postings: first-party careers page (sailife.com/careers/) listing is not server-rendered, nothing found; LinkedIn not accessed per rules.",
+    "Wedge fit: S5 pharma CRDMO serves innovator clients on their molecules; barrier/stability value is mostly client-owned. Best entry is process safety/thermal decomposition and degradation prediction for process R&D, not product chemistry."
+  ],
+  "sources_tried": [
+    "https://sailife.com/wp-content/uploads/2026/09/Sai-Life-Sciences-AR-26.pdf",
+    "https://sailife.com/annual-reports/",
+    "https://sailife.com/leadership/",
+    "https://sailife.com/our-capabilities/drug-substance-development/process-development/",
+    "https://sailife.com/our-capabilities/drug-substance-development/analytical-development/",
+    "https://sailife.com/our-capabilities/drug-substance-development/developability-pre-formulation/",
+    "https://sailife.com/our-capabilities/discovery/cadd-structural-biology/",
+    "https://sailife.com/facilities/hyderabad/",
+    "https://sailife.com/careers/",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "dsir_lookup.py",
+    "WebSearch (quota exhausted after 1 query)",
+    "Firecrawl search (out of credits)"
+  ],
+  "prior_seed": "{\"name\":\"Sai Life Sciences\",\"scrip\":null,\"rev_cr\":2192,\"rev_basis\":\"consolidated\",\"rd_cr\":null,\"rd_pct\":null,\"fy\":\"FY2026\",\"note\":\"integrated CRDMO\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend is null: AR Form B says R&D expenditure disclosure is not applicable (CRDMO), so no R&D figure can be sourced from the Board's report",
+      "Sai is a CRDMO serving pharma innovators; the chemistry is pharma process chemistry (S5) and the technical problems are inferred from service descriptions, not stated unsolved problems",
+      "Name spelling inconsistency on leadership page: 'Damodharen M' heading vs 'Dr. M. Damodharan' in bio",
+      "Revenue 2,192 cr is consolidated; standalone is 2,153 cr (21,532.26 mn)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

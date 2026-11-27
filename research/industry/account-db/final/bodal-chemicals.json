@@ -1,0 +1,114 @@
+{
+  "company_id": "bodal-chemicals",
+  "canonical_name": "Bodal Chemicals Limited",
+  "legal_entity": "Bodal Chemicals Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "524370",
+    "nse_symbol": "BODALCHEM",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Reactive dyes",
+        "Acid dyes",
+        "Direct dyes",
+        "Liquid dyes",
+        "Dye intermediates (vinyl sulphone and derivatives, H acid, gamma acid, K acid, DASA, sulpho tobias acid)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.screener.in/company/BODALCHEM/consolidated/",
+          "quote": "Dyestuffs (~175 Products) : Reactive Dyes, Acid Dyes, Direct Dyes, Liquid Dyes",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Screener page text contains 'Dyestuffs (~175 Products) : Reactive Dyes, Acid Dyes, Direct Dyes, Liquid Dyes' in the company's product portfolio and the intermediates list (Vinyl Sulphone, H Acid, DASA, Gamma Acid, K Acid, Sulpho Tobias Acid) matches the claimed chemistries."
+          }
+        },
+        {
+          "url": "https://www.infomerics.com/admin/uploads/PR_Bodal_Chemical_09Dec25.pdf",
+          "quote": "BCL is the integrated manufacturers of dye intermediates (32,400 MTPA), dyestuffs (40,000 MTPA), and basic chemicals (223,600 MTPA)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Infomerics 9 Dec 2025 PDF says BCL is the integrated manufacturer of dye intermediates (32,400 MTPA), dyestuffs (40,000 MTPA) and basic chemicals (223,600 MTPA), so the company manufactures rather than distributes."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2012,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.screener.in/company/BODALCHEM/consolidated/",
+      "quote": "Mar 2025 Mar 2026 TTM Sales + 1,043 908 1,233 1,142 1,424 1,375 1,226 2,055 1,574 1,395 1,748 2,012 2,650",
+      "as_of": "Year ended Mar 2026, Screener consolidated P&L page viewed 2026-11-03"
+    },
+    "note": "Aggregator (Screener/CMOTS) rounded figure; the FY2025-26 annual report (BSE-hosted PDF) returned HTTP 403 so it was not verified against the audited report. Audited cross-check for FY2024-25 consolidated: Infomerics 9 Dec 2025 gives Total Operating Income Rs 1744.94 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Screener consolidated P&L (Rs crore) lists Sales 2,012 in the Mar 2026 column (12th value), consistent with Mar 2025 1,748 vs Infomerics audited FY25 consolidated operating income 1,744.94; aggregator figure, not checked against the FY26 audited report."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Bodal",
+      "n_matches": 0,
+      "note": "0 rows, 0 comp-chem; snapshot is academic-biased and zero rows is not evidence of absence"
+    },
+    "note": "No first-party career page or annual report could be read (bodal.com is behind a Sucuri JavaScript bot challenge; BSE annual report 403). Status left unknown rather than none_found."
+  },
+  "technical_problems": [],
+  "named_people": [],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: FY2025-26 and FY2024-25 annual reports are hosted on BSE (www.bseindia.com/xml-data/corpfiling/AttachHis/...pdf), which returned HTTP 403 to annual_report.py fetch-url; recorded as blocked and not worked around. The Technology Absorption annexure was therefore not read; rd_spend is null (Screener page itself has no R&D figure).",
+    "Company website www.bodal.com returned an HTTP 307 to a Sucuri JavaScript bot-check page for plain honest requests; recorded as blocked. Leadership, R&D centre, careers and patents pages could not be read, so named_people, rd_sites_india, trusted_node_links and comp_chem evidence are empty.",
+    "Technical problems: no company document describing barrier, excited-state or stability difficulties could be fetched (no annual report, concall transcript or own-patent background). Infomerics rationale lists only generic business risks (raw materials, demand cyclicality, environmental compliance), which are not our wedge. Patent search (Lens, Google Patents) not completed; web search budget exhausted and Firecrawl credits exhausted.",
+    "OpenAlex institution lookup returned HTTP 429 (free daily budget used up), so comp_chem.openalex is null; no count obtained.",
+    "DSIR lookup (Dec 2017 directory snapshot): no confident match for Bodal Chemicals (best fuzzy score 0.54, other companies); absence from a 2017 list is not evidence of no recognition.",
+    "CIN and LEI not found in any fetched source.",
+    "Segment note: Bodal's portfolio is mainly textile dyes (reactive, acid, direct) and dye intermediates plus chlor-alkali, basic chemicals, TCCA and benzene; no OLED or organic-electronic product evidenced. Fit with the barrier/excited-state wedge is weak and unevidenced; segment S1 is retained as the best-supported one.",
+    "Infomerics FY25 consolidated revenue Rs 1,744.94 crore vs Screener FY2024-25 1,748: minor definitional difference."
+  ],
+  "sources_tried": [
+    "https://www.screener.in/company/BODALCHEM/consolidated/ (fetched)",
+    "https://www.infomerics.com/admin/uploads/PR_Bodal_Chemical_09Dec25.pdf (fetched)",
+    "BSE annual report PDFs feb58ca6-... and b107fd83-... (HTTP 403)",
+    "https://www.bodal.com/ (Sucuri bot challenge, blocked)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "dsir_lookup.py",
+    "https://en.wikipedia.org/wiki/Bodal_Chemicals (404)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 3,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue FY2025-26 (Rs 2,012 cr consolidated) is from Screener aggregator only; audited FY26 annual report not checked",
+      "No R&D spend, named people, problems or comp-chem evidence in the record (sources blocked); row is thin beyond segment and revenue"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

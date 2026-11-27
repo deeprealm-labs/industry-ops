@@ -1,0 +1,405 @@
+{
+  "company_id": "coromandel",
+  "canonical_name": "Coromandel International Limited",
+  "legal_entity": "Coromandel International Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "506395",
+    "nse_symbol": "COROMANDEL",
+    "cin": "L24120TG1961PLC000892",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "crop protection technicals and intermediates (incl. fluoro intermediates)",
+        "combination formulations (fungicides, insecticides)",
+        "mancozeb (Dahej, Sarigam)",
+        "bio-pesticides and botanicals (azadirachtin/neem-based)",
+        "CDMO projects for agrochemical customers"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+          "quote": "During the financial year 2025–26, the CPC R&D team continued to focus on the synthesis of new technicals, development of formulations, execution of CDMO projects and generation of data for regulatory submissions.",
+          "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in the Integrated Annual Report 2025-26 PDF (CPC R&D / process development text); supports in-house synthesis of technicals/intermediates and CDMO projects; mancozeb at Sarigam is still under construction, Dahej commissioned Jan 2026."
+          }
+        },
+        {
+          "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+          "quote": "The synthesis team developed commercial-scale processes for 5 technicals/intermediates and laboratory-scale processes for 11 technicals/intermediates.",
+          "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in the Integrated Annual Report 2025-26 PDF (CPC R&D / process development text); supports in-house synthesis of technicals/intermediates and CDMO projects; mancozeb at Sarigam is still under construction, Dahej commissioned Jan 2026."
+          }
+        },
+        {
+          "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+          "quote": "laboratory scale process development was completed for a set of advanced technicals and fluoro intermediates, which are progressing towards plant level scale up in FY 2026–27",
+          "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim in the Integrated Annual Report 2025-26 PDF (CPC R&D / process development text); supports in-house synthesis of technicals/intermediates and CDMO projects; mancozeb at Sarigam is still under construction, Dahej commissioned Jan 2026."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 31479.54,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+      "quote": "Revenue from operations 24 31,47,954 24,08,524",
+      "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+    },
+    "note": "Consolidated Statement of Profit and Loss, Rs 31,47,954 lakh = Rs 31,479.54 crore (statements are in Rs lakhs). Standalone revenue from operations is Rs 30,53,089 lakh = Rs 30,530.89 crore (MD&A: 'Your Company's Revenue from Operations for the year was Rs. 30,531 Crores'). Revenue is whole-company (fertilisers dominate); crop-protection share not extracted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated statement of P&L shows Revenue from operations 31,47,954 lakh (24,08,524 prior) = 31,479.54 crore; standalone is 30,531 crore, so consolidated label is right."
+    }
+  },
+  "rd_spend": {
+    "value": 45.49,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "standalone",
+    "pct_of_revenue": 0.15,
+    "evidence": {
+      "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+      "quote": "During the year, the Company’s R&D expenditure amounted to ₹ 45.49 Crores.",
+      "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+    },
+    "note": "Standalone (the Company), BRSR Principle 2. Matches Board's Report Annexure (Technology Absorption) table 'Expenditure on R&D, Rs in Lakhs: Revenue 3,414 (FY25: 3,440); Capital 1,135 (FY25: 670)', i.e. Rs 34.14 crore revenue spend + Rs 11.35 crore capex = Rs 45.49 crore. pct_of_revenue = 45.49 / 30,530.89 standalone = 0.149%; revenue-only spend is 0.112%. Covers all businesses (nutrients, crop protection, bio), not agrochemicals alone.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report and BRSR state R&D expenditure Rs 45.49 crore (FY26), standalone; but Board report table splits it as Revenue Rs 3,414 lakh + Capital Rs 1,135 lakh, so opex-only R&D is 34.14 crore; 0.15% is vs standalone 30,531 crore (0.14% vs consolidated)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "CPC R&D centre (Shamirpet, NABL-audited lab; also CPC R&D at Hyderabad)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "the CPC R&D facility at Shamirpet underwent surveillance assessment by the NABL team covering 54 products within scope, achieving 100% compliance with zero observations.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; Shamirpet CPC R&D facility NABL-assessed, and report lists Crop Protection R&D lab at Hyderabad."
+      }
+    },
+    {
+      "site": "CPC pilot lab and R&D, Ankleshwar",
+      "city": "Ankleshwar",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "CPC R&D centres at Hyderabad, Ankleshwar, and Sarigam, along with expanded Bio R&D capabilities at Thiyagavalli.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote lists CPC R&D centres at Hyderabad, Ankleshwar, Sarigam; report also shows Pilot lab, Ankleshwar (process improvement and pilot plant for crop protection)."
+      }
+    },
+    {
+      "site": "CPC R&D, Sarigam",
+      "city": "Sarigam",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "CPC R&D centres at Hyderabad, Ankleshwar, and Sarigam, along with expanded Bio R&D capabilities at Thiyagavalli.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; report also lists Crop Protection Facility, Sarigam (product development and process improvement)."
+      }
+    },
+    {
+      "site": "Fertiliser Technology Centre, Vizag",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Key R&D facilities included Technology Centre (Vizag), Coromandel Lab at IITB Monash Research Academy, Nanotechnology Centre (Coimbatore)",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found listing Technology Centre (Vizag); report lists Fertiliser Technology Centre, Vizag."
+      }
+    },
+    {
+      "site": "Coromandel Lab at IITB-Monash Research Academy",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Key R&D facilities included Technology Centre (Vizag), Coromandel Lab at IITB Monash Research Academy, Nanotechnology Centre (Coimbatore)",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; report lists Coromandel Lab, Mumbai with IITB-Monash Academy collaboration."
+      }
+    },
+    {
+      "site": "Nanotechnology Centre, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Key R&D facilities included Technology Centre (Vizag), Coromandel Lab at IITB Monash Research Academy, Nanotechnology Centre (Coimbatore)",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found listing Nanotechnology Centre (Coimbatore); report text mentions R&D centre at Coimbatore on Nano DAP."
+      }
+    },
+    {
+      "site": "Bio R&D Facility, Thiyagavalli (Bio R&D lab, Cuddalore)",
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "along with expanded Bio R&D capabilities at Thiyagavalli.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (Bio R&D at Thiyagavalli); report site table lists Bio R&D lab/facility with Cuddalore and Thiyagavalli entries."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Use of simulation and modelling tools in product development.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found verbatim as a bullet under R&D/SDG 9; weak signal only (generic simulation and modelling tools), correctly labelled signals_only."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Initiated implementation planning for a Laboratory Information Management System (LIMS) to strengthen data integrity, turnaround time, traceability, and GLP compliance.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found; LIMS is lab data infrastructure, not computational chemistry, so only a weak signal as labelled."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Coromandel International' (0 institutions found, so no works query was possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Coromandel+International&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Coromandel International | Coromandel Fertili (substring)",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero rows is not evidence of absence (academic-biased snapshot)."
+    },
+    "note": "Weak signal only: an SDG-9 bullet in the annual report mentions 'simulation and modelling tools in product development' with no named team, role or software, and it may refer to process or agronomic modelling rather than molecular modelling. AI/ML in the report refers to plant operations, retail and IT (DDC 2.0, predictive maintenance). No computational chemist, cheminformatics or molecular-modelling job posting was found in search (company careers page not directly checked). Chemistry R&D is bench-led: ~100 researchers, 38 patent applications filed in FY2026."
+  },
+  "technical_problems": [
+    {
+      "problem": "Stability of formulations developed for CDMO customers: stability studies had to be established before products could progress to commercialisation (formulation/active stability over time and storage conditions)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "products were developed for CDMO customers, with stability studies established to support their pro-gression toward commercialization.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (stability studies established for CDMO customer products to support progression to commercialisation); problem is inferred, routine completed work rather than a stated difficulty."
+      }
+    },
+    {
+      "problem": "Container-content compatibility and product stability of new combination agrochemical products (packaging validation)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "the packaging department completed container content compatibility studies for nine new combination products, supporting product stability and safe packaging validation.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (container-content compatibility studies for nine new combination products); problem is inferred from completed validation work, not a stated difficulty."
+      }
+    },
+    {
+      "problem": "Shelf life and safety of azadirachtin (neem botanical)-based agro products, an acknowledged R&D focus area",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Enhanced shelf life and safety of Azadirachtin-based products",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found as an R&D focus bullet 'Enhanced shelf life and safety of Azadirachtin-based products'; technical stability topic."
+      }
+    },
+    {
+      "problem": "Stability, shelf life and efficacy of botanical and microbial agro formulations (achieved >2 years via encapsulation)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Achieved product stability of more than two years through encapsulation, supporting better shelf life and field efficacy.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found under Bioproducts (stability >2 years via encapsulation); achieved outcome implies prior shelf-life problem, formulation-level."
+      }
+    },
+    {
+      "problem": "Formulation stability and compatibility of nano fertilisers with crop protection products (tank-mix compatibility); adjacent to agrochemical wedge, formulation-level rather than molecular",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Research initiatives also addressed formulation challenges such as product stability and compatibility with crop protection solutions",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim-equivalent (formulation challenges such as product stability and compatibility with crop protection solutions) in the nano fertiliser paragraph; formulation-level, adjacent to wedge."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Amit Rastogi",
+      "role": "Executive Vice President & Chief Technology Officer",
+      "owns": "R&D across businesses and technology strategy (company-wide R&D)",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "Since joining Coromandel in 2005, he has led R&D initiatives, strategic projects, mining operations in Senegal, and technical policy development.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Dr. Amit Rastogi Executive Vice President & Chief Technology Officer; also listed in the same capacity among key managerial/senior personnel; report published July 2026 so current. Quote is from bio text."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "MoU with IIT Madras Global to set up a Corporate R&D Centre at IIT Madras Research Park (announced FY2025-26)",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "An MOU for setting up of Corporate R&D Centre at IIT Madras Research Park was signed with IIT Madras which will allow Coromandel to leverage the expertise of the institute’s research ecosystem to grow existing businesses and enter new areas.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found: MOU with IIT Madras for Corporate R&D Centre at IIT Madras Research Park; 'IIT Madras Global' named elsewhere in the report."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Coromandel Lab at IITB-Monash Research Academy (IIT Bombay) for nano agri-nutrients; Nano DAP developed there",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "The R&D facility at IIT Bombay continued its efforts towards development of advanced nano fertilisers, including Nano NPK, Nano formulations for soil application and export markets.",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found: R&D facility at IIT Bombay on nano fertilisers; Nano DAP patent granted and second version approved per adjacent text."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "CTO Dr. Amit Rastogi is an IIT Kanpur alumnus (B.Tech Chemical Engineering), per leadership bio in annual report",
+      "evidence": {
+        "url": "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+        "quote": "He holds a B.Tech in Chemical Engineering from IIT Kanpur and a Ph.D. from the State University of New York at Buffalo, USA",
+        "as_of": "FY2025-26 Integrated Annual Report (Board's report dated 7 May 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership bio states B.Tech Chemical Engineering from IIT Kanpur and PhD SUNY Buffalo; link is alumni-based, not ICT Mumbai or CSIR-NCL."
+      }
+    }
+  ],
+  "gaps": [
+    "Segment: only S3 evidenced (crop protection technicals/formulations). Company is predominantly a fertiliser business; crop-protection share of revenue not extracted. No S1/S2/S4/S5 evidence.",
+    "R&D spend is standalone only (annexure and BRSR); no consolidated R&D figure disclosed. Includes capex Rs 11.35 crore. Covers nutrients, CPC and bio together; crop-protection-only R&D spend not disclosed.",
+    "No R&D headcount per site; only 'around 100 researchers and scientists across business units' company-wide. Hyderabad CPC R&D and Shamirpet treated as one location (Shamirpet is in the Hyderabad area; the report does not state a state, Telangana inferred from registered CIN TG and Hyderabad).",
+    "Technical problems are all formulation/shelf-life stability signals from the annual report; no barrier or excited-state problems, no concall transcripts, regulatory documents or patent Backgrounds reviewed (patent search not done within the tool budget). Moisture-below-1% degradation statement relates to fertiliser products and was not used.",
+    "Named people: only the CTO is named in the annual report as R&D owner. No head of CPC R&D, process development, analytical or computational/digital R&D named. Dr. Raghuram Devarakonda (ED Crop Protection) ceased as director 8 Aug 2025 and became MD & CEO of NACL Industries, so not listed. Sanjay Sinha (EVP & CIO) owns IT/digital, not chemistry R&D, so not listed.",
+    "Computational capability: no job posting, paper or software evidence of molecular modelling; OpenAlex has no Coromandel institution; researcher_db 0 rows. Company careers page not checked directly.",
+    "Trusted nodes: no CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT link found. DSIR recognition not checked (dsir_lookup.py: not run; 2017 snapshot only partial).",
+    "Lens.org / Google Patents not queried; '190+ patents filed and 64 granted' is a company-reported cumulative figure across nutrients, CPC and bio.",
+    "FY2025-26 revenue quoted in Rs lakh in the statement (31,47,954); converted to crore by dividing by 100, no currency conversion."
+  ],
+  "sources_tried": [
+    "https://www.coromandel.biz/wp-content/uploads/2026/07/Integrated-Annual-Report-2025-26.pdf",
+    "https://www.screener.in/company/COROMANDEL/consolidated/ (discovery, not used for values)",
+    "web search: Coromandel annual report 2025-26",
+    "web search: Coromandel careers computational chemistry (no first-party posting found)",
+    "researcher_db.py company 'Coromandel International'",
+    "openalex_company.py institution 'Coromandel International' (0 results)"
+  ],
+  "prior_seed": "{\"name\":\"Coromandel International\",\"scrip\":\"506395\",\"rev_cr\":31480,\"rev_basis\":\"consolidated\",\"rd_cr\":45.49,\"rd_pct\":0.14,\"fy\":\"FY2026\",\"note\":\"190+ patents, ~100 researchers\"}. Verified: consolidated revenue 31,479.54 crore; R&D 45.49 crore is standalone (revenue 34.14 + capex 11.35), 0.149% of standalone revenue.",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 23,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "rd_spend 45.49 crore is revenue Rs 34.14 cr plus capital Rs 11.35 cr; opex-only R&D is 34.14 crore",
+      "R&D intensity 0.15% uses standalone revenue (30,531 cr); against the consolidated revenue shown (31,479.54 cr) it is 0.14%",
+      "R&D is agri-nutrient/crop-protection/bio focused (75 scientists); no dye, photoinitiator, electrolyte or pharma process chemistry; only CPC technicals/CDMO and formulation stability touch the wedge",
+      "comp-chem evidence is weak signals only (generic simulation tools, LIMS); no in-house computational chemistry team evidenced",
+      "Technical problems are mostly inferred from completed routine studies, and formulation-level rather than molecular",
+      "Mancozeb at Sarigam is under construction, only Dahej is commissioned",
+      "No ICT Mumbai or CSIR-NCL link; only IIT Madras/IIT Bombay/IIT Kanpur alumni links"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

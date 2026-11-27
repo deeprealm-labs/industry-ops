@@ -1,0 +1,300 @@
+{
+  "company_id": "gsp-crop-science",
+  "canonical_name": "GSP Crop Science Limited",
+  "legal_entity": "GSP Crop Science Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE (listed 24 March 2026)",
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "L24120GJ1985PLC007641",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Technical agrochemical actives: diafenthiuron, thiamethoxam, azoxystrobin, trifloxystrobin, pymetrozine, prothioconazole, pyraclostrobin, acephate, tolfenpyrad",
+        "Combination formulations: Runway (pymetrozine + tebuconazole WG), Fighter (methoxyfenozide + emamectin benzoate SC)"
+      ],
+      "evidence": [
+        {
+          "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+          "quote": "Pioneer status as the first manufacturer of Diafenthiuron in India",
+          "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR page on R&D lists 'Pioneer status as the first manufacturer of Diafenthiuron in India'; AR and prospectus list Acephate, Diafenthiuron, Tolfenpyrad, Thiamethoxam, Azoxystrobin technicals as manufactured by the company at Odhav/Saykha, so it makes, not distributes."
+          }
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+          "quote": "We hold 10 exclusive process patents for manufacturing of our Technicals, as listed below (Source: ICRA Report).",
+          "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Prospectus text reads 'We hold 10 exclusive process patents for manufacturing of our Technicals, as listed below (Source: ICRA Report)' followed by a table of the company's process patents covering the listed actives."
+          }
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+          "quote": "our Company has recently launched an insecticide, ‘Runway’, which is a patented formulation comprising of Pymetrozine 30% and Tebuconazole 37% WG.",
+          "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Prospectus says the company recently launched patented 'Runway' (Pymetrozine 30% + Tebuconazole 37% WG), and 'Fighter' (Methoxyfenozide 18% + Emamectin Benzoate 1.8% SC), matching the summary."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 15171.06,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+      "quote": "The revenue from operations of your Company on Consolidated basis increased by 17.84% from ` 12,873.85 millions in FY 24-25 to ` 15,171.06 millions in FY 25-26.",
+      "as_of": "FY2025-26 (year ended 31 March 2026)"
+    },
+    "note": "Source unit INR million (= INR 1,517.1 crore). Standalone revenue from operations FY2025-26 is INR 16,059.06 million (higher than consolidated because of inter-company eliminations). Whole-company revenue, all agrochemical (S3).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual Report FY25-26 states consolidated revenue from operations Rs 15,171.06 million (up 17.84% from 12,873.85); standalone is 16,059.06, so the consolidated basis label is right."
+    }
+  },
+  "rd_spend": {
+    "value": 46.9,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.29,
+    "evidence": {
+      "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+      "quote": "Capital Expenditure 1.38 2.77 Revenue Expenditure 45.52 58.55 Total R&D expenditure as a percentage of revenue is 0.29%.",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Board's Report, Technology Absorption annexure"
+    },
+    "note": "Source table is in INR millions. Value 46.90 = capital expenditure 1.38 + revenue expenditure 45.52 (FY2025-26); prior year 2.77 + 58.55 = 61.32. Equivalent about INR 4.69 crore total, INR 4.55 crore revenue spend. Basis inferred as standalone: 46.90 / standalone revenue 16,059.06 = 0.29%, as stated (46.90 / consolidated 15,171.06 would be 0.31%); the annexure does not label the basis. Covers Odhav technicals R&D and Kathwada formulations R&D.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR Board report table gives capex 1.38 + revenue expenditure 45.52 = 46.90 INR million (standalone, Company-level); 0.29% matches 46.9/16,059.06 standalone revenue (not 15,171 consolidated), and the figure includes 1.38 of capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Process R&D centre with integrated pilot plant (technicals), Odhav; DSIR-recognised",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+        "quote": "a formulation R&D laboratory at Kathwada and a process R&D centre with an integrated pilot plant at Odhav.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says R&D runs across a formulation lab at Kathwada and a process R&D centre with pilot plant at Odhav; AR key highlights list 'DSIR recognition: Odhav R&D centre' and prospectus says the Odhav facility has a DSIR recognized R&D centre."
+      }
+    },
+    {
+      "site": "Formulation R&D laboratory, Kathwada",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+        "quote": "a formulation R&D laboratory at Kathwada and a process R&D centre with an integrated pilot plant at Odhav.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR sentence names the formulation R&D laboratory at Kathwada; city Ahmedabad is consistent with the AR (headcount is not asserted; AR gives 35 scientists across both sites)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'GSP Crop Science' (no company institution exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=GSP+Crop+Science&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "GSP Crop Science | GSP Crop",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "Annual Report FY25-26 and the March 2026 prospectus describe R&D as wet-lab and pilot-plant work (route scouting, impurity profiling, DSC/reaction calorimetry) with no mention of modelling, computational chemistry or software. Careers page (gspcrop.in/about/careers) fetched 2026-11-03 shows only generic R&D openings category, no computational role. Public job-board search was not possible (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Moving to safer non-solvent formulation types (WG, SG, granules, CS) from solvent-based ones while preserving efficacy of the actives",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+        "quote": "Special focus has been given to develop safer formulations like solvent to non-solvent based WG, SG, Granules, CS, formulations etc.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR energy/technology absorption section says 'Special focus has been given to develop safer formulations like solvent to non-solvent based WG, SG, Granules, CS, formulations etc.' (text is column-interleaved in the PDF); the 'preserving efficacy' phrase is an interpretation, though the same section speaks of improving efficacy."
+      }
+    },
+    {
+      "problem": "Selectivity and by-product control in complex technical synthesis (chiral induction, route scouting, impurity profiling), a barrier-governed question",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+        "quote": "The main R&D activities undertaken by the Company are complex chemistries including chiral inductions, route scouting, new process development, optimization and impurity profiling.",
+        "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Prospectus quote verbatim: main R&D activities are complex chemistries including chiral inductions, route scouting, new process development, optimization and impurity profiling; it describes activities rather than a stated problem, and 'barrier-governed' is the analyst's framing."
+      }
+    },
+    {
+      "problem": "Solid-form (polymorph) control of an active: company holds a process patent on a novel crystalline modification of pymetrozine (patent Background not read, inferred from title only)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+        "quote": "Novel crystalline modification of pymetrozine and process for preparation thereof",
+        "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Patent title 'Novel crystalline modification of pymetrozine and process for preparation thereof' is item 5 in the company's own process-patent table in the prospectus; polymorph-control inference is from the title only, as the record itself discloses."
+      }
+    },
+    {
+      "problem": "Thermal and reaction-hazard (decomposition) assessment for energetic or hazardous reagent steps (NaBH4, LiAlH4, borane, DIBAL-H, nitration) done empirically by DSC and reaction calorimetry",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+        "quote": "Our Company also conducts safety studies which are required for process safety such as, DSC (“Differential Scanning Calorimetry”), RC (“Reaction Calorimetry”), MIE (“Minimum Ignition Energy”).",
+        "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Prospectus says the company conducts DSC, Reaction Calorimetry and MIE safety studies, and the Technicals R&D paragraph lists NaBH4, LiAlH4, Borane, DIBAL-H and nitration chemistries; the link between those reagents and the DSC studies is inferred, though both appear adjacent."
+      }
+    },
+    {
+      "problem": "Alleged degraded quality of formulated insecticide: a Punjab sample of Profenofos + Cypermethrin EC (POLYCOT, made by the company) was declared misbranded on re-analysis; prosecution pending, cause of non-conformity not stated",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+        "quote": "upon re-analysis, the sample for Profenofos A.I. 40% + Cypermerthin A.I. 4% E.C. was declared as misbranded.",
+        "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote exists (POLYCOT sample declared misbranded on re-analysis, prosecution pending) but the source states no technical cause; 'degraded quality' is only a farmer's allegation, and the active-ingredient failure is a legal/compliance matter, not an evidenced stability or chemistry problem."
+      }
+    },
+    {
+      "problem": "Registration requires storage shelf-life and stability-test data plus environmental-fate (degradation) data for each insecticide",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+        "quote": "Shelf-Life Data: Data related to insecticide’s stability during storage needs to be submitted under this.",
+        "as_of": "Prospectus dated March 2026 (financials to 30 Sep 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Prospectus regulatory section says shelf-life data on insecticide stability during storage must be submitted and environmental fate data describe degradation; this is an industry-wide registration requirement, not a company-specific stuck problem, and the record labels it inferred_from_regulation."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Bhavesh Vrajmohan Shah",
+      "role": "Chairman and Managing Director",
+      "owns": "product development and intellectual property; speaks for R&D pipeline on earnings calls",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+        "quote": "Chairman and Managing Director Over 30 years of experience in the agrochemical industry. Responsible for domestic sales and marketing, product development and intellectual property.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY25-26 board page names Bhavesh Vrajmohan Shah as Chairman and Managing Director responsible for domestic sales and marketing, product development and IP; the 'speaks on R&D pipeline on earnings calls' part is not in the quoted source."
+      }
+    },
+    {
+      "name": "Mehul Premkantbhai Pandya",
+      "role": "Whole-Time Director",
+      "owns": "production, manufacturing operations, safety, environment and project functions (process safety)",
+      "evidence": {
+        "url": "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+        "quote": "Oversees production, manufacturing operations, safety, environment and project functions.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report FY25-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY25-26 board page names Mehul Premkantbhai Pandya Whole-Time Director overseeing production, manufacturing operations, safety, environment and project functions; source is current (FY25-26)."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "No named head of R&D, CTO or process-development lead found in the Annual Report FY25-26, prospectus senior-management section or website; R&D is described as a team of 35 (5 PhDs) with no leader named.",
+    "R&D headcount (35 incl. 5 PhD) is stated for both sites combined, not per site, so site headcount is null.",
+    "No trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT) found in the Annual Report or prospectus; the only IIT/IISc mention is a generic SAMARTH government-scheme passage in the industry section. Patent co-assignee and paper searches not done (web search budget exhausted).",
+    "Patent Background sections not read: Google Patents / Lens pages not located because web search was unavailable; patent-derived problem is inferred from the patent title only. Company states 102 granted patents and 108 applications (Q3 FY26 call).",
+    "R&D spend basis (standalone) inferred from the 0.29% ratio; the annexure does not label it. Consolidated R&D not disclosed.",
+    "Company lists 'DSIR-recognised R&D centre at Odhav' in its Annual Report; DSIR directory (Dec 2017 snapshot) also lists GSP Crop Science Pvt. Ltd., recognition TU/IV-RD/3139, valid upto 31.03.2018 (historic only; current directory is blocked, HTTP 403).",
+    "BSE scrip code and NSE symbol not found in the fetched documents; LEI not found.",
+    "Product-quality incident is a pending allegation from a state complaint, cause not stated; do not treat as a confirmed stability failure.",
+    "Computational capability: absence evidence only (no mentions in AR, prospectus, careers page); job boards and LinkedIn not checked per access rules."
+  ],
+  "sources_tried": [
+    "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a8c33b6bb8e7d310e0053d5_Annual%20Report%20FY%2025-26.pdf",
+    "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69c1497faf50dc2ff24cea24_Prospectus.pdf",
+    "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/69e5d47c828255f789c563cf_Transcript%20call%20Q3%20FY%202025-26.pdf",
+    "https://cdn.prod.website-files.com/64a41d7fe20bb4386d083958/6a82e41a070a695279ea52eb_Earnings%20Call%20Transcript%20-%2012.8.26.pdf",
+    "https://www.gspcrop.in/investors/financials",
+    "https://www.gspcrop.in/investors/offer-documents",
+    "https://www.gspcrop.in/investors/agm-2026",
+    "https://www.gspcrop.in/investors/quarterly-financial-results-2025-26",
+    "https://www.gspcrop.in/about/careers",
+    "https://groww.in/ipo/gsp-crop-ipo",
+    "dsir_lookup.py",
+    "researcher_db.py",
+    "openalex_company.py",
+    "WebSearch (budget exhausted, not usable)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 14,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 46.9 INR mn is standalone and includes 1.38 mn capex; 0.29% is against standalone revenue (16,059.06) while the revenue field is consolidated (15,171.06), giving about 0.31% on consolidated",
+      "POLYCOT misbranding item (technical_problems[4]) is a litigation matter with no stated technical cause, so refuted as a chemistry problem",
+      "technical_problems[2] and [5] are inferred (patent title only; industry-wide registration requirement), not company-stated problems",
+      "named_people[0] 'speaks for R&D pipeline on earnings calls' is not supported by the cited source"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

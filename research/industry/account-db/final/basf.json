@@ -1,0 +1,423 @@
+{
+  "company_id": "basf",
+  "canonical_name": "BASF SE",
+  "legal_entity": "BASF India Limited (listed; CIN L33112MH1943FLC003972); India R&D also held in BASF Chemicals India Private Limited (100% subsidiary of BASF SE)",
+  "group": "B",
+  "parent": "BASF SE, Germany",
+  "ids": {
+    "exchange": "BSE; NSE",
+    "bse_scrip": "500042",
+    "nse_symbol": "BASF",
+    "cin": "L33112MH1943FLC003972",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "Irgacure UV photoinitiators (radiation curing of coatings, inks, adhesives)",
+        "light stabilizers and antioxidants (plastic additives, e.g. Tinuvin NOR platform)",
+        "UV absorbers (listed under India global research projects)",
+        "UV filters for personal care"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.basf.com/us/en/products/dispersions-resins-additives/products/irgacure",
+          "quote": "Irgacure photoinitiators are high-performance UV-curing additives designed to rapidly initiate polymerization in radiation-curable coatings, inks, adhesives, and specialty applications.",
+          "as_of": "basf.com US product page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Irgacure page on basf.com has the exact sentence; BASF is the maker of the Irgacure brand."
+          }
+        },
+        {
+          "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+          "quote": "Your Company’s Plastic Additives business is categorized into antioxidants and light stabilizers for the plastics industry.",
+          "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in BASF India AR 2025-26; it says the Plastic Additives business covers antioxidants and light stabilizers (the group manufactures these; the India entity's own manufacturing is not stated)."
+          }
+        },
+        {
+          "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+          "quote": "Industry application & introduction of eco-compliant UV filters to Personal care industry",
+          "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in BASF India AR; it only says 'introduction' of eco-compliant UV filters to personal care, and a separate AR passage calls them BASF UV filters, so group manufacture is plausible but not proven by the quote alone."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "crop protection actives (fungicides, herbicides, insecticides)",
+        "research compounds tested for photocatalytic degradation under UV tunnel cultivation (BASF India Agricultural Research Station, Pune)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+          "quote": "UV studies were carried out by spraying research compounds under UV tunnel cultivation while comparing to open field cultivation to understand the photocatalytic degradation of certain new compounds.",
+          "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR R&D section (Agricultural Research Station Pune); supports crop-protection research compounds, though the AR also notes the Ag business was demerged into BASF Agricultural Solutions India Ltd."
+          }
+        },
+        {
+          "url": "https://report.basf.com/2025/en/combined-managements-report/fundamentals-of-the-group/strategy/innovation.html",
+          "quote": "Innovation Campus Mumbai, India, with its research focus areas of crop protection, process development, specialty chemicals and analytics, represents a key pillar of our growing research network in the Asia Pacific region.",
+          "as_of": "BASF Report 2025 (FY2025, calendar 2025)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on report.basf.com innovation page; crop protection is a stated focus of Innovation Campus Mumbai."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "water based dye solutions",
+        "dispersions and pigments (Industrial Solutions segment)",
+        "metal complex dyes (Mangalore line approved for closure, Mar 2026)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+          "quote": "Development of new products / formulations including water based dye solutions.",
+          "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR R&D section (water based dye solutions development)."
+          }
+        },
+        {
+          "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+          "quote": "the MCD production line, forming part of the Dispersions Business under Industrial Solutions Segment",
+          "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in AR; the same passage says the Board approved closure of the MCD line on 30 Mar 2026, completion expected Q4 calendar 2026, so metal complex dyes are being wound down (revenue approx Rs 150m, 0.1%)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 59657,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/results-of-operations.html",
+      "quote": "In the 2025 business year, sales stood at €59,657 million, compared with €61,444 million in the previous year.",
+      "as_of": "BASF Report 2025 (FY2025, calendar 2025)"
+    },
+    "note": "Parent BASF Group global sales, all segments; not India. Agricultural Solutions segment sales to third parties EUR 9,587 million in 2025 (BASF Report 2025 segment data, full report PDF). Indian subsidiary BASF India Limited, FY2025-26 (year ended 31.3.2026): revenue from operations from continuing operations Rs. 149,854.0 million standalone and Rs. 149,440.0 million consolidated (Rs 14,985.4 crore / 14,944.0 crore), per its Annual Report 2025-26 Directors' Report, Financial Results table. Not converted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Quote found verbatim on report.basf.com results-of-operations; EUR 59,657m is FY2025 consolidated Group sales, matching the full 2025 report."
+    }
+  },
+  "rd_spend": {
+    "value": 1995,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": 3.3,
+    "evidence": {
+      "url": "https://report.basf.com/2025/en/combined-managements-report/fundamentals-of-the-group/strategy/innovation.html",
+      "quote": "Our research and development expenses amounted to €1,995 million in 2025 (2024: €1,969 million).",
+      "as_of": "BASF Report 2025 (FY2025, calendar 2025)"
+    },
+    "note": "Parent global (BASF Group, continuing operations; discontinued coatings business excluded), not converted. P&L R&D expenses; capex vs revenue split not stated. 87% in operating divisions, 13% cross-divisional/strategic. About 9,000 R&D employees worldwide. Agricultural Solutions segment R&D expenses EUR 990 million in 2025 (segment data table in full report PDF). pct_of_revenue = 1,995 / 59,657 computed by us. India: BASF India Limited standalone 'Expenditure on R&D (net): Rs. 47.8 million' for FY2025-26 (Annexure IV, Technology Absorption, AR 2025-26; capex/revenue split not given). EU Scoreboard CSV unavailable locally, not cross-checked.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Quote found verbatim; EUR 1,995m R&D expenses (expense not capex), FY2025 consolidated; 1995/59657 = 3.34% so 3.3% is right."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Innovation Campus Mumbai (crop protection, process development, specialty chemicals, analytics)",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://report.basf.com/2025/en/combined-managements-report/fundamentals-of-the-group/strategy/innovation.html",
+        "quote": "Innovation Campus Mumbai, India, with its research focus areas of crop protection, process development, specialty chemicals and analytics, represents a key pillar of our growing research network in the Asia Pacific region.",
+        "as_of": "BASF Report 2025 (FY2025, calendar 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim on the 2025 report innovation page; no headcount is given and none is claimed."
+      }
+    },
+    {
+      "site": "Global R&D centre, Thane site (part of BASF Chemicals India Pvt Ltd; organic synthesis, process development, formulation, crop-protection lead discovery, modelling); headcount is the planned initial phase in 2014",
+      "city": "Navi Mumbai (Thane)",
+      "state": "Maharashtra",
+      "headcount": 60,
+      "evidence": {
+        "url": "https://www.chemie.de/news/147279/basf-eroeffnet-globales-forschungs-und-entwicklungszentrum-in-mumbai.html",
+        "quote": "In den neuen F&E-Gebäuden werden in der ersten Phase mehr als 60 Wissenschaftler tätig sein.",
+        "as_of": "chemie.de news dated 11.03.2014 (fetched 2026-11-03); current headcount not stated"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "chemie.de article (11.03.2014) says more than 60 scientists in the first phase at the Thane site in Navi Mumbai; the headcount is a 2014 planned minimum, not a current figure, and this site is probably the same campus as rd_sites_india[0]."
+      }
+    },
+    {
+      "site": "BASF India Limited R&D Centre and Navi Mumbai application labs (Personal Care, Industrial Solutions, Pharma)",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Your Company has a Pharma laboratory at its Navi Mumbai site which provides support to customer driven local innovation topics and also various global projects.",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR has the Pharma laboratory sentence at the Navi Mumbai site, and also an R&D Centre, personal care lab and Industrial Solutions lab at Navi Mumbai; DSIR recognition of the R&D Centre is also stated."
+      }
+    },
+    {
+      "site": "Agricultural Research Station, Pune (DSIR-recognised; greenhouse and field testing of research compounds)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Your Company’s Agricultural Research Station at Pune is recognized by Department of Scientific and Industrial Research, Ministry of Science and Technology.",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in AR; Pune Agricultural Research Station is DSIR-recognised."
+      }
+    },
+    {
+      "site": "Coatings Technology Center (subsidiary BASF India Coatings Pvt Ltd; AR also has a section on divestiture of this subsidiary)",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "BASF India Coatings Private Ltd., wholly owned subsidiary has a Coatings Technology Center which is based at the Mangalore manufacturing site.",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears in AR, but the same AR says BASF India Coatings (and its Mangalore Coatings Technology Center) is being sold to Carlyle companies with completion expected around Q2 2026, so BASF may no longer own this site by now."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "software_mention",
+        "url": "https://www.basf.com/global/en/who-we-are/innovation/how-we-innovate/our-RnD/Digitalization_in_R-D/supercomputer.html",
+        "quote": "With a computing power of 3 petaflops (1 petaflops equals one quadrillion floating point operations per second), the new supercomputer is considerably more powerful than its 1.75 petaflop predecessor.",
+        "as_of": "web page fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears on the Quriosity supercomputer page (3 petaflops vs 1.75 petaflop predecessor); the page is an old product page (2017-era launch material) with no current date."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.basf.com/global/en/who-we-are/innovation/how-we-innovate/our-RnD/Digitalization_in_R-D/supercomputer.html",
+        "quote": "With the help of Quriosity, we create a huge database with computed molecular properties. These properties can be linked to the performance of BASF products by use of machine learning.",
+        "as_of": "web page fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim on the Quriosity page; supports in-house computed molecular property databases linked to products via ML."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.basf.com/global/en/who-we-are/innovation/how-we-innovate/our-RnD/Digitalization_in_R-D/supercomputer.html",
+        "quote": "One application example of our new supercomputer are molecular simulations for detergent formulations.",
+        "as_of": "web page fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim on the Quriosity page; supports molecular simulation, though for detergent formulations rather than the wedge chemistries."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.chemie.de/news/147279/basf-eroeffnet-globales-forschungs-und-entwicklungszentrum-in-mumbai.html",
+        "quote": "das sich auf die organische Synthese, Prozessentwicklung, Formulierungsforschung, Identifizierung und Optimierung von Leitstrukturen für den Pflanzenschutz sowie Modellierung fokussiert",
+        "as_of": "chemie.de news dated 11.03.2014 (fetched 2026-11-03)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "German quote appears in the 2014 chemie.de article (modelling is one focus of the Thane centre); weak and 12 years old as evidence of a current computational team."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "BASF (substring and --word both)",
+      "n_matches": 93,
+      "note": "Snapshot 2026-06-04: 93 rows with BASF affiliation, 11 with spec comp-chem keyword topics (27 broad). Mostly BASF Germany/US; none identified as India-based. Academic-biased snapshot; supports signal only."
+    },
+    "note": "Status reflects the PARENT BASF SE (Ludwigshafen): named in-house supercomputer Quriosity and a computed molecular-property database. For India, a 2014 news item says the Thane R&D centre focuses on modelling among other areas, but no India-based computational chemistry team, named role, software or first-party job posting was found in 2026 (BASF India AR 2025-26 Technology Absorption annexure mentions no modelling software; a web search for India comp-chem openings found none). The India buyer would likely sit behind BASF SE global research. OpenAlex lookup failed (HTTP 429, free daily budget exhausted), so openalex is null; researcher_db 93 BASF rows is parent-wide and academic-biased."
+  },
+  "technical_problems": [
+    {
+      "problem": "Photocatalytic (UV-driven) degradation of new crop-protection research compounds in open field vs UV-tunnel cultivation is being measured empirically at the Pune research station; photostability under field conditions is a screening issue for new actives.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "UV studies were carried out by spraying research compounds under UV tunnel cultivation while comparing to open field cultivation to understand the photocatalytic degradation of certain new compounds.",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states UV tunnel vs open-field studies on research compounds to understand photocatalytic degradation; the 'stated_by_company' label and 'photostability is a screening issue' are the model's inference, since the AR describes a study, not a stated problem."
+      }
+    },
+    {
+      "problem": "Environmental persistence and decomposition products of crop-protection products must be modelled over very many scenarios for regulatory approval (EU), currently done with the Quriosity supercomputer; degradation/fate of actives and breakdown products is a registration-critical property.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.basf.com/global/en/who-we-are/innovation/how-we-innovate/our-RnD/Digitalization_in_R-D/supercomputer.html",
+        "quote": "The models include the behavior and retention of the products as well as potential decomposition products in the environment – a prerequisite for approval on the European market and for the products’ sustainable use.",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim on the Quriosity page; this is an environmental fate/regulatory modelling capability (groundwater leaching scenarios) rather than a stated chemistry problem, and the page is undated, but it is correctly labelled inferred_from_regulation."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Stephan Kothrade",
+      "role": "Member of the Board of Executive Directors, BASF SE (responsibilities in 2025 business year include Group Research)",
+      "owns": "Group Research (BASF's cross-divisional global research unit, with centres incl. Asia Pacific)",
+      "evidence": {
+        "url": "https://report.basf.com/2025/en/_assets/downloads/full-basf-report-2025-basf-ar25.pdf",
+        "quote": "Petrochemicals; Intermediates; Performance Materials; Monomers; Group Research;",
+        "as_of": "BASF Report 2025, Corporate Governance, Board of Executive Directors (as of 31 Dec 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Full BASF Report 2025 lists Dr. Stephan Kothrade with Group Research among his responsibilities (6 board members as of 31 Dec 2025, term extended to 2028); two new board members started 1 May 2026 so responsibilities may have been reallocated, which I could not check."
+      }
+    },
+    {
+      "name": "Mr. Alexander Gerding",
+      "role": "Managing Director (BASF India Limited)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Mr. Alexander Gerding (Managing Director)",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 (dated 19 May 2026) names Alexander Gerding as Managing Director of BASF India Limited; a corporate role, not an R&D owner."
+      }
+    },
+    {
+      "name": "Mr. Anil Kumar Choudhary",
+      "role": "Manufacturing Head & Whole-time Director (BASF India Limited)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Mr. Anil Kumar Choudhary (DIN: 07733817), Manufacturing Head & Whole-time Director",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 names Anil Kumar Choudhary as Manufacturing Head & Whole-time Director, re-appointed at the 12 Aug 2025 AGM."
+      }
+    },
+    {
+      "name": "Dr. Ramkumar Dhruva",
+      "role": "President for Global Division Monomers at BASF Belgium Coordination Center Comm. V.; Non-Executive Director of BASF India Limited",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Dr. Ramkumar Dhruva (DIN: 00223237), aged 58 years, is the President for Global Division Monomers at BASF Belgium Coordination Center Comm. V., Waterloo",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 states Dhruva (aged 58) is President for Global Division Monomers at BASF Belgium Coordination Center and a Non-Executive Director of BASF India (re-appointment proposed at the 12 Aug 2026 AGM); not an R&D or computation owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Alumnus in leadership bio: Dr. Ramkumar Dhruva (BASF India Non-Executive Director; BASF President, Global Division Monomers) holds a Ph.D. from IIT Madras (1996)",
+      "evidence": {
+        "url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+        "quote": "Dr. Ramkumar Dhruva holds a Ph.D. in Organic Synthesis, Photo and Electro Chemistry from the Indian Institute of Technology, Madras, in 1996.",
+        "as_of": "BASF India Limited Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 states Dhruva holds a Ph.D. in Organic Synthesis, Photo and Electro Chemistry from IIT Madras (1996); this is a link to IIT Madras, not to ICT Mumbai or CSIR-NCL."
+      }
+    }
+  ],
+  "gaps": [
+    "Patents (Google Patents, Lens) not accessible: Google Patents returned a 503 bot-check page to an honest-UA request and was not worked around; no BASF patent Background sections were read, so no inferred_from_patent problems and no S2 (photoinitiator/UV absorber) or S1 technical problems are evidenced. S2 is evidenced only by product pages and the India AR (Irgacure, Tinuvin NOR, UV absorbers in India global research projects).",
+    "chemistryviews.org article on the India R&D centre returned HTTP 403 (blocked, not worked around); the 2017 BASF press release PDF on Innovation Campus Asia Pacific returned 404. WebSearch and Firecrawl budgets are exhausted, so no concall transcripts or India comp-chem job postings could be searched beyond one search that found none.",
+    "No named head of R&D, CTO, process-development, analytical or digital-R&D person for India found in BASF India's AR 2025-26 (senior-management pages list only MD, CFO, Manufacturing Head, Company Secretary, directors). Named people are board/KMP and are not tied to a problem or function (owns null). Parent Group Research/Innovation Campus Mumbai leadership not found on fetched first-party pages; patents/papers were not searched this session.",
+    "Web search budget (WebSearch) and Firecrawl credits were exhausted; no patent Background sections, concall transcripts or job-posting snippets could be searched. Only 2 technical problems evidenced (1 stated, 1 inferred_from_regulation); no S1, S2, S4 or S5 technical problems evidenced. S4 (battery electrolytes) and S5 (pharma process chemistry) segments not evidenced from fetched pages and dropped.",
+    "OpenAlex institution/works lookup returned HTTP 429 (free daily budget exhausted for this IP); openalex field left null. researcher_db count (93 BASF rows, 11 comp-chem keyword) recorded but is parent-wide and academic-biased.",
+    "EU R&D Scoreboard: eu_scoreboard.csv unavailable (data file returns HTTP 403 to non-browser clients; local xlsx files are HTML error pages), so parent R&D taken from BASF Report 2025 instead and not cross-checked against the Scoreboard.",
+    "Innovation Campus Mumbai headcount not stated on fetched pages (headcount null). Its exact address/relationship to BASF India Limited's Navi Mumbai (Turbhe) and Chandivali sites is not stated; they may be the same or related facilities. BASF India Coatings (Mangalore Coatings Technology Center) is subject to divestiture per AR 2025-26, and the Agricultural Solutions business (including Pune research station) is being demerged to BASF Agricultural Solutions India Limited (expected end 2026 / early 2027), so the India R&D footprint is in flux.",
+    "DSIR: current directory blocked (HTTP 403). Dec 2017 snapshot lists BASF India Ltd. (recognition TU/IV-RD/128, R&D location Chandivali, Andheri East, Mumbai, valid upto 31.03.2020) and BASF Chemicals India Pvt. Ltd. (TU/IV-RD/3898, Turbhe, Navi Mumbai, valid upto 31.03.2018); not current. Current recognition: BASF India AR 2025-26 states its R&D Centre is recognised by the Ministry of Science and Technology and the Pune Agricultural Research Station by DSIR.",
+    "No CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT ties evidenced from fetched pages; AR CSR section lists IIT Madras only as a CSR implementing agency (not counted). The AR mentions the Pharma lab working 'together with reputed Institutes' without naming them.",
+    "India R&D spend of Rs 47.8 million is 'net' per the annexure and is standalone BASF India Limited; the basis for capex vs revenue is not stated. Revenue/R&D for the S1/S2/S3 segments individually are not disclosed (except Agricultural Solutions group-level R&D EUR 990m).",
+    "Named people: only one global executive (Kothrade, Group Research board responsibility) plus BASF India board/KMP; no head of Innovation Campus Mumbai, CTO-equivalent for India, or India R&D site head was found on first-party pages."
+  ],
+  "sources_tried": [
+    "BASF India Limited Annual Report 2025-2026 PDF (fetched via annual_report.py fetch-url)",
+    "BASF Report 2025 website pages (report.basf.com/2025/en: innovation, results of operations) and full PDF",
+    "https://www.basf.com/in/en/who-we-are/innovation and /asia-pacific",
+    "https://www.basf.com/global/en/who-we-are/innovation/how-we-innovate/our-RnD/Digitalization_in_R-D/supercomputer.html",
+    "researcher_db.py (BASF), dsir_lookup.py (BASF India), openalex_company.py (HTTP 429), eu_scoreboard.py (CSV not available)",
+    "WebSearch (budget exhausted), Firecrawl search (credits exhausted)",
+    "https://www.basf.com/us/en/products/dispersions-resins-additives/products/irgacure (200)",
+    "https://www.chemie.de/news/147279/... (200)",
+    "https://www.chemistryviews.org/?p=31445 (403 blocked)",
+    "https://patents.google.com/patent/US6949678B2/en (503 bot check, not circumvented)",
+    "https://report.basf.com/2025/en/_assets/downloads/full-basf-report-2025-basf-ar25.pdf",
+    "https://www.basf.com/global/en/who-we-are/organization/management/board-of-executive-directors"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 25,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue (EUR 59,657m) and R&D (EUR 1,995m, 3.3%) are both BASF Group consolidated FY2025; they are global figures, not India.",
+      "India R&D site list is probably double counting: Innovation Campus Mumbai (2025 report) and the 2014 Thane/Navi Mumbai global R&D centre (headcount 60 is a 2014 planned minimum) are likely the same campus.",
+      "Mangalore Coatings Technology Center belongs to BASF India Coatings, which the AR says is being sold to Carlyle companies (completion expected about Q2 2026); also the MCD dye line is being closed (approved 30 Mar 2026, done by Q4 2026).",
+      "Named people are board/corporate figures (Kothrade, Gerding, Choudhary, Dhruva), none is an identified owner of a dyes, photoinitiator or computation problem; Kothrade's Group Research remit may have changed after the 1 May 2026 board changes (unchecked).",
+      "Computational evidence is the Quriosity supercomputer page (undated, 2017-era) and a 2014 article; no current dedicated computational chemistry team evidence for the wedge segments.",
+      "Technical problems are inferences (photocatalytic degradation study; regulatory fate modelling), not problems BASF states as unsolved."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

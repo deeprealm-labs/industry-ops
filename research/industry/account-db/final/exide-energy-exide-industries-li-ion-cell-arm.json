@@ -1,0 +1,245 @@
+{
+  "company_id": "exide-energy-exide-industries-li-ion-cell-arm",
+  "canonical_name": "Exide Energy Solutions Limited (EESL), wholly owned Li-ion cell subsidiary of Exide Industries Limited",
+  "legal_entity": "Exide Energy Solutions Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Electrolyte formulations and additives for lithium batteries (research role)",
+        "Lithium Iron Phosphate (LFP) and Nickel Manganese Cobalt (NMC) Li-ion cells, cylindrical and prismatic"
+      ],
+      "evidence": [
+        {
+          "url": "https://researchersjob.com/rd-scientist-electrolyte-formulations/",
+          "quote": "Exide Energy is hiring a R&D Scientist to plan and execute a research program on electrolytes for lithium batteries",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears on researchersjob.com (aggregator, posting dated 3 Feb 2023, apply email @exideenergy.co.in); supports an electrolyte research role, not electrolyte manufacturing."
+          }
+        },
+        {
+          "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+          "quote": "The facility is designed for multiple chemistries, including Lithium Iron Phosphate (LFP) and Nickel Manganese Cobalt (NMC), and multiple form factors, including cylindrical and prismatic cells.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "IAR 2025-26 text says the Bengaluru facility is designed for multiple chemistries incl. LFP and NMC and cylindrical and prismatic formats; cells are not yet in commercial production (sample deliveries expected H1 FY27)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 17268.92,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+      "quote": "Revenue from operations 25 17,268.92 16,588.11",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+    },
+    "note": "This is the PARENT Exide Industries Ltd standalone revenue from operations (p.234 of the annual report, statement of profit and loss). Consolidated revenue from operations is 17,995.35 crore (p.294). EESL's own revenue is not separately disclosed in the text read; the Li-ion cell plant at Bengaluru was only at sample-supply stage in FY2025-26, so EESL revenue is small and not the parent figure. Use as parent context only.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Exide Industries IAR 2025-26 standalone P&L shows Revenue from operations 17,268.92 crore (consolidated is 17,995.35); value correct but it is the parent's lead-acid dominated revenue, not Exide Energy's."
+    }
+  },
+  "rd_spend": {
+    "value": 27.23,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.16,
+    "evidence": {
+      "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+      "quote": "The capital and revenue expenditure on R & D were H 91,49,661/- and H 26,31,41,072/- respectively, aggregating to H 27,22,90,733/- Total R & D expenditure as percentage of Net Turnover: 0.16%",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+    },
+    "note": "Parent Exide Industries Ltd standalone, Technology Absorption annexure (Companies Rules 8(3)). Total Rs 27,22,90,733 = revenue expenditure Rs 26,31,41,072 plus capital expenditure Rs 91,49,661 (about Rs 27.23 crore). The 'H' in the quote is the rupee sign as rendered by the PDF text layer. Mostly lead-acid R&D at the Kolkata centre; EESL Li-ion R&D spend is not separately disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report Annexure states capital 91,49,661 + revenue 26,31,41,072 = 27,22,90,733 (27.23 crore) and 0.16% of net turnover; 27.23/17,268.92=0.158%; figure includes 0.91 crore capex and is parent-wide."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Exide Industries R&D Centre (parent; central R&D, lead-acid and Li-ion platform)",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "headcount": null,
+      "evidence": {
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "We operate a dedicated R&D centre in Kolkata, recognised by India's Ministry of Science & Technology since 1976",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IAR 2025-26 says dedicated R&D centre in Kolkata recognised by Ministry of Science & Technology since 1976; the quote does not itself say it covers Li-ion platform."
+      }
+    },
+    {
+      "site": "EESL Bengaluru gigafactory R&D team",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": 100,
+      "evidence": {
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "Its talent base includes 100+ engineers and scientists in R&D, with overall manpower of 1,200+ across key functions.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IAR says EESL talent base includes 100+ engineers and scientists in R&D (lower bound, 'R&D Engineers' 100+); the quote does not itself state the R&D team sits in Bengaluru, only that the Bengaluru gigafactory is EESL's facility."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "software_mention",
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "We prioritised feasibility assessment before physical prototyping through 3D printing, FEA-based analysis using Ansys, and thermal simulations supported by cell-level testing.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote exists (FEA with Ansys, thermal simulation) and is mechanical/thermal, not molecular modelling; grep of the report finds no DFT/molecular dynamics/computational chemistry mention, so none_found is an absence of evidence only."
+        }
+      },
+      {
+        "kind": "job_posting",
+        "url": "https://researchersjob.com/rd-scientist-electrolyte-formulations/",
+        "quote": "Candidates must have a Ph.D. in Material Science, Inorganic Chemistry, Solid State Chemistry, Organic Chemistry, Organometallic Chemistry, or Physical Chemistry",
+        "as_of": "2023-02-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote exists in the 2023 job posting; PhD discipline list has no computational chemistry, but this is weak, stale absence evidence."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "Exide (institution search; only Exide Technologies foreign lead-acid entities exist, no Exide Industries / Exide Energy India institution)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Exide&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Exide",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot; snapshot is academic-biased so zero is not evidence of absence."
+    },
+    "note": "Only simulation found is product-level mechanical/thermal FEA (Ansys), not molecular or electronic-structure modelling. The electrolyte scientist job ad (dated 3 Feb 2023, aggregator copy of a company posting) asks for experimental formulation, additive scouting and synthesis, with no computational requirement. One web search for computational/modelling roles at Exide Energy found none. No molecular-modelling team evidenced."
+  },
+  "technical_problems": [
+    {
+      "problem": "Electrolyte formulations for lithium cells must be made to work under Indian climatic conditions (heat and humidity), plus new additives must be found and synthesised for upcoming chemistries: a stability and additive-design problem at the heart of S4.",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://researchersjob.com/rd-scientist-electrolyte-formulations/",
+        "quote": "with a focus on preparing and scaling up formulations for Indian climatic conditions and additive scouting and synthesis for upcoming chemistries",
+        "as_of": "2023-02-03 (job posting date; company R&D scientist ad republished by an aggregator)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote exists in the 2023 aggregator posting; supports Indian climatic conditions formulations and additive scouting/synthesis; 'heat and humidity' and 'stability' are the analyst's inference, not in the source, and 'stated_by_company' is second-hand."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Pravin Saraf",
+      "role": "Managing Director & CEO of Exide Energy Solutions Ltd.",
+      "owns": "Li-ion cell business (EESL) including R&D and gigafactory ramp-up",
+      "evidence": {
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "Pravin joined Exide on 23rd October 2024 and is currently serving as Managing Director & CEO of Exide Energy Solutions Ltd., a wholly owned subsidiary of Exide.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IAR 2025-26 bio (dated May 2026) says Pravin joined Exide 23 Oct 2024 and is MD & CEO of Exide Energy Solutions Ltd., wholly owned subsidiary; recent."
+      }
+    },
+    {
+      "name": "Shinya Wakita",
+      "role": "R&D Head, NMC",
+      "owns": "NMC cell R&D at EESL",
+      "evidence": {
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "Shinya Wakita R&D Head, NMC",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IAR 2025-26 EESL leadership panel lists Shinya Wakita as R&D Head, NMC; name and role in a laid-out graphic, current as of FY26 report."
+      }
+    },
+    {
+      "name": "Joseph Kim",
+      "role": "R&D Head, LFP",
+      "owns": "LFP cell R&D at EESL",
+      "evidence": {
+        "url": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+        "quote": "Joseph Kim R&D Head, LFP",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 submitted June 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IAR 2025-26 EESL leadership panel lists Joseph Kim as R&D Head, LFP; current as of FY26 report."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Revenue: EESL standalone revenue not found in the annual report text read; the revenue field is the PARENT Exide Industries standalone figure (consolidated 17,995.35 crore also available). Do not treat it as EESL turnover.",
+    "R&D spend: only parent standalone total (Rs 27.23 crore, 0.16% of net turnover); EESL Li-ion R&D spend not disclosed separately. The report also shows a three-year R&D figure whose digits were garbled in the text layer, so it was not used.",
+    "Technical problems: only one problem is evidenced (a 2023 job ad). No electrolyte or cell-chemistry difficulty (SEI, gassing, high-temperature stability, additive decomposition) is stated in the annual report. No EESL patents found in a single search (web-search budget then exhausted); Google Patents / Lens not queried. Lead-acid issues in the report (cell short, grid corrosion) are outside S4 and not recorded.",
+    "Segment evidence rests on a 2023 aggregator job posting plus the annual-report LFP/NMC cell statement; the electrolyte is only evidenced as a research-hire topic, and the company's own careers page was not fetched. Cell chemistry is licensed in partnership with SVOLT (China), so electrolyte decisions may be partner-driven.",
+    "The annual report names Exide Industries standalone R&D heads for lead-acid; no CTO or head of analytical/computational chemistry named. Only EESL cell R&D heads (NMC, LFP) and the EESL CEO are listed.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none found in the annual report text (grep for IISc, IIT, CSIR, NCL returned nothing relevant); a targeted search was blocked by the exhausted search budget.",
+    "Comp chem: no molecular-modelling job posting, paper or team found for Exide Energy / Exide Industries India; OpenAlex has only foreign Exide Technologies (lead-acid) institutions. Status none_found, not proof of absence.",
+    "DSIR: Exide Industries Ltd. appears in the DSIR Directory of Recognised In-House R&D Units, December 2017 (recognition no. TU/IV-RD/215, R&D locations Kolkata and Taloja, valid upto 31.03.2020) per the local dsir_lookup.py snapshot; that PDF was not fetched in this session, so it is a note only. Annual report separately states the Kolkata centre has been recognised since 1976 by the Ministry of Science & Technology.",
+    "CIN, BSE/NSE codes and LEI not recorded (EESL is unlisted; parent identifiers not verified from a fetched source this session). Legal entity name taken from the annual report.",
+    "Direct fetch of sustainabilityreports.com and scanx.trade returned HTTP 403 (bot check); not worked around."
+  ],
+  "sources_tried": [
+    "researchersjob.com job posting (fetched)",
+    "Exide Industries Integrated Annual Report 2025-26 PDF (docs.exideindustries.com, fetched via annual_report.py, 369 pages)",
+    "exideindustries.com investors/annual-report page (IR link discovery)",
+    "researcher_db.py (0 matches)",
+    "openalex_company.py institution search (Exide Technologies only)",
+    "dsir_lookup.py (Dec 2017 snapshot hit)",
+    "WebSearch: annual report, EESL patents, computational jobs (no EESL results)",
+    "sustainabilityreports.com and scanx.trade (HTTP 403, blocked)",
+    "eu_scoreboard.py not used (Group A)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 17,268.92 cr and R&D 27.23 cr (0.16%) are Exide Industries Ltd STANDALONE parent figures, not Exide Energy Solutions (EESL) cell arm; EESL is pre-revenue and its own R&D spend is not broken out.",
+      "R&D 27.23 cr includes 0.91 cr capital expenditure; revenue-only R&D is 26.31 cr.",
+      "Electrolyte segment evidence and the technical problem rest on a Feb 2023 third-party job aggregator post, not a company source; 'heat and humidity' and 'stability' wording is inferred.",
+      "Computational-chemistry 'none_found' is absence of evidence (Ansys FEA is mechanical, not molecular modelling)."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

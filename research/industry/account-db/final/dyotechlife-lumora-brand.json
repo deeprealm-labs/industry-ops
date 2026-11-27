@@ -1,0 +1,153 @@
+{
+  "company_id": "dyotechlife-lumora-brand",
+  "canonical_name": "Dyotechlife Private Limited (LUMORA brand)",
+  "legal_entity": "Dyotechlife Private Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "U24299PN2020PTC196963",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "OLED intermediates",
+        "OLED stack materials (HOST, ETL, HIL)",
+        "TADF emitters",
+        "fluorescent organic materials",
+        "custom synthesis"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.oled-info.com/dyotechlife",
+          "quote": "LUMORA offers a wide range of OLED intermediates, OLED stack materials, TADF emitters, and more.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on oled-info.com/dyotechlife, which also calls Dyotechlife an integrated R&D and manufacturing organization (so a maker, not a distributor); HOST/ETL/HIL detail comes from the second source."
+          }
+        },
+        {
+          "url": "https://imid.or.kr/2025/download/ex/ex21.pdf",
+          "quote": "we excel in developing advanced OLED materials, specializing in fluorescent organic materials with focus on BT 2020 targets and other OLED materials such as HOST, ETL, HIL, and intermediates required to produce these materials etc.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "IMID 2025 exhibitor sheet contains the quote verbatim, plus custom synthesis services and intermediates; self-description by the company, not independent."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search: Dyotechlife",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Dyotechlife&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Dyotechlife, Lumora",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; zero is not evidence of absence"
+    },
+    "note": "No careers page, job posting, paper or software mention found. The company website dyotechlife.com redirected to lamko.co.kr (not followed); lumorachemicals.com has an 'LUMI' AI assistant / Stack Designer tool but that is a catalogue tool, not evidence of computational chemistry staff."
+  },
+  "technical_problems": [
+    {
+      "problem": "Producing OLED materials with very low defect and metal-impurity levels so that finished products meet photostability, lifetime and colour-purity requirements",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://imid.or.kr/2025/download/ex/ex21.pdf",
+        "quote": "We address critical challenges such as producing highly pure, no or negligible defect & metal impurities and thereby addressing the challenges of photostability, lifetime, and color purity in finished products.",
+        "as_of": "iMiD 2025 exhibitor entry"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in the IMID 2025 exhibitor sheet as a company-stated challenge about purity, defects, metal impurities, photostability, lifetime and colour purity; it is marketing language but is a technical chemistry/materials problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Yogesh Gawale",
+      "role": "President",
+      "owns": null,
+      "evidence": {
+        "url": "https://imid.or.kr/2025/download/ex/ex21.pdf",
+        "quote": "President Dr. Yogesh Gawale",
+        "as_of": "iMiD 2025 exhibitor entry"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IMID 2025 exhibitor sheet lists 'President Dr. Yogesh Gawale' and the head-office contact is Dr. Yogesh Gawale; source is about 14 months old, role plausibly current; 'President' is the exhibitor-form field label and may not match his formal title in India."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "other",
+      "relation": "company says it was founded by a photonics expert with OLED/QD experience at KHU (Kyung Hee University) and KAIST Institute (Korean institutes, not an Indian trusted node)",
+      "evidence": {
+        "url": "https://imid.or.kr/2025/download/ex/ex21.pdf",
+        "quote": "founded by a photonics expert with experience in the OLED and QD field from prestigious universities KHU and KAIST Institute",
+        "as_of": "iMiD 2025 exhibitor entry"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim; it is a company claim about the founder's KHU/KAIST background, correctly classed as other (Korean, not an Indian trusted node like ICT or NCL)."
+      }
+    }
+  ],
+  "gaps": [
+    "ENTITY AMBIGUITY: lumorachemicals.com says 'LUMORA is a brand of LAMKO Co., Ltd., Republic of Korea' and lists the India manufacturing entity as 'LAMIND PRIVATE LIMITED' with CIN U24299PN2020PTC196963, the same CIN that Tracxn gives for Dyotechlife Private Limited. Dyotechlife may have been renamed LAMIND or be a Korean-group subsidiary; Group A (Indian-owned) classification and 'parent' (null here) are unverified. dyotechlife.com redirects to lamko.co.kr. Founder Dr. Yogesh Gawale is described on LinkedIn snippets as Founder and CEO at LAMKO (not used as a source).",
+    "Revenue: only a third-party range (Tracxn: 'less than Rs 10 Cr' for FY2024-25, with unusable scrambled figures); no rating-agency rationale or annual report found (private company, small). Left null.",
+    "R&D spend: undisclosed; unlisted private company, no annual report or rating document found.",
+    "R&D sites in India: none evidenced as R&D. oled-info calls it an 'integrated research, development, and manufacturing organization'; iMiD says head office Mumbai; Tracxn/Zauba list registered office Savedi, Ahmednagar (Ahilyanagar), Maharashtra; lumorachemicals.com lists India manufacturing at Andheri (East), Mumbai. None stated as an R&D centre, so none recorded.",
+    "DSIR: dsir_lookup (Dec 2017 snapshot) no match for Dyotechlife; company was incorporated Dec 2020 so absence is uninformative.",
+    "Patents: not searched (Google Patents/Lens not queried in this session); no inferred_from_patent problems.",
+    "Only one technical problem and one person were evidenced; no comp-chem job postings or papers found; LinkedIn not used per access rule.",
+    "Web search budget (WebSearch, Firecrawl) was exhausted; TinyFish search and direct fetches were used. Tracxn and Zaubacorp fetched with 200 but Zauba financials are paywalled.",
+    "Trusted-node links: no CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT or IIT tie found on the company's own pages."
+  ],
+  "sources_tried": [
+    "https://www.oled-info.com/dyotechlife",
+    "https://imid.or.kr/2025/download/ex/ex21.pdf",
+    "https://www.lumorachemicals.com/contact",
+    "https://www.lumorachemicals.com/",
+    "https://www.lumorachemicals.com/about",
+    "https://tracxn.com/d/legal-entities/india/dyotechlife-private-limited/__5brT6CQ9_zTllU-Fe1ILlIecaFkTeDdVslSNcTo3aiA",
+    "https://www.zaubacorp.com/DYOTECHLIFE-PRIVATE-LIMITED-U24299PN2020PTC196963",
+    "https://www.dyotechlife.com (301 to lamko.co.kr, not followed)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "TinyFish search",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 5,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "All claims rest on company self-description (IMID 2025 exhibitor sheet, OLED-info profile); no financials or independent evidence of R&D spend or in-house computational team",
+      "Person role 'President' comes from a Korean exhibition form, not Indian filings",
+      "No problem owner is linked (owns: None)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

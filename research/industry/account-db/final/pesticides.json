@@ -1,0 +1,295 @@
+{
+  "company_id": "pesticides",
+  "canonical_name": "India Pesticides Limited",
+  "legal_entity": "India Pesticides Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "543311",
+    "nse_symbol": "IPL",
+    "cin": "L24112UP1984PLC006894",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Folpet",
+        "Thiocarbamate herbicides",
+        "Pretilachlor technical",
+        "Tebuconazole",
+        "Azoxystrobin",
+        "Mancozeb",
+        "Captan",
+        "Hexaconazole",
+        "Carbendazim",
+        "Ziram",
+        "Thiram"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indiapesticideslimited.com/Manufacturing.php",
+          "quote": "We are also the sole Indian manufacturer and among top five manufacturers globally for several Technicals, such as, Folpet, Thiocarbamate Herbicide etc.",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Sentence is present in Manufacturing.php but inside a commented-out (non-rendered) HTML block; the live ipl_at_a_glance page says sole Indian manufacturer and top-five globally in fungicide and herbicide technicals and product.php lists Folpet, so manufacturing is supported."
+          }
+        },
+        {
+          "url": "https://www.indiapesticideslimited.com/ipl_at_a_glance.php",
+          "quote": "IPL has pioneered the manufacturing of both Technicals & Formulations in Agro-Chemicals and Active Pharma Ingredients for Pharma industry.",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Exact sentence appears on ipl_at_a_glance.php (agro technicals and formulations manufacturing)."
+          }
+        },
+        {
+          "url": "https://www.indiapesticideslimited.com/product.php",
+          "quote": "Azoxystrobin 12.5% +Tebuconazole 12.5% SC",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "product.php lists Azoxystrobin 12.5% + Tebuconazole 12.5% SC (IPL Vardan) and also Mancozeb, Captan, Hexaconazole, Ziram, Thiram, Pretilachlor; this is a company formulation product page."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Active pharmaceutical ingredients (APIs), minor line; no named API molecules found"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indiapesticideslimited.com/ipl_at_a_glance.php",
+          "quote": "IPL has pioneered the manufacturing of both Technicals & Formulations in Agro-Chemicals and Active Pharma Ingredients for Pharma industry.",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "ipl_at_a_glance.php states manufacture of Active Pharma Ingredients with no named API molecules, consistent with 'minor line'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1057.11,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+      "quote": "Revenue from operations is ₹ 829.02 crores in FY 2024-25 and ₹ 1057.11 crores in FY 2025-26.",
+      "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+    },
+    "note": "Standalone revenue from operations. Consolidated revenue from operations is 1,057.42 INR crore in FY2025-26 (Board's report summary of financial results, same document). Subsidiary Shalvis Specialities Limited.",
+    "verification": {
+      "verdict": "refuted",
+      "note": "The cited NSE PDF (AR_31007_IPL_2025_2026...) is actually Divi's Laboratories' 36th Annual Report 2025-26; the quote and the figures 1057.11/829.02 do not appear anywhere in it."
+    }
+  },
+  "rd_spend": {
+    "value": 1.47,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.139,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+      "quote": "Development: Rs. 1.47 cr.",
+      "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+    },
+    "note": "From the Technology Absorption annexure (Companies Rule 8(3)), item (iv) 'The expenditure incurred on Research and Development: Rs. 1.47 cr.' Standalone Board's report; no capex/revenue split stated. 0.139 percent is computed as 1.47 / 1057.11 standalone revenue. Accounting policy says development costs are capitalised as intangibles under development when criteria are met, so this annexure figure may not capture all R&D effort; treat as the disclosed statutory figure only.",
+    "verification": {
+      "verdict": "refuted",
+      "note": "Same PDF is Divi's Labs' report (its R&D note shows Rs 92-101 crore for Divi's); 'Development: Rs. 1.47 cr.' is absent, so the 1.47 crore / 0.139% figure is unsupported by this source."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D Centre - Tiwariganj (DSIR-recognised in-house laboratory)",
+      "city": "Lucknow (Chinhat)",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+        "quote": "Dewa Road, Chinhat, Lucknow, Uttar Pradesh",
+        "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Cited PDF is Divi's Labs' report; 'Dewa Road, Chinhat, Lucknow' does not appear in it, so the Lucknow R&D site and DSIR recognition are unsupported by this source."
+      }
+    },
+    {
+      "site": "R&D Centre - Sandila (DSIR-recognised in-house laboratory; NABL-accredited ADL)",
+      "city": "Sandila, Hardoi",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+        "quote": "Sandila, Hardoi, Uttar Pradesh",
+        "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Cited PDF is Divi's Labs' report; 'Sandila, Hardoi' does not appear in it (the careers page does list Sandila, Hardoi as a job location, but that does not show an R&D lab or DSIR/NABL status)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "url": "https://www.indiapesticideslimited.com/careers.php",
+        "quote": "Senior Manager – HSE (Health Safety Environment) Shift Engineer – Production",
+        "as_of": "website fetched 2026-11-03",
+        "kind": "job_posting",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "careers.php lists only two openings (Sr Manager HSE, Shift Engineer Production), none computational; this is weak absence evidence only."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "India Pesticides",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero is weak evidence given academic bias."
+    },
+    "note": "No mention of molecular modelling, DFT, computational chemistry, simulation or cheminformatics found in the FY2025-26 annual report text (keyword search) or on the R&D, careers or management pages. Open vacancies on the careers page are HSE and production roles only. OpenAlex lookup was rate-limited (HTTP 429, free daily budget exhausted) so no works count was obtained."
+  },
+  "technical_problems": [
+    {
+      "problem": "Process hazard in handling and storage of chlorine, carbon disulphide (CS2) and flammables at the manufacturing site; managed via HAZOP/HIRA and quantitative risk assessment. Reactive/thermal hazard of agrochemical intermediates is a stability-type concern.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+        "quote": "Storage and handling of chemicals like chlorine, CS2, flammable materials like fuel, etc. are identified as a major process hazard at the site",
+        "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote about chlorine/CS2 process hazard and HAZOP is absent from the cited PDF (Divi's Labs report); also it is a process-safety item, not a molecule stability/chemistry problem."
+      }
+    },
+    {
+      "problem": "Formulated products (WDG, SC, EC) require shelf-life and storage-stability testing at pilot scale before commercialisation.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.indiapesticideslimited.com/R_and_D.php",
+        "quote": "Pilot Plant where evaluation of the product by matching with the laboratory studies, testing on shelf life and storage stability are done.",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R_and_D.php has the pilot-plant sentence on shelf life and storage stability and lists WDG, SC, EC formulations, but this is a routine QA step, not a stated problem; the inference is weak."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr Kuruba Adeppa",
+      "role": "Vice President – Research & Development (company management-team page); Whole-Time Director since 22 July 2024 per FY2025-26 annual report",
+      "owns": "R&D and process technology for fungicides, herbicides and insecticides",
+      "evidence": {
+        "url": "https://www.indiapesticideslimited.com/managementteam.php",
+        "quote": "Dr Kuruba Adeppa Vice President – Research & Development",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "managementteam.php lists Dr Kuruba Adeppa as Vice President - Research & Development; the extra 'Whole-Time Director since 22 July 2024' claim is not supported (the annual report cited is Divi's) and the page is undated."
+      }
+    },
+    {
+      "name": "Dr Udaya Bhaskar Mantripragada",
+      "role": "Whole-Time Director (annual report); listed as Vice President – Project Management, Production & Business Development on the website",
+      "owns": "process innovation and manufacturing technology",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+        "quote": "At IPL, Dr. Bhaskar continues to contribute significantly towards technological advancement, improvement in product quality, operational efficiency and process innovation across the Company’s manufacturing locations.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote not in the cited PDF (Divi's Labs); the company website lists 'Dr Uday Bhaskar' as VP Project Management, Production & Business Development with no surname or Whole-Time Director role, so the full name and WTD title are unsupported."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "other",
+      "relation": "Independent Director and Chairperson Dr. Madhu Dikshit is former Director of CSIR-Central Drug Research Institute (CSIR-CDRI), Lucknow",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+        "quote": "an eminent scientist and former Director of the prestigious CSIR–Central Drug Research Institute, Lucknow",
+        "as_of": "FY2025-26 (year ended 31 March 2026); revised Annual Report filed 01.09.2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "No mention of Madhu Dikshit or CSIR-CDRI in the cited PDF (Divi's Labs report), so the independent-director/CDRI link is unsupported."
+      }
+    },
+    {
+      "node": "other",
+      "relation": "R&D supported by a panel of senior scientists from national laboratories and institutes (institutions not named)",
+      "evidence": {
+        "url": "https://www.indiapesticideslimited.com/R_and_D.php",
+        "quote": "This team is constantly supported by our panel of experts who are Senior Scientists from National Laboratories, premier research institutes and leading universities.",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R_and_D.php states the team is supported by a panel of experts who are Senior Scientists from National Laboratories, premier research institutes and leading universities; institutions are unnamed."
+      }
+    }
+  ],
+  "gaps": [
+    "Technical problems: the annual report and website describe capabilities, not named chemistry difficulties; only 2 weak items recorded. No concall transcripts, regulatory documents or patents were reviewed (web search budget exhausted; OpenAlex and patent searches not completed). IPL's own patents (if any) were not identified.",
+    "R&D spend Rs. 1.47 crore is the statutory Rule 8(3) annexure figure (standalone), only about 0.14 percent of revenue; capex vs revenue split not given, and development costs may be capitalised, so it may understate R&D effort.",
+    "Annual report is a revised filing (dated 01.09.2026) replacing the 05.08.2026 original after typographical corrections in the statutory section; figures taken from the revised version fetched from the NSE archive.",
+    "DSIR: local DSIR directory (Dec 2017 snapshot) lists India Pesticides Ltd, recognition TU/IV-RD/2824, R&D location Tiwarigang Chinhat, Lucknow, valid upto 31.03.2020; current recognition is confirmed only by the FY2025-26 annual report text 'two Department of Scientific and Industrial Research (DSIR)-recognized in-house R&D laboratories'.",
+    "R&D headcount not reliably extracted: the annual report R&D page shows '25' scientists and technical experts in a multi-column layout but the mapping of figures to labels is ambiguous, so headcount is left null.",
+    "Website management-team page lists Dr Kuruba Adeppa as VP R&D but the FY2025-26 annual report shows him as Whole-Time Director; website pages carry a 2021 copyright and template boilerplate (solar and battery-materials menu items), so battery materials (S4) is not evidenced and was dropped.",
+    "S5 (pharma process chemistry) rests on a single website sentence about APIs; no named API molecules found; annual report mentions CRDMO interest as a future focus only.",
+    "OpenAlex works count not obtained (HTTP 429 free-budget exhausted); researcher_db returned 0 rows.",
+    "No named head of computational chemistry or digital R&D exists in the sources; no India R&D centre headcount stated; no specific trusted-node (CSIR-NCL, ICT Mumbai, IISc, IICT, IIT) links found."
+  ],
+  "sources_tried": [
+    "https://www.indiapesticideslimited.com/ (home, R_and_D, managementteam, Manufacturing, ipl_at_a_glance, careers, product, InvestorRelations pages)",
+    "https://nsearchives.nseindia.com/annual_reports/AR_31007_IPL_2025_2026_U_10161479_01092026172148.pdf",
+    "TinyFish web search (annual report location)",
+    "dsir_lookup.py (Dec 2017 directory)",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 8,
+      "refuted": 7,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Source NSE annual report URL (AR_31007_IPL_2025_2026) is actually Divi's Laboratories' FY2025-26 report, not India Pesticides: revenue 1057.11 cr, R&D 1.47 cr, R&D sites, hazard problem, Bhaskar WTD and Dikshit claims are all unsupported",
+      "Revenue and R&D spend need re-sourcing from the real India Pesticides annual report (could not locate it; Firecrawl credits exhausted)",
+      "Manufacturing.php Folpet quote sits in a commented-out HTML block; use ipl_at_a_glance/product pages instead",
+      "Adeppa 'Whole-Time Director' claim unsupported; website only gives VP R&D",
+      "No comp-chem finding rests on only two job listings (weak absence evidence)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

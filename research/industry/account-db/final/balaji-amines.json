@@ -1,0 +1,258 @@
+{
+  "company_id": "balaji-amines",
+  "canonical_name": "Balaji Amines Limited",
+  "legal_entity": "Balaji Amines Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE and BSE",
+    "bse_scrip": "530999",
+    "nse_symbol": "BALAMINES",
+    "cin": "L24132MH1988PLC049387",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Electronic-grade dimethyl carbonate (DMC), 15,000 TPA, commissioned; aimed at EV battery electrolyte supply chain",
+        "Core aliphatic amines (methylamines, ethylamines) and derivatives feeding pharma, agro and solvent uses (not battery-specific)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+          "quote": "Commissioned. Accepted by customers in EV battery supply chain.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR FY2026 R&D pipeline table lists Electronic-Grade DMC 15,000 TPA as 'Commissioned. Accepted by customers in EV battery supply chain'; AR also says commissioned May 2025."
+          }
+        },
+        {
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1b2ca5b3-ca10-4970-a515-5aedda9c52d7.pdf",
+          "quote": "Electronic Grade DMC : Existing DMC plant is under upgradation by adding additional equipment for manufacture of electronic grade DMC which is used in battery chemicals for Electronic Vehicles.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in the BSE press release dated 31 Jan 2024, but it only says the DMC plant was under upgradation for electronic-grade DMC (older, supports intent not commissioning; AR evidence covers commissioning)."
+          }
+        },
+        {
+          "url": "https://www.balajiamines.com/pdfn/1779538284Transcript_Signed.pdf",
+          "quote": "Our product source is in the battery chemical electrolytes.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Q4FY26 call transcript (18 May 2026) has MD saying 'Our product source is in the battery chemical electrolytes' and that buyers took ~100-150 t to make electrolyte sold abroad, though plant runs at only 20-25% and mostly serves agro and pharma, so battery volume is small."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1424.98,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+      "quote": "Revenue from operations 30 1,42,498.07 1,39,708.44",
+      "as_of": "FY2025-26 Annual Report (38th), Consolidated Statement of Profit and Loss, year ended 31 March 2026"
+    },
+    "note": "Source states INR lakh (1,42,498.07 lakh = INR 1,424.98 crore; unit change only, no currency conversion). Standalone revenue from operations FY2025-26 is 1,29,154.47 lakh (INR 1,291.54 crore). The prior seed figure of 1419 crore does not match the consolidated revenue from operations in the annual report.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated Statement of Profit and Loss in AR FY2025-26 (amounts in Lakhs) shows Revenue from operations 1,42,498.07 lakh = 1,424.98 crore; standalone is 1,29,154.47 lakh."
+    }
+  },
+  "rd_spend": {
+    "value": 12.72,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "standalone",
+    "pct_of_revenue": 0.985,
+    "evidence": {
+      "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+      "quote": "Expenditure on R&D a) Capital in nature (C in Lakhs): C 1,228.78 b) Revenue (C in Lakhs): C 43.61",
+      "as_of": "FY2025-26 Annual Report, Board's Report, Technology Absorption annexure (Rule 8(3)), year ended 31 March 2026"
+    },
+    "note": "Total of capital-in-nature INR 1,228.78 lakh (INR 12.29 crore, R&D capex) plus revenue INR 43.61 lakh (INR 0.44 crore, recurring R&D revenue spend) = INR 1,272.39 lakh = INR 12.72 crore. Revenue R&D spend alone is only about 0.03% of standalone revenue; almost all of the figure is capex. Percentage computed as 1,272.39 / 1,29,154.47 (standalone revenue from operations) = 0.985%. Annexure appears to be company (standalone) level; not stated explicitly as standalone, so treat basis as inferred from the Board's Report scope. Prior seed said 12.73 crore and 0.9%; recomputed here from the source.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report Rule 8(3) annexure gives capital 1,228.78 lakh plus revenue 43.61 lakh = 1,272.39 lakh = 12.72 crore, and 0.985% = 1,272.39/1,29,154.47 standalone revenue; the 12.72 figure is 96.6% capex and recurring revenue R&D is only 0.44 crore (43.61 lakh also appears in standalone P&L), and the annexure is not explicitly labelled standalone."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "In-house R&D Centre, Bollaram",
+      "city": "Bollaram",
+      "state": null,
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "established an in-house R&D Centre at Bollaram to develop amine derivatives and speciality chemicals.",
+        "as_of": "FY2025-26 Annual Report, company history timeline (entry dated 1995); current operating status not stated"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR company-history timeline says the company 'established an in-house R&D Centre at Bollaram to develop amine derivatives and speciality chemicals'; the wording is historical (circa 2009), so the site's current status is not shown by this quote."
+      }
+    },
+    {
+      "site": "DSIR-recognised in-house R&D unit (recognition TU/IV-RD/2366), Solapur",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "Balaji Amines Ltd. Plot No. E7 & E8,MIDC Chincholi,MIDC, Tq. Mohal,Solapur Dist.",
+        "as_of": "DSIR Directory of Recognised In-House R&D Units, December 2017; valid upto 31.03.2019. Not evidence of current recognition."
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "DSIR directory (Dec 2017) lists entry 219 TU/IV-RD/2366 Balaji Amines Ltd, Plot E7 & E8 MIDC Chincholi, Mohal, Solapur Dist., but recognition is valid only to 31.03.2019, so current DSIR recognition is not verified."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Balaji Amines' (no company institution exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Balaji+Amines&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Balaji Amines",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "FY2025-26 Annual Report text (searched for simulation, computational, molecular, machine learning, in silico, Aspen, digital twin) has no mention of modelling software or a computational chemistry team; the only technology-tool mention is DCS process control. R&D is described as in-house process development ('in-house process development ... No external licences'). Careers page (balajiamines.com/careers.php, fetched 2026-11-03) lists a DCS Panel Operator opening only; no computational roles. Public job-board search not done (WebSearch and Firecrawl budgets exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Seeking replacement catalysts with better performance on all metrics for existing amine products (catalyst activity/selectivity, i.e. reaction barrier question); company states this as an R&D focus area.",
+      "wedge_property": "barrier",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "Test out various new catalysts for existing products for identifying replacement catalysts with better performance on all metrics.",
+        "as_of": "FY2025-26 Annual Report, Technology Absorption annexure, specific areas of R&D"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Technology Absorption annexure states R&D effort 'Test out various new catalysts for existing products for identifying replacement catalysts with better performance on all metrics'; this is a stated R&D aim, not an explicit stuck problem."
+      }
+    },
+    {
+      "problem": "Holding purity and consistency at the levels regulated pharma and EV battery markets demand (electronic-grade DMC); a product-quality problem rather than a named stability issue, so mapped to other.",
+      "wedge_property": "other",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "Proprietary process control enables the purity and consistency levels required by regulated pharma, EV, and export markets.",
+        "as_of": "FY2025-26 Annual Report, R&D section"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote exists in AR but is a marketing claim that the company already achieves the purity and consistency regulated markets need, so it states a capability not an open technical problem."
+      }
+    },
+    {
+      "problem": "Distillation residue is classed as hazardous waste; R&D spend is directed at reducing it (by-product formation / decomposition pathways in distillation).",
+      "wedge_property": "other",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "Reduction of Carbon Footprint and Distillation Residue which is part of Hazardous waste.",
+        "as_of": "FY2025-26 Annual Report, BRSR Principle 2 (R&D investment in specific technologies)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR BRSR table lists 85.19% of R&D spend directed at 'Reduction of Carbon Footprint and Distillation Residue which is part of Hazardous waste'; the by-product/decomposition-pathway gloss is interpretation, though the residue-reduction aim is stated."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Ande Prathap Reddy",
+      "role": "Executive Chairman; Chairman of the Board's Research and Development Committee",
+      "owns": "R&D function (Board-level oversight of R&D plans)",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "The Board has constituted the Research and Development Committee to carry out the Research and Development initiations and to monitor the implementation of new R&D plans for identifying the new products, improving the processes etc.",
+        "as_of": "FY2025-26 Annual Report, Corporate Governance Report (committee composition table: Mr. Ande Prathap Reddy, Chairman, Executive Director)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2026 Board's Report lists Mr. Ande Prathap Reddy as Chairman (Executive) of the Research and Development Committee and as Executive Chairman."
+      }
+    },
+    {
+      "name": "Mr. Rajeshwar Reddy Nomula",
+      "role": "Whole-time Director; Member of the Board's Research and Development Committee",
+      "owns": "R&D function (Board-level oversight)",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "The Board has constituted the Research and Development Committee to carry out the Research and Development initiations and to monitor the implementation of new R&D plans for identifying the new products, improving the processes etc.",
+        "as_of": "FY2025-26 Annual Report, Corporate Governance Report (committee composition table: Mr. Rajeshwar Reddy Nomula, Member, Executive Director)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2026 lists Mr. Rajeshwar Reddy Nomula as Member (Executive) of the R&D Committee and as Whole-time Director."
+      }
+    },
+    {
+      "name": "Mr. Ande Srinivas Reddy",
+      "role": "Whole-time Director and Chief Financial Officer; Member of the Board's Research and Development Committee",
+      "owns": "R&D function (Board-level oversight); project development and capital deployment",
+      "evidence": {
+        "url": "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf",
+        "quote": "he currently leads project development and capital deployment",
+        "as_of": "FY2025-26 Annual Report, leadership page; Corporate Governance Report lists him as member of the Research and Development Committee"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2026 lists Mr. Ande Srinivas Reddy as R&D Committee member, Whole-time Director and CFO, and his bio says he 'currently leads project development and capital deployment'."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "No head of R&D, CTO, process-development or analytical head is named in the FY2025-26 annual report (senior-management table lists operations, services, finance, marketing, HR, projects managers only) or on the website management page; only Board-level R&D Committee members are recorded. Patent-author names not searched.",
+    "Patents: not searched (WebSearch budget exhausted, Firecrawl credits exhausted, and Lens.org/Google Patents search was not attempted by hand); no patent-based technical problems or trusted-node co-patents recorded.",
+    "Technical problems: only three weak items. The Q4FY26 concall (18 May 2026) and annual report discuss demand, utilisation (battery DMC plant at 20-25% capacity) and DME sample logistics; these are commercial, not technical, and were excluded. No stated stability, excited-state or decomposition problem found; company chemistry is commodity-scale aliphatic amines, DMC, DME, NMM, ACN, with low evident fit to excited-state work and moderate fit to catalyst/barrier and electrolyte purity.",
+    "Segments: only S4 (electronic-grade DMC for EV battery electrolytes) is evidenced. Pharma and agro uses (amine intermediates; proposed NBPT urease inhibitor, 2,500 TPA, 'Proposed. Immediately after FY26') are customer end-uses or proposals, not evidenced manufacture of S3/S5 segment molecules, so not recorded as segments. Battery DMC plant is running at 20-25% capacity with commercial orders of about 100 tons per the CMD in the concall (18 May 2026).",
+    "R&D spend basis: the Technology Absorption annexure is the Board's Report of the listed company and does not label itself standalone or consolidated; recorded as standalone by scope. Of INR 12.72 crore, INR 12.29 crore is capital in nature and only INR 0.44 crore is recurring revenue spend. No consolidated R&D figure found.",
+    "R&D sites: Bollaram state and headcount not stated in the annual report (state left null); whether the Bollaram centre is still operating is not stated. DSIR entry is from the Dec 2017 directory (valid upto 31.03.2019); current DSIR recognition not verifiable (dsir.gov.in blocks automated access per prior prep).",
+    "Trusted-node links: none found in the annual report, website leadership page or concall; leadership bios list no ICT/NCL/IISc/IIT ties (Executive Chairman is a civil engineer; CFO alumnus of ISB Hyderabad).",
+    "Prior seed revenue of 1419 crore did not match the consolidated revenue from operations in the annual report (1,424.98 crore); seed R&D of 12.73 crore differs by rounding from 12.72 crore (1,228.78 + 43.61 lakh)."
+  ],
+  "sources_tried": [
+    "https://www.balajiamines.com/ (homepage, investor-relations.php, results.php?ref=1, 37, 43, 48, 50, 52, 56, 58, 62, 67, 76, 80, balaji-management-team.php, careers.php)",
+    "https://www.balajiamines.com/pdfn/1781607669BalajiAR2026.pdf (38th Annual Report 2025-26, fetched with annual_report.py, 143 pages)",
+    "https://www.balajiamines.com/pdfn/1779538284Transcript_Signed.pdf (Q4FY26 concall transcript, 18 May 2026)",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1b2ca5b3-ca10-4970-a515-5aedda9c52d7.pdf (BSE filing, electronic-grade DMC upgrade)",
+    "researcher_db.py, openalex_company.py institution search, dsir_lookup.py",
+    "WebSearch (budget exhausted), Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"Balaji Amines\",\"scrip\":\"530999\",\"rev_cr\":1419,\"rev_basis\":\"consolidated\",\"rd_cr\":12.73,\"rd_pct\":0.9,\"fy\":\"FY2026\",\"note\":\"\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 12.72 crore is 96.6% capex (1,228.78 lakh); recurring revenue R&D is only 0.44 crore (43.61 lakh), about 0.03% of standalone revenue",
+      "Revenue (1,424.98 crore) is consolidated but R&D % (0.985%) is computed on standalone revenue (1,291.54 crore); R&D annexure not explicitly labelled standalone",
+      "DSIR recognition TU/IV-RD/2366 is from a Dec 2017 directory valid to 31.03.2019; current status unverified",
+      "Electronic-grade DMC plant is commissioned but runs at 20-25% and mostly serves agro/pharma; battery electrolyte volumes are small (~100-150 t)",
+      "technical_problems[1] refuted: purity/consistency is a capability claim, not a stated problem; named people are board members on the R&D Committee, not R&D heads"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

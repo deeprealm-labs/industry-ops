@@ -1,0 +1,270 @@
+{
+  "company_id": "astec-lifesciences",
+  "canonical_name": "Astec LifeSciences Limited",
+  "legal_entity": "Astec LifeSciences Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "533138",
+    "nse_symbol": "ASTEC",
+    "cin": "L99999MH1994PLC076236",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Triazole fungicides",
+        "Herbicides (dedicated herbicide facility, Mahad)",
+        "Agrochemical intermediates",
+        "Insecticides",
+        "CDMO for off-patent and innovator agrochemical actives"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+          "quote": "Your Company is one of the leading players in triazole fungicides and is well placed to capitalize on",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report states Astec is one of the leading players in triazole fungicides; company is a manufacturer (Mahad plants, herbicide facility, CDMO described in same report)."
+          }
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/ASTEC_21072026160020_Astec_LifeSciences_-_BRSR_-_2025-26.pdf",
+          "quote": "Insecticides, Fungicides & Herbicides 20211 & 20121 78%",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "BRSR lists main activity as manufacturing of agrochemicals, with insecticides, fungicides and herbicides NIC 20211/20121 at 78% of turnover."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 448.15,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+      "quote": "Total Revenue from operations 44,814.56 38,130.35",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Consolidated Statement of Profit and Loss, Annual Report 2025-26 filed 8 July 2026"
+    },
+    "note": "Source states INR 44,814.56 lakh (FY2024-25: 38,130.35 lakh); 100 lakh = 1 crore gives 448.15 crore. Standalone and consolidated revenue from operations are identical (44,814.56 lakh). Net loss after tax 8,087.62 lakh.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AGM/Annual Report 2025-26 shows Total Revenue from operations 44,814.56 (Rs lakh) = 448.15 crore, identical in both standalone and consolidated P&L, so basis is unambiguous."
+    }
+  },
+  "rd_spend": {
+    "value": 21.81,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 4.87,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+      "quote": "Total R&D Expenditure as a Percentage of Total Turnover 4.87% 7.30%",
+      "as_of": "FY2025-26; Directors' Report Annexure E (Rule 8(3) Technology Absorption), item 2(iii) Expenditure on R&D; Annual Report 2025-26 filed 8 July 2026"
+    },
+    "note": "Source table in INR lakh: Capital 29.84 + Recurring 2,150.77 = Total 2,180.61 lakh (21.81 crore); FY2024-25 total 2,785.04 lakh (7.30%). Annexure is Company (standalone) level. Revenue spend alone is 2,150.77 lakh (21.51 crore); capex 0.30 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report table: R&D total 2,180.61 lakh (capital 29.84 + recurring 2,150.77) = 21.81 crore, 4.87% of turnover (2180.61/44814.56 = 4.87%); it is the standalone company figure."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Adi Godrej Center for Chemical Research and Development (R&D Centre)",
+      "city": "Rabale / Airoli, Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "named the “Adi Godrej Center for Chemical Research and Development” in Rabale, Maharashtra",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report names the Adi Godrej Center for Chemical Research and Development in Rabale; statutory section lists the R&D centre at TTC Industrial Area, Airoli, Navi Mumbai (Rabale/Airoli are the same Navi Mumbai area)."
+      }
+    },
+    {
+      "site": "R&D Centre and pilot plant, F-39 MIDC Phase II",
+      "city": "Dombivli (East), Thane",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "F-39, MIDC Phase – II, Dombivli (East), District Thane – 421 204, Maharashtra",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "F-39 MIDC Phase II Dombivli (East) is listed as an R&D Centre location in the report; the chairman/overview text calls Dombivli the pilot plant, so 'R&D centre and pilot plant' is fair."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "In Research & Development (R&D), digital tools such as Electronic Lab Notebooks (ELN) have improved data capture and collaboration.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "ELN quote appears verbatim; grep of the full annual report finds no computational chemistry/DFT/simulation mention beyond HAZOP consequence modelling, consistent with none_found (absence claim, limited to this source)."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Astec+LifeSciences"
+    },
+    "researcher_db": {
+      "pattern": "Astec LifeSciences / Astec Life",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence."
+    },
+    "note": "OpenAlex API returned HTTP 429 (shared daily budget exhausted) so no institution id or works count was obtained; the 0 in openalex.n_works_5y is a placeholder meaning NOT RETRIEVED, not a measured zero. Annual report, BRSR and company R&D/technology pages list wet-lab, process-safety calorimetry and analytical capability and an ELN but no modelling software, computational chemist role or CADD team. No job-posting search possible (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermal decomposition and safe operating temperature of reaction mixtures and intermediates must be measured case by case (decomposition onset, energy release) to set plant operating limits",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.godrejastec.com/research-and-technology/research-and-development",
+        "quote": "Thermal Screening Unit (TSU) - to determine the thermal behaviour like decomposition temperature, and safe operating temperature",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website quote on Thermal Screening Unit (decomposition and safe operating temperature) is verbatim; the problem is inferred from a lab capability, not stated, and is generic process-safety work, so treat as weak."
+      }
+    },
+    {
+      "problem": "Runaway/adiabatic reaction hazards of multi-step syntheses are screened experimentally by calorimetry rather than predicted (heat of reaction, accumulation, kinetics, gas release)",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "Your Company also ensures that detailed chemical reaction hazards and fire and explosion hazards are duly addressed for every product through systematic process risk systems.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote only says reaction/fire/explosion hazards are addressed via 'systematic process risk systems'; the source says nothing about runaway, adiabatic, calorimetry or 'rather than predicted', so 'stated_by_company' is not supported as worded."
+      }
+    },
+    {
+      "problem": "Reaction kinetics, conversion and yield for hazardous or demanding steps (fluorination, Halex, nitration, vapour-phase, organometallic) require empirical scale-up work and batch-to-flow conversion",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.godrejastec.com/research-and-technology/research-and-development",
+        "quote": "To perform scale-up studies and convert traditional batch process to continuous process using flow reactor.",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Website quote on scale-up and batch-to-flow conversion is verbatim and fluorination/vapour-phase labs exist, but Halex, nitration and organometallic are not mentioned in either source, so the problem as worded overreaches."
+      }
+    },
+    {
+      "problem": "Thermally sensitive materials need special low-pressure distillation, indicating stability limits of intermediates/products during purification",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.godrejastec.com/research-and-technology/research-and-development",
+        "quote": "Short Path Distillation Unit (SPDU) for distillation of thermally sensitive material at very low pressure",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Short Path Distillation Unit for thermally sensitive material at very low pressure appears verbatim on the R&D page; stability-limit problem is a mild inference from equipment."
+      }
+    },
+    {
+      "problem": "Process optimisation and yield improvement in multi-step triazole/herbicide syntheses is an ongoing operational priority",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "Process optimisation and yield improvement",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "'Process optimisation and yield improvement' is a bullet in the chairman's operational-excellence list alongside cost rationalisation, supply chain and working capital; it is a margin/efficiency initiative, not a stated chemistry problem, and not tied to triazole/herbicide syntheses."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Arijit Mukherjee",
+      "role": "Chief Operating Officer (appointed Executive Director w.e.f. 13 April 2026)",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/ASTEC_08072026193647_ASTECAGMINTIMATION08072026.pdf",
+        "quote": "Mr. Arijit Mukherjee has been appointed as “Additional Director” & “Executive Director” of the Company for a term of 3 (three) years",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026), filed with NSE 8 July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report (July 2026) says Mr. Arijit Mukherjee appointed Additional/Executive Director from 13 April 2026 for 3 years while continuing as Chief Operating Officer; appointment was subject to shareholder postal-ballot approval."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Annual-report PDF on godrejastec.com (Astec_LifeSciences_AnnualReport_202526_Latest.pdf) returned HTTP 403 via annual_report.py fetch-url; recorded as blocked and not retried. The identical Annual Report 2025-26 was read from the NSE filing archive (AGM intimation attachment, 282 pages) instead.",
+    "Business-risk section of the annual report names customer concentration, raw-material and pricing risks only; no explicit technical difficulty (degradation, instability, selectivity) is stated. Problems listed are therefore inferred from process-safety and R&D capability descriptions, not admissions by the company.",
+    "No patent background-section review done: web search budget was exhausted and Google Patents/Lens are JS-driven; no Astec patents were read. No concall transcripts or regulatory (CIB&RC) documents fetched.",
+    "Named people: the annual report names no head of R&D, CTO or site head for the Rabale/Dombivli centres; only the COO is a senior-management person with an operations remit. owns is null because no source ties him to R&D.",
+    "R&D headcount not stated (company total 307 permanent employees, BRSR; R&D share not given).",
+    "Trusted-node links not evidenced: no CSIR-NCL, ICT, IISc, CSIR-IICT or IIT co-patent, co-paper or MoU found in the annual report or company R&D pages. One independent director (Dr. Ganapati Yadav) is listed but the annual report text gives no academic affiliation, so no link recorded.",
+    "OpenAlex lookup failed (HTTP 429, free daily budget used up); openalex.n_works_5y=0 is a not-retrieved placeholder. Job-posting / career-page check not done (web search budget exhausted).",
+    "DSIR: dsir_lookup.py (Dec 2017 directory snapshot) matches Astec Lifesciences Ltd., recognition TU/IV-RD/2704, R&D location F-39 MIDC Phase II Dombivli, valid upto 31.03.2019; this shows past recognition only, current status unknown (DSIR site blocked).",
+    "Segment truth: only S3 (agrochemical actives and intermediates, incl. CDMO) evidenced; company plans adjacent specialty chemicals and pharma intermediates but no revenue or product evidence yet for S5.",
+    "R&D figure is standalone Annexure E in INR lakh converted to crore; consolidated R&D not separately disclosed (revenue identical on both bases, subsidiaries Behram Chemicals 65.63% and a Colombian marketing subsidiary)."
+  ],
+  "sources_tried": [
+    "NSE archive Annual Report 2025-26 (AGM intimation attachment)",
+    "NSE BRSR 2025-26",
+    "godrejastec.com investors, annual-reports, research-and-technology, R&D, technology pages",
+    "godrejastec.com annual report PDF (403 blocked)",
+    "stockfin.ai annual-report summary page",
+    "tools: annual_report.py rd/rev, researcher_db.py, dsir_lookup.py",
+    "openalex_company.py (429)",
+    "WebSearch (budget exhausted), Firecrawl (no credits), TinyFish search"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 10,
+      "refuted": 3,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 21.81 cr includes 0.30 cr capital spend; recurring R&D is 21.51 cr (4.87% is on total incl. capex)",
+      "R&D % and spend are standalone company figures; revenue is identical standalone and consolidated",
+      "technical_problems[1],[2],[4] overstate what sources say (no calorimetry/runaway statement; Halex/nitration/organometallic unsupported; yield bullet is a generic efficiency programme)",
+      "Technical problems are mostly inferred from lab equipment, not stated pain points",
+      "Mukherjee executive-director appointment was subject to postal-ballot approval at report date"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

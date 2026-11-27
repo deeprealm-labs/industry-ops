@@ -1,0 +1,296 @@
+{
+  "company_id": "vipul-organics",
+  "canonical_name": "Vipul Organics Limited",
+  "legal_entity": "Vipul Organics Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE",
+    "bse_scrip": "530627",
+    "nse_symbol": null,
+    "cin": "L24110MH1972PLC015857",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Organic pigment powders and dispersions (azo and phthalocyanine ranges; SunTone/SunCoat/Sunprint brands)",
+        "Naphthols, fast colour bases and salts",
+        "Reactive, acid, direct, vat and basic dyes",
+        "Dye and pigment intermediates (e.g. ortho-dianisidine)",
+        "Food and lake colours"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.vipulorganics.com/",
+          "quote": "Vipul Organics now also ventured into the pigments segment, making it a holistic Dyes and Pigments company",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Homepage text 'making it a holistic Dyes and Pigments company' present; generic but supports dye/pigment manufacturing (AR also describes own plants at Palghar, Tarapur, Ambernath, Sayakha)."
+          }
+        },
+        {
+          "url": "https://www.vipulorganics.com/pigments.htm",
+          "quote": "We have the complete range of Organic Pigments , which include the entire Azo as well as the Phthalocyanine range.",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "pigments.htm contains the exact quote on complete Azo and Phthalocyanine organic pigment range, sold under Sun Tone brand; AR confirms in-house manufacturing plants and Ortho Dianisidine production."
+          }
+        },
+        {
+          "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+          "quote": "Its portfolio spans pigment powders, pigment dispersions, naphthols, fast colour bases and salts, reactive dyes, acid dyes, direct dyes, vat dyes, intermediates, and lake and food colours.",
+          "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR 2025-26 company overview contains the portfolio sentence verbatim (pigment powders, dispersions, naphthols, fast colour bases/salts, reactive/acid/direct/vat dyes, intermediates, lake and food colours) and describes integrated manufacturing; 'Sunprint' brand in the summary was not found in AR or pigments page (SunTone/SunCoat were)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 175.4,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+      "quote": "Revenue from Operations 17,539.57 16,280.01 17,539.57 16,280.01",
+      "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03"
+    },
+    "note": "Source reports INR lakh: 17,539.57 lakh = INR 175.40 crore (lakh to crore only). Standalone and consolidated revenue from operations are identical (17,539.57 lakh) in the Board's Report financial highlights and in both statements of profit and loss. The Annual Report front page also states Rs 175.40 crore, +7.74% vs 162.80 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 Directors' Report table (Rs lakh) shows Revenue from Operations 17,539.57 for both standalone and consolidated (=175.40 crore); P&L statements agree and cover-page highlights say Rs 175.40 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 0.28,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "unspecified",
+    "pct_of_revenue": 0.16,
+    "evidence": {
+      "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+      "quote": "Expenditure incurred on Research and Development – C 28,00,000",
+      "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03"
+    },
+    "note": "Statutory Technology Absorption annexure (Annexure V, Board's Report) states INR 28,00,000 (the extracted text shows the rupee glyph as 'C') = 28 lakh = INR 0.28 crore, stated in the sentence about the membrane-related R&D unit (AdiMem), so it likely covers membrane R&D only; basis (standalone vs consolidated) not stated; capex vs revenue split not stated. pct_of_revenue = 0.28/175.40 = 0.16% (our calculation). The same annexure says the Company has no separate R&D division for its dyes and chemicals and keeps only a small QC laboratory, so core colour-chemistry R&D spend is effectively undisclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR Board report Annexure states 'Expenditure incurred on Research and Development - Rs 28,00,000/-' (0.28 crore; 0.28/175.4=0.16%), but the sentence sits next to the membrane R&D unit and the company says it has no separate R&D division, so basis (revenue vs capex, membrane-only vs total) is unspecified."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "AdiMem membrane R&D unit at Sayakha facility (GIDC PCPIR)",
+      "city": "Vadodara (Sayakha)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+        "quote": "Multi-product capability: pigments, dye intermediates and optical brightening agents. Also houses the AdiMem membrane production unit with dedicated R&D, engineering and manufacturing functions.",
+        "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR facilities table says Sayakha (GIDC, Vadodara) 'houses the AdiMem membrane production unit with dedicated R&D, engineering and manufacturing functions' and Board report notes a membrane R&D unit; this is membrane R&D, not colour-chemistry R&D."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+        "quote": "The Company has no separate division as such of carrying out Research and Development since the Company has been using so far, the standardized methods of manufacturing Dyes and Chemicals. However, a small laboratory is in function for quality control.",
+        "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR Board report Annexure states no separate R&D division and only a small QC laboratory; supports absence of computational chemistry team (though AR elsewhere mentions an in-house R&D team for membranes/automotive intermediate)."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.vipulorganics.com/laboratory.htm",
+        "quote": "Tests of intermediates & speciality chemicals Our lab houses advanced machines such as HPTLC, GC, etc, to test the quality of the intermediates.",
+        "as_of": "fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "laboratory.htm contains the quote about HPTLC and GC for QC testing of intermediates; it is absence-of-evidence only, no computational capability mentioned."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Vipul Organics' (density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics not run: 0 institutions)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Vipul+Organics&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Vipul Organics | Vipul Dye",
+      "n_matches": 0,
+      "note": "0 affiliation matches in the 2026-06-04 researcher snapshot; zero rows is not proof of absence."
+    },
+    "note": "No computational chemistry roles on the company careers page (only a senior manager R&D role and R&D chemist roles for synthesis), no company-affiliated papers found, no modelling software named in the Annual Report. Status none_found."
+  },
+  "technical_problems": [
+    {
+      "problem": "Light, wash, rub and crock fastness of dyes and pigments must be verified per batch; fastness (photostability and weather stability of the chromophore) is a core performance property that is checked empirically rather than predicted.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.vipulorganics.com/laboratory.htm",
+        "quote": "Before we dispatch the products to our clients, our products are checked for basic fastness properties including light fastness, washing fastness, rubbing fastness and crock fastness.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "laboratory.htm says products are checked for light, washing, rubbing and crock fastness before dispatch; the 'tested empirically rather than predicted' framing is an inference from routine QC, not a stated problem."
+      }
+    },
+    {
+      "problem": "Pigments for plastics, masterbatch and exterior or automotive coatings must hold lightfastness and weather fastness in the end application.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.vipulorganics.com/pigments.htm",
+        "quote": "Sun Tone ® Pigments have excellent dispersibility in multiple polymers with an excellent lightfastness and weather fastness properties.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "pigments.htm contains the SunTone lightfastness/weather fastness quote and mentions automotive/exterior coatings and masterbatch; the source states it as a claimed strength, so the problem is inferred from product, not stated."
+      }
+    },
+    {
+      "problem": "Azo colourants must stay free of restricted decomposition products (azo-amine cleavage) and heavy metals to meet buyer and eco-label requirements; the company markets most products as azo free.",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.vipulorganics.com/laboratory.htm",
+        "quote": "we also conduct test to ensure that our products are free of traces of heavy metals. We are proud to say that most of our products are Azo free.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "laboratory.htm contains 'free of traces of heavy metals ... most of our products are Azo free'; azo-amine cleavage wording is an inference (regulatory), reasonably implied for an azo pigment maker."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Vipul P. Shah",
+      "role": "Chairman and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.vipulorganics.com/board_of_directors.htm",
+        "quote": "Mr. Vipul P. Shah is the Chairman and Managing Director of the Company. He is a B. E. (Chem), with around 3 decades of experience in the Dyestuff and Chemical Business.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "board_of_directors.htm (site copyright 2026) and AR 2025-26 governance page both name Vipul P. Shah Chairman and Managing Director; B.E. Chem quote exact."
+      }
+    },
+    {
+      "name": "Mr. Vatsal Shah",
+      "role": "CEO & Founder (previous employment listed as R&D - Executive; PhD)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+        "quote": "Mr. Vatsal Shah CEO & Founder PHD 30 4 year 01-Feb-2022",
+        "as_of": "Annual Report 2025-26 (Board's report dated 31 August 2026); fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 remuneration table lists Mr. Vatsal Shah, CEO & Founder, PHD, age 30, joined 01-Feb-2022, last employment 'R&D-Executive'; AR also lists him in the promoter group; owner-of-problem link is not stated."
+      }
+    },
+    {
+      "name": "Mr. Siddhan Subramanian",
+      "role": "Independent Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.vipulorganics.com/board_of_directors.htm",
+        "quote": "Mr. Siddhan Subramanian holds PHD Degree in Organic Chemistry from Indian Institute of Technology. His work experience covers R&D in chemicals, agrochemicals and colorants",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "board_of_directors.htm quote exact and AR 2025-26 lists Mr. Siddhan Subramanian as Independent Director and Audit Committee chairman; he is a non-executive director, not an operational problem owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Independent director holds a PhD in Organic Chemistry from an IIT (alumnus in board bio, institute not named)",
+      "evidence": {
+        "url": "https://www.vipulorganics.com/board_of_directors.htm",
+        "quote": "Mr. Siddhan Subramanian holds PHD Degree in Organic Chemistry from Indian Institute of Technology.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website says PhD from 'Indian Institute of Technology' and AR says 'PhD in Organic Chemistry from IIT'; specific IIT not named, and it is a weak warm-intro link."
+      }
+    }
+  ],
+  "gaps": [
+    "R&D spend: the only disclosed figure (INR 28 lakh) sits next to the membrane R&D unit sentence; the Annual Report says there is no separate R&D division for dyes and chemicals, so colour-chemistry R&D spend is undisclosed. Basis (standalone vs consolidated) and capex vs revenue split not stated.",
+    "No patents found: a web search for Vipul Organics patents returned none; Lens.org / Google Patents / IPO search not run, so patent-Background problems could not be mined.",
+    "No stated technical problems in MD&A or Board's report; the three problems are inferred from product and lab pages (low confidence); generic risks (raw-material prices, exports) deliberately excluded. No concall transcripts fetched.",
+    "No named head of R&D, CTO or analytical head in the Annual Report senior-management list (MD, President, CFO, CS, GM Procurement, GM F&A, Marketing Manager). Vatsal Shah's AdiMem role is not explicitly tied to a function in the source.",
+    "Careers page lists R&D roles located at Mahad, Maharashtra (polymer/surfactant/PPD chemistry), inconsistent with the company's footprint (Palghar, Tarapur, Ambernath, Sayakha); not used as an R&D site. Company-stated R&D laboratory location in Maharashtra not named; headcount not stated.",
+    "NSE symbol not confirmed from a fetched page; LEI not found. BSE scrip 530627 from the discovery hint, not verified on a fetched page.",
+    "DSIR lookup: no match in the Dec 2017 directory (weak matches only); absence from a 2017 list is not evidence of no recognition; the current DSIR directory is blocked (HTTP 403).",
+    "yourstory.com article on the company returned HTTP 403 (blocked), not used.",
+    "No trusted-node links with NCL, ICT, IISc or IICT found; OpenAlex returned no Vipul Organics institution."
+  ],
+  "sources_tried": [
+    "https://www.vipulorganics.com/",
+    "https://www.vipulorganics.com/pigments.htm",
+    "https://www.vipulorganics.com/laboratory.htm",
+    "https://www.vipulorganics.com/technology.htm",
+    "https://www.vipulorganics.com/board_of_directors.htm",
+    "https://www.vipulorganics.com/careers.htm",
+    "https://www.vipulorganics.com/mfg.htm",
+    "https://www.vipulorganics.com/annual_report.htm",
+    "https://www.vipulorganics.com/financial_results.htm",
+    "https://www.vipulorganics.com/pdf/Annual%20Report%202025-26.pdf",
+    "printweek.in FY25-26 results article",
+    "WebSearch patents",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "yourstory.com (403 blocked)",
+    "eu_scoreboard.py (not applicable, group A)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend Rs 0.28 crore (0.16% of revenue) is tied in the filing to the membrane (AdiMem) R&D unit; the company says it has no separate R&D division for its dyes and pigments business, so colour-chemistry R&D is effectively near zero",
+      "Revenue standalone equals consolidated (Rs 175.40 crore), so no basis mismatch",
+      "Technical problems are inferred from product/QC pages, not stated by the company",
+      "Named people are promoters and a non-executive independent director; no R&D head or technical problem owner named",
+      "Brand 'Sunprint' in segment summary not found in sources"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

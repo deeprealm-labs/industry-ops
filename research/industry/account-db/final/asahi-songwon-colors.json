@@ -1,0 +1,224 @@
+{
+  "company_id": "asahi-songwon-colors",
+  "canonical_name": "Asahi Songwon Colors Limited",
+  "legal_entity": "Asahi Songwon Colors Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "532853",
+    "nse_symbol": "ASAHISONG",
+    "cin": "L24222GJ1990PLC014789",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Copper phthalocyanine (CPC) blue crude",
+        "Beta Blue and Alpha Blue phthalocyanine pigments",
+        "Azo red/yellow/orange pigments (via Asahi Tennants Color JV, Dahej)"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+          "quote": "The Company makes copper phthalocyanine pigments, CPC blue crude, Beta Blue and Alpha Blue, for the printing ink, packaging, paint, plastic and textile industries.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+          }
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+          "quote": "Through Asahi Tennants Color, a joint venture with Tennants Textile Colours of the United Kingdom, the Company makes red, yellow and orange Azo pigments at Dahej.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Pregabalin, Amisulpride, Levosulpiride, Gliclazide, Etoricoxib APIs and intermediates (wholly owned subsidiary Atlas Life Sciences)"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+          "quote": "Atlas Life Sciences, a wholly owned subsidiary, manufactures anticonvulsant, anti-psychotic and anti-diabetic active pharmaceutical ingredients.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 535.48,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+      "quote": "Revenue from Operations 34,413.90 39,022.47 53,547.65 56,235.84",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+    },
+    "note": "Revenue from operations, Board's Report table: standalone INR 34,413.90 lakh (FY26) vs 39,022.47 lakh (FY25); consolidated INR 53,547.65 lakh (FY26) vs 56,235.84 lakh (FY25). Annual report highlights give the consolidated figure as Rs 535.48 crore. Atlas (API) revenue FY26 stated as Rs 112.94 crore.",
+    "verification": {
+      "verdict": "unverifiable",
+      "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked. Also: the quoted row has four numeric columns (34,413.90 / 39,022.47 / 53,547.65 / 56,235.84), so which column is FY2025-26 consolidated is unconfirmed."
+    }
+  },
+  "rd_spend": {
+    "value": 0.1148,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": 0.03,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+      "quote": "Total expenditure towards research and development expenses 11.48 20.28",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+    },
+    "note": "INR 11.48 lakh (= Rs 0.1148 crore), all recurring revenue expenditure (salaries 10.57 lakh, laboratory chemicals 0.78 lakh, testing 0.13 lakh); capital expenditure nil. Same figure appears in standalone note 42 and consolidated note 47; the Technology Absorption annexure states it as 0.03% of total turnover (FY25: 0.05%). The annexure table prints FY25 'Total' as 76.78 against recurring 20.28, an internal inconsistency in the source; FY25 revenue R&D per notes is 20.28 lakh. Figure is tiny relative to Rs 535 crore consolidated revenue and appears to cover only the central R&D centre, not subsidiary-level effort; treat as reported only.",
+    "verification": {
+      "verdict": "unverifiable",
+      "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked. Quote shows 11.48 and 20.28 (unit and standalone/consolidated basis unstated); 0.1148 crore implies 11.48 lakh, and 0.03% of revenue is low-plausibility for this row."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D centre (product and process laboratories and QC laboratory with HPLC; Atlas Life Sciences pharma pipeline development)",
+      "city": "Odhav",
+      "state": "Gujarat",
+      "headcount": 11,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+        "quote": "A separate R&D centre, staffed by a team of 11, runs product development for the pipeline.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Asahi Songwon' (0 institutions matched; works query not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Asahi+Songwon&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Asahi Songwon",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in the 2026-06-04 researcher snapshot; zero is not proof of absence."
+    },
+    "note": "FY2025-26 annual report text contains no mention of computational chemistry, molecular modelling, DFT or simulation software; R&D is described as process development, troubleshooting and product quality. Careers pages and job postings were not searched. A second OpenAlex call hit its daily rate limit (HTTP 429)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Existing pigment/API manufacturing processes need continuous technical support and troubleshooting to improve process stability and consistent product quality (operational/process-level, not molecular-level)",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+        "quote": "Continuous technical support and troubleshooting for existing manufacturing processes to address operational challenges and improve process stability.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+      }
+    },
+    {
+      "problem": "Pregabalin API: CEP (European Directorate for the Quality of Medicines) certification is pending and gates access to regulated markets and a higher-margin grade; this implies impurity/stability dossier work",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+        "quote": "The Company expects to secure its CEP certification by the end of the current financial year, a step that opens access to regulated export markets and to a higher-margin grade of Pregabalin.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Arjun G. Jaykrishna",
+      "role": "Chief Executive Officer and Executive Director",
+      "owns": "pigment marketing and plant operations (not R&D)",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+        "quote": "He is in charge of pigment marketing and plant operations.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+      }
+    },
+    {
+      "name": "Mr. Gokul M. Jaykrishna",
+      "role": "Managing Director",
+      "owns": "marketing, strategic development, finance, production and operations (not R&D)",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+        "quote": "He oversees the Company’s marketing and strategic development and has guided its finance, production and operations since 1996.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), filed on NSE Sep 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source URL (NSE archive annual report PDF) returned Akamai HTTP 503 / connection reset / hang to automated fetch (curl, WebFetch); not bypassed, and no independent corroboration obtained, so quote and value could not be checked."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Annual report names no head of R&D, CTO or computational chemistry owner; named people are executive leadership only. No patents by the company were searched in this session.",
+    "R&D spend is very small (Rs 11.48 lakh FY26) and the annual report does not state whether subsidiaries (Atlas Life Sciences, Asahi Tennants Color) spend on R&D separately; consolidated note 47 shows the same figure. Page 14 footnote says the R&D centre 'operate[s] at separate site' from Odhav while the Odhav text says it houses R&D; city/site therefore recorded as Odhav only, Ahmedabad not stated in the report.",
+    "DSIR directory (Dec 2017 snapshot, local dsir_lookup.py) lists 'Asahi Songwon Colors Ltd.' recognition TU/IV-RD/3240, R&D location Block 429-432 ECP Channel Road, Padra, Vadodara, valid upto 31.03.2018; not evidence of current recognition. Current DSIR list is blocked (403) per tools README.",
+    "No technical problems tied to barrier/excited state/stability of molecules found: the FY26 report is generic on R&D. Plausible pigment issues (polymorph stability of alpha/beta CPC, lightfastness, heat stability) are not evidenced in the sources read and were not recorded. Earnings call transcript URL (asahisongwon.com/pdf/earning_call_transcript_12052025.pdf) returned 404; investor presentations and other concalls not read.",
+    "No trusted-node links (CSIR-NCL, ICT, IISc, IIT) found in the annual report or home page; board bios mention Lehigh, Northwestern, IIM Ahmedabad etc., not trusted nodes.",
+    "Comp-chem: OpenAlex has no institution entry for the company; researcher_db 0 matches; company careers/job postings not checked. First annual_report.py fetch-url timed out on NSE, so the PDF was fetched with curl and the honest User-Agent DeepRealm-Labs-research/1.0 (HTTP 200).",
+    "Revenue basis consolidated includes Atlas Life Sciences (API) and Asahi Tennants Color; no pigment-only revenue split read."
+  ],
+  "sources_tried": [
+    "https://nsearchives.nseindia.com/annual_reports/AR_31632_ASAHISONG_2025_2026_A_7176345_05092026224801.pdf",
+    "https://www.asahisongwon.com/",
+    "tools/dsir_lookup.py (2017 directory)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (institution search; second call 429)",
+    "https://asahisongwon.com/pdf/earning_call_transcript_12052025.pdf (404)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 0,
+      "refuted": 0,
+      "unverifiable": 10,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "All claims share one NSE annual-report URL that was blocked (HTTP 503); nothing verified",
+      "Revenue quote row has 4 columns; consolidated vs standalone and FY column unconfirmed",
+      "R&D 11.48 (lakh?) vs prior-year 20.28: unit/basis unconfirmed, R&D % of revenue (0.03%) unchecked",
+      "People roles (CEO Arjun, MD Gokul) and R&D centre headcount 11 unchecked"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "company_id": "aksharchem",
+  "canonical_name": "Aksharchem (India) Limited",
+  "legal_entity": "Aksharchem (India) Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "524598",
+    "nse_symbol": "AKSHARCHEM",
+    "cin": "L24110GJ1989PLC012441",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "CPC Green (Pigment Green 7, copper phthalocyanine green)",
+        "Vinyl Sulphone (reactive dye intermediate)",
+        "H-Acid (aromatic dye intermediate for direct dyes)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aksharchemindia.com/pigment.php",
+          "quote": "Due to its stability, pigment green 7 is used in inks, coatings, and many plastics.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on the company's Pigment Green 7 product page; page itself does not say 'we manufacture' but the annual report describes CPC Green as a company product with H-Acid backward integration and capacity tables, so company is a producer not a distributor."
+          }
+        },
+        {
+          "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+          "quote": "H-Acid is a vital aromatic intermediate that provides the foundational structure for manufacturing direct dyes.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report text 'H-Acid is a vital aromatic intermediate that provides the foundational structure for manufacturing direct dyes' found; report also says backward integration into H-Acid and lists H-Acid production quantities."
+          }
+        },
+        {
+          "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+          "quote": "One of India’s leading exporters of Vinyl Sulphone, a reactive dye intermediate for textiles.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report states 'One of India's leading exporters of Vinyl Sulphone, a reactive dye intermediate for textiles' and 'We are one of India's leading exporters'; exporter of own manufactured product, though wording is 'exporter' not explicit 'manufacturer'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 372.43,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+      "quote": "Revenue from operations increased to Rs. 37,243.00 lakhs during FY 2025-26 as against Rs. 34,626.52 lakhs in FY 2024-25, registering a growth of 7.55% year-on-year.",
+      "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026"
+    },
+    "note": "Source states Rs 37,243.00 lakh; shown as 372.43 crore (1 crore = 100 lakh, unit scaling only). Company has no subsidiary, JV or associate, so standalone is the whole company. Whole-company revenue; S1 (dyes/pigments) share not separated; precipitated silica is stated as 28% of revenue.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual Report 2025-26 states Revenue from operations Rs. 37,243.00 lakhs (=372.43 crore) vs 34,626.52 lakhs; company has no subsidiary/JV so figures are standalone and unit lakh->crore conversion is correct."
+    }
+  },
+  "rd_spend": {
+    "value": 0.3523,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.09,
+    "evidence": {
+      "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+      "quote": "Capital Nil 8.28 Revenue 35.23 24.50 Total 35.23 32.78 Total Expenditure as a % of Turnover 0.09% 0.09%",
+      "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026, Annexure A (Technology Absorption), Rs lakh"
+    },
+    "note": "Rs 35.23 lakh total (revenue 35.23, capital Nil) per Annexure A para B(iv); FY2024-25 was Rs 32.78 lakh (capital 8.28 + revenue 24.50). Company-stated 0.09% of turnover. Very small in absolute terms.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report Conservation of Energy/R&D table (Rs. in lakhs) shows Revenue 35.23 (capital Nil) for 2025-26 and 0.09% of turnover; 35.23 lakh = 0.3523 crore and 35.23/37,243 = 0.095%, so revenue-spend basis and percentage are right."
+    }
+  },
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "job_posting",
+        "url": "https://www.aksharchemindia.com/career.php",
+        "quote": "Support R&D projects and provide technical inputs for process improvements.",
+        "as_of": "2026-11-03 (first-party careers page; only open roles are Lab Chemist and Safety Officer)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Careers page contains the quoted line (Lab Chemist role, QC/lab testing); the absence finding is supported by annual report having no computational/simulation/modelling mention (grep found none) but this is weak absence evidence, not proof."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Aksharchem",
+      "n_matches": 0,
+      "note": "researcher_db.py substring match returned 0 rows (0 comp-chem); academic-biased snapshot, zero is not proof of absence."
+    },
+    "note": "No computational chemistry team, role, software or paper found in the FY2025-26 annual report, careers page or R&D page. openalex_company.py returned HTTP 429 (free daily budget exhausted), so no OpenAlex count was obtained."
+  },
+  "technical_problems": [
+    {
+      "problem": "CPC Green (Pigment Green 7) is sold for stability and resistance to migration in inks, rubber, plastics and paints, so its commercial value depends on pigment stability; no specific technical difficulty is stated by the company.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+        "quote": "A frontrunner in CPC Green, used in printing inks, rubber, plastics and paints for its stability and resistance to migration.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The quote exists in the annual report but is a marketing statement about CPC Green stability and migration resistance; no technical problem is stated or clearly implied, and the record itself admits none is stated, so it is a hypothesis not a known problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Munjal M. Jaykrishna",
+      "role": "Joint Managing Director & CEO",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+        "quote": "His long-term strategic vision has driven investments in manufacturing excellence, technology, research and development, and capacity expansion",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report and management page name Mr. Munjal M. Jaykrishna as Joint Managing Director & CEO; quote about driving investments in R&D appears in the FY2025-26 report (recent), though it only shows general strategic ownership."
+      }
+    },
+    {
+      "name": "Mr. Sachin M. Jaykrishna",
+      "role": "Executive Director",
+      "owns": "digital transformation initiatives, sustainability, marketing",
+      "evidence": {
+        "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+        "quote": "He also plays a key role in advancing international business development, leading the Company’s sustainability initiatives, driving the strategic expansion of its inorganic chemicals business, and championing digital transformation initiatives.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in FY2025-26 annual report bio (Executive Director; marketing, sustainability, digital transformation); statutory tables call him Whole Time Director, same position."
+      }
+    },
+    {
+      "name": "Mr. Devalkumar I. Suthar",
+      "role": "Executive Director",
+      "owns": "plant-level operational activities, cost optimization, efficiency",
+      "evidence": {
+        "url": "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+        "quote": "he actively participates in the Company’s plant-level operational activities alongside senior management, contributing to cost optimization, efficiency improvements, and performance monitoring.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026), 37th AGM 22 Sep 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in annual report; he is Executive Director but is a finance professional (CFO-type), so 'owns plant-level operations' overstates; he participates in plant operations, not a technical/R&D owner."
+      }
+    },
+    {
+      "name": "Mrs. Paru M. Jaykrishna",
+      "role": "Founder, Chairperson & Mg. Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.aksharchemindia.com/management.php",
+        "quote": "She is the Founder, Chairperson and Managing Director of the Company.",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page states 'She is the Founder, Chairperson and Managing Director of the Company'; annual report 2025-26 lists her as Chairperson & Managing Director, up for re-appointment by rotation at Sep 2026 AGM."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D sites in India: no named R&D centre, city or headcount found. The R&D page only says 'Employing the best R&D experts'; the annual report mentions in-house laboratories at Chhatral/Indrad (Mehsana) and Dahej, Gujarat, but not as a named R&D centre, so rd_sites_india is empty.",
+    "Named R&D / process development / analytical / computational heads: none named in the annual report KMP and senior management table, management page or R&D page. Only board and executive directors recorded; none is tied to an R&D function by a source.",
+    "Technical problems: no stated barrier, excited-state or stability difficulty found in the Board's report, MD&A or R&D page. Risks stated (China price dumping, raw-material prices, weak demand) are business risks, not wedge problems and were excluded. The 2 May 2024 fire in the Dry zone of the Vinyl Sulphone plant has no stated chemical or thermal cause, so it is not recorded as a technical problem. Patent Backgrounds not searched (no patent search tool used in this run); company reports trademarks only (Pigment Green 7 / Asaflow, Aksil).",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none found in the annual report, management bios or website.",
+    "OpenAlex count not obtained: openalex_company.py hit HTTP 429 (shared daily budget exhausted) and its institution search was not completed; researcher_db gave 0 matches.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory snapshot) found no confident match for Aksharchem; a miss is not evidence of no recognition. Current DSIR list is blocked (HTTP 403).",
+    "Revenue is whole-company; S1 vs silica split not given beyond 'precipitated silica 28% of revenue'. Dye intermediates (Vinyl Sulphone, H-Acid) and CPC Green pigment are the S1 chemistries; the company is largely commodity-like intermediates, so wedge fit for excited-state or barrier work is weak.",
+    "Sources not tried or limited: concall transcripts, regulatory/registration documents, patent databases (Lens.org / Google Patents), rating-agency rationale (CARE A- is mentioned in the annual report, document not fetched)."
+  ],
+  "sources_tried": [
+    "https://www.aksharchemindia.com/pigment.php",
+    "https://www.aksharchemindia.com/ResearchDevelopment.php",
+    "https://www.aksharchemindia.com/management.php",
+    "https://www.aksharchemindia.com/career.php",
+    "https://www.aksharchemindia.com/financialresult.php?report=Financial%20Result",
+    "https://www.aksharchemindia.com/uploads/report/5601787974695Annual%20Report%202025-26.pdf",
+    "https://www.aksharchemindia.com/images/Financial%20Performance%202025-26.pdf",
+    "https://nsearchives.nseindia.com/corporate/AKSHARCHEM_29082026114239_LetterLinkAnnualReportSE.pdf",
+    "https://www.indiainfoline.com/company/aksharchem-india-ltd/reports/directors-report",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "tools/dsir_lookup.py"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 10,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "technical_problems[0] is not a stated problem, only an inference from product marketing copy",
+      "No R&D sites in India listed and comp-chem absence rests on a careers page with only lab chemist and safety officer roles; OpenAlex check hit 429",
+      "Suthar is a finance executive, not a technical owner; no named person owns a technical problem",
+      "R&D spend is 35.23 lakh (0.09% of revenue), very small, and standalone (no subsidiaries)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

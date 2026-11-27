@@ -1,0 +1,380 @@
+{
+ "companies": [
+  {
+   "name": "Kiri Industries Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes",
+    "acid dyes",
+    "direct dyes",
+    "dye intermediates (H-acid, vinyl sulphone per screener.in)"
+   ],
+   "evidence_url": "https://kiriindustries.com/business/kiri-dyes-chemicals/",
+   "evidence_quote": "Kiri is among the world’s foremost producers of Reactive, Acid, and Direct Dyes , used across textile and leather industries.",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: KIRIINDUS; BSE: 532967",
+   "legal_entity": "Kiri Industries Limited",
+   "india_footprint": "Registered office Ahmedabad, Gujarat (kiriindustries.com/about-us); exports to 50+ countries"
+  },
+  {
+   "name": "Atul Ltd",
+   "group": "A",
+   "product_chemistries": [
+    "vat dyes",
+    "sulphur black dyes",
+    "reactive dyes",
+    "disperse dyes",
+    "acid dyes",
+    "direct dyes",
+    "pigments"
+   ],
+   "evidence_url": "https://www.atul.co.in/colors/",
+   "evidence_quote": "India’s largest manufacturer of Vat dyes and Sulphur Black dyes Pioneering efforts globally, one of the largest manufacturers of Vat dyes",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: ATUL; BSE: 500027",
+   "legal_entity": "Atul Ltd",
+   "india_footprint": "Indian manufacturer (site city/state not stated on this page); Colors is one of 9 businesses"
+  },
+  {
+   "name": "Sudarshan Chemical Industries Limited",
+   "group": "A",
+   "product_chemistries": [
+    "organic pigments",
+    "azo pigments",
+    "high performance pigments",
+    "effect pigments",
+    "inorganic pigments"
+   ],
+   "evidence_url": "https://www.screener.in/company/SUDARSCHEM/consolidated/",
+   "evidence_quote": "Sudarshan Chemical Industries manufactures and sells a wide range of Organic and Inorganic Pigments, Effect Pigments.",
+   "confidence": 2,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: SUDARSCHEM; BSE: 506655",
+   "legal_entity": "Sudarshan Chemical Industries Limited",
+   "india_footprint": "Indian listed company; plant/R&D sites not verified from a fetched primary page (company site failed TLS verification)"
+  },
+  {
+   "name": "Bodal Chemicals Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes",
+    "acid dyes",
+    "direct dyes",
+    "liquid dyes",
+    "dye intermediates (H acid, vinyl sulphone, gamma acid, K acid)"
+   ],
+   "evidence_url": "https://www.screener.in/company/BODALCHEM/",
+   "evidence_quote": "Dyestuffs (~175 Products) : Reactive Dyes, Acid Dyes, Direct Dyes, Liquid Dyes",
+   "confidence": 2,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: BODALCHEM; BSE: 524370",
+   "legal_entity": "Bodal Chemicals Limited",
+   "india_footprint": "Gujarat-based; sites not verified from primary page (bodal.com serves a JavaScript bot-check)"
+  },
+  {
+   "name": "Bhageria Industries Limited",
+   "group": "A",
+   "product_chemistries": [
+    "dyes",
+    "dye intermediates (vinyl sulphone, H-acid, gamma acid)"
+   ],
+   "evidence_url": "https://www.bhageriagroup.com/",
+   "evidence_quote": "engaged in manufacturing of Dye and Dye-Intermediates, Pharmaceutical and Solar. The company has its plant located at Vapi and Tarapur.",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: BHAGERIA; BSE: 530803",
+   "legal_entity": "Bhageria Industries Limited",
+   "india_footprint": "Plants at Vapi (GIDC, Gujarat) and Tarapur (MIDC, Maharashtra)"
+  },
+  {
+   "name": "Vipul Organics Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes",
+    "direct dyes",
+    "acid dyes",
+    "naphthols",
+    "organic pigments",
+    "pigment dispersions"
+   ],
+   "evidence_url": "https://www.vipulorganics.com/",
+   "evidence_quote": "Vipul Organics now also ventured into the pigments segment, making it a holistic Dyes and Pigments company",
+   "confidence": 3,
+   "exchange": "BSE",
+   "listing_code": "VIPULORG / 530627",
+   "legal_entity": "Vipul Organics Limited",
+   "india_footprint": "Manufacturing near Mumbai (Thane first plant); site count inconsistent on page (3 vs 6)"
+  },
+  {
+   "name": "AksharChem (India) Limited",
+   "group": "A",
+   "product_chemistries": [
+    "phthalocyanine pigments (pigment green 7)",
+    "reactive dyes",
+    "vinyl sulphone dye intermediates"
+   ],
+   "evidence_url": "https://www.aksharchemindia.com/pigment.php",
+   "evidence_quote": "Due to its stability, pigment green 7 is used in inks, coatings, and many plastics.",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: AKSHARCHEM; BSE: 524598",
+   "legal_entity": "AksharChem (India) Limited",
+   "india_footprint": "Headquarters: Akshar House, Chhatral-Kadi Road, Indrad, Mehsana, Gujarat"
+  },
+  {
+   "name": "Dynemic Products Limited",
+   "group": "A",
+   "product_chemistries": [
+    "synthetic food dyes (FD&C, azo)",
+    "lake colours",
+    "pyrazolone dye intermediates"
+   ],
+   "evidence_url": "https://www.dynemic.com/",
+   "evidence_quote": "Our comprehensive portfolio encompasses Food Colors, Lake Colors, Blended Colors, FD&C Colors, and Dye Intermediates.",
+   "confidence": 3,
+   "legal_entity": "Dynemic Products Limited",
+   "india_footprint": "Units at Ankleshwar (2) and Dahej, Gujarat; office Ahmedabad"
+  },
+  {
+   "name": "Meghmani Organics Limited",
+   "group": "A",
+   "product_chemistries": [
+    "phthalocyanine pigments",
+    "azo pigments",
+    "high performance pigments",
+    "agrochemicals"
+   ],
+   "evidence_url": "https://www.meghmani.com/pigments",
+   "evidence_quote": "Largest manufacturers of Phthalocyanine-based pigments with 14% global market share & amongst top 3 (capacity wise) global pigments players.",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: MOL; BSE: 543331",
+   "legal_entity": "Meghmani Organics Limited",
+   "india_footprint": "R&D centre at Sanand, Ahmedabad registered by CSIR (meghmani.com/research-development); manufacturing in Gujarat"
+  },
+  {
+   "name": "Colourtex Industries Private Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes",
+    "textile dyes",
+    "non-textile dyes",
+    "organic pigments"
+   ],
+   "evidence_url": "https://colourtex.co.in/research-development/",
+   "evidence_quote": "The team has successfully developed & patented more than twenty new dye molecules in past five years. Colourtex’s in-house Research & Development Center has recognition from Department of Scientific and Industrial Research (DSIR) of Government of India.",
+   "confidence": 3,
+   "legal_entity": "Colourtex Industries Pvt. Ltd.",
+   "india_footprint": "Dyestuff manufacturing since 1976 at Pandesara, Surat, Gujarat; DSIR-recognised in-house R&D centre"
+  },
+  {
+   "name": "Jaysynth Orgochem Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes (Reactofix)",
+    "phthalocyanine, azo and high-performance pigments (Pigmeron)",
+    "digital inks"
+   ],
+   "evidence_url": "https://www.screener.in/company/JDORGOCHEM/",
+   "evidence_quote": "It manufactures and trades dyestuffs, digital inks, textile auxiliaries, pigments and pigment dispersions at Taloja and Patalganga, Maharashtra",
+   "confidence": 2,
+   "exchange": "BSE",
+   "listing_code": "524592",
+   "cin": "L24100MH1973PLC016908",
+   "legal_entity": "Jaysynth Orgochem Limited (formerly JD Orgochem Ltd)",
+   "india_footprint": "Registered office Worli, Mumbai (CIN per jaysynth.com); plants Taloja and Patalganga, Maharashtra (per screener.in)"
+  },
+  {
+   "name": "Ushanti Colour Chem Limited",
+   "group": "A",
+   "product_chemistries": [
+    "reactive dyes",
+    "direct dyes",
+    "acid dyes",
+    "solvent dyes",
+    "phthalocyanine pigments",
+    "digital inkjet dyes"
+   ],
+   "evidence_url": "https://ushanti.com/about-us/",
+   "evidence_quote": "With plants in Vatva and Saykha, we are successfully manufacturing a full range of Dyestuffs and Pigments with its own Copper Phthalocyanine manufacturing facility.",
+   "confidence": 3,
+   "legal_entity": "Ushanti Colour Chem Limited",
+   "india_footprint": "Plants at Vatva (Ahmedabad) and Saykha, Gujarat; subsidiary UC Colours and Intermediates Pvt Ltd"
+  },
+  {
+   "name": "Asahi Songwon Colors Limited",
+   "group": "A",
+   "product_chemistries": [
+    "copper phthalocyanine pigments (alpha/beta blue)",
+    "azo pigments (yellow, red, orange)"
+   ],
+   "evidence_url": "https://www.asahisongwon.com/",
+   "evidence_quote": "Asahi Songwon Colors Limited is a globally recognized manufacturer and exporter of high-quality color pigments, with specialized expertise in Copper Phthalocyanine (CPC) pigments and their derivatives. Established in 1990 and headquartered in Ahmedabad, Gujarat",
+   "confidence": 3,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: ASAHISONG; BSE: 532853",
+   "legal_entity": "Asahi Songwon Colors Limited",
+   "india_footprint": "Headquartered in Ahmedabad, Gujarat. Name suggests foreign JV heritage; promoter ownership not verified (check group A eligibility)"
+  },
+  {
+   "name": "Shree Pushkar Chemicals & Fertilisers Limited",
+   "group": "A",
+   "product_chemistries": [
+    "dyes",
+    "reactive dyes",
+    "dye intermediates"
+   ],
+   "evidence_url": "https://www.shreepushkar.com/",
+   "evidence_quote": "Shree Pushkar Chemicals & Fertilisers Ltd., established in 1993 is a leading manufacturer of Dyes, Dye Intermediates, and Fertilisers.",
+   "confidence": 3,
+   "legal_entity": "Shree Pushkar Chemicals & Fertilisers Limited",
+   "india_footprint": "Registered office Goregaon East, Mumbai; manufacturing facilities in Maharashtra (per page)"
+  },
+  {
+   "name": "Pidilite Industries Limited (Pigments business)",
+   "group": "A",
+   "product_chemistries": [
+    "organic pigments",
+    "high performance pigments"
+   ],
+   "evidence_url": "https://pigments.pidilite.com/",
+   "evidence_quote": "For over six decades, we’ve proudly led as one of India’s premier manufacturers of organic pigments, bringing innovation and excellence to industries worldwide.",
+   "confidence": 3,
+   "legal_entity": "Pidilite Industries Limited",
+   "india_footprint": "Indian company; 68 manufacturing units in India (company-wide, per page)"
+  },
+  {
+   "name": "Ishan Dyes and Chemicals Limited",
+   "group": "A",
+   "product_chemistries": [
+    "copper phthalocyanine blue pigments (PB 15:0, 15:1, 15:2)",
+    "CPC blue crude"
+   ],
+   "evidence_url": "https://ishandyes.com/products/",
+   "evidence_quote": "Comprehensive range of C-P-C Blue Crude and Pigment Blue variants manufactured with precision and quality",
+   "confidence": 3,
+   "legal_entity": "Ishan Dyes and Chemicals Limited",
+   "india_footprint": "Registered office GIDC Vatva Phase 1, Ahmedabad; two manufacturing units in Gujarat (ishandyes.com/about-us)"
+  },
+  {
+   "name": "Hindprakash Chemicals Private Limited",
+   "group": "A",
+   "product_chemistries": [
+    "acid dyes",
+    "cationic basic dyes",
+    "direct dyes",
+    "disperse dyes",
+    "reactive dyes",
+    "dye intermediates"
+   ],
+   "evidence_url": "https://www.hindprakash.com/",
+   "evidence_quote": "Hindprakash Chemicals Pvt. Ltd., established in 1942, is a trusted chemical manufacturing company in Ahmedabad, Gujarat. We offer a wide range of high-quality chemical products, including industrial adhesives (Hindbond and Hindsol), dyestuffs, dye intermediates, food colors, PVC resin, and specialty chemicals.",
+   "confidence": 2,
+   "legal_entity": "Hindprakash Chemicals Pvt. Ltd.",
+   "india_footprint": "Ahmedabad, Gujarat; page also lists import/export and trading lines so own-manufacture scope per product unverified"
+  },
+  {
+   "name": "Neelikon Food Dyes and Chemicals Limited",
+   "group": "A",
+   "product_chemistries": [
+    "fluorescent dyes",
+    "solvent dyes",
+    "synthetic food dyes",
+    "cosmetic pigments"
+   ],
+   "evidence_url": "https://www.neelikon.com/",
+   "evidence_quote": "Neelikon brings over 40 years of award-winning expertise in manufacturing high purity food colours, pharmaceutical colours, cosmetic pigments, and fluorescent dyes.",
+   "confidence": 3,
+   "legal_entity": "Neelikon Food Dyes And Chemicals Limited",
+   "india_footprint": "Corporate office Tardeo, Mumbai; manufacturing sites not stated in fetched text"
+  },
+  {
+   "name": "Honour Lab Limited",
+   "group": "A",
+   "product_chemistries": [
+    "OLED materials (custom synthesis)",
+    "small-molecule CDMO"
+   ],
+   "evidence_url": "https://oled-info.com/honour",
+   "evidence_quote": "For the OLED industry, Honour primarily offers custom material synthesis and manufacturing solutions.",
+   "confidence": 2,
+   "legal_entity": "Honour Lab Limited",
+   "india_footprint": "India-based; R&D facility and six manufacturing facilities in India (per OLED-Info); registered office Hyderabad (honourlab.com)"
+  },
+  {
+   "name": "VIVAN Life Sciences Private Limited (VIVAN Advanced Chemicals Lab)",
+   "group": "A",
+   "product_chemistries": [
+    "OLED materials",
+    "quantum dots",
+    "perovskite materials",
+    "photochemical monomers"
+   ],
+   "evidence_url": "https://oled-info.com/vivan-life-sciences",
+   "evidence_quote": "For the display market, VIVAN produces specialized OLED materials and quantum dots, custom made for customer requirements.",
+   "confidence": 2,
+   "legal_entity": "VIVAN Advanced Chemicals Lab Pvt. Limited (subsidiary of VIVAN Life Sciences Pvt. Limited)",
+   "india_footprint": "India-based; corporate office Thane/Mumbai, R&D centre Hyderabad (vivanls.com)"
+  },
+  {
+   "name": "Ind-Swift Laboratories Limited",
+   "group": "A",
+   "product_chemistries": [
+    "OLED intermediates (pyridine, quinoline, piperazine derivatives)",
+    "pharma APIs"
+   ],
+   "evidence_url": "https://www.oled-info.com/ind-swift-laboratories",
+   "evidence_quote": "Ind-Swift started developing OLED intermediates in 2014 and has since scaled-up many molecules for mass production.",
+   "confidence": 2,
+   "legal_entity": "Ind-Swift Laboratories",
+   "india_footprint": "India-based (est. 1995); location not stated on this page"
+  },
+  {
+   "name": "Syngene International Limited",
+   "group": "A",
+   "product_chemistries": [
+    "OLED dopants and emitters",
+    "transport materials",
+    "OPV and OTFT materials"
+   ],
+   "evidence_url": "https://www.syngeneintl.com/?p=396",
+   "evidence_quote": "Syngene has forged collaborative partnerships with several prominent display and solid-state lighting (SSL) companies across Asia and Europe to deliver OLED materials that include dopants, emitters, transport materials, and intermediates.",
+   "confidence": 2,
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE: SYNGENE; BSE: 539268",
+   "legal_entity": "Syngene International Limited",
+   "india_footprint": "Indian CRO (Biocon subsidiary per screener.in); city not stated on this page"
+  },
+  {
+   "name": "Aragen Life Sciences Limited",
+   "group": "A",
+   "product_chemistries": [
+    "OLED materials chemistry services",
+    "printed electronics materials",
+    "electronic-grade organic compounds"
+   ],
+   "evidence_url": "https://www.aragen.com/?p=5353",
+   "evidence_quote": "Aragen Life Sciences is India’s leading CRO, offering cutting-edge OLED (Organic Light Emitting Diodes) chemistry services",
+   "confidence": 3,
+   "legal_entity": "Aragen Life Sciences Ltd.",
+   "india_footprint": "Global headquarters 28A IDA Nacharam, Hyderabad, Telangana; Jigani, Bengaluru facility"
+  }
+ ],
+ "gaps": [
+  "Bodal Chemicals: bodal.com serves a JavaScript bot-check (Sucuri) page; not bypassed. Product evidence taken from screener.in (confidence 2); no primary-source quote, R&D or site list.",
+  "Sudarshan Chemical Industries: sudarshan.com failed TLS certificate verification (curl exit 60 / WebFetch); not bypassed. BSE annual report URL returned 403. Evidence from screener.in only (confidence 2); R&D centre location (Ambadwet/Sutarwadi near Pune) conflicts across search snippets and is unverified.",
+  "CIN not verified for any company except Jaysynth Orgochem (L24100MH1973PLC016908, on jaysynth.com homepage). CINs null elsewhere (MCA/BSE/NSE pages not fetched).",
+  "Listing codes for Pidilite, Ind-Swift Laboratories, Honour Lab, Dynemic, Ushanti, Neelikon, Hindprakash, Ishan, Shree Pushkar not verified (screener.in returned HTTP 429 rate-limit or 404 for some slugs; I stopped hitting it rather than retry aggressively), so left null.",
+  "Dyotechlife Pvt (LUMORA brand, Ahmednagar per OLED-Info summary): excluded. dyotechlife.com fetched content describes LAMKO Co., Ltd., a Korea-based company (Seoul), so Indian ownership/HQ is unverified.",
+  "Ducol Organics & Colours: pigment dispersion formulator (own page says pigments and dispersions); excluded as not molecule manufacture/R&D on molecules (confidence 1).",
+  "Ultramarine & Pigments Ltd: inorganic ultramarine focus; excluded from S1 scope (not organic/effect-pigment evidenced).",
+  "Not checked for evidence: Vidhi Specialty Food Ingredients (site unreachable by curl, status 000), Mehul Colours, Unilex Colours and Chemicals, Camex Ltd (site found is an electrical panel maker, a different entity), Shlokka Dyes, Poddar Pigments, Dynamic Industries, Arunaya Organics, Yasons Chemex, Vellora Impact, Jay Chemical Industries, Sudarshan Colorants India (appears Clariant-linked, likely group B), Archroma/Huntsman/Heubach India (foreign parents, group B).",
+  "OLED / organic-electronic: only Honour Lab, VIVAN, Ind-Swift, Syngene, Aragen found with evidence; Honour, VIVAN and Ind-Swift evidence is secondary (OLED-Info directory, confidence 2) and Honour/Ind-Swift own sites fetched do not mention OLED. SAIMAN ChemSynth and LORDIN (with Laurus Labs) appeared in a search snippet only; not fetched, not listed.",
+  "Asahi Songwon Colors: Ahmedabad-headquartered and listed, but foreign JV promoter heritage possible; ownership not verified, so group A eligibility needs a check.",
+  "No R&D spend, in-house computational team, patent counts or named people were collected; this pass covered enumeration only. DSIR recognised-unit list, DMAI/ICC member lists and Google Patents/Lens C09B/C09C/H10K 85 assignee searches were not run.",
+  "Atul Ltd and Pidilite are diversified; the dyes/pigments business is one of several segments. Aragen and Syngene are service providers (CRO) whose OLED work is contract chemistry/R&D rather than own-brand products."
+ ],
+ "search_notes": "Method: web searches for sector lists (sharescart dyes & pigments list, OLED-Info OLED materials directories), then fetched each company's own pages with an identified User-Agent via curl/WebFetch; screener.in used as secondary source for listing codes and business blurbs where primary site was blocked or TLS-broken. Every evidence_quote was programmatically checked as a verbatim substring (whitespace-normalised) of the fetched page text. Listing codes come from screener.in header lines or company pages fetched this session (as-of 2026-11-03). No numeric financials collected. 23 companies listed; stopped when further candidates lacked fetchable evidence."
+}

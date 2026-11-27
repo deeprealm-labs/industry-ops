@@ -1,0 +1,246 @@
+{
+  "company_id": "sarex-organics-sarex-overseas-division",
+  "canonical_name": "Sarex Organics Pvt. Ltd. (Sarex Overseas division)",
+  "legal_entity": "Sarex Organics Private Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "U24239MH1998PTC115270",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "Hydroxyphenyl-s-triazine UV absorbers (Appolo-1164, Appolo-1577)",
+        "Triazine UV filters for personal care (Sarasorb BEMT, EHT, DHHB, DHBT)",
+        "Saracure photoinitiators (160, 2959, 819, 379, PPD) and camphorquinone"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sarex.com/fine/company-profile",
+          "quote": "Over the years Sarex Overseas has become one of the largest leading manufacturer of Triazine based UV absorbers and light stabilizer and intermediates",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim on company-profile page; Sarex itself manufactures triazine UV absorbers (own product pages list Appolo-1164/1577)."
+          }
+        },
+        {
+          "url": "https://www.sarex.com/fine/resins-photoinitiators-industry",
+          "quote": "Sarex is a leading photoinitiator manufacturer in India, producing the Saracure series of UV-curing photoinitiators alongside Camphorquinone and resin intermediates.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim; page lists Saracure series and Camphorquinone as Sarex products."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Pioglitazone hydrochloride intermediates (5-ethylpyridine-2-ethanol, 2,4-thiazolidinedione)",
+        "Other API intermediates and fine-chemical contract manufacturing"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sarex.com/fine/company-profile",
+          "quote": "Sarex is the market leader in Pharmaceutical intermediates of anti-diabetic API Pioglitazone Hydrochloride in India.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim on company-profile page; page also mentions API intermediates and contract manufacturing of fine chemicals."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Stellar-series electronic intermediates (e.g. 9-fluorenone, 9-fluorenone-1-carboxylic acid, fullerene-derivative precursor)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sarex.com/fine/electronic-industry-products",
+          "quote": "9-Fluorenone (Stellar-2010) 486-25-9 Used in light emitting device.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Row '9-Fluorenone (Stellar-2010) 486-25-9 Used in light emitting device' found on electronic-industry-products page; Sarex lists it as its own product (small intermediates, not OLED materials per se)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Sarex Overseas manufacturing and R&D facility, Tarapur (MIDC)",
+      "city": "Tarapur",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.sarex.com/fine/company-profile",
+        "quote": "Sarex Overseas has its manufacturing and R&D facility in Tarapur which is 100 km from Mumbai.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim on company-profile page; headcount not stated there."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "url": "https://www.sarex.com/fine/rd-and-process-development-activities",
+        "quote": "Sarex R&D is manned by the technically qualified personnel having doctorate and masters degree in organic chemistry.",
+        "as_of": "website page fetched 2026-11-03",
+        "kind": "website",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found on R&D page and it describes organic-chemistry PhD/MSc staff with no mention of computational chemistry, consistent with none_found; absence on a website is weak evidence."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Sarex' (blocked: HTTP 429 daily budget exhausted, not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Sarex"
+    },
+    "researcher_db": {
+      "pattern": "Sarex",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero is not evidence of absence"
+    },
+    "note": "Company's own R&D page lists synthetic-lab equipment and organic chemists only; no modelling, DFT, or cheminformatics role, software or paper found. Careers page shows only a resume upload form, no postings. OpenAlex counts could not be obtained (HTTP 429)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Keeping triazine UV absorbers non-volatile and thermally stable at high plastics processing temperatures (loss of stabiliser during processing)",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.sarex.com/fine/company-profile",
+        "quote": "These UV absorbers are superior in their class as these have very low volatility at high process temperature of the plastics.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim; it states a volatility advantage, which implies loss of stabiliser at processing temperature is the underlying problem (inferred, not a stated Sarex difficulty)."
+      }
+    },
+    {
+      "problem": "Photopermanence of UV absorbers: retention of the stabiliser during light exposure versus benzotriazole and benzophenone classes",
+      "wedge_property": "excited_state",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.sarex.com/fine/polymer-additive/triazine-based-uv-absorbers",
+        "quote": "Investigations have shown that HPT has the best photopermanence (resistant to the loss of stabilizer during the light exposure) followed by BTZ (hydroxyphenylbenzotriazole) and BP (Hydroxybenzophenone).",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found on triazine UV absorbers page; photopermanence/loss of stabiliser under light is a genuine technical chemistry problem (industry-general, inferred)."
+      }
+    },
+    {
+      "problem": "Low-yellowing, deep-cure photoinitiators (photoinitiator excited-state cleavage efficiency versus colour formation)",
+      "wedge_property": "excited_state",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.sarex.com/fine/resins-photoinitiators-industry",
+        "quote": "ensures deep curing, low yellowing, and excellent compatibility with various resin systems",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found on photoinitiator page (describing one product, 2-hydroxy-1-[4-...]-2-methylpropan-1-one); deep cure vs yellowing is a real excited-state problem but is a marketing claim, problem is inferred."
+      }
+    },
+    {
+      "problem": "Friedel-Crafts triazine synthesis at industrial scale (200 TPA listed, the company's largest reaction class); reaction barrier and selectivity are the relevant property, no difficulty is stated by the company",
+      "wedge_property": "barrier",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.sarex.com/fine/reactions-we-handle",
+        "quote": "Fridel Craft 200 Industrial Triazine products (UV absorbers), 4BB",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote found in reactions-we-handle table (Fridel Craft 200 TPA, triazine UV absorbers) but it is only a production-capacity listing; the source states or implies no difficulty, so the 'problem' is entirely the record's own inference."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Ashok M. Saraf",
+      "role": "Chairman and Managing Director, of Sarex Overseas",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.brenntag.com/en-pl/media/news/brenntag-specialties-chosen-as-distributor-for-uv-protection-solutions-in-skincare-by-sarex.html",
+        "quote": "said Ashok M. Saraf, Chairman and Managing Director, of Sarex Overseas",
+        "as_of": "Brenntag press release 2024-10-29, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Brenntag news dated Oct 29, 2024 quotes Ashok M. Saraf, Chairman and Managing Director, of Sarex Overseas; about a year old, role plausibly current; he is a leader, not a named owner of a specific technical problem."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Segment: S2 (triazine UV absorbers, Saracure photoinitiators) confirmed from company website. S5 (pioglitazone intermediates) and S1 (fluorenone Stellar-series intermediates, weak) are product-list level only; S1 is a thin link, no OLED materials claim.",
+    "Revenue: null. Unlisted private limited company; searches of CRISIL/ICRA/CARE/Acuite/Brickwork found no rating rationale for Sarex Organics. ZaubaCorp (MCA-derived) states revenue and profit are in a paid report; not purchased. Authorised capital Rs 10 crore / paid-up Rs 6 crore is not revenue.",
+    "R&D spend: null. Not disclosed on the company website; no listed filings. DSIR lookup (Dec 2017 directory) found no match for Sarex, which is not evidence of no recognition (current directory blocked, HTTP 403 per tools README).",
+    "Technical problems: all four are inferred_from_product (the company's own product claims restated as design targets); no company-stated difficulty, patent Background, concall or regulatory document found. The company site says patent position is customer's responsibility and K-2025 brochure and product datasheets are image-only PDFs with no extractable text. No Sarex-assigned patents located (Google Patents/Lens not searchable in this session; WebSearch budget and Firecrawl credits exhausted, TinyFish snippets only).",
+    "Named people: only Ashok M. Saraf, from a distributor (Brenntag) press release quoting him, not a Sarex page. MCA-derived director names on ZaubaCorp (Naresh, Prakash, Ashok Mahavirprasad Saraf; Naresh Salgiya) not recorded as named_people since not from company-owned sources. No R&D head, CTO, analytical or computational lead found.",
+    "Computational capability: none_found. Company careers page has no postings; OpenAlex institution search blocked (HTTP 429, shared daily budget exhausted), so n_works_5y=0 is a placeholder, not a count. Local researcher_db: 0 matches.",
+    "R&D sites: Tarapur facility only; no R&D headcount stated (company total about 400 employees across locations).",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, IICT, IIT): none evidenced on the pages fetched; leadership bios not published on site.",
+    "Textile chemicals business (Sarex Chemicals, www.sarex.com/textile) not examined; dyes/pigment relevance (S1) unverified.",
+    "Sarex site states inconsistent years of experience (60+, 69, 70+); not used."
+  ],
+  "sources_tried": [
+    "https://www.sarex.com/fine/company-profile",
+    "https://www.sarex.com/fine/rd-and-process-development-activities",
+    "https://www.sarex.com/fine/reactions-we-handle",
+    "https://www.sarex.com/fine/resins-photoinitiators-industry",
+    "https://www.sarex.com/fine/polymer-additive/triazine-based-uv-absorbers",
+    "https://www.sarex.com/fine/electronic-industry-products",
+    "https://www.sarex.com/fine/careers",
+    "https://www.sarex.com/fine/contact-us",
+    "Brenntag and Caldic press releases",
+    "ZaubaCorp (CIN, paid revenue wall)",
+    "WebSearch/TinyFish search for rating rationales and patents (no hits)",
+    "researcher_db.py (0)",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (no match)",
+    "K 2025 brochure PDF (image-only)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 10,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "technical_problems[3] has no source support for a difficulty (capacity listing only)",
+      "Technical problems are all inferred from marketing copy, none stated by Sarex",
+      "Only named person is the CMD, source dated Oct 2024; no R&D head identified",
+      "Stellar electronic items are small intermediates, weak fit for OLED materials segment",
+      "No financial claims (revenue/R&D spend) in this record to verify"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

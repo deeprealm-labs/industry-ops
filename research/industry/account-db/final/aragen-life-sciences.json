@@ -1,0 +1,449 @@
+{
+  "company_id": "aragen-life-sciences",
+  "canonical_name": "Aragen Life Sciences Limited",
+  "legal_entity": "Aragen Life Sciences Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "U74999TG2000PLC035826",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "OLED and printed-electronics electronic-grade organic compounds (contract synthesis, R&D to pilot scale)",
+        "photochemical / photo-redox and photo-flow chemistry"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aragen.com/?p=5353",
+          "quote": "Aragen Life Sciences is India’s leading CRO, offering cutting-edge OLED (Organic Light Emitting Diodes) chemistry services",
+          "as_of": "page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Page says 'India’s leading CRO, offering cutting-edge OLED ... chemistry services' with OLED capacity listing; this is contract synthesis/CRO service, not own-brand OLED product."
+          }
+        },
+        {
+          "url": "https://www.aragen.com/?p=5353",
+          "quote": "Photochemical Reaction (LED/UV) – capacity up to 2KL",
+          "as_of": "page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Page lists 'Photochemical Reaction (LED/UV) – capacity up to 2KL' and 'Photochemical/Photo-redox reactions ... photo-flow chemistry'."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "agrochemical KSMs and advanced intermediates (contract supply)",
+        "agro discovery and development chemistry for FMC (CRO services, not own actives)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aragen.com/news/aragen-announce-multi-year-partnership-with-fmc-corporation-aims-at-accelerating-agro-chemical-pipeline/",
+          "quote": "announced a strategic partnership with FMC Corporation, a global leader in innovative agricultural science, that provides solutions towards crop protection, plant health, and professional pest and turf management.",
+          "as_of": "page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "FMC press release (June 2021) contains the quoted FMC description and says Aragen supports FMC discovery chemistry, discovery biology and chemical process development; CRO services, not own actives (matches summary); source is 5 years old."
+          }
+        },
+        {
+          "url": "https://www.aragen.com/solutions/small-molecules/development/performance-chemicals/",
+          "quote": "We offer integrated and standalone solutions to suit the requirements of agrochemical and material science industries.",
+          "as_of": "page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Performance Chemicals page says it supports development and supply of KSMs and advanced intermediates 'from kilo lab to plant scale' and offers 'integrated and standalone solutions to suit the requirements of agrochemical and material science industries'."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "small-molecule drug substance: KSMs, intermediates, APIs (kilo lab to plant scale)",
+        "drug product / solid-state and formulation development",
+        "drug discovery chemistry (CRO)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aragen.com/solutions/small-molecules/development-and-manufacturing/",
+          "quote": "Process development and manufacturing of key starting materials (KSMs), intermediates and APIs, from kilo lab to plant scale.",
+          "as_of": "page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Development-and-manufacturing page has the exact sentence on KSMs, intermediates and APIs from kilo lab to plant scale."
+          }
+        },
+        {
+          "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+          "quote": "Internal R&D activities are focused on developing chemical processes for the synthesis of Active Pharmaceutical Ingredients and Intermediates",
+          "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report R&D section says internal R&D focuses on chemical processes for APIs and intermediates for sale in regulated/non-regulated markets."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1845.11,
+    "unit": "INR crore",
+    "period": "FY2024-25",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+      "quote": "In FY 2024-25, Aragen achieved revenues of ₹1,845.11 crores, reflecting 11.30% year-on-year growth.",
+      "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025"
+    },
+    "note": "Latest full-year figure available; FY2025-26 annual report not yet on aragen.com (site lists AR 2023-24 and 2024-25 only). Matches consolidated Revenue from operations of INR 18,451.07 million in the consolidated P&L (standalone INR 16,521.79 million). Crisil rationale of 22 Jan 2026 (https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/AragenLifeSciencesLimited_January%2022_%202026_RR_376329.html) gives H1 FY2026 consolidated revenue of Rs 974 crore (up 11% y/y) and expects mid-to-high-teens growth for FY2026; no full FY2026 figure found. Unlisted public limited company (planned IPO per Crisil).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 24-25 states 'Aragen achieved revenues of ₹1,845.11 crores, reflecting 11.30% year-on-year growth'; the KPI table headed Consolidated shows 1,845 for FY25, so consolidated crore basis is right."
+    }
+  },
+  "rd_spend": {
+    "value": 3.999,
+    "unit": "INR crore",
+    "period": "FY2024-25",
+    "basis": "standalone",
+    "pct_of_revenue": 0.24,
+    "evidence": {
+      "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+      "quote": "During the year, the Company spent INR 39.99 Mm on recurring R&D, equivalent to 0.24% of its turnover.",
+      "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025"
+    },
+    "note": "INR 39.99 million = INR 3.999 crore, recurring (revenue) R&D only; the report states no capital spend on R&D. Statutory Technology Absorption annexure (Board's Report), standalone, covers internal process R&D for APIs and intermediates. It excludes the client-funded discovery/development work that is Aragen's business, so it understates R&D-like activity; do not read it as total R&D capacity. 0.24% is on standalone turnover (39.99 / 16,521.79 million).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report text is exact: INR 39.99 Mm recurring R&D = 0.24% of turnover, no R&D capex; 39.99 Mm = 3.999 crore; 0.24% only works against standalone turnover (~16,66x Mm; standalone total income 17,082 Mm), not consolidated revenue (would be ~0.22%)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Nacharam campus (Global HQ, R&D and manufacturing)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aragen.com/global-locations/",
+        "quote": "R&D and Manufacturing Campus",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Global-locations page lists Hyderabad Nacharam (IDA Nacharam) as Global Headquarters, 'R&D and Manufacturing Campus'."
+      }
+    },
+    {
+      "site": "Mallapur R&D campus",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aragen.com/global-locations/",
+        "quote": "Survey No. 125 & 126, IDA Mallapur",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Page lists Hyderabad 'R&D Campus, Survey No. 125 & 126, IDA Mallapur'."
+      }
+    },
+    {
+      "site": "Jigani R&D campus (also biologics manufacturing)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aragen.com/global-locations/",
+        "quote": "Bommasandra Jigani Link Road, Jigani",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Page lists Bengaluru 'R&D Campus ... Bommasandra Jigani Link Road, Jigani'; the biologics-manufacturing aside was not checked."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.aragen.com/solutions/small-molecules/discovery/aragen-integrated-drug-discovery/",
+        "quote": "Computer Aided Drug Design (CADD)",
+        "as_of": "page fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Integrated Drug Discovery page lists 'Computer Aided Drug Design (CADD)' under Computational and Data Science (page also lists Computational Chemistry, ML/AI models)."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.aragen.com/solutions/small-molecules/discovery/aragen-integrated-drug-discovery/",
+        "quote": "FBDD, SBDD and Virtual Screening",
+        "as_of": "page fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Same page lists 'FBDD, SBDD and Virtual Screening' alongside Computational Chemistry and Cheminformatics."
+        }
+      },
+      {
+        "kind": "software_mention",
+        "url": "https://www.aragen.com/wp-content/uploads/2022/03/Integrated-Drug-Discovery-Solutions-1.pdf",
+        "quote": "Schrodinger platform with GPU enabled infrastructure with team of expertise for computational work",
+        "as_of": "brochure uploaded 2022-03 (undated); fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Integrated Drug Discovery Solutions PDF (2022) contains the exact Schrodinger/GPU 'team of expertise for computational work' bullet; it is a 2022 brochure and drug-discovery focused."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+        "quote": "The Company also initiated AI/ML-driven initiatives in drug discovery, including developing a proprietary Retrosynthesis platform.",
+        "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Annual report says the company 'initiated AI/ML-driven initiatives in drug discovery, including developing a proprietary Retrosynthesis platform'; this is AI retrosynthesis, which only weakly implies computational chemistry of barriers/excited states."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Aragen' and 'GVK Biosciences'; 0 company institutions found, so no works count possible",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Aragen&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Aragen | GVK Bio | GVK Biosciences",
+      "n_matches": 0,
+      "note": "0 rows in researchers_latest.db (snapshot 2026-06-04); zero is not evidence of absence (academic-biased snapshot)."
+    },
+    "note": "Status in_house rests on first-party pages naming a computational chemistry / CADD / cheminformatics function with Schrodinger software, plus an AI/ML retrosynthesis build in the FY2025 annual report. The capability is aimed at drug-discovery CADD (virtual screening, ADMET, retrosynthesis), not demonstrably at barrier or excited-state calculations for process, OLED or agro chemistry; the Schrodinger brochure is dated about 2022. No named comp-chem lead found. No current computational-chemist job posting found (first-party careers page returned no such roles; web search budget exhausted, so third-party job boards were not checked). Implication: a QM-level barrier/excited-state partner is plausible but they already own a CADD team, so position as a complement."
+  },
+  "technical_problems": [
+    {
+      "problem": "Solubility, bioavailability, physical form and chemical stability of clients' difficult drug molecules during formulation and drug product development",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aragen.com/solutions/small-molecules/development-and-manufacturing/drug-product/",
+        "quote": "We specialize in resolving complex challenges—including solubility, bioavailability, physical form, and stability—to enable successful drug product advancement.",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Drug Product page says Aragen specializes in 'resolving complex challenges—including solubility, bioavailability, physical form, and stability'; these are client drug-product problems, a technical issue as worded."
+      }
+    },
+    {
+      "problem": "Handling of light-sensitive electronic-grade OLED compounds at scale (separate light-protected capacity), implying photostability and photodegradation control",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aragen.com/?p=5353",
+        "quote": "Light sensitive compounds up to 20L scale",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Page only states 'Light sensitive compounds up to 20L scale' capacity; photostability/photodegradation control is the model's inference (labelled inferred_from_product), not stated by the company."
+      }
+    },
+    {
+      "problem": "Scale-up of photochemical and photo-redox reactions (LED/UV, photo-flow) for OLED and fine-chemical intermediates, where excited-state reactivity governs yield and selectivity",
+      "wedge_property": "excited_state",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aragen.com/?p=5353",
+        "quote": "Photochemical/Photo-redox reactions and Amoco oxidation & Continuous flow/photo-flow chemistry.",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Page lists 'Photochemical/Photo-redox reactions ... Continuous flow/photo-flow chemistry' and photochemical capacity to 2KL; the 'excited-state reactivity governs yield' gloss is inference (labelled inferred), scale-up difficulty not stated."
+      }
+    },
+    {
+      "problem": "Choosing synthetic routes and optimal reaction conditions for complex targets without lab trial and error (building an in-house AI retrosynthesis platform)",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+        "quote": "Generate synthesis plans for complex target molecules avoiding trial & error in the labs",
+        "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report lists Chem AIRS platform: 'Generate synthesis plans for complex target molecules avoiding trial & error in the labs' and notes a proprietary Retrosynthesis platform."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Manjunath Ramarao",
+      "role": "Chief Scientific Officer and Executive Vice President, Integrated Drug Discovery",
+      "owns": "scientific leadership; identifying new and emerging capabilities and technologies; Integrated Drug Discovery (includes computational chemistry)",
+      "evidence": {
+        "url": "https://www.aragen.com/news/aragen-appoints-dr-manjunath-ramarao-as-chief-scientific-officer-and-executive-vice-president-integrated-drug-discovery-jayadeva-sajankila-as-vice-president-and-head-chemical-development-solutions/",
+        "quote": "Dr. Manjunath Ramarao has been appointed as the Chief Scientific Officer (CSO) and Executive Vice President, Integrated Drug Discovery (IDD) and will be based in the USA.",
+        "as_of": "appointment announcement; page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mar 10, 2025 press release appoints Dr. Manjunath Ramarao CSO and EVP, IDD (based in USA, leads IDD business); leadership page still lists Dr. Manjunath Kodagahalli Ramarao as EVP & Chief Scientific Officer."
+      }
+    },
+    {
+      "name": "Jayadeva Sajankila",
+      "role": "Vice President and Head, Chemical Development Solutions",
+      "owns": "small-molecule process development and manufacturing (Hyderabad)",
+      "evidence": {
+        "url": "https://www.aragen.com/news/aragen-appoints-dr-manjunath-ramarao-as-chief-scientific-officer-and-executive-vice-president-integrated-drug-discovery-jayadeva-sajankila-as-vice-president-and-head-chemical-development-solutions/",
+        "quote": "Jayadeva Sajankila has been appointed as the Vice President and Head, Chemical Development Solutions and will be based in Hyderabad.",
+        "as_of": "appointment announcement; page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same Mar 2025 release appoints Jayadeva Sajankila VP and Head, Chemical Development Solutions (Hyderabad); leadership page lists him in that role with 26 years in Process R&D."
+      }
+    },
+    {
+      "name": "Vaibhav Sihorkar",
+      "role": "VP & Head, Formulations Solutions",
+      "owns": "formulation, solid-state and stability problems of drug product",
+      "evidence": {
+        "url": "https://www.aragen.com/our-company/leadership/",
+        "quote": "Vaibhav has over 24 years of industry experience spanning pharmaceutical product/formulation development",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Vaibhav Sihorkar, VP & Head, Formulations Solutions, with the quoted 24 years experience text; page is undated but current at fetch."
+      }
+    },
+    {
+      "name": "Ramesh Jagadeesan, PhD",
+      "role": "VP & Business Unit Head – Analytical Solutions",
+      "owns": "analytical development including stability and release testing",
+      "evidence": {
+        "url": "https://www.aragen.com/our-company/leadership/",
+        "quote": "Ramesh brings over 27 years of experience in the CDMO and pharmaceutical industry.",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Ramesh Jagadeesan, PhD, VP & Business Unit Head - Analytical Solutions, 'over 27 years of experience in the CDMO and pharmaceutical industry'; ownership of stability testing is inferred."
+      }
+    },
+    {
+      "name": "Krishna S Ethiraj, PhD",
+      "role": "SVP, Discovery Chemistry Solutions",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.aragen.com/our-company/leadership/",
+        "quote": "With over three decades of academic and industrial research experience, Krishna Ethiraj has several scientific publications",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Krishna S Ethiraj, PhD, SVP, Discovery Chemistry Solutions with the quoted sentence."
+      }
+    },
+    {
+      "name": "Swapnil Wadhwa",
+      "role": "SVP & Chief Digital & AI Officer",
+      "owns": "digital and AI tooling (AI/ML platforms such as retrosynthesis)",
+      "evidence": {
+        "url": "https://www.aragen.com/our-company/leadership/",
+        "quote": "Swapnil Wadhwa is the SVP & Chief Digital & AI Officer.",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Swapnil Wadhwa as SVP & Chief Digital & AI Officer; 'owns retrosynthesis platform' is inferred from title."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "CSIR-IICT",
+      "relation": "CSR/training partnership: annual report says it partners with 'IICT' to train MSc students (Hyderabad; report does not expand the acronym, assumed CSIR-IICT)",
+      "evidence": {
+        "url": "https://www.aragen.com/wp-content/uploads/2025/12/Aragen-Life-Sciences-AR-24-25-091225-1.pdf",
+        "quote": "In partnership with IICT, we provide practical training to MSc students, currently benefiting 40 participants.",
+        "as_of": "Annual Report FY2024-25 (year ended 31 Mar 2025), published on aragen.com Dec 2025"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Annual report does say 'In partnership with IICT, we provide practical training to MSc students, currently benefiting 40 participants' but never expands IICT or mentions CSIR; identity as CSIR-IICT Hyderabad is plausible but unconfirmed (could not corroborate; search tool out of credits)."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "alumnus in leadership bio: CEO, Development and Manufacturing Solutions, graduated from IIT-BHU (Banaras Hindu University)",
+      "evidence": {
+        "url": "https://www.aragen.com/our-company/leadership/",
+        "quote": "He has completed his graduation in chemical engineering from IIT-Banaras Hindu University",
+        "as_of": "page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page says Anil Khubchandani, CEO - Development and Manufacturing Solutions, 'completed his graduation in chemical engineering from IIT-Banaras Hindu University'."
+      }
+    }
+  ],
+  "gaps": [
+    "Revenue and R&D are FY2024-25; the FY2025-26 annual report is not yet published on aragen.com, so no FY2025-26 value. Prior-session figures (3,412 scientific staff incl. 479 PhDs; 591 customers; FY2026) could not be confirmed from any document fetched here and are not used; the FY2025 report states about 4,450 employees including about 450 PhDs.",
+    "R&D spend of INR 3.999 crore (0.24% of standalone turnover) is only the statutory internal API process R&D; client-funded research is Aragen's business and is not reported as R&D spend. Consolidated R&D not disclosed.",
+    "Technical problems are inferred from product and service pages: Aragen is a CRO/CDMO, so its difficulties are mostly clients' molecules. No patents, concall transcripts or regulatory documents were read for problem statements (web search budget exhausted, no patent search done); no stated_by_company barrier/excited-state/stability difficulty found.",
+    "S3 (agro) evidence is contract supply and FMC discovery-chemistry support, not Aragen-owned agrochemical actives; no agro stability or degradation problem evidenced.",
+    "No R&D headcount per site stated on fetched pages. Visakhapatnam is listed as a manufacturing campus on the locations page (the FY2025 report's map labels it small-molecule R&D and manufacturing); Pune site is GLP safety assessment (Aragen Biosafety Solutions), not wedge chemistry, so both excluded from rd_sites_india.",
+    "DSIR directory (Dec 2017 snapshot): no match for Aragen or GVK Biosciences; absence from a 2017 list is not evidence of no recognition and current DSIR list was blocked (HTTP 403).",
+    "No named computational-chemistry lead, no co-patents, CSIR-NCL or ICT Mumbai link, and no current comp-chem job posting found; patents (Lens.org/Google Patents) not searched. India Ratings and Crisil give no R&D figures.",
+    "eu_scoreboard not applicable (Group A, unlisted); CIN from the FY2025 annual report, no listing."
+  ],
+  "sources_tried": [
+    "aragen.com pages: OLED material science (?p=5353), FMC press release, development-and-manufacturing, drug-product, drug-substance, performance-chemicals, discovery, integrated drug discovery, leadership, global-locations, annual-reports",
+    "Aragen Annual Report 2024-25 PDF (annual_report.py fetch-url, pdftotext)",
+    "Crisil rating rationale 22 Jan 2026 (fetch_rating_doc.py)",
+    "Aragen Integrated Drug Discovery brochure PDF (2022)",
+    "researcher_db.py, openalex_company.py, dsir_lookup.py",
+    "WebSearch (one query answered, then budget exhausted); Firecrawl search (out of credits)"
+  ],
+  "prior_seed": "{\"name\":\"Aragen Life Sciences\",\"scrip\":null,\"rev_cr\":null,\"rev_basis\":\"unlisted\",\"rd_cr\":null,\"rd_pct\":null,\"fy\":\"FY2026\",\"note\":\"3,412 scientific staff incl. 479 PhDs; 591 customers (unlisted)\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 26,
+      "refuted": 0,
+      "unverifiable": 1,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 1,845.11 cr is consolidated but the 0.24% R&D ratio uses standalone turnover; on consolidated revenue it would be ~0.22%",
+      "R&D spend (INR 39.99 Mm, 3.999 cr) is only in-house recurring process R&D; client-funded CRO work is excluded, so it understates scientific capacity",
+      "Aragen is a CRO/CDMO: OLED, agro and photochemistry are contract services for clients, not own products",
+      "CSIR-IICT link is unverified: annual report writes only 'IICT'",
+      "Photostability and excited-state problems are inferred from capability pages, not stated by Aragen",
+      "Comp-chem evidence is drug-discovery CADD/AI retrosynthesis (Schrodinger brochure from 2022), not barrier or excited-state work",
+      "FMC agro partnership source dates from June 2021"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "company_id": "rallis",
+  "canonical_name": "Rallis India Limited",
+  "legal_entity": "Rallis India Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "500355",
+    "nse_symbol": "RALLIS",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Crop-protection technicals (acephate, acetamiprid, lambda-cyhalothrin, pendimethalin, metribuzin)",
+        "Insecticide/herbicide/fungicide formulations (OD, CS, ZC, SE, WDG, granules, gel)",
+        "Pyraflufen-ethyl 2.5% EC (cotton defoliant)",
+        "Emamectin benzoate + fipronil + lambda-cyhalothrin three-way insecticide (patent application)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.rallis.com/innovation/rich",
+          "quote": "RICH boasts of qualified scientists who use the laboratory's ultra-modern facilities to conduct intensive research into various aspects of agriculture, especially crop care.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "RICH page contains the quote about crop-care research; AR product tables list Rallis technicals (acephate, acetamiprid, lambda cyhalothrin, pendimethalin, metribuzin) and formulation types (SC, WDG, SE, OD, CS, ZC, GR) as its portfolio."
+          }
+        },
+        {
+          "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+          "quote": "A new herbicide Pyraflufen-ethyl 2.5% Emulsifiable",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR text says new herbicide Pyraflufen-ethyl 2.5% EC developed/registered as India's first cotton defoliant (Annexure E and R&D pages)."
+          }
+        },
+        {
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250024836",
+          "quote": "composition comprising three active ingredients emamectin benzoate, fipronil, lambda-cyhalothrin",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "USPTO US 2025/0024836 A1 (scanned PDF, read visually): assignee Rallis India Limited, abstract states composition of three active ingredients emamectin benzoate, fipronil, lambda-cyhalothrin; OD, ZC, WDG formulations."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2896.65,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+      "quote": "The revenue from operations for FY 2025-26 was H 2,897 crore, higher",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+    },
+    "note": "Statement of Profit and Loss shows Revenue from operations 2,896.65 (FY2024-25: 2,662.94); the report states the Company has no subsidiary, associate or joint venture, so only one (standalone) set of accounts exists. 'H' in the quote is the extracted rupee glyph. Includes Crop Care and Seeds.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 P&L shows revenue from operations 2,896.65 (vs 2,662.94) and Board's report says H 2,897 crore; statements show no non-controlling interests so figures are standalone."
+    }
+  },
+  "rd_spend": {
+    "value": 66.01,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 2.28,
+    "evidence": {
+      "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+      "quote": "Total R&D Expenditure as % of Revenue from Operations 2.28% 2.46%",
+      "as_of": "FY2025-26; Board's Report annexure, Technology Absorption, item (iv) Expenditure on R&D; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+    },
+    "note": "Annexure table: Capital Expenditure 2.20 + Revenue Expenditure 63.81 = Total R&D Expenditure 66.01 (FY2024-25: 3.36 + 62.22 = 65.58, 2.46%). Revenue spend alone is 63.81 INR crore. Covers Crop Care and Seeds R&D. Table has no unit header; INR crore inferred from 66.01/2,896.65 = 2.28% and the report's 'All amounts in H crore' convention.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure E table: capex 2.20 + revenue expenditure 63.81 = total R&D 66.01 crore, 2.28% of revenue from operations (66.01/2896.65=2.279%); the 66.01 includes capex, revenue-only R&D is 63.81."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Rallis Innovation Chemistry Hub (RICH)",
+      "city": "Bengaluru (Peenya Industrial Area)",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.rallis.com/innovation/rich",
+        "quote": "RICH is a multi-storied state-of-the-art laboratory spread across a sprawling area of 30,000 square feet at Peenya Industrial Area, Bengaluru, Karnataka state, India.",
+        "as_of": "Rallis website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "RICH page states 30,000 sq ft laboratory at Peenya Industrial Area, Bengaluru; page also says DSIR-recognised."
+      }
+    },
+    {
+      "site": "Agri-Biotech Centre",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "At our Agri-Biotech Centre, we focus on advancing solutions to key agricultural challenges through both transgenic and non-transgenic approaches.",
+        "as_of": "FY2025-26; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR quote present; AR also lists 'Agri Biotech Centre Bengaluru' for location, but it is a seed/transgenic biotech site, not a chemistry site."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "Digital Tools for R&D Project management - Athena, an R&D project management and Electronic Lab Notebook (‘ELN’) software, implementation initiated",
+        "as_of": "FY2025-26; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Annexure E item c lists Athena ELN/R&D project management implementation initiated; searching the AR for computational, in silico, cheminformatics found nothing (only AI training for staff), so none_found is supported; an ELN is not computational chemistry."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Rallis India' via openalex_company.py: not run to completion, HTTP 429 (shared daily budget exhausted); not worked around",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Rallis+India&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Rallis (substring)",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero rows is not evidence of absence (academic-biased snapshot)."
+    },
+    "note": "No molecular-modelling, DFT, cheminformatics or computational-chemistry team, role, software or job posting found in the FY2025-26 annual report text (searched for modelling, simulation, in-silico, computational, molecular). The only R&D software named is Athena (project management plus ELN), which is not computational chemistry; the cited 'molecular' items are seed molecular breeding. Company careers pages were not checked and a job-posting web search was refused (session search budget exhausted), so this is none_found, not proof of absence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Physical/chemical stability of a new wheat weed-management formulation is not yet established, which keeps the technology from being fully absorbed and commercialised",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "The stability of the formulation is currently under progress",
+        "as_of": "FY2025-26 (technology absorption table, year of import FY2023-24); Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Technology absorption table (wheat weed management) states 'stability of the formulation is currently under progress' but only in the FY2023-24 column; FY2025-26 column says partially completed, patent granted, piloting done, not yet commercialised, so the stability issue is dated and may be resolved."
+      }
+    },
+    {
+      "problem": "Multi-active insecticide combinations suffer lack of stability (and toxicity); Rallis's own three-way emamectin benzoate + fipronil + lambda-cyhalothrin OD/ZC/WDG formulations are designed around this",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250024836",
+        "quote": "Other problem with the combination and formulations containing such two active ingredients can be lack of stability and in certain cases increased toxicity for human and animals.",
+        "as_of": "Rallis patent application US 2025/0024836 A1, published 23 Jan 2025 (priority 29 Nov 2021); Background para [0010], read from page image"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Patent para [0010] says combinations with two active ingredients can have lack of stability and increased toxicity; the claim's 'multi-active' wording is slightly broader and 'Rallis designed around this' is inference (para [0012] lists stability among desired advantages)."
+      }
+    },
+    {
+      "problem": "B2B (contract manufacturing) technicals need optimised impurity profiles alongside cost competitiveness, implying by-product formation in synthesis routes",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "In the B2B segment, R&D efforts are aligned towards improving product quality, optimising impurity profiles, and ensuring cost competitiveness",
+        "as_of": "FY2025-26; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states B2B R&D is aligned to improving product quality, optimising impurity profiles and cost competitiveness; by-product formation is a reasonable implication though not stated."
+      }
+    },
+    {
+      "problem": "New synthesis-route development for pipeline molecules relies on chiral chemistry and advanced carbon-carbon bond forming reactions (selectivity and barrier relevance inferred, not stated as a difficulty)",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "innovative technologies including chiral chemistry and advanced carbon–",
+        "as_of": "FY2025-26; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "AR quote about chiral chemistry and C-C bond forming reactions exists but is a technology-platform statement, not a stated or clearly implied technical problem; the record itself admits difficulty is inferred."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Mahesh Patil",
+      "role": "Head – New Product Development",
+      "owns": "New product development (crop-care molecule and formulation pipeline)",
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "Dr. Mahesh Patil Head – New Product Development",
+        "as_of": "31 March 2026, Key Managerial Personnel and Senior Management list; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 senior management list names Dr. Mahesh Patil as Head - New Product Development (table row 8 and management panel); source is the current-year report."
+      }
+    },
+    {
+      "name": "Dr. Vairamani Ramanathan",
+      "role": "Head R&D - Seed & Biotech division",
+      "owns": "Seed and biotech R&D (not chemistry)",
+      "evidence": {
+        "url": "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+        "quote": "Dr. Vairamani Ramanathan Head R&D - Seed & Biotech division",
+        "as_of": "31 March 2026; Integrated Annual Report 2025-26 (Board's report dated 27 April 2026; filed 28 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 lists Dr. Vairamani Ramanathan as Head R&D - Seed & Biotech division (Dr. Devender Kumar is Head R&D, designate, Seeds); role is seed/biotech, not chemistry."
+      }
+    },
+    {
+      "name": "Mallikarjunappa Siddappa",
+      "role": "Inventor (first-named), Bangalore",
+      "owns": null,
+      "evidence": {
+        "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250024836",
+        "quote": "Inventors: Mallikarjunappa SIDDAPPA, Bangalore (IN)",
+        "as_of": "Rallis patent application US 2025/0024836 A1, published 23 Jan 2025 (priority 29 Nov 2021)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Patent US 2025/0024836 A1 lists Mallikarjunappa Siddappa, Bangalore, as first inventor (published Jan 23 2025); an inventor listing does not confirm a current role."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "No DSIR current-list check possible: dsir_lookup.py uses the Dec 2017 directory only (a 2017 match for 'Rallis India Ltd.', recognition TU/IV-RD/2784, Navi Mumbai, valid upto 31.03.2018, is not current evidence). The RICH page states the facility 'is recognised by the Department of Scientific and Industrial Research (DSIR)'.",
+    "OpenAlex: HTTP 429 (shared daily budget exhausted); institution/works counts not obtained, not worked around. researcher_db found 0 rows.",
+    "Google Patents returned 503 'automated queries' block for US20250024836A1; not worked around. The USPTO PDF of that one application was read as page images (no text layer). No other Rallis patents' Backgrounds were reviewed; the WebSearch budget ran out.",
+    "No concall transcript, registration dossier or product-incident source was fetched, so no inferred_from_regulation or inferred_from_product problems recorded; generic risks (China dumping, raw-material prices) deliberately excluded.",
+    "No named head of crop-care chemistry R&D, analytical or digital-R&D owner found beyond the Senior Management list; Head – Digital is listed (Mr. Prasanna Wadke) but not tied to R&D, so not recorded. Head R&D designate for Seeds (Dr. Devender Kumar) omitted as seed-side.",
+    "No R&D headcount stated for RICH or the Agri-Biotech Centre. The Dahej SEZ lab and Navi Mumbai (Turbhe) DSIR-listed unit were not evidenced as current R&D sites from a fetched page.",
+    "No trusted-node link (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT) found in the annual report text; its collaborators are IRRI, IARI and IIRR (seeds) plus the tea research bodies. No co-patents or co-papers checked.",
+    "Segment scope: only S3 evidenced. Pharma/dye/electrolyte segments not applicable. R&D spend covers Crop Care and Seeds combined; the chemistry-only share is not disclosed."
+  ],
+  "sources_tried": [
+    "https://www.rallis.com/Upload/PDF/Annual-Report-2025-26.pdf",
+    "https://www.rallis.com/innovation/rich",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20250024836",
+    "https://www.rallis.com/investors/annual-reports",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "tools/dsir_lookup.py (2017 snapshot)",
+    "https://patents.google.com/patent/US20250024836A1/en (503 block)",
+    "WebSearch (patents; job postings refused, budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 14,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 66.01 crore includes 2.20 crore capex; revenue-only R&D is 63.81 crore",
+      "Wheat-formulation stability problem is from the FY2023-24 column only; FY2025-26 says piloting done, not yet commercialised",
+      "Both named R&D people are seed/biotech or NPD heads, no identified chemistry/computational owner",
+      "No in-house computational chemistry evidence (only an ELN rollout)",
+      "technical_problems[3] refuted: capability statement, not a problem",
+      "Patent stability statement concerns two-active combinations, not multi-active generally"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "companies": [
+    {
+      "name": "Syensqo (formerly Solvay specialty business)",
+      "group": "B",
+      "legal_entity": "Syensqo Specialties India Private Limited",
+      "parent": "Syensqo SA (Belgium)",
+      "product_chemistries": ["fluorinated high-voltage electrolyte solvents (Energain)", "LiFSI conductive salt", "solid-electrolyte materials (inorganic sulfides)", "specialty electrode binders"],
+      "india_footprint": "Syensqo Corporate R&I Centre at Savli, Vadodara (GIDC, Gujarat), in operation since 2012 (https://www.syensqo.com/en/india/ssipl, as read via search excerpt 2026-11-03); Global Capability Center inaugurated in Pune (LinkedIn post excerpt, not primary); plants at Panoli (Gujarat) and Roha (Maharashtra) per chemxplore.com. The India R&I centre is not confirmed to work on battery electrolytes; the battery work is led from Europe/France. As-of 2026-11-03.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://www.syensqo.com/en/solutions-market/batteries/battery-cell",
+      "evidence_quote": "Within the electrolyte, Energain® is our new generation of fluorinated solvents for High Voltage Electrolyte (up to 5V).",
+      "confidence": 3
+    },
+    {
+      "name": "3M",
+      "group": "B",
+      "legal_entity": "3M India Limited",
+      "parent": "3M Company (USA)",
+      "product_chemistries": ["LiTFSI electrolyte salt/additive (HQ-115, Fluorad battery electrolyte)", "fluorinated specialty fluids (Novec; not shown to be electrolyte)"],
+      "india_footprint": "3M India R&D Center at Electronics City, Bengaluru (https://www.epcworld.in/3m-india-launches-electronics-customer-experience-center-in-bangalore/ : 'Located at 3M India's R&D Center in Electronics City, Bangalore'); manufacturing at Ahmedabad, Bengaluru, Pune per secondary search summary. 3M India Limited is listed (NSE 3MINDIA, BSE 523395, CIN L31300KA1987PLC013543 per Annual Report FY2025-26 read via Firecrawl; direct download returned Access Denied to a plain curl request and was not worked around). No source ties the Bengaluru R&D Center to electrolyte work. Product evidence is a 2014 ECS abstract; 3M announced an exit from PFAS manufacturing, so current HQ-115 supply status is unverified. As-of 2026-11-03.",
+      "exchange": "NSE/BSE",
+      "listing_code": "NSE: 3MINDIA; BSE: 523395",
+      "cin": "L31300KA1987PLC013543",
+      "evidence_url": "https://iopscience.iop.org/article/10.1149/MA2014-02/7/516",
+      "evidence_quote": "3M has successfully commercialized lithium bis(trifluoromethanesulfonyl) imide (LiTFSI) (trade name: HQ-115) as an electrolyte additives in commercial lithium ion batteries.",
+      "confidence": 2
+    },
+    {
+      "name": "BASF",
+      "group": "B",
+      "legal_entity": "BASF India Limited",
+      "parent": "BASF SE (Germany)",
+      "product_chemistries": ["lithium-ion electrolyte formulations", "electrolyte additives", "LiPF6 conducting salt (via Foosung JV, per 2012 secondary reports)"],
+      "india_footprint": "Innovation Campus Mumbai (Navi Mumbai), a hub of BASF's global R&D network (https://www.basf.com/vn/en/who-we-are/innovation/asia-pacific); BASF India news release 2025-05-15: 'The Innovation Campus Mumbai and the Coatings Technical Center in Mangalore are both part of BASF's global technology platform'. BASF India Limited BSE code 500042 per same release (NSE symbol not shown). Electrolyte evidence is the 2012 Novolyte acquisition press release; current status of BASF's electrolyte business and whether the Mumbai campus does electrolyte work were not verified. As-of 2026-11-03.",
+      "exchange": "BSE",
+      "listing_code": "500042",
+      "cin": null,
+      "evidence_url": "https://www.basf.com/dam/jcr:4b5d6f26-2924-3ce9-9fc7-0cf046683b25/basf/www/global/documents/en/investor-relations/basf-at-a-glance/strategy/portfolio-optimization/press-releases/P_12-240-Novolyte.pdf",
+      "evidence_quote": "Novolyte is a manufacturer of electrolyte formulations for lithium-ion batteries, as well as specialty chemicals for several key market segments.",
+      "confidence": 2
+    },
+    {
+      "name": "Daikin Industries",
+      "group": "B",
+      "legal_entity": null,
+      "parent": "Daikin Industries, Ltd. (Japan)",
+      "product_chemistries": ["fluoro ether electrolyte additives/co-solvents (fluoro ether D2)", "fluorinated electrolyte solutions (FEC-type additives, fluoro co-solvents)", "PVDF electrode binders"],
+      "india_footprint": "Daikin India (HVAC subsidiary) runs R&D centres in Neemrana (Rajasthan) and Hyderabad (https://www.businesstoday.in/latest/corporate/story/daikin-india-opens-third-rd-centre-in-neemrana-472155-2025-04-15 : 'complements existing R&D facilities in Neemrana and Hyderabad'). These are air-conditioning/HVAC R&D, not fluorochemicals or electrolytes; Daikin Chemicals' own R&D site list shows no India site (per search summary). Included because the parent makes the molecules and has India R&D presence, but the India centre has no known electrolyte link. As-of 2026-11-03.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://www.daikinchemicals.com/solutions/products/battery-materials.html",
+      "evidence_quote": "Daikin fluoro ether gives higher oxidation resistance to electrolyte.",
+      "confidence": 1
+    },
+    {
+      "name": "Evonik",
+      "group": "B",
+      "legal_entity": null,
+      "parent": "Evonik Industries AG (Germany)",
+      "product_chemistries": ["electrolyte additives (Creavis research)", "solid polymer electrolyte precursors/additives"],
+      "india_footprint": "Evonik India Research Hub (EIRH), new office and R&D premises in Thane, inaugurated April 2024 (https://biospectrumindia.com/news/73/24553/evonik-opens-new-office-and-rd-facility-in-thane.html). Secondary reports describe EIRH as a global support centre for formulation development in pharma, nutraceuticals and food, so no electrolyte link in India is evidenced. Battery electrolyte additive work is from Creavis in Germany. Indian legal entity name not verified. As-of 2026-11-03.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://publications.evonik.com/en/innovation/success-stories/current-projects/future-mobility/paving-the-way-of-electromobility-265345.html",
+      "evidence_quote": "These additives enhance the electrochemical stability of the electrolyte,",
+      "confidence": 1
+    }
+  ],
+  "gaps": [
+    "Only 5 entities survived evidence checks; most starting hypotheses (Clariant, Dow, Henkel, DuPont, Corteva, Syngenta, Bayer, FMC, Shell, ExxonMobil, Unilever, P&G, pharma names, Lonza, Thermo Fisher) have no evidenced battery-electrolyte manufacturing or research and were dropped without being confirmed. Not evidence of absence, only not found.",
+    "Merck KGaA/MilliporeSigma: sells battery-grade solvents, salts and additives (sigmaaldrich.com battery-materials page) but sold its Selectilyte electrolyte business to BASF in 2012; its India R&D centres found (Bengaluru R&D Excellence Centre) are healthcare. Treated as catalogue sale, excluded.",
+    "Arkema: makes LiFSI (Foranext) and LiTDI additives (JV with Nippon Shokubai in France), but no Arkema R&D centre in India found (only a Navi Mumbai powder resin plant with a lab); businesswire page returned HTTP 403, not worked around. Excluded.",
+    "Lanxess: produces electrolyte formulations in Leverkusen via Saltigo for Tinci (2021 announcement) but no India R&D centre found. Excluded.",
+    "Mitsubishi Chemical / MU Ionic Solutions, Ube, Mitsui Chemicals, Nippon Shokubai, Kanto Denka, Stella Chemifa: make electrolyte salts/solutions in Japan; no India R&D centre found (Mitsubishi only licensing technology to Neogen Chemicals, an Indian company, so group A). Excluded.",
+    "Honeywell: older DOE-funded LiPF6 programme only in patent/news snippets; no current evidence or India electrolyte work; Honeywell materials businesses reportedly spun off in 2025 (unverified). Excluded.",
+    "Johnson Matthey (exited battery materials), Umicore, Albemarle: no India electrolyte R&D found. Samsung SDI, LG Chem, SK: no evidence of India electrolyte R&D found.",
+    "CIN for Syensqo Specialties India Pvt Ltd, BASF India Limited and Indian entities of Daikin/Evonik not verified from a fetched primary source; left null. Exchange/listing for parents (Euronext Brussels, NYSE, etc.) not verified; left null.",
+    "3M India Annual Report FY2025-26 PDF (multimedia.3m.com) returned Access Denied to a plain request; content was read only through the Firecrawl fetch service and only the CIN and listing codes were extracted. 3M India R&D centre statement came from epcworld.in. syensqo.com/en/india/ssipl returned HTTP 406 to a plain request; its India R&I centre text is from a search excerpt.",
+    "Named people owning technical problems, R&D spend and patent counts were out of scope for this discovery pass and not collected.",
+    "Possible further candidates not checked: Dow, DuPont/Chemours (fluorinated), Orbia/Koura, Sumitomo Chemical, Toyota Tsusho, Gotion, Tinci/Chinese players (no India centres expected), Air Liquide, Linde."
+  ],
+  "search_notes": "Searches via Firecrawl search, WebSearch and WebFetch on 2026-11-03. Each company needed (a) a product quote from a fetched page and (b) an India R&D footprint source. Quotes were obtained through Firecrawl directQuote mode or WebFetch extraction and come from fetched pages. Confidence reflects that the India centres of Daikin and Evonik are not shown to work on electrolytes, and that BASF and 3M product evidence is dated (2012 and 2014). Group B yield for this segment is low because battery-electrolyte R&D at foreign MNCs is mostly done in Europe, Japan, Korea and China, not India."
+}

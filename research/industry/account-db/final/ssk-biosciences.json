@@ -1,0 +1,241 @@
+{
+  "company_id": "ssk-biosciences",
+  "canonical_name": "SSK Biosciences Pvt. Ltd.",
+  "legal_entity": "SSK Biosciences Pvt. Ltd.",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "OLED phosphorescent host materials",
+        "OLED ETL/HBL compounds",
+        "OLED fluorescent host compounds (chemical R&D services / synthesis, per third-party profile)"
+      ],
+      "evidence": [
+        {
+          "url": "https://oled-info.com/ssk-biosciences",
+          "quote": "For the OLED industry, SSK offers chemical R&D services, and has experience in synthesizing OLED materials, including phosphorescent host materials, electron transport / hole blocking layer (ETL / HBL) compounds and fluorescent host compounds.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "OLED-Info page contains the sentence verbatim (double-space only); it supports contract R&D/synthesis experience, not owned OLED products."
+          }
+        },
+        {
+          "url": "https://sskbio.com/our-plans/",
+          "quote": "Dr. Reddy Curia Global, Inc Anthem Biosciences Private Limited Cipla Limited Perrigo Company AgPlenus Universal Display Corporation",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in the client carousel on sskbio.com/our-plans (client records); it only shows Universal Display Corporation is a client, not that SSK makes OLED materials."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "pharmaceutical intermediates",
+        "APIs (custom synthesis, process R&D, route scouting)",
+        "medicinal chemistry services"
+      ],
+      "evidence": [
+        {
+          "url": "https://sskbio.com/service/custom-synthesis/",
+          "quote": "Process development, Optimization and route scouting. Synthesis of Key SM and API Intermediates.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Custom-synthesis page lists both phrases verbatim; supports CDMO/custom synthesis of API intermediates."
+          }
+        },
+        {
+          "url": "https://sskbio.com/service/process-rnd/",
+          "quote": "Route identification and synthesis on lab scale. Process development and optimisation.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Process R&D page lists both phrases verbatim."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "SSK Biosciences R&D Unit, IDA Jeedimetla (DSIR-recognised in-house R&D unit)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": 30,
+      "evidence": {
+        "url": "https://sskbio.com/our-history/",
+        "quote": "Qualified Scientists We have 30+ highly-qualified scientists Fully Equipped Facility Pilot Plant featuring 100 L and 200 L capacities, and a plant with an impressive 30 KL capacity.",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote is on the page and the Jeedimetla IDA R&D unit address and a 'DSIR Recognition' nav link exist, but 30+ scientists is a company-wide figure and the page text does not itself state DSIR recognition."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'SSK Biosciences' (no institution record; works count not computable)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=SSK+Biosciences&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "SSK Biosciences | SSK Bio",
+      "n_matches": 0,
+      "note": "0 affiliation rows in researchers_latest.db snapshot 2026-06-04"
+    },
+    "note": "Careers page lists no open roles; no computational chemist posting, no modelling software mention and no affiliated papers found. Web search budget was exhausted so job-posting snippets and patent databases could not be checked; absence is weak evidence only."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Dr. S. Sivakumar",
+      "role": "President & CEO",
+      "owns": null,
+      "evidence": {
+        "url": "https://sskbio.com/our-team-member/",
+        "quote": "Dr. S. Sivakumar President & CEO",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page lists Dr. S. Sivakumar as President & CEO; page footer 2026 and CEO appears in a 2024 event with the same title."
+      }
+    },
+    {
+      "name": "Dr. S. Sudarolli",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://sskbio.com/our-team-member/",
+        "quote": "Dr. S. Sudarolli Managing Director",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page lists Dr. S. Sudarolli as Managing Director."
+      }
+    },
+    {
+      "name": "Dr. G. Babu",
+      "role": "Vice President, R&D",
+      "owns": "R&D function",
+      "evidence": {
+        "url": "https://sskbio.com/our-team-member/",
+        "quote": "Dr. G. Babu Vice President, R&D",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page lists Dr. G. Babu as Vice President, R&D."
+      }
+    },
+    {
+      "name": "Dr. Narayan Biradar",
+      "role": "Vice President, Tec Transfer",
+      "owns": "technology transfer function",
+      "evidence": {
+        "url": "https://sskbio.com/our-team-member/",
+        "quote": "Dr. Narayan Biradar Vice President, Tec Transfer",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page lists Dr. Narayan Biradar as Vice President, Tec Transfer (spelling as on site)."
+      }
+    },
+    {
+      "name": "Dr. Govindarajulu",
+      "role": "Scientist (R&D)",
+      "owns": null,
+      "evidence": {
+        "url": "https://sskbio.com/our-team-member/",
+        "quote": "Dr. Govindarajulu Scientist (R&D)",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page lists Dr. Govindarajulu as Scientist (R&D)."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "CEO addressed a workshop at IIT Hyderabad Department of Chemistry (speaker, not a formal MoU)",
+      "evidence": {
+        "url": "https://sskbio.com/workshop-onsmart-functional-material-2024-2/",
+        "quote": "Dr. S Siva Kumar, President & CEO of SSK Biosciences Pvt.Ltd., Hyderabad has addressing in a workshop on Smart Functional Material 2024. Venue: Department of Chemistry, Indian Institute of Technology Hyderabad.",
+        "as_of": "2024-08-17"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Workshop page quote verbatim, venue IIT Hyderabad Chemistry, scheduled 17 Aug 2024; speaker only."
+      }
+    },
+    {
+      "node": "other",
+      "relation": "Founded at TBI (technology business incubator), BITS campus Hyderabad (BITS Pilani Hyderabad)",
+      "evidence": {
+        "url": "https://sskbio.com/our-history/",
+        "quote": "Founded Company Founded at TBI, BITS campus Hyderabad in 2013",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "History page states 'Founded at TBI, BITS campus Hyderabad in 2013'."
+      }
+    }
+  ],
+  "gaps": [
+    "Revenue: null. Private limited company; no rating-agency rationale located (web search budget exhausted and Firecrawl credits out, so ICRA/CARE/CRISIL/Acuite search not run). Needs a follow-up search for a rating rationale or MCA financials.",
+    "R&D spend: null. Unlisted; no annual report; not disclosed on company website.",
+    "Segment S1 rests on a third-party profile (OLED-Info, partly paywalled; the company's own website never mentions OLED) plus Universal Display Corporation appearing in the client logo carousel; treat OLED activity as service/contract synthesis rather than product ownership. S5 (pharma process chemistry / CDMO) is the company's primary, first-party-evidenced business.",
+    "Technical problems: none evidenced. Company is a CDMO with confidential client IP; website has no R&D or MD&A narrative. Patents (Google Patents returned HTTP 503; Lens not tried) and concall/annual-report sources not available.",
+    "Named people: only the Our Team page leadership list; no CTO, analytical head or comp-chem/digital R&D head named. Names as spelled on site (Dr. S. Sivakumar on team page, Dr. S Siva Kumar in the workshop post).",
+    "Computational chemistry: no job postings or software mentions found; careers page has only a generic resume address. OpenAlex has no institution record for SSK; researcher_db 0 matches.",
+    "DSIR: first-party certificate image (F. No. TU/IV-RD/4726/2024, dated 1 May 2024) renews in-house R&D recognition up to 31.03.2027 for the Jeedimetla unit; the 2017 directory (dsir_lookup.py) has no match, consistent with later recognition. Certificate text is an image; the quote in the record was read from the image, not extracted page text. Note: address on certificate (D.No. 5-55/1) differs from the website footer (D.No. 17-119, 17-762).",
+    "CIN and listing identifiers not fetched; company appears unlisted (Pvt. Ltd.).",
+    "R&D sites: headcount 30+ is the company-wide scientist count, not a site-specific figure; analytical NMR and LC-MS are 'available from nearby facility'. A 30 KL plant was acquired in 2022 (location not stated)."
+  ],
+  "sources_tried": [
+    "https://oled-info.com/ssk-biosciences",
+    "https://sskbio.com/ (home, about-us, our-history, our-plans, our-team-member, careers, services, facilities, blogs, workshop post, dsir-recognition + certificate image)",
+    "dsir_lookup.py (2017 directory, no match)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)",
+    "patents.google.com (HTTP 503)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "OLED segment rests on a third-party profile and a client logo; SSK is a contract synthesis provider, not an OLED product maker",
+      "30+ scientists is company-wide, not specific to the Jeedimetla R&D unit; DSIR recognition appears only as a nav link",
+      "Team page LinkedIn links look mismatched with names; titles themselves match",
+      "No revenue, R&D spend or technical problems recorded"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

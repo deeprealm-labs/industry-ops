@@ -1,0 +1,459 @@
+{
+ "segment": "S3",
+ "window": "2016-01-01/2026-11-03",
+ "method": "Counting was not possible: every patent search interface that serves assignee queries was blocked, so n_publications is null for all 34 companies. Fallback: WebSearch restricted to patents.google.com used only to find candidate patent numbers; US granted patents then fetched as USPTO public PDFs (image-ppubs.uspto.gov) via plain requests, OCR'd locally with tesseract, assignee verified from the PDF front page, background quote taken from OCR text.",
+ "blocked_sources": [
+  "Google Patents search (patents.google.com/?assignee=...): HTTP 503 'Sorry' unusual-traffic page on first request; individual Google Patents pages returned 200 once then 503 on later requests, so site treated as blocked",
+  "Espacenet (worldwide.espacenet.com): HTTP 403",
+  "WIPO PATENTSCOPE (patentscope.wipo.int): HTTP 403",
+  "Lens.org patent search: page loads but search API returned 403 with Cloudflare challenge (challenges.cloudflare.com); stopped",
+  "FreePatentsOnline: HTTP 403",
+  "Justia Patents: HTTP 403",
+  "Firecrawl MCP: out of credits (not a patent-source block)",
+  "EPO OPS, PatentsView, Lens API: need an account or key, not used"
+ ],
+ "companies": [
+  {
+   "company_id": "indofil-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Indofil+Industries&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Indofil Industries Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Web-search leads only, NOT verified, not counted: US9247742B2 (granted 2016-02-02 per PDF header; assignee line did not OCR so ownership unverified), WO2019243994A1, WO2017216776A1, WO2022149170A1, WO2018092033A1. No sample recorded because assignee could not be verified from a document I read."
+  },
+  {
+   "company_id": "bhagiradha-chemicals-industries",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Bhagiradha Chemicals & Industries Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "gharda-chemicals",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Gharda Chemicals Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [
+    {
+     "number": "US10202352B2",
+     "title": "Process for preparation of aminopyrazole",
+     "year": 2019,
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10202352",
+     "problem_quote": "These synthetic routes are accompanied with various drawbacks such as generation of large amounts of acidic effluent, several reaction steps, and difficulty in dealing with the waste acid, use of toxic reagents, low purity, and low yield of product."
+    }
+   ],
+   "notes": "Assignee on US10202352B2 read from PDF: GHARDA CHEMICALS LIMITED. Quote OCR from USPTO image PDF, hyphenation rejoined. Other Gharda leads from web search (US8507693B2 fipronil process, granted 2013, outside window; WO2020188376A1 fipronil process) not opened or out of window."
+  },
+  {
+   "company_id": "gsp-crop-science",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "GSP Crop Science Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "jai-research-foundation-jrf",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Jai Research Foundation (JRF)",
+    "Jai Research Foundation"
+   ],
+   "ambiguity": "JRF is a contract research organisation, may not be a patent applicant in segment.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "atomgrid-truuchem-technologies",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Atomgrid (Truuchem Technologies Pvt. Ltd.)",
+    "Truuchem Technologies Pvt. Ltd."
+   ],
+   "ambiguity": "Brand name Atomgrid vs legal entity Truuchem; both needed.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "tagros-chemicals",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Tagros Chemicals (India) Limited",
+    "Tagros Chemicals India Pvt Ltd"
+   ],
+   "ambiguity": "Assignee appears as 'Tagros Chemicals India Pvt Ltd' on US11634392B2, not 'Limited'; both forms need to be searched.",
+   "sample_patents": [
+    {
+     "number": "US11634392B2",
+     "title": "Purification of sulfentrazone herbicide using selective pH adjusted extractions",
+     "year": 2023,
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11634392",
+     "problem_quote": "The recrystallizations described in the art often lead to significant loss of yield and large quantities of effluents while still producing variable color and consistency of powder."
+    }
+   ],
+   "notes": "Assignee on US11634392B2 read from PDF: Tagros Chemicals India Pvt Ltd, Chennai. Quote OCR from USPTO image PDF."
+  },
+  {
+   "company_id": "aragen-life-sciences",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Aragen Life Sciences Limited",
+    "Aragen Life Sciences Ltd.",
+    "Aragen Life Sciences",
+    "Aragen Life Sciences (formerly GVK BIO)"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "sharda-cropchem",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Sharda Cropchem Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "atul",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Atul Ltd",
+    "Atul"
+   ],
+   "ambiguity": "Name 'Atul' is short and shared with unrelated entities; would need assignee disambiguation (Atul Ltd, Valsad) before counting.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "meghmani-organics",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Meghmani Organics Limited",
+    "Meghmani Organics",
+    "Meghmani Organics Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "upl",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "UPL",
+    "UPL Limited",
+    "UPL LTD"
+   ],
+   "ambiguity": "Assignee appears as 'UPL LTD' and 'UPL LIMITED' on US documents (and formerly United Phosphorus Limited); name-change variants must be merged.",
+   "sample_patents": [
+    {
+     "number": "US10660337B2",
+     "title": "Stable agrochemical composition and process thereof",
+     "year": 2020,
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10660337",
+     "problem_quote": "Some of these active ingredients are moisture sensitive and thus rapidly degrade while processing into a suitable formulation or composition."
+    },
+    {
+     "number": "US10888095B2",
+     "title": "Stable herbicidal compositions",
+     "year": 2021,
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10888095",
+     "problem_quote": "Precipitation of active substance and/or surfactants as well as freezing of formulations during storage in low temperature climatic regions will lead to practical difficulties in handling the product and improper mixing in the tank"
+    }
+   ],
+   "notes": "Samples are the only two I could open and OCR-verify (assignee line read from the PDF: UPL LTD / UPL LIMITED, Haldia). Quotes were read from OCR of USPTO image PDFs with line-break hyphenation rejoined (e.g. 'Precipi-tation'). OCR text, so minor character risk. Count is null: no counting source was reachable."
+  },
+  {
+   "company_id": "anupam-rasayan",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Anupam Rasayan India",
+    "Anupam Rasayan India Ltd",
+    "Anupam Rasayan India Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "hikal",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Hikal",
+    "Hikal Ltd",
+    "Hikal Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "srf",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "SRF",
+    "SRF Limited"
+   ],
+   "ambiguity": "'SRF' is a short name that can collide with unrelated entities; disambiguation needed.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "navin-fluorine",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Navin Fluorine International",
+    "Navin Fluorine International Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "pi-industries",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "PI Industries",
+    "PI Industries Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "aarti-industries",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Aarti Industries",
+    "Aarti Industries Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "jubilant-ingrevia",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Jubilant Ingrevia",
+    "Jubilant Ingrevia Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Web-search leads US8575350B2 and US8952170B2 (Jubilant, pyridine chemistry) are pre-2016 grants, outside window; nothing recorded."
+  },
+  {
+   "company_id": "coromandel",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Coromandel International",
+    "Coromandel International Ltd"
+   ],
+   "ambiguity": "'Coromandel' is shared with other Coromandel-named companies; disambiguate.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "heranba-industries",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Heranba Industries",
+    "Heranba Industries Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "pesticides",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "India Pesticides",
+    "India Pesticides Ltd"
+   ],
+   "ambiguity": "'India Pesticides' is a generic phrase; disambiguate against other 'Pesticides India' style assignees.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "punjab-chemicals-crop-protection",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Punjab Chemicals and Crop Protection",
+    "Punjab Chemicals & Crop Protection Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "rallis",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Rallis India",
+    "Rallis India Ltd"
+   ],
+   "ambiguity": "Rallis India is a Tata group company; disambiguate from similarly named entities.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "basf-germany-ultimate-promoter-per-ar-2025-26",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "BASF (BASF India Limited",
+    " BASF Agricultural Solutions)",
+    "BASF India Limited"
+   ],
+   "ambiguity": "Parent BASF SE holds most patents; Indian subsidiary patents are few; parent vs subsidiary split needs a decision.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "bayer-germany-ultimate-per-ar-2025-26",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Bayer (Bayer CropScience Limited)",
+    "Bayer CropScience Limited"
+   ],
+   "ambiguity": "Parent Bayer AG / Bayer CropScience AG holds most patents; split needed.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "sumitomo-chemical-japan-per-ar-2025-26",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Sumitomo Chemical (Sumitomo Chemical India Limited)",
+    "Sumitomo Chemical India Limited",
+    "Sumitomo Chemical Company, Limited"
+   ],
+   "ambiguity": "Parent holds patents; Indian subsidiary rarely an applicant.",
+   "sample_patents": [],
+   "notes": "US10624347B2 (2020-04-21, assignee Sumitomo Chemical Company, Limited, Tokyo, read from PDF) was opened but its Background gives no prior-art problem statement, so no quote recorded."
+  },
+  {
+   "company_id": "insecticides",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Insecticides (India)",
+    "Insecticides (India) Ltd"
+   ],
+   "ambiguity": "'Insecticides (India)' is a generic phrase; disambiguate.",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "laxmi-organic-industries",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Laxmi Organic Industries",
+    "Laxmi Organic Industries Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "dhanuka-agritech",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Dhanuka Agritech",
+    "Dhanuka Agritech Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "astec-lifesciences",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Astec LifeSciences",
+    "Astec LifeSciences Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "bharat-rasayan",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Bharat Rasayan",
+    "Bharat Rasayan Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "dharmaj-crop-guard",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Dharmaj Crop Guard",
+    "Dharmaj Crop Guard Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  },
+  {
+   "company_id": "best-agrolife",
+   "n_publications": null,
+   "query_url": "not run: all counting sources blocked (see blocked_sources)",
+   "assignee_variants": [
+    "Best Agrolife",
+    "Best Agrolife Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "No count possible (search sources blocked). No sample patent could be verified by reading a document; web-search leads for this company either named other assignees or were not opened."
+  }
+ ]
+}

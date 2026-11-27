@@ -1,0 +1,288 @@
+{
+  "company_id": "artience-japan",
+  "canonical_name": "artience Co., Ltd.",
+  "legal_entity": "Toyo Ink India Pvt. Ltd.",
+  "group": "B",
+  "parent": "artience Co., Ltd., Japan",
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "organic pigments (TOYOCOLOR) for printing inks, paints, plastics, cosmetics, LCD color filters, toner and inkjet",
+        "color filter resist (high performance pigments, nano-dispersions)",
+        "wavelength-controlling colour materials (visible, UV, near-IR)"
+      ],
+      "evidence": [
+        {
+          "url": "http://www.artiencegroup.com/en/products/organic-pigments/",
+          "quote": "TOYOCOLOR 's organic pigments are used in a variety of applications that require color, including printing inks, paints, and plastic coloring, as well as cosmetics, color filter for LCD displays, toner for color copiers, and ink for inkjet printers.",
+          "as_of": "2026-11-03 (page fetched)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Organic pigments page quote appears verbatim (machine-translated page); TOYOCOLOR is the group's own pigment maker so it is a manufacturer, not distributor."
+          }
+        },
+        {
+          "url": "https://www.artiencegroup.com/en/corporate/rd/platform/",
+          "quote": "Using organic pigments synthesis technology, which is one of the origins of our group, we are developing materials that can control wavelengths not only in the visible light but also in the ultraviolet and near-infrared regions.",
+          "as_of": "2026-11-03 (page fetched)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "R&D platform page states the group develops wavelength-controlling materials (visible, UV, near-IR) from organic pigment synthesis technology."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 349979,
+    "unit": "JPY million",
+    "period": "FY12/2025 (year ended 31 December 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.artiencegroup.com/en/corporate/ir/financial/index.html",
+      "quote": "net sales for the fiscal year under review fell to 349,979 million yen (down 0.3% year on year)",
+      "as_of": "FY ended Dec 2025; page fetched 2026-11-03"
+    },
+    "note": "Parent global consolidated net sales of artience Co., Ltd. (fiscal year changed to Jan-Dec); not converted. FY12/2026 forecast 360,000 million yen. Whole-group figure, not S1-only; Indian subsidiary revenue not found.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "IR page and integrated report 2026 both give consolidated net sales 349,979 million yen for FY ended Dec 2025 (-0.3% YoY)."
+    }
+  },
+  "rd_spend": {
+    "value": 10159,
+    "unit": "JPY million",
+    "period": "FY12/2025 (year ended 31 December 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": 2.9,
+    "evidence": {
+      "url": "https://www.artiencegroup.com/ja/corporate/ir/pdf/integrated_report2026ja.pdf",
+      "quote": "研究開発費 ・・・・・・・・・・・・・・・・・・・・・・・・・・・・ 1 0,159 百万円",
+      "as_of": "Integrated Report 2026, FY12/2025 data; fetched 2026-11-03"
+    },
+    "note": "Parent global (artience Co., Ltd. consolidated) R&D expenses 10,159 million yen, +49 million yen y/y, from Integrated Report 2026 (Japanese, p.6 and p.85 of PDF); pct computed as 10,159/349,979 = 2.9%. Does not split revenue spend vs capex; group capex separately 16,372 million yen. 824 R&D/technology staff in Japan (Apr 2026). Not India R&D spend.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Integrated Report 2026 shows 研究開発費 10,159 million yen (consolidated corporate-data table, FY12/2025, +49 YoY); 10,159/349,979 = 2.9%."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "artience Technology and Innovation Centre - India (aTIC-India), at the Indian Institute of Science",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "http://www.artiencegroup.com/en/news/2026/26021201.html",
+        "quote": "Located on the IISc campus, the centre reflects artience Group’s",
+        "as_of": "Opened 4 February 2026; announced 12 February 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "News release dated 2026-02-12 states aTIC-India opened by Toyo Ink India and 'Located on the IISc campus'; headcount not given, none claimed."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.artiencegroup.com/en/corporate/rd/labo.html",
+        "quote": "With the basic mission of improving research and development capabilities through the acquisition and practice of advanced DX methods, we are working to strengthen and integrate the three fields of computational chemistry, materials informatics, and generative AI.",
+        "as_of": "2026-11-03 (page fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "labo.html states group strengthening and integrating computational chemistry, materials informatics and generative AI under a DX mission."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.artiencegroup.com/en/corporate/rd/labo.html",
+        "quote": "predicting physical properties and elucidating mechanisms using computational chemistry",
+        "as_of": "2026-11-03 (page fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "labo.html says it uses computational chemistry for predicting physical properties and elucidating mechanisms."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.artiencegroup.com/en/corporate/rd/strategy.html",
+        "quote": "By utilizing generative AI, MI, and computational chemistry, we will revitalize the accumulation of technologies, technology exploration, and new business developme",
+        "as_of": "2026-11-03 (page fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "strategy.html quote appears (use of generative AI, MI and computational chemistry); note source is a website page, not an annual report as labelled."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution Toyo Ink (Japan) I4210146957, from 2021-11-03)",
+      "n_works_5y": 1,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210146957%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "artience | Toyo Ink",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot; not evidence of absence."
+    },
+    "note": "Status rests on the company's own R&D page naming an AI Innovation Technology Department in the Holdings Research Institute (Group R&D Division, Japan) that covers computational chemistry. Team is in Japan; no evidence found that aTIC-India has computational staff. OpenAlex: second institution id I4405274794 (TOYO INK Manufacturing Co., Ltd.) returned 0 works for the same query. No job postings were searched (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Weather resistance and heat resistance of organic pigments must be engineered into grades depending on manufacturing process and application (colour/light stability of the chromophore)",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "http://www.artiencegroup.com/en/products/organic-pigments/",
+        "quote": "we support colorful lifestyles with a wide variety of products that have added features such as weather resistance, heat resistance, and safety depending on the man",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Product page says grades have weather and heat resistance added depending on process/application; problem framing is an inference from product marketing, not a company-stated problem."
+      }
+    },
+    {
+      "problem": "Colour materials engineered to control absorption/transmission beyond the visible into UV and near-IR while improving material durability (excited-state and photostability control)",
+      "wedge_property": "excited_state",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.artiencegroup.com/en/corporate/rd/platform/",
+        "quote": "we can arbitrarily control light transmission, absorption, reflection, and diffusion, improve material durability, and increase energy efficiency",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Platform page says materials control light absorption/transmission and improve durability; 'excited-state and photostability control' is the labeller's inference, not stated."
+      }
+    },
+    {
+      "problem": "LED-UV curing inks: substances generated during curing face strict European regulation (environmental and health concern); company developing a new curing mechanism to avoid them (photoinitiator/photoproduct chemistry, S2-adjacent; photoinitiator manufacture itself not evidenced)",
+      "wedge_property": "other",
+      "segment": "S2",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.artiencegroup.com/en/column/insights/our_voices/integrated-report-2025_05_technology-and-intellectual-property-strategy.html",
+        "quote": "LED-UV curing inks are subject to strict regulations in Europe, due to concerns that the substances generated during curing may have an impact on the environment, and on human health.",
+        "as_of": "Integrated Report 2025, published 2025-06-27"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Integrated report column states LED-UV curing inks face strict EU regulation over cure-generated substances and a new different-mechanism technology is under development; photoinitiator manufacture is not evidenced."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Toshinori Machida",
+      "role": "Executive Operating Officer in charge of Technical, R&D, Intellectual Properties (CTO); Division Director of R&D Division",
+      "owns": "Group technology and R&D strategy, including computational chemistry, MI and generative AI R&D methods",
+      "evidence": {
+        "url": "https://www.artiencegroup.com/en/column/insights/our_voices/integrated-report-2025_05_technology-and-intellectual-property-strategy.html",
+        "quote": "Executive Operating Officer in charge of Technical, R&D, \nIntellectual Properties (CTO)\nDivision Director of R&D Division\nToshinori Machida",
+        "as_of": "Integrated Report 2025, published 2025-06-27"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Toshinori Machida appears with the CTO/R&D Division Director title in the 2025 column and still as Managing Executive Officer for technology/R&D/IP and Group R&D head in Integrated Report 2026."
+      }
+    },
+    {
+      "name": "Satoru Takashima",
+      "role": "President and Representative Director, Group CEO",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.artiencegroup.com/en/news/2026/26021201.html",
+        "quote": "Satoru Takashima, CEO, artience Group",
+        "as_of": "12 February 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "News (2026-02-12) quotes Satoru Takashima as CEO, and Integrated Report 2026 lists 髙島 悟 as 代表取締役社長 Group CEO."
+      }
+    },
+    {
+      "name": "Naotoshi Nakamura",
+      "role": "Chairman, Toyo Ink India Pvt. Ltd.",
+      "owns": "India subsidiary and aTIC-India opening",
+      "evidence": {
+        "url": "http://www.artiencegroup.com/en/news/2026/26021201.html",
+        "quote": "TOYO INK INDIA PVT. VT. in artience group. LTD. (Chairman: Naotoshi Nakamura, India)",
+        "as_of": "12 February 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "News release 2026-02-12 names Naotoshi Nakamura as Chairman of Toyo Ink India; 'owns' framing (India subsidiary) is reasonable for chairman."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IISc",
+      "relation": "aTIC-India is located on the IISc campus (Bengaluru), established in collaboration with IISc; shared vision since 2021; IISc professors credited",
+      "evidence": {
+        "url": "http://www.artiencegroup.com/en/news/2026/26021201.html",
+        "quote": "Established in collaboration with IISc Bengaluru, aTIC-India is the outcome of a shared vision that began in 2021 and evolved through continuous dialogue, trust, and partnership.",
+        "as_of": "12 February 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "News release says aTIC-India established in collaboration with IISc Bengaluru, shared vision since 2021, located on the IISc campus."
+      }
+    }
+  ],
+  "gaps": [
+    "Revenue and R&D are parent-global in JPY million (FY ended Dec 2025); no Indian subsidiary (Toyo Ink India Pvt. Ltd.) revenue or India R&D spend found; the new aTIC-India has no stated headcount.",
+    "R&D figure is from the Japanese-language Integrated Report 2026 (PDF text); the quote is the extracted text with its original spacing. Revenue-spend vs capex split not stated.",
+    "EU R&D Scoreboard CSV missing in tools (eu_scoreboard.py could not run); DSIR lookup (2017 snapshot) returned no artience/Toyo Ink unit (weak matches only), not evidence of no recognition.",
+    "Segment S1 evidenced for pigments and colour-filter resist; OLED/organic-electronic materials not evidenced. S2 (photoinitiators/UV absorbers) not evidenced as products; the LED-UV ink problem is tagged S2 only as the nearest wedge segment and is about inks, not a photoinitiator business.",
+    "Named people: no head of the AI Innovation Technology Department, no computational chemistry lead and no aTIC-India site head found on first-party pages; only CTO, CEO and India chairman.",
+    "No technical problems taken from patents or concall transcripts (not searched); web search budget was exhausted so no job postings, patents or press searches were done. Securities Report (yuho, with R&D by segment) not fetched.",
+    "ids (TSE code, LEI, India CIN) not verified from a fetched page, left null."
+  ],
+  "sources_tried": [
+    "artiencegroup.com news 26021201 (EN)",
+    "artiencegroup.com organic-pigments product page",
+    "artiencegroup.com IR financial highlights",
+    "artiencegroup.com Integrated Report 2026 PDF (JA)",
+    "artiencegroup.com R&D strategy, laboratory overview, technology platform pages",
+    "artiencegroup.com Technology and IP Strategy column (Integrated Report 2025)",
+    "artiencegroup.com leadership page",
+    "artience-toyoinkindia.com home",
+    "eu_scoreboard.py (CSV missing)",
+    "dsir_lookup.py",
+    "researcher_db.py",
+    "openalex_company.py",
+    "WebSearch (budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 10,159 million yen and revenue 349,979 million yen are both consolidated FY12/2025; 2.9% ratio consistent",
+      "Technical problems 0 and 1 are inferred from product marketing copy, not company-stated problems; problem 2 (LED-UV) is stated but photoinitiator manufacture is not evidenced",
+      "comp_chem.evidence[2] is labelled annual_report but the source is a website strategy page; 'in-house team' is inferred from stated computational chemistry capability, no team size given",
+      "Pages are AI-translated English; Japanese name artience (formerly Toyo Ink SC Holdings)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

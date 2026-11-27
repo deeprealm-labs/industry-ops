@@ -1,0 +1,239 @@
+{
+  "company_id": "sudarshan-chemical-industries",
+  "canonical_name": "Sudarshan Chemical Industries Limited",
+  "legal_entity": "Sudarshan Chemical Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "506655",
+    "nse_symbol": "SUDARSCHEM",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "organic pigments (incl. Benzimidazolone, Quinacridone, Perinone chemistries)",
+        "inorganic pigments",
+        "mica-based effect pigments",
+        "pigment preparations",
+        "dyes",
+        "corrosion-protection pigments"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/SudarshanChemicalIndustriesLimited_September 10_ 2026_RR_405058.html",
+          "quote": "manufacturing a wide range of organic and inorganic pigments and mica-based effect pigments",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crisil text says SCIL is the largest Indian pigment player 'manufacturing a wide range of organic and inorganic pigments and mica-based effect pigments' and mentions dyes, dispersions, corrosion protection post-Heubach; company manufactures, not distributes."
+          }
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+          "quote": "High-performance organic pigments, including Benzimidazolone, Quinacridone, and Perinone chemistries, offering outstanding thermal stability, weather resistance, and lightfastness for demanding industrial applications.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in AR FY25 product table (pdftotext output is duplicated/garbled but wording Benzimidazolone, Quinacridone, Perinone, thermal stability, weather resistance, lightfastness is present)."
+          }
+        },
+        {
+          "url": "https://www.sudarshan.com/",
+          "quote": "With a legacy spanning over 270 years in pigment manufacturing, we serve customers in more than 120 countries",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "sudarshan.com fails TLS certificate verification in curl and WebFetch (unable to verify the first certificate); I did not bypass it, so the homepage quote could not be checked."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 9787,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/SudarshanChemicalIndustriesLimited_September 10_ 2026_RR_405058.html",
+      "quote": "Key Financial Indicators- Crisil Ratings adjusted numbers As on / for the period ended March 31 2026 2025 Revenue Rs crore 9,787 3,346",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Crisil rationale dated 10 Sep 2026"
+    },
+    "note": "Crisil Ratings adjusted, combining SCIL and subsidiaries including the acquired Heubach group (consolidated from March 2025, hence the jump from Rs 3,346 crore in FY2025). Same figure (9,787) shown on screener.in consolidated P&L. Company's own FY2025-26 annual report PDF was not readable in this session (BSE 403; sudarshan.com incomplete cert chain). Standalone FY2024-25 revenue from operations was Rs 2,533.94 crore (AR FY25).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Crisil rating rationale (10 Sep 2026) shows Revenue Rs crore 9,787 for FY ended 31 Mar 2026 (3,346 for FY25); Crisil analytical approach combines SCIL with subsidiaries incl. Heubach, so consolidated basis is right, though these are Crisil-adjusted numbers and include a full year of Heubach."
+    }
+  },
+  "rd_spend": {
+    "value": 32.486,
+    "unit": "INR crore",
+    "period": "FY2024-25",
+    "basis": "standalone",
+    "pct_of_revenue": 1.28,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+      "quote": "The Company has spent C 3,248.6 Lakhs during the year under review on R&D.",
+      "as_of": "FY2024-25 Board's Report, annual report published Sep 2025"
+    },
+    "note": "Source figure Rs 3,248.6 lakh (= Rs 32.486 crore): revenue expenditure Rs 2,592.2 lakh plus capital expenditure Rs 656.4 lakh (Note 36), in-house R&D at DSIR-approved facilities at Roha, Pune and Mahad; standalone entity only, excludes Heubach/overseas subsidiaries. pct_of_revenue = 3,248.6 / 253,394.5 lakh standalone revenue from operations (computed). FY2025-26 R&D not obtained (FY26 AR unreadable); this is the latest sourced year.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY25 director's report says 'spent Rs 3,248.6 Lakhs on R&D' (=32.486 crore, standalone; Note 36 splits revenue 2,592.2 + capital 656.4 lakhs), and 1.28% matches standalone revenue 2,533.9 crore; figure includes R&D capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D center at Ambadwet (Mulshi taluka, Pune district); DSIR-approved R&D facilities also at Roha, Pune and Mahad",
+      "city": "Ambadwet, Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "Two (2) manufacturing plants at Roha and Mahad, District, Raigad Maharashtra, India and One (1) R&D center at Ambadwet;",
+        "as_of": "FY2024-25 annual report (BRSR)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR BRSR states one R&D center at Ambadwet and Note 36 refers to DSIR-approved eligible R&D facilities at Roha, Pune and Mahad; 'Mulshi taluka, Pune district' is not in the source (geographically plausible) and headcount is not given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution lookup 'Sudarshan Chemical Industries' (not completed)",
+      "n_works_5y": null,
+      "url": "https://api.openalex.org/institutions?search=Sudarshan+Chemical+Industries"
+    },
+    "researcher_db": {
+      "pattern": "Sudarshan Chem | Heubach",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in local researcher snapshot (2026-06-04); zero is not evidence of absence"
+    },
+    "note": "No named computational team, software or job posting found. OpenAlex returned HTTP 429 (shared free daily budget exhausted), so no works count. Company career page not reviewed for modelling roles; WebSearch budget exhausted, one TinyFish search returned nothing relevant. Treat as unknown-leaning-none; R&D described as formulation, application, analytical (HPLC, GC-MS, NMR) labs."
+  },
+  "technical_problems": [
+    {
+      "problem": "Delivering thermal stability, weather resistance and lightfastness in high-performance organic pigments (Benzimidazolone, Quinacridone, Perinone)",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "High-performance organic pigments, including Benzimidazolone, Quinacridone, and Perinone chemistries, offering outstanding thermal stability, weather resistance, and lightfastness for demanding industrial applications.",
+        "as_of": "FY2024-25 annual report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR product table states the quoted performance attributes; this is a product-marketing claim from which the stability/weatherfastness problem is inferred (correctly labelled inferred_from_product), not a company-stated problem."
+      }
+    },
+    {
+      "problem": "Reducing persistent organic pollutants (POPs) in pigment products, plus solvent recovery and yield improvement in synthesis",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "In FY25, 80% of R&D investments were directed toward technologies that improve environmental and social outcomes, including reducing persistent organic pollutants (POPs), enhancing solvent recovery, and improving yields.",
+        "as_of": "FY2024-25 annual report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says 'In FY25, 80% of R&D investments were directed toward technologies that improve environmental and social outcomes, including reducing POPs, enhancing solvent recovery, and improving yields' - supports the stated R&D focus; it is a direction of R&D, not an explicit unsolved problem."
+      }
+    },
+    {
+      "problem": "Reformulating existing pigments to meet global chemical regulations",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "Improvement in products to meet global regulations.",
+        "as_of": "FY2024-25 Annexure I, Technology Absorption"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote 'Improvement in products to meet global regulations' appears in Annexure I technology absorption list; the 'reformulating existing pigments' wording is an inference beyond the quote and the item is fairly generic."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Rajesh B. Rathi",
+      "role": "Chairman and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "Mr. R. B. Rathi Chairman and Managing Director*",
+        "as_of": "FY2024-25 annual report, senior management list"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Mr. R. B. (Rajesh B.) Rathi as Chairman and Managing Director, appointed Chairman 29 May 2025; source signed 25 Jul 2025, about 15 months old, not re-checked against 2026 sources."
+      }
+    },
+    {
+      "name": "Ashish Vij",
+      "role": "Wholetime Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28670_SUDARSCHEM_2024_2025_A_9019266_05092025200013.pdf",
+        "quote": "Mr. A. Vij Wholetime Director",
+        "as_of": "FY2024-25 annual report, senior management list"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Mr. A. (Ashish) Vij as Wholetime Director (DIN 08140194, retiring by rotation and seeking reappointment); source is Jul 2025, about 15 months old, role not re-checked in 2026."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "FY2025-26 annual report (sudarshan.com/wp-content/uploads/2026/07/Sudarshan-Chemical-75th-Annual-Report.pdf) could not be read: BSE copy returned HTTP 403 (recorded blocked, not worked around), sudarshan.com has an incomplete TLS chain (curl/annual_report.py refuse), TinyFish returned target_unreachable for the PDF and BRSR. R&D spend therefore FY2024-25 standalone; FY2025-26 R&D null-equivalent (not obtained).",
+    "Consolidated R&D (incl. Heubach, Germany) not found; AR FY25 says R&D 'anchored in 12 technology global centers' but gives no consolidated spend.",
+    "Head of R&D / CTO / analytical head not named in any fetched source (AR refers only to 'Head of R&D' unnamed; leadership page Management tab not rendered). Sandip Mhalgi (Head - Business Technology) omitted as IT, not R&D. CMD and Wholetime Director listed without a source tying them to a specific technical problem.",
+    "Concall transcripts (BSE links) blocked 403; no concall-sourced technical problems. Patent Background sections not reviewed (Google Patents/Lens not fetched within budget). Technical problems are weak inferences from product and R&D disclosures.",
+    "Computational capability: OpenAlex 429 (daily budget exhausted); WebSearch and Firecrawl budgets exhausted; career page not checked. researcher_db 0.",
+    "Trusted-node links: none evidenced. Ashish Vij bio says 'UDCT from Punjab University' (not ICT Mumbai). AR names no NCL/ICT/IISc/IICT/IIT collaboration (word search). Innovation page mentions 'Collaborative Excellence with global institutes and academia' without naming any.",
+    "DSIR directory Dec 2017 (local snapshot dsir_units.csv) lists Sudarshan Chemical Industries Ltd., recognition TU/IV-RD/62, valid upto 31.03.2019, R&D at Ambadvet, Tal. Mulshi, Dist. Pune and 46 MIDC Indl. Estate, Roha; AR FY25 states in-house R&D facilities are recognised by the Ministry of Science and Technology. Current DSIR list blocked (403).",
+    "Segments: only S1 evidenced; no OLED/organic-electronic materials found, but pigments for color filter, toner and digital inks appear in product finder (not S1 OLED evidence). CIN and LEI not obtained."
+  ],
+  "sources_tried": [
+    "screener.in company page (fetched, consolidated sales)",
+    "Crisil rating rationale 10 Sep 2026 and 16 Apr 2026 (fetched)",
+    "sudarshan.com home, investors, research-innovation, innovation-center, leadership-team, annual-reports pages (via TinyFish)",
+    "NSE archive annual report FY2024-25 PDF (fetched)",
+    "BSE FY2025-26 AR (403 blocked)",
+    "sudarshan.com PDFs (TLS chain failure / unreachable)",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "dsir_lookup.py (2017 snapshot hit)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)",
+    "TinyFish search"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 10,
+      "refuted": 0,
+      "unverifiable": 1,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue is FY2025-26 consolidated (9,787 cr, includes Heubach) but R&D 32.486 cr is FY2024-25 standalone, so 1.28% R&D intensity is not comparable to the revenue shown (roughly 0.3% of FY26 consolidated revenue)",
+      "R&D 32.486 cr includes 6.56 cr capital expenditure; revenue-only R&D is 25.92 cr",
+      "Homepage quote (segments[0].evidence[2]) unverifiable: sudarshan.com TLS certificate error",
+      "Named people are from the Jul 2025 annual report, not re-verified for 2026",
+      "Technical problems are mostly inferred from product marketing and R&D direction, not stated unsolved chemistry problems"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

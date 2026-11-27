@@ -1,0 +1,317 @@
+{
+  "company_id": "nocil",
+  "canonical_name": "NOCIL Limited",
+  "legal_entity": "NOCIL Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "500730",
+    "nse_symbol": "NOCIL",
+    "cin": "L99999MH1961PLC012003",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "rubber anti-degradants / anti-oxidants (Pilnox TDQ)",
+        "rubber accelerators (Pilcure CBS)",
+        "rubber chemicals (Pilflex 13)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+          "quote": "Rubber products face constant environmental attacks from oxygen, ozone, and heat. NOCIL’s anti -oxidants act as a vital shield, slowing degradation and extending the final product’s service life.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR p.10 text on anti-degradants/anti-oxidants matches; NOCIL presents these as its own products, supporting manufacture."
+          }
+        },
+        {
+          "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+          "quote": "BIS Registration for Navi Mumbai plant • Pilflex -13 • Pilnox TDQ • Pilcure CBS",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR certifications list shows 'BIS Registration for Navi Mumbai plant: Pilflex-13, Pilnox TDQ, Pilcure CBS', supporting own manufacture at Navi Mumbai."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1302.97,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+      "quote": "I Revenue from Operations 25 1,302.97 1,392.69",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Consolidated Statement of Profit and Loss, Rs crore (FY2024-25: 1,392.69). Standalone revenue from operations is the same figure, 1,302.97 (Note 26). Company has a wholly owned subsidiary PIL Chemicals Limited and no material subsidiary.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 consolidated P&L (Note 25) and standalone P&L both show Revenue from Operations Rs 1,302.97 crore (FY25: 1,392.69); consolidated equals standalone because the sole subsidiary PIL Chemicals has turnover of only 17.46 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 7.81,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 0.61,
+    "evidence": {
+      "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+      "quote": "(iii) Total R & D Expenditure (i+ii) 7.81 7.92",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Total = capital 1.30 + recurring (revenue) 6.51 (incl. depreciation 0.64, salaries 4.14); FY2024-25 total 7.92. Consolidated Note 37 and standalone Note 38 and Annexure D to Directors' Report all show 7.81. pct_of_revenue 0.61 is as stated in Annexure D ('Total R & D Expenditure as % to total turnover 0.61'); 7.81/1302.97 recomputes to 0.60. R&D revenue spend alone (ex capex) is 6.51 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Note 38 (standalone and consolidated) and Annexure D show total R&D 7.81 crore (capital 1.30 + revenue 6.51) for FY2025-26; AR states 0.61% of turnover, whereas 7.81/1302.97 computes to 0.60%, immaterial."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "NOCIL Navi Mumbai Research Centre (R&D Centre, DSIR-recognised in-house R&D unit)",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "The Navi Mumbai Research Centre, recognised by the Ministry of Science and Technology, works at the intersection of chemistry and commercial viability.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text says the Navi Mumbai Research Centre is recognised by the Ministry of Science and Technology and elsewhere calls the R&D facilities 'DSIR-recognised'; headcount not given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.nocil.com/careers/",
+        "quote": "Junior Officer /Officer Production Position Junior Officer /Officer Production Location Navi Mumbai Qualification Diploma in Chemical Engineering",
+        "as_of": "2026-11-03 (careers page fetched; current openings listed are plant production, electrical and mechanical roles, none computational)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Careers page quote is present and lists only plant/engineering openings; AR grep for computational/modelling/simulation/AI terms finds nothing; this is absence-of-evidence only, consistent with none_found."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'NOCIL' (no institution record; works count not possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=NOCIL&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "NOCIL (whole word), Mafatlal",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 snapshot for both patterns; zero rows is not evidence of absence."
+    },
+    "note": "No computational-chemistry or modelling-software mention found in the Annual Report 2025-26 R&D, Technology Absorption or MD&A sections; the careers page lists no computational role. R&D is described as chemistry, scale-up and process work (batch to continuous). Status none_found, not 'none'."
+  },
+  "technical_problems": [
+    {
+      "problem": "Antioxidant products (rubber anti-degradants) are 'under environmental review'; company is developing next-generation lower-impact alternatives that must still protect rubber against oxygen/ozone/heat degradation.",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "As global chemical regulation tightens, the Company is developing lower-impact product alternatives, including next-generation options for antioxidants under environmental review.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says the Company is developing lower-impact alternatives, including next-generation options for antioxidants under environmental review (text split across lines by PDF layout); a regulatory-driven chemistry substitution problem, but it names no specific chemistry or failure."
+      }
+    },
+    {
+      "problem": "Protecting rubber from degradation by oxygen, ozone and heat is the core function of the anti-degradant products; new antioxidant chemistry must retain service-life protection.",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Rubber products face constant environmental attacks from oxygen, ozone, and heat.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is only a generic product-function description (rubber attacked by oxygen, ozone, heat); it states no problem, and the 'must retain service-life protection' claim is the record's own inference, not a company-stated or clearly implied technical problem."
+      }
+    },
+    {
+      "problem": "Transitioning batch processes to continuous or semi-continuous operation and scaling lab chemistry to plant scale (process economics, reaction/process-intensification).",
+      "wedge_property": "other",
+      "segment": "S2",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "with particular emphasis on transitioning batch processes to continuous or semicontinuous operations.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D section says the Centre emphasises transitioning batch processes to continuous or semi-continuous operations with process intensification; the 'scaling lab chemistry to plant scale' wording is an extra gloss but the process-chemistry problem is stated."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. C.N. Nandi",
+      "role": "Vice President - Research & Development",
+      "owns": "R&D (Navi Mumbai Research Centre)",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Dr. C.N. Nandi Vice President - Research & Development",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Dr. C.N. Nandi listed as Vice President - Research & Development in the AR 2025-26 (ESOP table, no 'Former' tag); note he is absent from the Senior Management Personnel list in the same AR, so currency is plausible but not certain."
+      }
+    },
+    {
+      "name": "Dr. N.D. Gangal",
+      "role": "Vice President - QA, Analytical and Outsourced Research",
+      "owns": "analytical and outsourced research",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Dr. N.D. Gangal Vice President - QA, Analytical and Outsourced Research",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Dr. N.D. Gangal listed as VP - QA, Analytical and Outsourced Research in ESOP table (title varies slightly in senior management list: Analytical Research & Quality Assurance); AR dated May 2026."
+      }
+    },
+    {
+      "name": "Mr. Ashwin Bhende",
+      "role": "Vice President - Process Engineering, Project & Technology",
+      "owns": "process engineering and technology",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Mr. Ashwin Bhende Vice President - Process Engineering, Project & Technology",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mr. Ashwin Bhende listed as VP - Process Engineering, Project & Technology in AR 2025-26, also in the senior management list."
+      }
+    },
+    {
+      "name": "Mr. Prasanna Pandit",
+      "role": "President-Operations & Technical",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Mr. Prasanna Pandit President-Operations & Technical (also, a KMP)",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mr. Prasanna Pandit listed as President-Operations & Technical (also a KMP) in the AR 2025-26 senior management list."
+      }
+    },
+    {
+      "name": "Mr. Anand V.S.",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Mr. Anand V. S. | Managing Director",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mr. Anand V.S. is Managing Director (appointed 1 Aug 2023) per the AR 2025-26 board profile."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "other",
+      "relation": "Company states collaborations with unnamed academic and research institutions across India; won CII Industry-Academia Partnership Award 2025 (Diamond). Named institutions not given.",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "NOCIL was recognised for sponsoring, integrating, and commercialising advanced research through collaborations with leading academic institutions",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states NOCIL won the CII Industry-Academia Partnership Award 2025 (Diamond) for collaborations with leading academic institutions, with no institutions named."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Alumnus in board bio (independent director, B.Tech Chemical Engineering IIT Kharagpur; ex Vice-Chairman Hindalco and Novelis). Board-level, not R&D ownership.",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "Mr. Debnarayan Bhattacharya holds a B.Tech (Hons) in Chemical Engineering from IIT Kharagpur",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR board bio states Debnarayan Bhattacharya holds B.Tech (Hons) Chemical Engineering from IIT Kharagpur and was Vice-Chairman of Hindalco and Novelis."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Alumnus in board bio (director, B.Tech Chemical Engineering IIT Delhi 1983; ex MD & CEO Rallis India). Board-level.",
+      "evidence": {
+        "url": "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+        "quote": "He holds a B.Tech in Chemical Engineering from IIT Delhi (1983)",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "The IIT Delhi 1983 B.Tech and ex-MD & CEO Rallis India belong to Mr. Sanjiv Lal, an Additional Director (designated Independent), not a long-standing director; the quote supports the claim."
+      }
+    }
+  ],
+  "gaps": [
+    "Segment fit is weak: NOCIL makes rubber chemicals (accelerators, anti-oxidants/anti-degradants such as Pilnox TDQ) for tyres; no photoinitiators or UV absorbers/light stabilisers evidenced. S2 kept only as the closest stability-chemistry segment (polymer stabilisers).",
+    "R&D spend is small (Rs 7.81 crore, about 0.6% of revenue) so addressable engagement budget is limited.",
+    "No ICT Mumbai, CSIR-NCL, IISc or CSIR-IICT link found in the annual report; collaborating academic institutions are not named.",
+    "No NOCIL patents, concall transcripts or regulatory documents were fetched in this session; the 6PPD-type environmental review of antioxidants rests on one sentence in the annual report. Web search budget was exhausted during this task.",
+    "Computational capability: no job postings or modelling software mentions found; OpenAlex has no NOCIL institution record; researcher_db 0 matches. These are absence signals, not proof.",
+    "DSIR: annual report states the R&D Centre is DSIR-recognised; local dsir_lookup (Dec 2017 directory snapshot) also lists NOCIL Ltd. recognition TU/IV-RD/404, valid upto 31.03.2020 (not cited as current). Current DSIR site is blocked (403).",
+    "R&D headcount of the Navi Mumbai Research Centre is not stated; R&D salaries were Rs 4.14 crore.",
+    "Annual-report 'named people' come from option-grant and senior-management tables; a separate R&D leader for the Dahej site not identified. A third-party listing names a Chief Tech/R&D officer but it is not a primary source and was not used.",
+    "Annual-report pct (0.61%) is as stated; recomputation gives 0.60%."
+  ],
+  "sources_tried": [
+    "https://www.nocil.com/wp-content/uploads/2026/07/Nocil-Limited-AR-2025-26_Final.pdf",
+    "https://www.nocil.com/careers/",
+    "tools/dsir_lookup.py (2017 snapshot)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "WebSearch (careers / computational chemistry; second search blocked by budget)"
+  ],
+  "prior_seed": "{\"name\":\"NOCIL\",\"scrip\":\"500730\",\"rev_cr\":1303,\"rev_basis\":\"consolidated\",\"rd_cr\":7.81,\"rd_pct\":0.61,\"fy\":\"FY2026\",\"note\":\"\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 7.81 crore includes 1.30 crore capital expenditure (revenue R&D only 6.51 crore)",
+      "R&D % of turnover is 0.61 in the AR; computed on revenue from operations it is about 0.60",
+      "Revenue is identical on standalone and consolidated basis (subsidiary PIL is tiny)",
+      "technical_problems[1] is an inference from product description, not a stated problem",
+      "Segment S2 fit is loose: NOCIL makes rubber anti-oxidants and accelerators, not photoinitiators or UV absorbers",
+      "R&D spend is small in absolute terms (about 0.6 percent of revenue) and no computational chemistry evidence was found"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

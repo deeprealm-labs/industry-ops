@@ -1,0 +1,278 @@
+{
+  "company_id": "syensqo-belgium",
+  "canonical_name": "Syensqo SA",
+  "legal_entity": "Syensqo Specialties India Private Limited",
+  "group": "B",
+  "parent": "Syensqo SA (Belgium)",
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "LiFSI lithium salts",
+        "Energain fluorinated solvents for high-voltage electrolyte",
+        "Solef PVDF cathode binders",
+        "separator coatings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2024-09/20241001_Ajedium%E2%84%A2%20PEEK%20Film%20Technology%20Named%202025%20Automotive%20News%20PACE%20Pilot%20Awards%20Finalist_EN.pdf",
+          "quote": "Further technology and products on display from Syensqo’s portfolio of advanced solutions for battery manufacturers will include LiFSI lithium salts, new Energain® fluorinated solvents for high-voltage electrolyte",
+          "as_of": "press release dated 2024-10-01 (PDF fetched 2026-11-03)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Syensqo press release of 1 Oct 2024 (PDF) contains the quote and also names Solef PVDF cathode binders and separator coatings; Syensqo itself presents these as its own battery portfolio, though the source is 2 years old."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "CYASORB UV stabilizers / light stabilizers (e.g. CYASORB UV-3529)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.syensqo.com/en/brands/cyasorb",
+          "quote": "CYASORB® UV stabilizers protect polymers from UV degradation, preserving color, gloss and durability in automotive, construction, agriculture and solar",
+          "as_of": "search-engine snippet of Syensqo brand page, seen 2026-11-03 (page itself returns HTTP 406 to automated clients, not fetched)",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "syensqo.com/en/brands/cyasorb returned HTTP 406 (bot protection) to curl; not worked around, and no alternate source for the quote was reachable."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 5762,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/Syensqo-2025-Annual-Integrated-Report.pdf",
+      "quote": "Net sales of €5,762 million in 2025 were 6% lower on a reported",
+      "as_of": "FY2025, Annual Integrated Report published 2026-03-31"
+    },
+    "note": "Parent global, continuing operations (Oil & Gas reported as discontinued operations; the Q4 2025 press release quotes pro forma net sales of EUR 6.14 billion including Oil & Gas). Segments: Materials 3,473; Performance & Care 2,008; Other Solutions 281 (EUR million). Indian subsidiary revenue not found.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual Integrated Report 2025 states net sales of EUR 5,762 million (2024: 6,162), consolidated group figure, calendar 2025."
+    }
+  },
+  "rd_spend": {
+    "value": 291,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": 5.1,
+    "evidence": {
+      "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/Syensqo-2025-Annual-Integrated-Report.pdf",
+      "quote": "Research & innovation 291 337 -13.6%",
+      "as_of": "FY2025, Annual Integrated Report published 2026-03-31"
+    },
+    "note": "Parent global (EUR million, not converted), continuing operations. Company's 'Research & innovation' KPI (note B13) = IFRS R&D costs 295 minus grants netted 25 minus D&A and impairments in R&D costs 82 plus R&I capex 52 = 291; so it mixes P&L spend and capex, excludes D&A. 5.1% of net sales of 5,762. 1,830 R&I employees. India-specific R&D spend not disclosed. EU Scoreboard files not obtainable locally (placeholder files, not real data), so no cross-check.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Note B13 shows Research & innovation EUR 291m (5.1% of net sales 5,762; 2024: 337); this is a company-defined net R&I measure (IFRS R&D 295 less grants 25 less D&A 82 plus R&I capex 52), not the plain IFRS R&D expense of 295."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Syensqo Research & Innovation centre, Vadodara",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://ssfglobal.in/industry_action/syensqo-opens-digital-hub-in-pune-to-run-global-it-and-ai-operations/",
+        "quote": "Research & Innovation center – In Vadodara focused on product development and process optimization.",
+        "as_of": "trade-press article dated 2026-02-11 (secondary source; Syensqo's own India page returns HTTP 406 to automated clients)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "SSF Global article (Pune, 11 Feb 2026) states 'Research & Innovation center - In Vadodara focused on product development and process optimization'; secondary trade source, no headcount given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "job_posting",
+        "url": "https://careers.syensqo.com/go/Internal-Careers/9443955/100/?q=&sortColumn=referencedate&sortDirection=asc",
+        "quote": "Computational Chemistry Research Intern · Computational Chemistry Research Intern China - Shanghai, CN Oct 13, 2026",
+        "as_of": "2026-10-13 (search-engine snippet of Syensqo first-party careers page; fetched copy of the page did not render this listing)",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "Careers listing page fetched OK but it only lists postings dated Oct 26 2026 onward (sorted ascending, first 100) and contains no 'Computational Chemistry Research Intern'; the claimed Oct 13 2026 Shanghai posting could not be found (page also shows an Electrochemistry Research Intern in Shanghai instead)."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.syensqo.com/en/press-release/syensqo-scale-ai-driven-discovery-and-growth-microsoft",
+        "quote": "Agentic AI delivers measurable gains in speed, cost efficiency, and innovation outcomes across R&I, sales, and commercial operations.",
+        "as_of": "press release 2026-04-27 (search-engine snippet; page returns HTTP 406 to automated clients). Generic AI, not shown to be quantum chemistry.",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "syensqo.com Microsoft press release returned HTTP 406 (bot protection); not worked around. Even if present, the quote is about agentic AI in R&I generally, not computational chemistry specifically."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Syensqo | Solvay (whole word)",
+      "n_matches": 9,
+      "note": "9 rows, 0 with spec comp-chem keywords (1 broad). Top rows are catalysis, crystallography and materials chemists, not computational chemists. Academic-biased snapshot; zero is not evidence of absence."
+    },
+    "note": "No named computational-chemistry team or software found in the 2025 Annual Integrated Report (searched for computational, molecular modelling, simulation, quantum, DFT). Only a Shanghai intern posting and a generic AI/Microsoft announcement. OpenAlex works count NOT obtained: Syensqo has no OpenAlex institution (pre-2024 papers sit under Solvay, e.g. Solvay (Belgium) I17170469, 876 total works) and the unauthenticated API returned HTTP 429 (daily budget exhausted) on 2026-11-03."
+  },
+  "technical_problems": [
+    {
+      "problem": "Durability of polymers against UV-induced degradation (light stabiliser performance in automotive, construction, agriculture and solar applications)",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.syensqo.com/en/brands/cyasorb",
+        "quote": "CYASORB® UV stabilizers protect polymers from UV degradation, preserving color, gloss and durability in automotive, construction, agriculture and solar",
+        "as_of": "search-engine snippet seen 2026-11-03 (page not fetchable, HTTP 406)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Same CYASORB brand page blocked with HTTP 406; quote could not be checked (it is a product description, so the problem is only inferred)."
+      }
+    },
+    {
+      "problem": "Electrolyte solvents that stay stable at high cell voltage (fluorinated solvents positioned for high-voltage electrolyte; oxidative stability limit of the solvent and salt system)",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2024-09/20241001_Ajedium%E2%84%A2%20PEEK%20Film%20Technology%20Named%202025%20Automotive%20News%20PACE%20Pilot%20Awards%20Finalist_EN.pdf",
+        "quote": "new Energain® fluorinated solvents for high-voltage electrolyte",
+        "as_of": "press release dated 2024-10-01"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Press release PDF contains 'new Energain fluorinated solvents for high-voltage electrolyte'; the oxidative-stability problem is an inference from product positioning but is chemically reasonable and labelled inferred_from_product (source is Oct 2024, and does not state the problem itself)."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Amlan Das",
+      "role": "managing director and country head, India",
+      "owns": null,
+      "evidence": {
+        "url": "https://gcc.economictimes.indiatimes.com/news/syensqo-expands-operations-with-new-global-capability-center-in-pune/128203042",
+        "quote": "Amlan Das, managing director and country head, India",
+        "as_of": "2026-02-11"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Economic Times GCC article (11 Feb 2026) names Amlan Das, managing director and country head, India, at the Pune GCC inauguration; role plausibly current at 9 months old."
+      }
+    },
+    {
+      "name": "Frank Bolata",
+      "role": "chief information officer",
+      "owns": "Global IT / digital systems and AI-driven analytics (Pune GCC)",
+      "evidence": {
+        "url": "https://gcc.economictimes.indiatimes.com/news/syensqo-expands-operations-with-new-global-capability-center-in-pune/128203042",
+        "quote": "Frank Bolata, chief information officer",
+        "as_of": "2026-02-11"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same article (11 Feb 2026) names Frank Bolata, chief information officer; the 'owns' field (global IT/AI at Pune GCC) fits a GCC-for-global-IT article but is not an R&D chemistry owner, so low relevance to the wedge."
+      }
+    },
+    {
+      "name": "Mike Radossich",
+      "role": "Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/Syensqo-2025-Annual-Integrated-Report.pdf",
+        "quote": "welcome our new Chief Executive Officer, Mike Radossich",
+        "as_of": "Annual Integrated Report 2025, published 2026-03-31"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual Report 2025 states Mike Radossich assumed the CEO position on 1 Jan 2026 and welcomes him as new CEO; current."
+      }
+    },
+    {
+      "name": "Dr. Cynthia Arnold",
+      "role": "Independent Director and Chair of the Remuneration Committee",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/Syensqo-2025-Annual-Integrated-Report.pdf",
+        "quote": "Dr. Arnold is a highly experienced technology executive who previously served as Chief Technology Officer of The Valspar Corporation",
+        "as_of": "Annual Integrated Report 2025, published 2026-03-31"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual Report 2025 states Dr. Cynthia Arnold, 68, has been Independent Director and Chair of the Remuneration Committee since July 2025, ex-CTO of Valspar; the quote is a bio sentence but the role is supported."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "syensqo.com HTML pages (brand pages, India page, leadership, innovation, press releases, IR page) return HTTP 406 to ordinary automated clients; treated as blocked and not circumvented. S2 evidence, the CYASORB stability problem and the Microsoft AI item rely on search-engine snippets; Syensqo PDFs on the same domain were fetchable.",
+    "Group R&D head, CTO or head of R&I and any computational chemistry or digital R&I lead not named in the Annual Integrated Report (its Executive Leadership Team pages list CEO, COO/CPO, CFO, CSO and others, none with an R&I title found). Named people listed are not owners of the wedge problems.",
+    "No India R&I headcount found; Vadodara R&I centre is evidenced only by a trade-press article (Feb 2026), not Syensqo's own page. The Pune Global Capability Centre (Feb 2026) is IT, cloud and AI analytics, not chemistry R&D.",
+    "Indian subsidiary revenue not found (not disclosed in the group report; Indian entity appears as Syensqo Specialties India Private Limited, 100% owned, in the consolidation scope list). No rating-agency rationale checked.",
+    "No S2 or S4 specific technical difficulty was found in a company-stated source (the Annual Integrated Report discusses PFAS litigation and fluorosurfactant phase-out for fluoropolymers, which is not mapped to a wedge segment and was left out). The two problems listed are inferred from product positioning only, with low confidence.",
+    "OpenAlex works count not obtained (HTTP 429 on 2026-11-03, daily unauthenticated budget exhausted); Syensqo has no OpenAlex institution, history sits under Solvay.",
+    "EU Industrial R&D Scoreboard unavailable locally (placeholder files, source returned 403 to non-browser clients); parent R&D taken from the Annual Integrated Report instead.",
+    "DSIR directory (Dec 2017 snapshot) fuzzy search for Syensqo and Solvay: no confident match; absence from a 2017 list is not evidence of no recognition.",
+    "No trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT) found in the 2025 and 2024 Annual Integrated Reports; web search budget was exhausted, so co-patents and co-papers were not searched.",
+    "Segment S2: the discovery quote on HALS chemistry was not verified by a fetched page; only the UV-stabiliser snippet is used. No photoinitiator or UV-absorber chemistry confirmed."
+  ],
+  "sources_tried": [
+    "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/Syensqo-2025-Annual-Integrated-Report.pdf",
+    "https://www.syensqo.com/sites/g/files/alwlxe161/files/2024-09/20241001_Ajedium%E2%84%A2%20PEEK%20Film%20Technology%20Named%202025%20Automotive%20News%20PACE%20Pilot%20Awards%20Finalist_EN.pdf",
+    "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-03/2025Q4-Syensqo-Webcast-Presentation.pdf",
+    "https://www.syensqo.com/sites/g/files/alwlxe161/files/2026-04/Syensqo_2024-2025_Impact_Report.pdf",
+    "https://www.syensqo.com/sites/g/files/alwlxe161/files/2025-03/Syensqo-2024-Annual-Integrated-Report.pdf",
+    "https://ml-eu.globenewswire.com/Resource/Download/7dc4149f-189d-4cda-a0aa-9c175fa70466 (Q4/FY2025 results PDF)",
+    "https://gcc.economictimes.indiatimes.com/news/syensqo-expands-operations-with-new-global-capability-center-in-pune/128203042",
+    "https://ssfglobal.in/industry_action/syensqo-opens-digital-hub-in-pune-to-run-global-it-and-ai-operations/",
+    "https://chemanager-online.com/en/news/syensqo-brings-aromatic-compounding-capability-to-india",
+    "syensqo.com HTML pages (HTTP 406)",
+    "careers.syensqo.com",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (429)",
+    "tools/dsir_lookup.py",
+    "tools/eu_scoreboard.py (data file missing)",
+    "live.euronext.com (bot_blocked)",
+    "Firecrawl (no credits)",
+    "WebSearch (budget exhausted)",
+    "TinyFish search"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 9,
+      "refuted": 0,
+      "unverifiable": 4,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D EUR 291m is Syensqo's net 'Research & innovation' measure (incl. R&I capex 52, net of grants and D&A), not IFRS R&D expense (EUR 295m); both give about 5.1%, but basis differs from other companies' R&D-expense figures.",
+      "Syensqo website (CYASORB page, Microsoft press release) blocks automated access (HTTP 406): the UV-stabiliser segment evidence, the UV-durability problem and one comp_chem signal are unverifiable.",
+      "Computational-chemistry job posting (Oct 13 2026, Shanghai intern) not found on the cited careers listing page; comp_chem evidence is thin (job unverified, AI press release generic, not computational chemistry).",
+      "Named people are executives/board (CEO, India head, CIO, remuneration chair), not owners of chemistry problems; none is a R&D or computational chemistry lead.",
+      "India R&I centre in Vadodara rests on a single third-party news article (SSF Global); no headcount."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

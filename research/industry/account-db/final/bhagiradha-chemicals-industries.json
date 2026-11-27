@@ -1,0 +1,236 @@
+{
+  "company_id": "bhagiradha-chemicals-industries",
+  "canonical_name": "Bhagiradha Chemicals & Industries Limited",
+  "legal_entity": "Bhagiradha Chemicals & Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "531719",
+    "nse_symbol": "BHAGCHEM",
+    "cin": "L24219TG1993PLC015963",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Insecticides: chlorpyrifos, fipronil, chlorantraniliprole, novaluron, ethiprole, pymetrozine, tolfenpyrad",
+        "Fungicides: azoxystrobin, trifloxystrobin, thifluzamide, picoxystrobin",
+        "Herbicides: pinoxaden, pyroxasulfone, tembotrione, sulfosulfuron, triclopyr butoxy ethyl ester",
+        "Agrochemical intermediates (e.g. 2,6-dichloroaniline)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.bhagirad.com/",
+          "quote": "Our in-house R&D teams focus on developing non-infringing, scalable, and commercially viable processes for off-patent molecules, supported by continuous process optimisation and strong scientific innovation of IICT–CSIR.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote is on the homepage and the same page's product menu lists all named insecticides/fungicides/herbicides/intermediates as products (separate from an 'Under Development' list); company self-describes as agrochemical manufacturer, though the quote itself is about R&D rather than production."
+          }
+        },
+        {
+          "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+          "quote": "Bhagiradha is globally recognised as an R&D-driven agrochemical company",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR Annexure VI; AR describes Bhagiradha as an agrochemical technicals/intermediates manufacturer with Ongole and Bheema plants, so it makes rather than distributes."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 53594.33,
+    "unit": "INR lakh",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+      "quote": "Total Revenue from operations 53,594.33 44,047.41",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+    },
+    "note": "Revenue from operations, consolidated, INR lakh (= INR 535.94 crore). Standalone FY2025-26 is INR 52,122.21 lakh. Source's own unit (lakh) kept.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 consolidated revenue from operations is 53,594.33 lakh (vs 44,047.41); standalone is 52,122.21, so the consolidated basis label is correct."
+    }
+  },
+  "rd_spend": {
+    "value": 350.2,
+    "unit": "INR lakh",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": 0.66,
+    "evidence": {
+      "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+      "quote": "Total 350.20 R&D expenditure as a percentage of total turnover 0.66%",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+    },
+    "note": "Technology Absorption annexure (Annexure VI), Rule 8(3): Capital INR 37.04 lakh + Recurring INR 313.16 lakh = Total INR 350.20 lakh (= INR 3.50 crore); recurring (revenue) R&D alone is INR 313.16 lakh. Annexure does not state standalone vs consolidated; 0.66% is as stated by the company (350.20/52,122.21 standalone turnover would give about 0.67%).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure VI states R&D total 350.20 lakh (capital 37.04 + recurring 313.16) and 0.66% of turnover; figure includes capex and is likely standalone (Board's report), basis not stated; 350.20/52,122.21=0.67% and /53,594.33=0.65%, so the printed 0.66% does not reconcile exactly to either."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "In-house R&D centre within the Ongole plant premises (recognised by Ministry of Science & Technology)",
+      "city": "Ongole (Cheruvukommupalem)",
+      "state": "Andhra Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+        "quote": "The Ministry of Science & Technology, Government of India, has recognised the company's state-of-the-art R&D centre that is located within the plant premises in Ongole.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Annexure VI states Ministry of Science & Technology recognised the R&D centre within the Ongole plant premises; Cheruvukommupalem, Ongole is the plant location per the same annexure."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Bhagiradha' (no company institution id found, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Bhagiradha&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Bhagiradha",
+      "n_matches": 0,
+      "note": "0 rows in the researcher snapshot (2026-06-04); zero is not evidence of absence."
+    },
+    "note": "Annual report and R&D page describe wet-lab process chemistry (gram to kilo scale, pilot plant) with no mention of modelling, software or computational staff. Careers page https://www.bhagirad.com/careers/ fetched 2026-11-03 showed no open roles. No job-posting search was possible (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Deep backward integration of azoxystrobin (to N-7, aiming at N-9) in multi-step complex-molecule synthesis requiring advanced process chemistry; step-wise route/process robustness is the stated challenge area (barrier-limited steps are a plausible wedge, not stated by company).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+        "quote": "backward integration of Azoxystrobin to the N-7 stage",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Source only states an achievement/ambition (azoxystrobin backward integration reached N-7, aiming at N-9), framed as a competitive strength; no technical problem or challenge is stated or implied, so the 'stated_by_company ... challenge area' wording is an inference."
+      }
+    },
+    {
+      "problem": "Safety studies and scale-up/optimisation of process technologies for generic pesticides and intermediates are listed as R&D focus areas (process thermal/reaction hazard and scale-up reliability); no specific failure is disclosed.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+        "quote": "Scale-up and optimization of process technologies - Safety studies",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Annexure VI lists 'Scale-up and optimization of process technologies' and 'Safety studies' as R&D focus areas; accurately worded as a focus area with no specific failure, but generic and weak as a pain point."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Sri. A. Arvind Kumar",
+      "role": "Executive Director & CEO",
+      "owns": "manufacturing, technology implementation, project execution",
+      "evidence": {
+        "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+        "quote": "He provides operational leadership across manufacturing, technology implementation, project execution, and business growth initiatives.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR (Jul 2026) lists Sri. A. Arvind Kumar (Anegondi) as Executive Director & CEO with the quoted operational-leadership description; role current as of FY2025-26 report, but he is not an R&D head."
+      }
+    },
+    {
+      "name": "Sri. S. Chandra Sekhar",
+      "role": "Managing Director",
+      "owns": "technology-led growth and innovation agenda",
+      "evidence": {
+        "url": "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf",
+        "quote": "He has been instrumental in driving Bhagiradha's technologyled growth, innovation agenda, and long-term strategic expansion.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR (Jul 2026) lists Sri. S. Chandra Sekhar (Singavarapu) as Managing Director with the quoted technology-led growth/innovation text (re-appointment noted in AR); role current, but not a named R&D head."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "CSIR-IICT",
+      "relation": "Company states ongoing scientific linkage/collaboration with IICT-CSIR; founder was a former IICT scientist",
+      "evidence": {
+        "url": "https://www.bhagirad.com/research-development/",
+        "quote": "BCIL maintains strong scientific linkages with the Indian Institute of Chemical Technology (IICT–CSIR) and experienced technocrats",
+        "as_of": "website page as fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "research-development page states strong scientific linkages with IICT-CSIR, and homepage/about page say the founder was a former IICT scientist."
+      }
+    },
+    {
+      "node": "IISc",
+      "relation": "Independent director Dr. G. Aruna holds MS and PhD in Chemical Engineering from IISc (board member, not R&D owner)",
+      "evidence": {
+        "url": "https://www.bhagirad.com/about-us/",
+        "quote": "She also completed her PhD in Chem. Engineering from the Indian Institute of Science.",
+        "as_of": "website page as fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "about-us page quote about Dr. G. Aruna's IISc PhD in Chemical Engineering is present; she is an independent director (a weak link, not an R&D owner)."
+      }
+    }
+  ],
+  "gaps": [
+    "Technical problems: Annual report and website describe no stability, barrier or excited-state difficulties; both listed problems are generic process-chemistry/safety areas (wedge_property other). No patent Background sections could be read: Google Patents/Lens not searched successfully (web search budget exhausted mid-task); no concall transcripts or registration documents fetched.",
+    "No named head of R&D, CTO, process development or analytical lead found in the annual report, website or patents; only CEO and MD named. Management Team / Corporate Management web pages not read in full.",
+    "R&D headcount for the Ongole centre not stated in the sources read. DSIR 2017 directory lists recognition TU/IV-RD/2515 (valid upto 31.03.2020, location Cheruvukommupalem, Ongole); current validity unverified (dsir.gov.in blocked, noted in tools README).",
+    "R&D spend basis (standalone vs consolidated) not stated in the annexure; BRSR and note to accounts not cross-checked.",
+    "Computational capability: nothing found; absence of evidence only (no job-posting search, OpenAlex has no Bhagiradha institution, researcher_db 0 rows).",
+    "Group B-type items (EU scoreboard) not applicable: Group A listed company, not in scoreboard."
+  ],
+  "sources_tried": [
+    "https://www.bhagirad.com/",
+    "https://www.bhagirad.com/research-development/",
+    "https://www.bhagirad.com/about-us/",
+    "https://www.bhagirad.com/subsidiary/",
+    "https://www.bhagirad.com/careers/",
+    "https://www.bhagirad.com/wp-content/uploads/2026/07/ar2026.pdf (annual_report.py fetch-url, rev, rd)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (annual report; patents - second search refused, budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 10,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 350.20 lakh includes capex (37.04) and is likely standalone while revenue 53,594.33 is consolidated; stated 0.66% does not reconcile exactly (0.67% standalone, 0.65% consolidated)",
+      "technical_problems[0] is a company strength (backward integration), not a stated problem; technical_problems[1] is generic R&D focus areas",
+      "No named R&D head; named people are MD and CEO only",
+      "IISc link is via an independent director only, weak trusted node"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

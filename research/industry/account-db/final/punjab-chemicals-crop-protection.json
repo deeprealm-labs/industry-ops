@@ -1,0 +1,325 @@
+{
+  "company_id": "punjab-chemicals-crop-protection",
+  "canonical_name": "Punjab Chemicals and Crop Protection Limited",
+  "legal_entity": "Punjab Chemicals and Crop Protection Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "506618",
+    "nse_symbol": "PUNJABCHEM",
+    "cin": "L24231PB1975PLC047063",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "herbicides (metamitron, ethofumesate, diflufenican, lenacil, cyanazine)",
+        "campaign products: fenpyroximate, tebuconazole, tembotrione, propiconazole",
+        "contract manufacturing of agrochemical technicals for MNCs"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.punjabchemicals.com/agrochemical/",
+          "quote": "Punjab Chemicals is manufacturing various Herbicides regularly for the last couple of decades.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Agrochemical page says the company manufactures various herbicides and lists metamitron, ethofumesate, diflufenican, lenacil, cyanazine as manufactured, plus fenpyroximate, tebuconazole, tembotrione, propiconazole on a campaign basis; AR confirms own Derabassi manufacturing of technicals."
+          }
+        },
+        {
+          "url": "https://www.punjabchemicals.com/agrochemical/",
+          "quote": "The company is associated with several Indian/Overseas based MNC’s for manufacturing of their products.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on agrochemical page (association with Indian/overseas MNCs for manufacturing of their products) and AR mentions contract manufacturing."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "pharma intermediates, fine chemicals and APIs (Lalru); gallic acid derivatives; contract manufacturing of APIs"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+          "quote": "We operate a dedicated Specialty Chemicals and API business at Lalru, manufacturing intermediates, fine chemicals and APIs for",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR business section states a dedicated Specialty Chemicals and API business at Lalru manufacturing intermediates, fine chemicals and APIs, and also gallic acid derivatives and contract manufacturing."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1029.8,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+      "quote": "Revenue from operations 27 102,980 90,052",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+    },
+    "note": "Consolidated Statement of Profit and Loss (PDF p199) states Rs 102,980 lakh = Rs 1,029.80 crore (lakh to crore only, same currency); Directors' report says consolidated revenue from operations Rs 1,030 crore. Standalone revenue from operations Rs 102,540 lakh (Rs 1,025.40 crore). Agrochemicals about 68% of standalone revenue per Directors' report (Agro Chemicals Division Rs 701 crore); not all of this is S3-specific molecule revenue.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 financial highlights show consolidated revenue from operations 102,980 INR lakh (= 1029.8 crore); standalone is 102,540 lakh, so consolidated basis is correctly labelled."
+    }
+  },
+  "rd_spend": {
+    "value": 5.94,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.58,
+    "evidence": {
+      "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+      "quote": "Total R&D Expenditure 594 464",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+    },
+    "note": "Board's Report Technology Absorption annexure, item (iv), Rs in lakh: capital expenditure 113, revenue expenditure 481, total 594 (= Rs 5.94 crore: capex Rs 1.13 crore + revenue Rs 4.81 crore); FY2024-25 total 464. Source states 0.58% of total turnover (standalone). Company says planned R&D expenditure will double over the next two years.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report (Rule 8 conservation/technology absorption) table in INR lakh shows total R&D expenditure 594 (capex 113 + revenue 481) for FY2025-26 = 5.94 crore and 0.58% of turnover; 594/102,540 standalone = 0.58% (consolidated also rounds to 0.58%)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D Centre, Derabassi (kilo lab and pilot plant)",
+      "city": "Derabassi",
+      "state": "Punjab",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "Dual R&D Centres: Derabassi & Lalru, equipped with kilo labs and pilot plants",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D table lists dual R&D centres Derabassi and Lalru with kilo labs and pilot plants; no headcount given."
+      }
+    },
+    {
+      "site": "R&D Centre, Lalru (kilo lab and pilot plant)",
+      "city": "Lalru",
+      "state": "Punjab",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "Dual R&D Centres: Derabassi & Lalru, equipped with kilo labs and pilot plants",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR statement covers the Lalru centre with kilo lab and pilot plant."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.punjabchemicals.com/research-development/",
+        "quote": "Although, R&D related to new molecules is not carried out it is actively engaged in Existing products improvement, Optimization, and Quality checks.",
+        "as_of": "Company website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "R&D page says R&D on new molecules is not carried out, only existing-product improvement/optimization/QC; consistent with no in-house computational chemistry (absence evidence, not proof)."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.punjabchemicals.com/careers/",
+        "quote": "Feel free to write to us with your ideas and bio-data at",
+        "as_of": "Company website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote is on the careers page (generic CV invitation); page has no computational/modelling postings, so it only weakly supports 'none found' and is not positive proof of absence."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Punjab Chemicals' (OpenAlex returned HTTP 429 free-budget exhausted on 2026-11-03; not retrieved)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Punjab+Chemicals&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Punjab Chemicals | Punjab Chemicals and Crop Protection | Punjab Chemicals & Crop",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "No computational chemistry team, role or modelling software found in the FY2025-26 Annual Report (rd/software/modelling grep) or on the company R&D, careers and contract-research pages. Careers page is a generic CV-upload note with no openings. Company states new-molecule R&D is not carried out; R&D is process optimisation, route redesign, impurity control, pilot scale-up. Public job-board search not done (web search budget exhausted). OpenAlex count not retrieved (429), so n_works_5y=0 is a placeholder, not a measured zero."
+  },
+  "technical_problems": [
+    {
+      "problem": "Reaction chemistry under cryogenic and high-pressure conditions is being developed for high-value, complex molecules and is still being evaluated for scalability; reaction barriers and conditions for these routes are not yet plant-ready.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "These processes are being evaluated for scalability and future commercial implementation.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR board report states cryogenic and high-pressure reaction chemistry for high-value complex molecules is being evaluated for scalability; the 'reaction barriers' phrasing is the record's interpretation, but the scale-up problem is stated."
+      }
+    },
+    {
+      "problem": "Impurity control and purification of products is an active R&D focus (product quality vs customer-defined specifications); impurity formation is a process-chemistry and stability-adjacent issue. Weak mapping to wedge.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "R&D initiatives also focused on improving product quality through better impurity control, advanced purification techniques, and enhanced process understanding.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states R&D focused on better impurity control, advanced purification and process understanding; wedge mapping is correctly flagged weak."
+      }
+    },
+    {
+      "problem": "Alternate synthesis routes are evaluated so existing products become economically viable and safer to operate (route selection and reaction conditions for existing molecules); maps loosely to barrier.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/research-development/",
+        "quote": "Alternate routes of synthesis are followed so that the product becomes economically viable and gives an edge on ease and safety of operations.",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page quote verbatim: alternate synthesis routes followed for economic viability and ease/safety of operations; a stated route-selection concern, loose fit to barrier wedge."
+      }
+    },
+    {
+      "problem": "Registered technicals (for example metamitron in Europe) must carry a full GLP dossier with five-batch analysis; batch impurity and degradation profile consistency is a regulatory-dossier concern. Inferred, weak mapping to stability.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/agrochemical/",
+        "quote": "Having complete GLP Dossier including Five batch analysis.",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote about GLP dossier with five-batch analysis exists on agrochemical page, but it is a registration credential, not a stated technical problem; batch impurity/degradation consistency concern is the record's own inference and reads as a generic regulatory item."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Shalil S Shroff",
+      "role": "Promoter Executive (Managing Director)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/board-of-directors/",
+        "quote": "Mr. Shalil S Shroff Promoter Executive (Managing Director)",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board page lists Mr. Shalil S Shroff as Promoter Executive (Managing Director); AR 2025-26 (Jul 2026) also lists him as MD."
+      }
+    },
+    {
+      "name": "Mr. Vinod Kumar Gupta",
+      "role": "Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/board-of-directors/",
+        "quote": "Mr. Vinod Kumar Gupta Chief Executive Officer",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board page lists Mr. Vinod Kumar Gupta as Chief Executive Officer; AR 2025-26 confirms CEO since Feb 2, 2021."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "alumnus in leadership bio: CEO Vinod Kumar Gupta is a Chemical Engineer from IIT Bombay (Annual Report remuneration disclosure) (table cell on PDF p114 reads as quoted; text extraction splits the cell across lines)",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "Chemical Engineer, IIT Bombay & Post Graduate Program in Management for Executives",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR remuneration table gives CEO Gupta's qualification as Chemical Engineer, IIT Bombay and PGPM IIM Ahmedabad (text split across lines)."
+      }
+    },
+    {
+      "node": "other",
+      "relation": "unnamed university collaboration stated in R&D focus areas (no institution named; not a confirmed link to NCL, ICT, IISc, IICT or an IIT)",
+      "evidence": {
+        "url": "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+        "quote": "Collaborating with universities to enhance capabilities",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D focus table says 'Collaborating with universities to enhance capabilities'; no institution named, as the record states."
+      }
+    }
+  ],
+  "gaps": [
+    "No named head of R&D, process development or analytical in the company filings or website; Annual Report senior management lists only Board and KMPs (MD, CEO, CFO, CS). Employee table lists an AVP with a PhD (Vijay Kaushik) but no function is stated, so not recorded as a named owner.",
+    "Company states new-molecule R&D is not carried out and R&D is process optimisation, route redesign and contract research: weak fit for the barrier/excited-state/stability wedge; technical problems are generic process-chemistry statements, with no explicit degradation or stability issue stated.",
+    "Patents: Google Patents query returned HTTP 503 automated-query block (not worked around); Lens.org not tried; web search budget exhausted. The Annual Report says 3 patents were filed in FY2025-26 for novel processes, but patent text and Background sections were not read.",
+    "Concall transcripts, registration documents and product-quality incidents not retrieved (web search and Firecrawl credits exhausted).",
+    "OpenAlex institution lookup returned HTTP 429 (free daily budget exhausted); paper counts not retrieved.",
+    "DSIR: dsir_lookup.py (Dec 2017 snapshot) found no confident match; absence from a 2017 list is not evidence of no recognition. Current DSIR directory blocked (HTTP 403) per tools README.",
+    "R&D headcount per site not stated in sources fetched.",
+    "Segment S3 revenue share is not isolated: Directors' report gives Agro Chemicals Division about 68% of standalone revenue, but that division includes basic chemicals (oxalates etc.) and contract manufacturing.",
+    "Trusted-node links limited to a CEO IIT Bombay degree and an unnamed 'universities' collaboration; no CSIR-NCL, ICT Mumbai or IISc co-patent or co-paper found."
+  ],
+  "sources_tried": [
+    "https://www.punjabchemicals.com/wp-content/uploads/2026/07/Annual-Report-2025-26.pdf",
+    "https://www.punjabchemicals.com/",
+    "https://www.punjabchemicals.com/research-development/",
+    "https://www.punjabchemicals.com/agrochemical/",
+    "https://www.punjabchemicals.com/board-of-directors/",
+    "https://www.punjabchemicals.com/careers/",
+    "https://www.punjabchemicals.com/processes-reactions/",
+    "https://www.punjabchemicals.com/contract-manufacturing/",
+    "https://www.punjabchemicals.com/pilot-plant-facilities/",
+    "researcher_db.py",
+    "dsir_lookup.py",
+    "openalex_company.py (HTTP 429)",
+    "patents.google.com xhr (HTTP 503 block)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 5.94 crore (594 lakh) is the company's board-report figure (standalone basis) while revenue 1029.8 crore is consolidated; 0.58% ratio holds either way",
+      "Company states it does not do new-molecule R&D; no evidence of computational chemistry; weak wedge fit",
+      "technical_problems[3] (GLP dossier) refuted as an inferred regulatory item, not a stated chemistry problem",
+      "named_people have no owned problems assigned (owns: None)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

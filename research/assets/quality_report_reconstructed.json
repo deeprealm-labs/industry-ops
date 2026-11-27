@@ -1,0 +1,1567 @@
+{
+  "timestamp": "2026-09-10T19:23:32.232598+00:00",
+  "total_records": 269774,
+  "checks": {
+    "schema": {
+      "passed": 269774,
+      "failed": 0,
+      "issues": []
+    },
+    "names": {
+      "passed": 269724,
+      "failed": 50,
+      "issues": [
+        {
+          "index": 53795,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Nuffield Advanced Physics team'",
+          "name": "Nuffield Advanced Physics team"
+        },
+        {
+          "index": 57813,
+          "severity": "warning",
+          "detail": "possible encoding issue in name: 'E. JULI\u00c3\u0081'",
+          "name": "E. JULI\u00c3\u0081"
+        },
+        {
+          "index": 60808,
+          "severity": "warning",
+          "detail": "non-person name detected: 'International Advisory Committee'",
+          "name": "International Advisory Committee"
+        },
+        {
+          "index": 72635,
+          "severity": "warning",
+          "detail": "possible encoding issue in name: 'Bjarni \u00c3\u0081sgeirsson'",
+          "name": "Bjarni \u00c3\u0081sgeirsson"
+        },
+        {
+          "index": 81862,
+          "severity": "warning",
+          "detail": "possible encoding issue in name: 'Cecilio \u00c3\u0081lvarez-Toledano'",
+          "name": "Cecilio \u00c3\u0081lvarez-Toledano"
+        },
+        {
+          "index": 159075,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Department of Materials Science'",
+          "name": "Department of Materials Science"
+        },
+        {
+          "index": 182741,
+          "severity": "warning",
+          "detail": "possible encoding issue in name: 'Marcos Flores-\u00c3\u0081lamo'",
+          "name": "Marcos Flores-\u00c3\u0081lamo"
+        },
+        {
+          "index": 188512,
+          "severity": "warning",
+          "detail": "non-person name detected: 'The EXA4MIND Consortium'",
+          "name": "The EXA4MIND Consortium"
+        },
+        {
+          "index": 189228,
+          "severity": "warning",
+          "detail": "single-character name",
+          "name": "X"
+        },
+        {
+          "index": 189681,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Abd Al-Rahman Mohammad Teama'",
+          "name": "Abd Al-Rahman Mohammad Teama"
+        },
+        {
+          "index": 193726,
+          "severity": "warning",
+          "detail": "non-person name detected: 'The MolSSI QCArchive Team'",
+          "name": "The MolSSI QCArchive Team"
+        },
+        {
+          "index": 194492,
+          "severity": "warning",
+          "detail": "non-person name detected: 'College of Nursing'",
+          "name": "College of Nursing"
+        },
+        {
+          "index": 195793,
+          "severity": "warning",
+          "detail": "non-person name detected: 'COMPLETE Team'",
+          "name": "COMPLETE Team"
+        },
+        {
+          "index": 196370,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Basov Group'",
+          "name": "Basov Group"
+        },
+        {
+          "index": 225354,
+          "severity": "warning",
+          "detail": "non-person name detected: 'LIGO Scientific Collaboration'",
+          "name": "LIGO Scientific Collaboration"
+        },
+        {
+          "index": 227834,
+          "severity": "warning",
+          "detail": "non-person name detected: 'University of California at San Diego'",
+          "name": "University of California at San Diego"
+        },
+        {
+          "index": 230320,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Department of Medical Biology'",
+          "name": "Department of Medical Biology"
+        },
+        {
+          "index": 243487,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Voting And Election Science Team'",
+          "name": "Voting And Election Science Team"
+        },
+        {
+          "index": 243693,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Yan Et Al.'",
+          "name": "Yan Et Al."
+        },
+        {
+          "index": 244307,
+          "severity": "warning",
+          "detail": "non-person name detected: 'CHARTER coordination team'",
+          "name": "CHARTER coordination team"
+        },
+        {
+          "index": 244308,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Institute for Research in Biomedicine'",
+          "name": "Institute for Research in Biomedicine"
+        },
+        {
+          "index": 244404,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Pegasus Team'",
+          "name": "Pegasus Team"
+        },
+        {
+          "index": 244417,
+          "severity": "warning",
+          "detail": "non-person name detected: 'CosmoQuest Team'",
+          "name": "CosmoQuest Team"
+        },
+        {
+          "index": 244431,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Protocols.Io Team'",
+          "name": "Protocols.Io Team"
+        },
+        {
+          "index": 244620,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Open Exeter Team'",
+          "name": "Open Exeter Team"
+        },
+        {
+          "index": 244672,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Virgo Collaboration'",
+          "name": "Virgo Collaboration"
+        },
+        {
+          "index": 244837,
+          "severity": "warning",
+          "detail": "non-person name detected: 'KAGRA Collaboration'",
+          "name": "KAGRA Collaboration"
+        },
+        {
+          "index": 244983,
+          "severity": "warning",
+          "detail": "non-person name detected: 'iMOST Team'",
+          "name": "iMOST Team"
+        },
+        {
+          "index": 245888,
+          "severity": "warning",
+          "detail": "non-person name detected: 'University of New England'",
+          "name": "University of New England"
+        },
+        {
+          "index": 246378,
+          "severity": "warning",
+          "detail": "non-person name detected: 'CC Web Team'",
+          "name": "CC Web Team"
+        },
+        {
+          "index": 247195,
+          "severity": "warning",
+          "detail": "single-character name",
+          "name": "S"
+        },
+        {
+          "index": 248015,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Imsa Biology Team'",
+          "name": "Imsa Biology Team"
+        },
+        {
+          "index": 248952,
+          "severity": "warning",
+          "detail": "non-person name detected: 'SN SciGraph Team'",
+          "name": "SN SciGraph Team"
+        },
+        {
+          "index": 249460,
+          "severity": "warning",
+          "detail": "single-character name",
+          "name": "\u6797"
+        },
+        {
+          "index": 250429,
+          "severity": "warning",
+          "detail": "non-person name detected: 'University of South Florida St. Petersburg. Research Council'",
+          "name": "University of South Florida St. Petersburg. Research Council"
+        },
+        {
+          "index": 250487,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Center for the Study of Visual Sources, Historiographical In'",
+          "name": "Center for the Study of Visual Sources, Historiographical Institute, The Univers"
+        },
+        {
+          "index": 251273,
+          "severity": "warning",
+          "detail": "non-person name detected: 'University of Northern Iowa. Department of Biology.'",
+          "name": "University of Northern Iowa. Department of Biology."
+        },
+        {
+          "index": 251619,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Center for Mathematics'",
+          "name": "Center for Mathematics"
+        },
+        {
+          "index": 251622,
+          "severity": "warning",
+          "detail": "non-person name detected: 'BioProcess Engineering Group'",
+          "name": "BioProcess Engineering Group"
+        },
+        {
+          "index": 251626,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Institute of Medical Biometry'",
+          "name": "Institute of Medical Biometry"
+        },
+        {
+          "index": 251628,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Institute of Radiation Physics'",
+          "name": "Institute of Radiation Physics"
+        },
+        {
+          "index": 251630,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Department of Microsystems Engineering'",
+          "name": "Department of Microsystems Engineering"
+        },
+        {
+          "index": 252688,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Computational Pan-Genomics Consortium'",
+          "name": "Computational Pan-Genomics Consortium"
+        },
+        {
+          "index": 252937,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Computational Biology Graduate Group'",
+          "name": "Computational Biology Graduate Group"
+        },
+        {
+          "index": 252938,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Institute on Aging'",
+          "name": "Institute on Aging"
+        },
+        {
+          "index": 253102,
+          "severity": "warning",
+          "detail": "non-person name detected: 'University of California Museum of Paleontology'",
+          "name": "University of California Museum of Paleontology"
+        },
+        {
+          "index": 253373,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Lab Plant'",
+          "name": "Lab Plant"
+        },
+        {
+          "index": 260188,
+          "severity": "warning",
+          "detail": "non-person name detected: 'The SUMMIT Consortium'",
+          "name": "The SUMMIT Consortium"
+        },
+        {
+          "index": 260516,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Scienta Team'",
+          "name": "Scienta Team"
+        },
+        {
+          "index": 261235,
+          "severity": "warning",
+          "detail": "non-person name detected: 'Latent Labs Team'",
+          "name": "Latent Labs Team"
+        }
+      ]
+    },
+    "affiliations": {
+      "passed": 233726,
+      "failed": 689,
+      "issues": [
+        {
+          "index": 111,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Marcel Reutzel",
+          "affiliation": "Department of Physics, Philipps-Universit\u00e4t Marburg, Marburg, Germany."
+        },
+        {
+          "index": 1040,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Stephen G. Bell",
+          "affiliation": "Department of Chemistry and Earth Sciences"
+        },
+        {
+          "index": 1256,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Koichi Yamashita",
+          "affiliation": "Department of Chemical System Engineering"
+        },
+        {
+          "index": 1263,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Neepa T. Maitra",
+          "affiliation": "City Univ. (CUNY), NY (United States). Dept. of Physics and Astronomy"
+        },
+        {
+          "index": 1440,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "R. Stephen Berry",
+          "affiliation": "South Carolina Department of Health and Environmental Control"
+        },
+        {
+          "index": 1678,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Dominic Alfonso",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 2116,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "James W. Evans",
+          "affiliation": "United States Department of Education"
+        },
+        {
+          "index": 3575,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "John D. Goddard",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 5051,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Philip Ball",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 5161,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Ray LaPierre",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 5541,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Carlos F. O. Graeff",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 5706,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Thomas A. Darden",
+          "affiliation": "New Mexico Department of Health"
+        },
+        {
+          "index": 6520,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Leo Brewer",
+          "affiliation": "United States Department of Commerce"
+        },
+        {
+          "index": 6651,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Andrew E. DePristo",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 7091,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "J. P. McCullough",
+          "affiliation": "United States Department of the Interior"
+        },
+        {
+          "index": 7835,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Ivan Rossi",
+          "affiliation": "Department of Medical Sciences"
+        },
+        {
+          "index": 8414,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Qi-Feng Chen",
+          "affiliation": "Guangxi Science and Technology Department"
+        },
+        {
+          "index": 9085,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Yong Han",
+          "affiliation": "United States Department of Education"
+        },
+        {
+          "index": 10605,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Armando Vieira",
+          "affiliation": "Department of Physiological Sciences"
+        },
+        {
+          "index": 10664,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Patrick Huang",
+          "affiliation": "United States Department of Health and Human Services"
+        },
+        {
+          "index": 10939,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Mikko Hakala",
+          "affiliation": "Department of Chemistry and Material Sciences"
+        },
+        {
+          "index": 11458,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Garold Murdachaew",
+          "affiliation": "Department of Chemistry and Material Sciences"
+        },
+        {
+          "index": 11809,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Thomas Stecher",
+          "affiliation": "Pennsylvania Department of Education"
+        },
+        {
+          "index": 12673,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Harpreet Singh",
+          "affiliation": "Department of Bioinformatics, Hans Raj Mahila Maha Vidyalaya, Jalandhar 144008, India"
+        },
+        {
+          "index": 13499,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Jian Li",
+          "affiliation": "Science and Technology Department of Sichuan Province"
+        },
+        {
+          "index": 13676,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Xu Hai",
+          "affiliation": "Education Department of Heilongjiang Province"
+        },
+        {
+          "index": 14273,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Holger Bock Axelsen",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 14625,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "W. A. Al-Saidi",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 14849,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Daniel Zeroka",
+          "affiliation": "United States Department of the Army"
+        },
+        {
+          "index": 15148,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "J. W. Sunier",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 15222,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Robert J. Hanrahan",
+          "affiliation": "United States Department of Energy"
+        },
+        {
+          "index": 18009,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Elliot Rossomme",
+          "affiliation": "United States Department of Agriculture"
+        },
+        {
+          "index": 19781,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Farrokh Vatan",
+          "affiliation": "United States Department of Homeland Security"
+        },
+        {
+          "index": 19961,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Robert Resnick",
+          "affiliation": "United States Department of Veterans Affairs"
+        },
+        {
+          "index": 19976,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "R. S. Bradley",
+          "affiliation": "New York City Fire Department"
+        },
+        {
+          "index": 21283,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Michael Feig",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 22173,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Di Luo",
+          "affiliation": "Shanxi Science and Technology Department"
+        },
+        {
+          "index": 24011,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Xuan-Bac Nguyen",
+          "affiliation": "Vinh Phuc Department of Health"
+        },
+        {
+          "index": 24153,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Xiao San",
+          "affiliation": "Department of Physics, Mathematics and Informatics"
+        },
+        {
+          "index": 25387,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Andrii Sokolov",
+          "affiliation": "Department of Justice"
+        },
+        {
+          "index": 25520,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Scarlett Gauthier",
+          "affiliation": "Department of National Defence"
+        },
+        {
+          "index": 26412,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Amanda E. Seedhouse",
+          "affiliation": "New South Wales Department of Health"
+        },
+        {
+          "index": 26728,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Derek Atkins",
+          "affiliation": "Indiana Department of Natural Resources"
+        },
+        {
+          "index": 27125,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Howard Alper",
+          "affiliation": "New York City Department of Health and Mental Hygiene"
+        },
+        {
+          "index": 27200,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "John Powell",
+          "affiliation": "Idaho Department of Fish and Game"
+        },
+        {
+          "index": 27753,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Paul M. Parker",
+          "affiliation": "United States Department of Veterans Affairs"
+        },
+        {
+          "index": 27775,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "T. Vladimiroff",
+          "affiliation": "United States Department of the Army"
+        },
+        {
+          "index": 28223,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Hansruedi Bircher",
+          "affiliation": "Federal Department of Defence, Civil Protection and Sports"
+        },
+        {
+          "index": 28523,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "Yuichiro Minato",
+          "affiliation": "Mississippi Department of Rehabilitation Services"
+        },
+        {
+          "index": 28591,
+          "severity": "warning",
+          "detail": "department-only affiliation (no institution)",
+          "name": "N. Re",
+          "affiliation": "Department of Space"
+        }
+      ]
+    },
+    "orcid": {
+      "passed": 148431,
+      "failed": 39,
+      "issues": [
+        {
+          "index": 101941,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000245825941'",
+          "name": "Jianzhong Wu"
+        },
+        {
+          "index": 184793,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0009-0004-3503-147'",
+          "name": "Siqi Huang"
+        },
+        {
+          "index": 224892,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000183631980'",
+          "name": "Markus Penz"
+        },
+        {
+          "index": 224893,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000224999125'",
+          "name": "Robert van Leeuwen"
+        },
+        {
+          "index": 224903,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000229021863'",
+          "name": "Alejandro Gallegos"
+        },
+        {
+          "index": 224951,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000226938537'",
+          "name": "Amanda Dumi"
+        },
+        {
+          "index": 224952,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000285010501'",
+          "name": "Shiv Upadhyay"
+        },
+        {
+          "index": 224953,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000294607975'",
+          "name": "Leonardo Bernasconi"
+        },
+        {
+          "index": 224954,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000169330989'",
+          "name": "Hyeondeok Shin"
+        },
+        {
+          "index": 224955,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000221330338'",
+          "name": "Anouar Benali"
+        },
+        {
+          "index": 224956,
+          "severity": "warning",
+          "detail": "invalid ORCID format: 's0000000191786771'",
+          "name": "Kenneth D Jordan"
+        },
+        {
+          "index": 225062,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000164101001'",
+          "name": "Johannes Allotey"
+        },
+        {
+          "index": 225063,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000221671343'",
+          "name": "Jeyan Thiyagalingam"
+        },
+        {
+          "index": 225077,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000300386030'",
+          "name": "Remco W A Havenith"
+        },
+        {
+          "index": 225163,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000184572425'",
+          "name": "Yuuichi Orimoto"
+        },
+        {
+          "index": 225164,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000251314240'",
+          "name": "Anna Pomogaeva"
+        },
+        {
+          "index": 225165,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000217055265'",
+          "name": "Kazuhiko Nakatani"
+        },
+        {
+          "index": 225166,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000152438192'",
+          "name": "Yuriko Aoki"
+        },
+        {
+          "index": 255473,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000312562396'",
+          "name": "Stijn Fias"
+        },
+        {
+          "index": 255480,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '000000015657057X'",
+          "name": "Rabeet Singh"
+        },
+        {
+          "index": 255481,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000344593613'",
+          "name": "Bikash Patra"
+        },
+        {
+          "index": 255482,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000202348831'",
+          "name": "Prasanjit Samal"
+        },
+        {
+          "index": 255485,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000278900266'",
+          "name": "A Nold"
+        },
+        {
+          "index": 255494,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000283220572'",
+          "name": "Thijs Stuyver"
+        },
+        {
+          "index": 255537,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000340847129'",
+          "name": "Juan M Lorenzi"
+        },
+        {
+          "index": 255538,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '000000030409350X'",
+          "name": "Thomas Stecher"
+        },
+        {
+          "index": 255541,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000163630374'",
+          "name": "Daniel Finkenstadt"
+        },
+        {
+          "index": 255543,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '000000018234260X'",
+          "name": "Christof Holzer"
+        },
+        {
+          "index": 255544,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '000000023633493X'",
+          "name": "Michael E Harding"
+        },
+        {
+          "index": 255545,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000250328392'",
+          "name": "Trygve Helgaker"
+        },
+        {
+          "index": 255546,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000252199328'",
+          "name": "Wim Klopper"
+        },
+        {
+          "index": 255548,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000156419458'",
+          "name": "F Libisch"
+        },
+        {
+          "index": 255550,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000197205640'",
+          "name": "Davide Pini"
+        },
+        {
+          "index": 255551,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000232832560'",
+          "name": "Markus Wei\u00dfenhofer"
+        },
+        {
+          "index": 255558,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000242219962'",
+          "name": "P T P Ryan"
+        },
+        {
+          "index": 255559,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000195389087'",
+          "name": "Z Jakub"
+        },
+        {
+          "index": 255560,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000171011055'",
+          "name": "J Balajka"
+        },
+        {
+          "index": 255561,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000324578977'",
+          "name": "G S Parkinson"
+        },
+        {
+          "index": 255562,
+          "severity": "warning",
+          "detail": "invalid ORCID format: '0000000208272022'",
+          "name": "D A Duncan"
+        }
+      ]
+    },
+    "scores": {
+      "passed": 269774,
+      "failed": 0,
+      "issues": []
+    },
+    "duplicates": {
+      "passed": 269344,
+      "failed": 430,
+      "issues": [
+        {
+          "indices": [
+            321,
+            186790
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'jun li|ministry of education' (2 records)"
+        },
+        {
+          "indices": [
+            368,
+            3271
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'mark s. gordon|iowa state university' (2 records)"
+        },
+        {
+          "indices": [
+            376,
+            10630
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'martin wolf|fritz haber institute of the max planck ' (2 records)"
+        },
+        {
+          "indices": [
+            414,
+            43306
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'fei qi|chongqing university of posts and teleco' (2 records)"
+        },
+        {
+          "indices": [
+            693,
+            78206
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'xin li|jiangnan university' (2 records)"
+        },
+        {
+          "indices": [
+            1126,
+            3377
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'hermann stoll|university of stuttgart' (2 records)"
+        },
+        {
+          "indices": [
+            1795,
+            81488
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'antonio politano|university of l'aquila' (2 records)"
+        },
+        {
+          "indices": [
+            1823,
+            12746
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'ying guo|shenyang university of technology' (2 records)"
+        },
+        {
+          "indices": [
+            1965,
+            8515,
+            8890
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'j. vogt|universit\u00e4t ulm' (3 records)"
+        },
+        {
+          "indices": [
+            2086,
+            8614
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'f. a. gianturco|universit\u00e4t innsbruck' (2 records)"
+        },
+        {
+          "indices": [
+            2179,
+            8765
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'masahiro kimura|ryukoku university' (2 records)"
+        },
+        {
+          "indices": [
+            2597,
+            131361
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'seong keun kim|korea university' (2 records)"
+        },
+        {
+          "indices": [
+            2610,
+            62069
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'qingzhu zhang|shandong university' (2 records)"
+        },
+        {
+          "indices": [
+            2619,
+            19106
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'a. k. bhatia|louisiana state university' (2 records)"
+        },
+        {
+          "indices": [
+            2704,
+            67873,
+            124067
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 's. petit|centre national de la recherche scientif' (3 records)"
+        },
+        {
+          "indices": [
+            3672,
+            22609
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'peng wang|jiangnan university' (2 records)"
+        },
+        {
+          "indices": [
+            3703,
+            86402
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'feng zhang|university of science and technology of ' (2 records)"
+        },
+        {
+          "indices": [
+            3749,
+            130131
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'zhen zhang|shanghai university' (2 records)"
+        },
+        {
+          "indices": [
+            3791,
+            18927
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'fabien gatti|centre national de la recherche scientif' (2 records)"
+        },
+        {
+          "indices": [
+            4003,
+            19124
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 's. mahapatra|university of hyderabad' (2 records)"
+        },
+        {
+          "indices": [
+            4128,
+            18541
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'alexander a. auer|max planck society' (2 records)"
+        },
+        {
+          "indices": [
+            4171,
+            8926
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'asit k. chandra|north eastern hill university' (2 records)"
+        },
+        {
+          "indices": [
+            4365,
+            44320
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'sudip pan|jilin university' (2 records)"
+        },
+        {
+          "indices": [
+            4835,
+            13898
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'kenneth r. brown|duke university' (2 records)"
+        },
+        {
+          "indices": [
+            4837,
+            45955
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'andrea morello|unsw sydney' (2 records)"
+        },
+        {
+          "indices": [
+            4940,
+            66706
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'ming gong|university of science and technology of ' (2 records)"
+        },
+        {
+          "indices": [
+            5019,
+            12781
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'naoki yamamoto|keio university' (2 records)"
+        },
+        {
+          "indices": [
+            5152,
+            132482
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'markus m\u00fcller|forschungszentrum j\u00fclich' (2 records)"
+        },
+        {
+          "indices": [
+            5167,
+            14158
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'xiu\u2010bo chen|beijing university of posts and telecomm' (2 records)"
+        },
+        {
+          "indices": [
+            5271,
+            37199
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'jian li|beijing institute of technology' (2 records)"
+        },
+        {
+          "indices": [
+            5291,
+            21749
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'junyu liu|university of pittsburgh' (2 records)"
+        },
+        {
+          "indices": [
+            5383,
+            12352,
+            66506
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'zhen wang|hefei university' (3 records)"
+        },
+        {
+          "indices": [
+            5400,
+            13140
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'tzonelih hwang|national cheng kung university' (2 records)"
+        },
+        {
+          "indices": [
+            7636,
+            7707
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 's. sharma|max-born-institute for nonlinear optics ' (2 records)"
+        },
+        {
+          "indices": [
+            7933,
+            111196
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'weile jia|institute of computing technology' (2 records)"
+        },
+        {
+          "indices": [
+            9106,
+            10144,
+            42395
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'jie yang|chinese academy of sciences' (3 records)"
+        },
+        {
+          "indices": [
+            9323,
+            10608
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'k. d. sen|university of hyderabad' (2 records)"
+        },
+        {
+          "indices": [
+            9802,
+            133227
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'm. men\u00e9ndez|universidad complutense de madrid' (2 records)"
+        },
+        {
+          "indices": [
+            9833,
+            166468
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'a. goswami|saha institute of nuclear physics' (2 records)"
+        },
+        {
+          "indices": [
+            10563,
+            41819
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'lei liu|university of science and technology of ' (2 records)"
+        },
+        {
+          "indices": [
+            10616,
+            10700
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'xiaozhe shen|slac national accelerator laboratory' (2 records)"
+        },
+        {
+          "indices": [
+            10818,
+            173401
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 's. suzuki|university of tsukuba' (2 records)"
+        },
+        {
+          "indices": [
+            11486,
+            44467
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'tariq aziz|jiangsu university' (2 records)"
+        },
+        {
+          "indices": [
+            11670,
+            69635
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'tong chen|anhui medical university' (2 records)"
+        },
+        {
+          "indices": [
+            12059,
+            166158
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'takahiro yamamoto|tokyo university of science' (2 records)"
+        },
+        {
+          "indices": [
+            12079,
+            41020
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'etsuo segawa|yokohama national university' (2 records)"
+        },
+        {
+          "indices": [
+            12123,
+            24064
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'jun li|university of science and technology of ' (2 records)"
+        },
+        {
+          "indices": [
+            12369,
+            14295
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'vedika khemani|stanford university' (2 records)"
+        },
+        {
+          "indices": [
+            12447,
+            13502
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'yulin wu|university of science and technology of ' (2 records)"
+        },
+        {
+          "indices": [
+            12473,
+            22803
+          ],
+          "severity": "warning",
+          "detail": "possible duplicate (same name+affiliation): 'jin lin|university of science and technology of ' (2 records)"
+        }
+      ]
+    },
+    "primary_fields": {
+      "passed": 108124,
+      "failed": 161650,
+      "issues": [
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'superconductivity_magnetism' in 11841 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'scientific_computing' in 11810 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'organometallic_catalysis' in 11618 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'molecular_spectroscopy_chirality' in 11500 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'zeolite_catalysis' in 11330 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'genomics_phylogenetics' in 10465 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'asymmetric_synthesis_catalysis' in 10179 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'semiconductor_materials' in 10077 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field '2d_materials' in 10054 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'solidstate_spectroscopy_crystallography' in 9988 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'quantum_computing_algorithms' in 9939 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'machine_learning_bioinformatics' in 9504 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'quantum_superfluid_dynamics' in 9438 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'quantum_electron_transport' in 8729 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'xray_diffraction_crystallography' in 8661 records"
+        },
+        {
+          "severity": "warning",
+          "detail": "unexpected primary_field 'enzyme_structure_function' in 6517 records"
+        }
+      ]
+    },
+    "country_codes": {
+      "passed": 225229,
+      "failed": 0,
+      "issues": []
+    },
+    "h_index": {
+      "passed": 249806,
+      "failed": 0,
+      "issues": []
+    },
+    "emails": {
+      "passed": 0,
+      "failed": 0,
+      "issues": []
+    },
+    "cross_source": {
+      "passed": 8409,
+      "failed": 0,
+      "issues": []
+    }
+  },
+  "summary": {
+    "total_issues": 1224,
+    "critical": 0,
+    "warning": 1224,
+    "info": 0
+  },
+  "grade": "A",
+  "top_issues": [
+    {
+      "check": "names",
+      "index": 53795,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Nuffield Advanced Physics team'",
+      "name": "Nuffield Advanced Physics team"
+    },
+    {
+      "check": "names",
+      "index": 57813,
+      "severity": "warning",
+      "detail": "possible encoding issue in name: 'E. JULI\u00c3\u0081'",
+      "name": "E. JULI\u00c3\u0081"
+    },
+    {
+      "check": "names",
+      "index": 60808,
+      "severity": "warning",
+      "detail": "non-person name detected: 'International Advisory Committee'",
+      "name": "International Advisory Committee"
+    },
+    {
+      "check": "names",
+      "index": 72635,
+      "severity": "warning",
+      "detail": "possible encoding issue in name: 'Bjarni \u00c3\u0081sgeirsson'",
+      "name": "Bjarni \u00c3\u0081sgeirsson"
+    },
+    {
+      "check": "names",
+      "index": 81862,
+      "severity": "warning",
+      "detail": "possible encoding issue in name: 'Cecilio \u00c3\u0081lvarez-Toledano'",
+      "name": "Cecilio \u00c3\u0081lvarez-Toledano"
+    },
+    {
+      "check": "names",
+      "index": 159075,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Department of Materials Science'",
+      "name": "Department of Materials Science"
+    },
+    {
+      "check": "names",
+      "index": 182741,
+      "severity": "warning",
+      "detail": "possible encoding issue in name: 'Marcos Flores-\u00c3\u0081lamo'",
+      "name": "Marcos Flores-\u00c3\u0081lamo"
+    },
+    {
+      "check": "names",
+      "index": 188512,
+      "severity": "warning",
+      "detail": "non-person name detected: 'The EXA4MIND Consortium'",
+      "name": "The EXA4MIND Consortium"
+    },
+    {
+      "check": "names",
+      "index": 189228,
+      "severity": "warning",
+      "detail": "single-character name",
+      "name": "X"
+    },
+    {
+      "check": "names",
+      "index": 189681,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Abd Al-Rahman Mohammad Teama'",
+      "name": "Abd Al-Rahman Mohammad Teama"
+    },
+    {
+      "check": "names",
+      "index": 193726,
+      "severity": "warning",
+      "detail": "non-person name detected: 'The MolSSI QCArchive Team'",
+      "name": "The MolSSI QCArchive Team"
+    },
+    {
+      "check": "names",
+      "index": 194492,
+      "severity": "warning",
+      "detail": "non-person name detected: 'College of Nursing'",
+      "name": "College of Nursing"
+    },
+    {
+      "check": "names",
+      "index": 195793,
+      "severity": "warning",
+      "detail": "non-person name detected: 'COMPLETE Team'",
+      "name": "COMPLETE Team"
+    },
+    {
+      "check": "names",
+      "index": 196370,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Basov Group'",
+      "name": "Basov Group"
+    },
+    {
+      "check": "names",
+      "index": 225354,
+      "severity": "warning",
+      "detail": "non-person name detected: 'LIGO Scientific Collaboration'",
+      "name": "LIGO Scientific Collaboration"
+    },
+    {
+      "check": "names",
+      "index": 227834,
+      "severity": "warning",
+      "detail": "non-person name detected: 'University of California at San Diego'",
+      "name": "University of California at San Diego"
+    },
+    {
+      "check": "names",
+      "index": 230320,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Department of Medical Biology'",
+      "name": "Department of Medical Biology"
+    },
+    {
+      "check": "names",
+      "index": 243487,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Voting And Election Science Team'",
+      "name": "Voting And Election Science Team"
+    },
+    {
+      "check": "names",
+      "index": 243693,
+      "severity": "warning",
+      "detail": "non-person name detected: 'Yan Et Al.'",
+      "name": "Yan Et Al."
+    },
+    {
+      "check": "names",
+      "index": 244307,
+      "severity": "warning",
+      "detail": "non-person name detected: 'CHARTER coordination team'",
+      "name": "CHARTER coordination team"
+    }
+  ]
+}

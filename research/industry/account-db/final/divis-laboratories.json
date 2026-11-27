@@ -1,0 +1,328 @@
+{
+  "company_id": "divis-laboratories",
+  "canonical_name": "Divi's Laboratories Limited",
+  "legal_entity": "Divi's Laboratories Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "L24110TG1990PLC011854",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "generic APIs (30 generic APIs)",
+        "custom synthesis of APIs and intermediates for innovator pharma",
+        "nutraceutical carotenoids and vitamins (secondary, not a wedge segment here)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+          "quote": "Divi’s Laboratories Limited is a leading manufacturer and supplier of high-quality Active Pharmaceutical Ingredients (APIs) and intermediates, serving global innovator pharmaceutical companies.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR 2025-26 company overview (leading manufacturer and supplier of APIs and intermediates for global innovators); company's own site says it is the largest API maker in 10 of the 30 generic APIs it produces; carotenoids are manufactured by it."
+          }
+        },
+        {
+          "url": "https://www.divislabs.com/pharmaceutical-company/top-pharma-company-india/",
+          "quote": "Process Development and Support Centers (PDSC), located within our manufacturing units, are responsible for developing efficient, environmentally friendly processes and scaling them from gram-scale to commercial production.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on divislabs.com top-pharma-company-india page; PDSCs sit within manufacturing units and scale gram to commercial."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 10560,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+      "quote": "Revenue from operations Standalone Consolidated 2025-26 2024-25 2025-26 2024-25 10,388 9,198 10,560 9,360",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+    },
+    "note": "Consolidated revenue from operations Rs 10,560 crore; standalone Rs 10,388 crore (Board's Report financial highlights table). Matches the prior seed value 10,560 consolidated.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 table shows revenue from operations 10,388 standalone / 10,560 consolidated (Rs crore) for 2025-26; 10,560 matches consolidated."
+    }
+  },
+  "rd_spend": {
+    "value": 92,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.89,
+    "evidence": {
+      "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+      "quote": "Capital - - Recurring 92 80 Total 92 80 0.89% 0.86% Total R&D Expenditure as a % of Sales Revenue",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+    },
+    "note": "Statutory Technology Absorption annexure (Annexure V, Board's Report): capital nil, recurring Rs 92 crore, 0.89% of sales revenue (standalone; 92/10,388 = 0.89%). Consolidated note 23(b) shows total R&D expenses Rs 101 crore (Rs 61 crore in employee benefits, Rs 40 crore in other expenses). Revenue-account expense, no R&D capex reported (capital: nil).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure V of AR 2025-26: R&D recurring Rs 92 crore, capital nil, total 92, 0.89% of sales; 92/10,388 standalone = 0.886%, so the figure and percentage are standalone."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Divi's Research Center (DRC)",
+      "city": "Hyderabad (Sanath Nagar)",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "The Company’s R&D infrastructure comprises the Divi’s Research Center (DRC) at Sanath Nagar, Hyderabad, and Process Development & Support Centres (PDSCs) located at its manufacturing facilities near Hyderabad and Visakhapatnam.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 section 2.2 states DRC at Sanath Nagar, Hyderabad plus PDSCs at manufacturing facilities near Hyderabad and Visakhapatnam."
+      }
+    },
+    {
+      "site": "Process Development & Support Centre, Unit-1 (Lingojigudem, near Hyderabad)",
+      "city": "Choutuppal / Lingojigudem (near Hyderabad)",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "Unit-1, located at village Lingojigudem in Yadadri Bhuvanagiri District near Hyderabad, Telangana State comprises:",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says Unit-1 is at Lingojigudem, Yadadri Bhuvanagiri District near Hyderabad and PDSCs are at facilities near Hyderabad; the 'Choutuppal' label is not in the quote (mandal name from outside knowledge) and PDSC-at-Unit-1 is inferred from the sentence structure."
+      }
+    },
+    {
+      "site": "Process Development & Support Centre, Unit-2 (Chippada, Visakhapatnam)",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "Unit-2, located at village Chippada, Bheemunipatnam Mandal, Visakhapatnam District, Andhra Pradesh State comprises:",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says Unit-2 is at Chippada, Bheemunipatnam Mandal, Visakhapatnam District; PDSCs located at facilities near Visakhapatnam."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Divi's Laboratories | Divis Laboratories",
+      "n_matches": 0,
+      "note": "0 affiliation rows, 0 comp-chem rows in local snapshot (2026-06-04); README says Divi's publishes little, so zero is not proof of absence."
+    },
+    "note": "No named computational chemistry team, role, software or job posting found in the FY2025-26 annual report (text search for computational, modelling, in silico, cheminformatics returned nothing) or in first-party pages fetched. A TinyFish web search for computational-chemist / molecular-modelling roles at Divi's returned only third-party pages with no Divi's posting. OpenAlex lookup failed (HTTP 429, free daily budget exhausted), so no OpenAlex count. The annual report states R&D is process development: 'Our R&D effort is driven by practical innovation. The focus is on designing processes that simplify manufacturing, reduce environmental impact and remain efficient throughout the product lifecycle.' Careers page was not read in full. DSIR directory (Dec 2017 snapshot, local file) lists Divi's Laboratories Ltd. recognition no. TU/IV-RD/1679, valid upto 31.03.2021; not current evidence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Impurity profiling and impurity control across multi-step API syntheses at scale; PDSCs run impurity profiling and the company integrates backward to control impurities (side-reaction pathways, not a predicted-property problem today).",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "The commissioning of phase I of Unit 3 at Kakinada in January 2025 strengthened the Company’s backward integration by enabling in-house production of starting materials and intermediates, improving supply assurance, cost efficiency, and impurity control.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR sentence on Kakinada Unit 3 backward integration cites impurity control, and PDSC scope lists impurity profiling; it is a generic process-chemistry theme rather than a stated failure."
+      }
+    },
+    {
+      "problem": "Process development, scale-up from gram to commercial scale, optimisation and impurity profiling for pipeline and commercial products (custom synthesis for innovators), where reaction selectivity and side-product formation set yield and impurity burden.",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.divislabs.com/pharmaceutical-company/top-pharma-company-india/",
+        "quote": "Key scope includes process optimisation, impurity profiling, pilot studies, pre-validation batches, process validation, and technology transfer.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim on company page: PDSC scope includes process optimisation, impurity profiling, pilot studies, validation; 'selectivity and side-product' wording is the record's gloss, not the source's."
+      }
+    },
+    {
+      "problem": "Carotenoid nutraceutical actives (astaxanthin, beta-carotene, lycopene, canthaxanthin, apocarotenal) are polyene chromophores whose light, oxygen and heat stability limits shelf life and formulation (inference from product class; the company page lists the products but states no stability problem).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "Portfolio includes Astaxanthin, Beta-carotene, Lycopene, Canthaxanthin, Apocarotenal and Vitamins A, D2, D3, E and K2",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Quote only lists the carotenoid and vitamin portfolio; no source states or implies a stability problem, and the record itself labels it inference from product class."
+      }
+    },
+    {
+      "problem": "Genotoxic-impurity risk management and impurity characterisation expected by regulated markets for API exports (regulatory expectation, stated in the report's industry outlook, not as a Divi's-specific failure).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "Indian manufacturers are investing in advanced technologies such as continuous flow chemistry, genotoxic risk management, and resource-efficient, green chemistries to expand the addressable opportunity set.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Quote is a sector-level outlook sentence that Indian manufacturers invest in genotoxic risk management; it does not state a Divi's-specific problem, and the record labels it an inference."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. P. Srinivasa Rao",
+      "role": "Chief Technologist – PDSC",
+      "owns": "Process Development & Support Centre (process development, scale-up, impurity profiling)",
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "3 Dr. P. Srinivasa Rao Chief Technologist – PDSC 4 Mr. M. Ramesh Babu Chief Technologist – PDSC",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 senior management list as on March 31, 2026 shows Dr. P. Srinivasa Rao, Chief Technologist - PDSC."
+      }
+    },
+    {
+      "name": "Mr. M. Ramesh Babu",
+      "role": "Chief Technologist – PDSC",
+      "owns": "Process Development & Support Centre (process development, scale-up, impurity profiling)",
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "3 Dr. P. Srinivasa Rao Chief Technologist – PDSC 4 Mr. M. Ramesh Babu Chief Technologist – PDSC",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same list shows Mr. M. Ramesh Babu, Chief Technologist - PDSC."
+      }
+    },
+    {
+      "name": "Mr. Y.T.S. Prasad",
+      "role": "Global Quality Head",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+        "quote": "5 Mr. Y.T.S. Prasad Global Quality Head",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same list shows Mr. Y.T.S. Prasad, Global Quality Head."
+      }
+    },
+    {
+      "name": "Dr. Murali K. Divi",
+      "role": "Managing Director",
+      "owns": "major technical operations",
+      "evidence": {
+        "url": "https://www.divislabs.com/api-manufacturing-company/leadership/",
+        "quote": "Dr. Divi is the Founder and Managing Director of Divi’s Laboratories Ltd. Dr. Divi oversees major technical and financial operations of the Company.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page states Dr. Murali K. Divi is Founder and MD and oversees major technical and financial operations; AR 2025-26 corporate governance also lists him as MD."
+      }
+    },
+    {
+      "name": "Mr. N.V. Ramana",
+      "role": "Executive Director",
+      "owns": "Custom manufacturing, contract research and nutraceutical ingredients development",
+      "evidence": {
+        "url": "https://www.divislabs.com/api-manufacturing-company/leadership/",
+        "quote": "he oversees all functions of Strategic planning, Sales and Marketing, Custom Manufacturing, Contract research and Nutraceutical ingredients development.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page bio matches the quote (Mr. N.V. Ramana, Executive Director, oversees custom manufacturing, contract research, nutraceuticals development); AR 2025-26 lists N.V. Ramana on the board."
+      }
+    },
+    {
+      "name": "Dr. S. Devendra Rao",
+      "role": "Whole-time Director (Manufacturing)",
+      "owns": "manufacturing operations and new projects planning",
+      "evidence": {
+        "url": "https://www.divislabs.com/api-manufacturing-company/leadership/",
+        "quote": "In his current role, he oversees the manufacturing operations, compliance of applicable laws with respect to manufacturing and quality standards, production planning, new projects planning and execution.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Annual Report dated 23 May 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page quote verbatim for Dr. S. Devendra Rao, Whole-time Director (Manufacturing); AR 2025-26 lists him on the board."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "No R&D head or digital/computational R&D owner is named in the filings or website; the PDSC Chief Technologists are the closest owners of process chemistry. Scientist headcount (~700 across four R&D centres) is stated but not split by site.",
+    "The annual report says 'four R&D centres' but names only DRC (Hyderabad) and PDSCs near Hyderabad and Visakhapatnam; the fourth (possibly Unit-3 Kakinada) is not identified, so it is omitted.",
+    "Patent Background sections not fetched: Google Patents returned HTTP 503 and Justia returned HTTP 403 to plain requests (recorded as blocked, not worked around). Search snippets only showed Divi's patents on strontium ranelate polymorph, lacosamide chiral impurity and gabapentin; no verbatim Background quote on a difficulty was obtained, so no inferred_from_patent problem is recorded.",
+    "Technical problems are weakly evidenced: the company states process and impurity work but no named barrier, excited-state or stability failure. Problem 3 (carotenoid stability) is an inference from product class; problem 4 is a regulatory expectation from the industry-outlook section, not a Divi's-specific issue.",
+    "No trusted-node links (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT co-patents, co-papers or MoUs) found on the annual report or leadership page; the only IIT mention is an independent director's M.Sc., which is not a R&D tie.",
+    "OpenAlex institution/works counts not obtained (HTTP 429, free daily budget exhausted). Local researcher_db found 0 rows. No first-party computational-chemist job posting found; careers page not read in full.",
+    "NSE symbol and BSE scrip code not stated in the annual report text searched; left null. LEI not found.",
+    "Segment S1 (pigments: carotenoids such as canthaxanthin, apocarotenal) was not recorded because the sources describe them as nutraceutical/feed ingredients, not as dyes or pigments.",
+    "DSIR: current directory blocked (HTTP 403 per tools README); the Dec 2017 snapshot lists Divi's Laboratories Ltd. (TU/IV-RD/1679, valid upto 31.03.2021), not current evidence.",
+    "EU R&D Scoreboard not applicable (Group A, and the scoreboard file is unavailable per tools README)."
+  ],
+  "sources_tried": [
+    "https://www.divislabs.com/wp-content/uploads/2026/07/Annual-Report2025-26.pdf",
+    "https://www.divislabs.com/pharmaceutical-company/top-pharma-company-india/",
+    "https://www.divislabs.com/api-manufacturing-company/leadership/",
+    "https://www.divislabs.com/investor-relations/reports-and-filings/annual-reporting/",
+    "https://www.divislabs.com/",
+    "annual_report.py rd and rev on the FY2025-26 annual report",
+    "researcher_db.py (0 rows)",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (2017 snapshot hit)",
+    "TinyFish web search (patent and job-posting queries)",
+    "patents.google.com (HTTP 503)",
+    "patents.justia.com (HTTP 403)",
+    "WebSearch (session budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"Divi's Laboratories\",\"scrip\":null,\"rev_cr\":10560,\"rev_basis\":\"consolidated\",\"rd_cr\":null,\"rd_pct\":null,\"fy\":\"FY2026\",\"note\":\"custom synthesis for 12 of top-20 pharma\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 2,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue (10,560) is consolidated but R&D spend (92 crore) and the 0.89% are standalone (against 10,388 standalone revenue); consolidated R&D intensity would be slightly lower.",
+      "R&D spend is only about Rs 92 crore recurring with no capex, and the company is a process-chemistry shop with no stated computational chemistry team.",
+      "technical_problems[2] (carotenoid stability) and [3] (genotoxic impurity risk) are inferences with no Divi's-specific source statement.",
+      "Named people are senior management/directors from the AR as on 31 March 2026; no named computational or R&D head beyond the two PDSC chief technologists."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

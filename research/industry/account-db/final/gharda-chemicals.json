@@ -1,0 +1,272 @@
+{
+  "company_id": "gharda-chemicals",
+  "canonical_name": "Gharda Chemicals Limited",
+  "legal_entity": "Gharda Chemicals Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "agrochemical technicals, intermediates and formulations (e.g. fipronil, chlorpyrifos-type insecticides, herbicides)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GhardaChemicalsLimited_November%2004_%202025_RR_381130.html",
+          "quote": "In agrochemical business, GCL is one of the few fully integrated players manufacturing from technical, intermediate to formulations.",
+          "as_of": "Crisil rationale 2025-11-04",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in Crisil 2025 rationale; supports Gharda manufacturing agrochemicals technical to formulations (fipronil is supported by its patent; chlorpyrifos/herbicide examples are not in this quote)."
+          }
+        },
+        {
+          "url": "https://www.chemeurope.com/en/companies/24070/gharda-chemicals-limited.html",
+          "quote": "Gharda Chemicals Limited (GCL), established in 1967, is a Research and Development Company manufacturing high quality Agrochemicals, High Performance Pigments, High Performance Polymers.",
+          "as_of": "chemeurope profile, fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on the chemeurope company profile (a self-description/directory page) stating Gharda manufactures agrochemicals."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "dye intermediates (benzidine homologues), phthalogen brilliant blue (Gharda blue), high-performance pigments; small share of revenue"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GhardaChemicalsLimited_November%2004_%202025_RR_381130.html",
+          "quote": "The company also manufactures pigments, plant nutrients and veterinary drugs, which account for a small share of revenues.",
+          "as_of": "Crisil rationale 2025-11-04",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote verbatim in Crisil; supports pigments manufacturing as a small share of revenue, but does not mention dyes or dye intermediates."
+          }
+        },
+        {
+          "url": "https://www.specchemonline.com/challenging-conventional-wisdom-exclusive-interview-gharda-chemicals",
+          "quote": "his research led to a landmark innovation in India – phthalogen brilliant blue, now called Gharda blue.",
+          "as_of": "SpecChem interview, c.2017-2018 (company turned 50 in 2017)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote verbatim in SpecChem interview; same article says Gharda Chemicals was first in India to manufacture benzidine homologues (direct/reactive dye intermediate), but this is a historical founder narrative (c.2017) and does not establish current dye production."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 3619,
+    "unit": "INR crore",
+    "period": "FY2024-25",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GhardaChemicalsLimited_November%2004_%202025_RR_381130.html",
+      "quote": "the company reported a healthy revenue recovery of 20% to Rs. 3,619 crores in fiscal 2025, up from Rs. 3,004 crore in fiscal 2024.",
+      "as_of": "Crisil Ratings rationale dated 2025-11-04"
+    },
+    "note": "Crisil combines GCL with subsidiaries Gujarat Insecticides Ltd, Gharda Chemicals International Inc, Gharda Australia Pty Ltd and Gharda Generics Inc, so this is a Crisil-combined figure (recorded as consolidated). Latest full year available is FY2024-25 (year to 31 Mar 2025); FY2025-26 not found. H1 FY2025-26 revenue was Rs. 2,048 crore per same document. Company is unlisted (ICRA 2024 rationale lists an IPO of GCL as a future liquidity event).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Crisil 4 Nov 2025 rationale quotes Rs 3,619 crore for FY2025 (up from 3,004 crore) and Key Financial Indicators show operating income Rs 3,619 crore; rating basis is consolidated (GIL fully consolidated), matching the stated unit/period/basis."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "GIST (Gharda Institute of Science and Technology R&D unit), DSIR-recognised in-house R&D unit",
+      "city": "Dombivli (Thane)",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "(i) GIST, Plot No.B-26 & B27/29, MIDC Indl. Estate, Dombivli (E), Thane; (ii) D-1/2 & B-1/7, MIDC Industrial Estate, Lote Parshuram, Tal. Khed, Dist. Ratnagiri;",
+        "as_of": "DSIR directory of recognised in-house R&D units, as on 31 Dec 2017 (recognition TU/IV-RD/470, valid upto 31.03.2019); not confirmed current"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "DSIR 2020 list of recognised in-house R&D units, entry 646 TU/IV-RD/470, lists Gharda Chemicals Ltd with GIST at Plot B-26 & B-27/29 MIDC Dombivli (E), Thane; however the validity column reads 31.03.2019, so recognition may have lapsed or been renewed in a later list, and the expansion of GIST is not in the source."
+      }
+    },
+    {
+      "site": "Lote Parshuram plant R&D unit (DSIR-recognised)",
+      "city": "Lote Parshuram, Khed (Ratnagiri)",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "(ii) D-1/2 & B-1/7, MIDC Industrial Estate, Lote Parshuram, Tal. Khed, Dist. Ratnagiri;",
+        "as_of": "DSIR directory of recognised in-house R&D units, as on 31 Dec 2017 (recognition TU/IV-RD/470); not confirmed current"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same DSIR entry 646 lists D-1/2 & B-1/7 MIDC Lote Parshuram, Khed, Ratnagiri as the second recognised R&D site; validity shown is 31.03.2019 so current recognition is unverified."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Gharda' (no company institution found; works count not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Gharda&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Gharda",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in local researcher snapshot (2026-06-04); zero is not proof of absence (snapshot is academic-biased)."
+    },
+    "note": "No first-party career page could be fetched (gharda.com fails TLS verification) and web search budget ran out before job-posting searches; status none_found means nothing found, not evidence of absence. Company describes its R&D as process development and reverse engineering of off-patent molecules."
+  },
+  "technical_problems": [
+    {
+      "problem": "Selective oxidation of the fipronil sulfide precursor: the molecule must remain stable under oxidation conditions while oxidation stops at the sulfoxide without leaving starting material or over-oxidising to the sulfonyl derivative; the incumbent TFA-based medium is corrosive/expensive, so Gharda sought an alternative acid medium and chose temperature for kinetics without product decomposition.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+        "quote": "Oxidation of compounds of the type of formula-ll entails several difficulties, viz., the molecule has to be stable under the conditions of oxidation, oxidation should proceed to the desired level without leaving significant starting materials unreacted and not producing excessive level of sulfonyl derivative etc.",
+        "as_of": "Patent filed 2004-11-01, granted 2007-09-14 (Indian patent record fetched 2026-11-03)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quickcompany patent (filed 2004, granted 2007) states the quoted oxidation difficulties, calls trifluoroacetic acid 'corrosive and expensive', substitutes trichloroacetic acid medium, and says temperature is chosen for reasonable kinetics without decomposing the product; it is a real chemistry problem but a ~20-year-old process patent, so it may be long solved."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Pulinattu Cherian H Joseph",
+      "role": "Inventor (named inventor on Gharda Chemicals Ltd Indian patent 'An improved process for preparation of Fipronil, an insecticide'; address given as Gharda MIDC B-27/29 Phase I, Dombivli)",
+      "owns": "Fipronil oxidation process development (inventor on patent); current role and employment not verified",
+      "evidence": {
+        "url": "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+        "quote": "PULINATTU CHERIAN H JOSEPH",
+        "as_of": "Patent filed 2004-11-01, granted 2007-09-14 (Indian patent record fetched 2026-11-03)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Inventor on Gharda patent confirmed (quickcompany lists name with Gharda Dombivli address), but the patent was filed 1 Nov 2004 and granted 2007, so current employment/role is not verifiable and the person is not a reliable current problem owner."
+      }
+    },
+    {
+      "name": "Sureshkumar Dattatraya Parkar",
+      "role": "Inventor (named inventor on Gharda Chemicals Ltd Indian patent 'An improved process for preparation of Fipronil, an insecticide'; address given as Gharda MIDC B-27/29 Phase I, Dombivli)",
+      "owns": "Fipronil oxidation process development (inventor on patent); current role and employment not verified",
+      "evidence": {
+        "url": "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+        "quote": "SURESHKUMAR DATTATRAYA PARKAR",
+        "as_of": "Patent filed 2004-11-01, granted 2007-09-14 (Indian patent record fetched 2026-11-03)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Inventor on Gharda patent confirmed (quickcompany lists name with Gharda Dombivli address), but the patent was filed 1 Nov 2004 and granted 2007, so current employment/role is not verifiable and the person is not a reliable current problem owner."
+      }
+    },
+    {
+      "name": "Shekhar Visjwanth Sathe",
+      "role": "Inventor (named inventor on Gharda Chemicals Ltd Indian patent 'An improved process for preparation of Fipronil, an insecticide'; address given as Gharda MIDC B-27/29 Phase I, Dombivli)",
+      "owns": "Fipronil oxidation process development (inventor on patent); current role and employment not verified",
+      "evidence": {
+        "url": "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+        "quote": "SHEKHAR VISJWANTH SATHE",
+        "as_of": "Patent filed 2004-11-01, granted 2007-09-14 (Indian patent record fetched 2026-11-03)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Inventor on Gharda patent confirmed (quickcompany lists name with Gharda Dombivli address), but the patent was filed 1 Nov 2004 and granted 2007, so current employment/role is not verifiable and the person is not a reliable current problem owner."
+      }
+    },
+    {
+      "name": "Pragnesh Dappatram Damania",
+      "role": "Inventor (named inventor on Gharda Chemicals Ltd Indian patent 'An improved process for preparation of Fipronil, an insecticide'; address given as Gharda MIDC B-27/29 Phase I, Dombivli)",
+      "owns": "Fipronil oxidation process development (inventor on patent); current role and employment not verified",
+      "evidence": {
+        "url": "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+        "quote": "PRAGNESH DAPPATRAM DAMANIA",
+        "as_of": "Patent filed 2004-11-01, granted 2007-09-14 (Indian patent record fetched 2026-11-03)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Inventor on Gharda patent confirmed (quickcompany lists name with Gharda Dombivli address), but the patent was filed 1 Nov 2004 and granted 2007, so current employment/role is not verifiable and the person is not a reliable current problem owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Founder Dr Keki H. Gharda (died 30 Sep 2024) was a UDCT (now ICT Mumbai) chemical engineering alumnus, taught there as visiting faculty and received its Distinguished Alumnus award; historical link from Wikipedia, not a current corporate tie.",
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/Keki_Hormusji_Gharda",
+        "quote": "Other awards include the Distinguished Alumnus award by the UDCT and the Indian Chemical Councils Lifetime Achievement Award.",
+        "as_of": "Wikipedia, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Wikipedia states the Distinguished Alumnus award by UDCT, death on 30 Sep 2024, and that he briefly taught as visiting faculty at UDCT (that last point is tagged citation needed); it is a historical founder link, not a current corporate tie, as the record itself says."
+      }
+    }
+  ],
+  "gaps": [
+    "rd_spend null: no annual report available (unlisted company; no public Technology Absorption annexure found). Only a qualitative, undated founder statement ('invests about 5-10% of its earnings in R&D', SpecChem c.2017) and a 3-5% of sales claim (Process Worldwide) exist; not recorded as values. Crisil/ICRA rationales give no R&D spend.",
+    "gharda.com (company's own site) could not be fetched: TLS certificate chain verification fails in curl and WebFetch; not worked around. Board, leadership and R&D pages therefore not read; a search snippet suggested Diwakar K. Shenoy as Executive Director - Technical and Nilesh A. Kulkarni as Executive Director - Business, but these are unverified and excluded.",
+    "Named people limited to inventors on one 2004-filed patent; current roles/employment unverified. Founder Dr Keki H. Gharda (inventor on same patent, former chairman/MD) died 30 Sep 2024 and is excluded. No head of R&D, process development or digital R&D identified.",
+    "Revenue is FY2024-25 (Crisil combined), not FY2025-26; a later Crisil/ICRA rationale may exist but web-search budget ran out. Group of Crisil-combined entities includes subsidiaries.",
+    "Technical problems: only one (inferred from fipronil patent). Gharda patents on other molecules (herbicides, polymers, pigments) were not reviewed; Google Patents assignee search not run. No stated_by_company technical problems found; Crisil mentions regulatory capex but no technical detail.",
+    "DSIR: found in Dec 2017 directory only (recognition TU/IV-RD/470, valid upto 31.03.2019); current directory blocked (403) so current recognition status unknown. R&D headcount per site not stated; a SpecChem interview says 'over 200 research scientists and engineers' company-wide (c.2017), not per site.",
+    "Polymer business (Solvay acquired Gharda's specialty polymers business per chemeurope news headline) is outside the five segments; scope of retained polymer activity (Panoli polymer capex mentioned by Crisil) not examined.",
+    "Comp-chem: no first-party career page or job postings reviewed; web search budget exhausted. OpenAlex has no Gharda institution; researcher snapshot 0 rows.",
+    "Trusted-node links: no co-patent or co-paper with NCL, IICT, IISc or IITs found (not searched thoroughly); ICT link is historical via deceased founder.",
+    "EU Scoreboard not applicable (Group A, unlisted)."
+  ],
+  "sources_tried": [
+    "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/GhardaChemicalsLimited_November%2004_%202025_RR_381130.html",
+    "https://www.chemeurope.com/en/companies/24070/gharda-chemicals-limited.html",
+    "https://www.specchemonline.com/challenging-conventional-wisdom-exclusive-interview-gharda-chemicals",
+    "https://quickcompany.in/patents/an-improved-process-for-preparation-of-fipronil-an-insecticide",
+    "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+    "https://en.wikipedia.org/wiki/Keki_Hormusji_Gharda",
+    "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/124675",
+    "https://www.process-worldwide.com/dr-gharda-talks-about-gharda-chemicals-contribution-to-the-indian-chemical-industry-a-304255",
+    "https://gharda.com/company-profile (TLS failure)",
+    "https://www.gharda.com/ (TLS failure)",
+    "https://patents.google.com/patent/US4307041/en (not Gharda)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "Firecrawl (out of credits)",
+    "WebSearch (budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 9,
+      "refuted": 0,
+      "unverifiable": 4,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "All four named people are inventors on a 2004-filed (granted 2007) fipronil patent; no current role or R&D ownership verified, do not treat as current contacts",
+      "Technical problem is from a 2004-2007 patent (TFA to TCA substitution in fipronil sulfide oxidation) and may be long solved",
+      "DSIR recognition list entry shows validity to 31.03.2019; current recognition of the Dombivli and Lote Parshuram R&D units is unverified",
+      "Dyes/OLED segment (S1) rests on pigments as a small revenue share and a historical founder narrative; current dye/intermediate production not confirmed",
+      "Revenue Rs 3,619 crore is Crisil operating income on a consolidated basis (includes Gujarat Insecticides); R&D spend is null",
+      "Trusted-node link is the late founder's alumni tie to ICT/UDCT, not a current relationship"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

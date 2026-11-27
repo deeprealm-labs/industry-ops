@@ -1,0 +1,295 @@
+{
+  "company_id": "upl",
+  "canonical_name": "UPL Limited",
+  "legal_entity": "UPL Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "512070",
+    "nse_symbol": "UPL",
+    "cin": "L24219GJ1985PLC025132",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "post-patent crop-protection actives (herbicides, fungicides, insecticides)",
+        "new active ingredient pipeline (e.g. cyproflanilide)",
+        "agrochemical intermediates (continuous phosgenation / flow chemistry)",
+        "speciality chemicals (chelating agent, corrosion inhibitor, flame retardant, dye/pigment raw material)",
+        "formulations, adjuvants and surfactants",
+        "biologicals (NPP: biocontrol, biostimulants)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+          "quote": "Successfully initiated commercial production of a portfolio of key post patent herbicides, fungicides, and insecticides",
+          "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in the Board report technology absorption section: company initiated commercial production of post-patent herbicides, fungicides, insecticides (manufacturing, not distribution)."
+          }
+        },
+        {
+          "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+          "quote": "The Company’s R&D centers have developed and optimized innovative process technologies for multiple pesticidal active ingredients",
+          "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim; R&D centres developed process technologies for multiple pesticidal active ingredients."
+          }
+        },
+        {
+          "url": "https://www.upl-ltd.com/innovation/research-and-development",
+          "quote": "our development pipeline includes new and differentiated products based on innovative molecules and active ingredients",
+          "as_of": "UPL R&D web page (fetched 2026-11-03; page shows reports dated up to 29 Jul 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears on UPL R&D web page (new molecules/active ingredients in development pipeline)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 51839,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+      "quote": "Total Revenue from operations 51,839 46,637",
+      "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+    },
+    "note": "Consolidated revenue from operations FY2025-26 INR 51,839 crore vs 46,637 crore in FY2024-25 (Board's Report p.66 and consolidated statement of P&L). Standalone (UPL Limited only) revenue from operations is INR 5,748 crore (FY2024-25: 5,330). Group is global (UPL Corporation, Advanta seeds etc.); the Indian-parent standalone figure is about 11 percent of consolidated.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY26 consolidated Note 28 shows total revenue from operations 51,839 (46,637 prior) in Rs crore; standalone is 5,748, so the consolidated basis is right."
+    }
+  },
+  "rd_spend": {
+    "value": 1534,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 2.95,
+    "evidence": {
+      "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+      "quote": "Capital 17 18 95 59 Recurring 87 79 1,439 1,154 Total 104 97 1,534 1,213 1.80% 1.82% 2.95% 2.60%",
+      "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+    },
+    "note": "Annexure 5 to the Board's Report (Rule 8(3) Technology Absorption), R&D Expenditure table (INR crore). Column order Standalone FY25-26, FY24-25, Consolidated FY25-26, FY24-25. Consolidated FY2025-26 = capital 95 + recurring 1,439 = 1,534 (2.95 percent of turnover; FY2024-25 1,213, 2.60 percent). Standalone UPL Limited = capital 17 + recurring 87 = 104 (1.80 percent). Consolidated R&D is global (crop protection, seeds, biologicals); not India-only. CAUTION: the Business model page of the same report separately shows 'INR 107 crore R&D expenditure', a figure that does not reconcile to either column of the annexure; basis unexplained, so the annexure table is used.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report R&D table gives consolidated total 1,534 crore for FY25-26 (standalone 104) at 2.95% of turnover; 1534/51839 computes to 2.96%, consistent with rounding/denominator."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Global OpenAg R&D Station Pune (25-acre research hub, crop testing and advanced labs)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.upl-ltd.com/innovation/research-and-development",
+        "quote": "Global OpenAg R&D Station Pune, India 25-acre research hub offers extensive crop testing, from soybeans to grapes, with 400 field trials and advanced labs",
+        "as_of": "UPL R&D web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim on UPL R&D page; note it is a field-trial/crop-testing station with labs, not a chemistry synthesis lab."
+      }
+    },
+    {
+      "site": "Global OpenAg R&D Station Karnal (13-acre station; rice and wheat trials)",
+      "city": "Karnal",
+      "state": "Haryana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.upl-ltd.com/innovation/research-and-development",
+        "quote": "Global OpenAg R&D Station Karnal, India 13-acre station with yearly rice and wheat trials",
+        "as_of": "UPL R&D web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim on UPL R&D page; Karnal is a rice/wheat field trial station, not chemistry R&D."
+      }
+    },
+    {
+      "site": "NPP biosolutions laboratory, Bangalore (microbial fermentation)",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.upl-ltd.com/innovation/research-and-development",
+        "quote": "Laboratory Bangalore, India NPP owns the proprietary technology of microbial fermentation",
+        "as_of": "UPL R&D web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears on UPL R&D page (NPP Laboratory Bangalore, microbial fermentation); a biologicals lab, not small-molecule chemistry."
+      }
+    },
+    {
+      "site": "DSIR-recognised in-house R&D unit incl. Plot 3-11 GIDC (chemistry R&D / registered-office plant)",
+      "city": "Vapi",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "1883. TU/IV-RD/230 UPL Ltd. (i) Plot No.3-11, GIDC,",
+        "as_of": "DSIR Directory of Recognised In-House R&D Units, as on 31 Dec 2017; recognition valid upto 31.03.2020 (historic, not confirmed current)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "DSIR directory entry 1883 TU/IV-RD/230 UPL Ltd lists Plot 3-11 GIDC Vapi as unit (i); but the directory is dated Dec 2017 with recognition valid to 31.03.2020, so current recognition is not shown."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "Integrating advanced AI tools into the R&D workflow for enhancing data driven decision making, accelerating innovation, and improving research productivity.",
+        "as_of": "FY2025-26 Annual Report",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim in AR26 Board report; it shows only generic AI tools in R&D workflow, which supports signals_only and not a computational chemistry team."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "raw_affiliation_strings.search:\"UPL Limited\" AND (density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics), from 2021-11-03",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/works?filter=raw_affiliation_strings.search:%22UPL%20Limited%22,from_publication_date:2021-11-03,default.search:%22density%20functional%20theory%20OR%20molecular%20dynamics%20OR%20quantum%20chemistry%20OR%20cheminformatics%22&per-page=5"
+    },
+    "researcher_db": {
+      "pattern": "UPL Limited / UPL Ltd / UPL (whole-word)",
+      "n_matches": 0,
+      "note": "0 rows for all three patterns (snapshot 2026-06-04); zero is not evidence of absence."
+    },
+    "note": "Only a generic AI-in-R&D statement; no named computational-chemistry team, role or modelling software found in the annual report or R&D web page. OpenAlex has no UPL company institution; a raw-affiliation search for 'UPL Limited' finds 9 works since 2021-11-03 in total (e.g. PBPK modelling of 3-chloroallyl alcohol, wastewater analytics), none in the comp-chem query. First-party careers page (be-part-of-team-upl) shows no computational-chemist posting in fetched HTML; its job listings may be JS-loaded, so postings were not checked in a job board. Status is signals_only, closer to none_found than in_house."
+  },
+  "technical_problems": [
+    {
+      "problem": "Commissioning and scale-up of continuous phosgenation for the key intermediate 3,4-dichlorophenyl isocyanate (3,4-DCPI): imported technology not yet fully absorbed; plant under commissioning with stabilisation expected Aug-Sep 2026. Hazardous reaction engineering (barrier/thermal safety side) rather than a molecular-property question; mapped as other.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "the technology has not yet been fully absorbed",
+        "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR26 states the imported continuous phosgenation technology for 3,4-DCPI is under commissioning and not yet fully absorbed, with stabilisation expected Aug-Sep 2026; that date has already passed as of 2026-11-03 so status may be stale."
+      }
+    },
+    {
+      "problem": "Registration of agrochemical actives requires chemistry, toxicology and environmental-safety data for global product registrations; EU residue limits (MRLs) and bans are pushing out older actives, so residue/environmental-degradation behaviour of an active and its metabolites gates market access. Inferred from regulation, not stated as a UPL problem.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "generating high quality chemistry data, efficacy, toxicology, and environmental safety data required for global product registrations",
+        "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote only says the R&D function generates chemistry/efficacy/toxicology/environmental data for registrations, which is a routine regulatory activity; it does not state or imply a residue/degradation technical problem at UPL."
+      }
+    },
+    {
+      "problem": "EU permanent ban on neonicotinoid seed treatments and strict EU MRLs force replacement of phased-out actives (spinosad, diamides etc.); in-house need to design/select replacements with acceptable persistence and residue. Inferred from regulation.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "Strict EU Maximum Residue Limits (MRLs) leading to East African export horticulturists shift from phased-out, low-cost AIs to premium",
+        "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Source EU-MRL passage concerns East African horticulture exporters shifting away from phased-out AIs (customer behaviour); the AR names spinosad/diamides as alternatives, not as phased-out actives, and states no UPL replacement-design problem."
+      }
+    },
+    {
+      "problem": "Combination and pre-mix crop-protection formulations need chemical/physical compatibility of mixed actives and adjuvants (mix compatibility is a stated market requirement for advanced formulations); chemical stability of co-formulated actives is therefore a likely formulation problem. Inferred from product type.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "advanced formulation technologies that deliver greater efficacy, mix compatibility and sustainability",
+        "as_of": "FY2025-26 (UPL Annual Report 2025-26, year ended 31 March 2026; AGM notice/report dated June 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim as a market trend that advanced formulations deliver mix compatibility; the stability problem is an explicit inference from product type, not a UPL-stated problem, so treat as low confidence."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Paresh Talati",
+      "role": "Global Head of Chemistry R&D",
+      "owns": "chemistry R&D function (agrochemical active and intermediate process chemistry)",
+      "evidence": {
+        "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+        "quote": "Mr. Paresh Talati Global Head of Chemistry R&D",
+        "as_of": "FY2025-26 Annual Report, Corporate Governance report, Information on Senior Management (p.84)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR26 lists Mr. Paresh Talati as Global Head of Chemistry R&D among senior management personnel as on March 31, 2026, with no cessation footnote; source is recent."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none found in the annual report text (only generic 'collaboration with Universities, Government organizations and National Laboratories') or the R&D web page; patent and paper co-authorship was not checked because Google Patents returned a 503 automated-query block and Lens.org was not tried; web-search and Firecrawl budgets were exhausted this session.",
+    "Technical problems: UPL's annual report discloses almost no molecule-level chemistry difficulty. Only one problem is stated by the company (3,4-DCPI phosgenation commissioning, wedge 'other'); the three stability-mapped items are inferences from regulation/product text. Patent Background sections (a better source) could not be fetched. Generic risks (China generics, pricing, bans as market effects) were deliberately excluded.",
+    "Revenue basis: consolidated INR 51,839 crore is group-wide; the Indian standalone entity is INR 5,748 crore. R&D 1,534 crore is also global consolidated; India-only R&D spend is not disclosed (standalone 104 crore is UPL Limited, which includes the Indian chemistry R&D). The annual report's Business model page shows 'INR 107 crore R&D expenditure' that does not reconcile with the annexure; unexplained.",
+    "R&D headcount per India site not stated; group-level '1,000+ R&D team', '57 R&D facilities' and '>3,200 patents granted' appear in the Business model page of the annual report (global, not India). The Vapi unit is from the DSIR Dec-2017 directory only (also lists Ankleshwar, Thane, Bangalore ARS and seed centres; valid upto 31.03.2020); current DSIR directory is blocked (HTTP 403) so current recognition is unconfirmed. Indian chemistry R&D sites (Vapi/Ankleshwar/Thane) are not named on the current UPL R&D web page, which lists Ankleshwar only as a technical manufacturing facility.",
+    "Other named R&D people (CTO, process development, analytical, digital R&D heads, India site heads) not found in the annual report or website; Toshan Tamhane (COO, UPL Group) and others in senior management are commercial/operations roles and were not recorded as problem owners.",
+    "Job postings: only the first-party careers page was checked (no computational-chemistry posting visible in static HTML); LinkedIn and job boards not accessed per rules.",
+    "BSE scrip 512070 and NSE symbol UPL are taken from the task's listing hint; the annual report states listing on BSE and NSE and ISIN INE628A01036 but its scrip-code table did not extract in text. LEI not found."
+  ],
+  "sources_tried": [
+    "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+    "https://www.upl-ltd.com/innovation/research-and-development",
+    "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+    "https://www.upl-ltd.com/investors/annual-reports (IR page; used to find the PDF link)",
+    "https://www.upl-ltd.com/team-upl/be-part-of-team-upl (careers)",
+    "https://www.upl-ltd.com/downloads/Responsible_Artificial_Intelligence_Program.pdf",
+    "tools/researcher_db.py; tools/dsir_lookup.py (2017 snapshot); OpenAlex institutions and works API",
+    "Google Patents xhr query (HTTP 503 automated-query block, not worked around)",
+    "WebSearch (budget exhausted after first query); Firecrawl (out of credits)"
+  ],
+  "prior_seed": "{\"name\":\"UPL\",\"scrip\":\"512070\",\"rev_cr\":51839,\"rev_basis\":\"consolidated\",\"rd_cr\":1534,\"rd_pct\":2.95,\"fy\":\"FY2026\",\"note\":\"consolidated R&D; 3,200 patents granted; 1,000+ R&D team (earlier dossier)\"}  -- revenue, R&D and percent confirmed from the annual report; patents and R&D team confirmed on the Business model page",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 13,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 51,839 cr and R&D 1,534 cr are both consolidated (standalone is 5,748 and 104); R&D % 2.95% is consolidated turnover basis",
+      "technical_problems[1] and [2] refuted: generic regulatory/market text, not UPL-stated technical problems; [2] also mis-describes spinosad as phased-out",
+      "technical_problems[0] stabilisation date Aug-Sep 2026 has passed as of 2026-11-03; status stale",
+      "India R&D sites listed are mostly field-trial stations and a biologicals lab, not small-molecule chemistry labs; DSIR recognition source is a 2017 directory valid to 2020",
+      "No evidence of an in-house computational chemistry team; only generic AI-in-R&D statement"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

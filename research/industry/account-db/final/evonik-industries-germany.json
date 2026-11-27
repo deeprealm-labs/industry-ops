@@ -1,0 +1,378 @@
+{
+  "company_id": "evonik-industries-germany",
+  "canonical_name": "Evonik Industries AG",
+  "legal_entity": "Evonik India Pvt. Ltd.",
+  "group": "B",
+  "parent": "Evonik Industries AG (Germany)",
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Creavis next-generation battery additives",
+        "solid-polymer electrolyte additives",
+        "electrolyte additives for electrochemical stability",
+        "sustainable binder materials",
+        "AEROXIDE fumed metal oxides",
+        "TEGO SURTEN E process enablers"
+      ],
+      "evidence": [
+        {
+          "url": "https://publications.evonik.com/en/innovation/success-stories/current-projects/future-mobility/paving-the-way-of-electromobility-265345.html",
+          "quote": "Creavis is also developing electrolyte additives that boost the durability and longevity of batteries. These additives enhance the electrochemical stability of the electrolyte,",
+          "as_of": "web page, undated (battery success story; mentions 2023 EV sales)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found on Evonik's battery page; Creavis is 'developing' electrolyte additives (R&D stage, not stated as commercial); AEROXIDE and TEGO SURTEN E are named on the same page as battery materials."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "TEGO Photoinitiator A 18 (radical UV-curing photoinitiator for TEGO RC Silicones)",
+        "bisacyldigermane visible-light photoinitiators (Creavis paper with TU Graz)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.evonik.com/en/products/ou/pr_52014124.html",
+          "quote": "TEGO® Photoinitiator A 18 is a highly efficient, solvent-free photoinitiator, which very effectively meets the requirements of TEGO® RC Silicones when cured by UV radiation",
+          "as_of": "web page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Evonik product page for TEGO Photoinitiator A 18 contains the quote; it is Evonik's own product (UV photoinitiator for its RC silicones)."
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1002/cptc.202200107",
+          "quote": "The target compounds were further analyzed via UV/Vis absorption spectroscopy and their longest wavelength absorptions were assigned by DFT calculations. Moreover, we determined the activity of our new photoinitiators by photolysis experiments (photobleaching).",
+          "as_of": "published 2022-05-06",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "OpenAlex abstract contains the quote; Creavis (Evonik Operations GmbH) authors co-wrote the 2022 bisacyldigermane photoinitiator paper led by TU Graz, so it is research collaboration, not a commercial product."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 14069,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.evonik.com/content/dam/evonik/documents/Evonik_Financial_and_Sustainability_Report_2025.pdf",
+      "quote": "The Evonik Group’s sales declined by 7 percent to € 14,069 million.",
+      "as_of": "FY2025, report published 2026-03-04"
+    },
+    "note": "Parent global sales, not India. Group-wide, all segments; the S2/S4 share is not disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Quote found verbatim in the FY2025 Financial and Sustainability Report (sales EUR 14,069 million, -7%, Group consolidated)."
+    }
+  },
+  "rd_spend": {
+    "value": 418,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": 3.0,
+    "evidence": {
+      "url": "https://www.evonik.com/content/dam/evonik/documents/Evonik_Financial_and_Sustainability_Report_2025.pdf",
+      "quote": "R&D expenses totaled € 418 million in 2025. The ratio of R&D expenses to sales was unchanged at 3.0 percent.",
+      "as_of": "FY2025, report published 2026-03-04"
+    },
+    "note": "Parent global (EUR million, not converted); P&L R&D expenses of the Evonik Group; ~2,450 R&D employees at 40+ locations; ~82% operational businesses, ~15% Creavis. Capex vs revenue split not given in this line. EU Scoreboard CSV not available locally, so not cross-checked. India-specific R&D spend not disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Report p.40 states R&D expenses EUR 418 million in 2025 and a 3.0% ratio to sales; 418/14,069 = 2.97%, consistent."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Evonik India Research Center / Innovation and Application Technology lab",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.evonik.com/en/careers/global-work-culture/asia/india.html",
+        "quote": "Evonik India has a state-of-the-art Research Center in India based at Thane, occupying an area of approx. 12,000 square feet for R&D and Applications Support for the range of Evonik products.",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Evonik India page states the Thane Research Center (approx. 12,000 sq ft) and separately calls it the 'Innovation and Application Technology lab based at Thane'; headcount not stated."
+      }
+    },
+    {
+      "site": "Evonik innovation hub, Mumbai (research on pharma formulations, oil/lubricant catalysts, construction and agriculture applications)",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.evonik.com/content/dam/evonik/documents/Evonik_Financial_and_Sustainability_Report_2025.pdf",
+        "quote": "Mumbai (India): research focusing on formulations for the pharmaceuticals industry, catalysts for oils and lubricants, and the development of applications for construction and agriculture,",
+        "as_of": "FY2025 (published 2026-03-04)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Report p.40-41 lists 'Mumbai (India): research focusing on formulations for the pharmaceuticals industry, catalysts for oils and lubricants... construction and agriculture' as an innovation hub; may be the same operation as Thane, so avoid double counting."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "paper",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1021/acscatal.4c06818",
+        "quote": "In this work, the mechanism for the methanol-to-syngas reaction catalyzed by a Ru-PNP complex was studied using density functional theory.",
+        "as_of": "published 2025-03-12; author affiliation Evonik Oxeno GmbH & Co. KG, Marl (Jiali Liu, Robert Franke)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "OpenAlex abstract (ACS Catal. 2025) contains the DFT quote; first author Jiali Liu and Robert Franke are affiliated with Evonik Oxeno GmbH & Co. KG, a genuine in-house computation signal."
+        }
+      },
+      {
+        "kind": "paper",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/cptc.202200107",
+        "quote": "The target compounds were further analyzed via UV/Vis absorption spectroscopy and their longest wavelength absorptions were assigned by DFT calculations. Moreover, we determined the activity of our new photoinitiators by photolysis experiments (photobleaching).",
+        "as_of": "published 2022-05-06; Evonik Operations GmbH, Creavis (Odo Wunnicke, David Bléger); DFT done at TU Graz",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "Quote is in the abstract but nothing says Evonik did the DFT; the paper is TU Graz-led and the theoretical chemistry authors (Gescheidt, Kelterer, Glotz) are at Graz, so attribution to Evonik cannot be established."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution Evonik (Germany) I200439574; works 5y: density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 65,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI200439574%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Evonik",
+      "n_matches": 16,
+      "note": "16 rows with Evonik affiliation; 0 with spec comp-chem keywords (2 on broad count); snapshot 2026-06-04, academic-biased."
+    },
+    "note": "Evonik authors co-publish DFT/microkinetic work (Evonik Oxeno with Univ. Oslo, Ruhr-Univ. Bochum Theoretical Chemistry) and photoinitiator work with TU Graz theory group, so computation is used, partly via academic partners. No named in-house computational chemistry team, role or software was found on fetched first-party pages; job-posting search could not be run (web search budget exhausted). Status kept at signals_only, not in_house."
+  },
+  "technical_problems": [
+    {
+      "problem": "Liquid battery electrolytes are volatile in thermal runaway and limit use of high-performance actives such as lithium metal (thermal/chemical stability of the electrolyte)",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://publications.evonik.com/en/innovation/success-stories/current-projects/future-mobility/paving-the-way-of-electromobility-265345.html",
+        "quote": "Traditional liquid electrolytes in batteries limit the choice of high-performance active materials, such as lithium metal, are prone to leakage, and can become volatile in the event of a thermal runaway, posing significant safety risks.",
+        "as_of": "web page, undated"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim in Evonik's battery page; electrolyte volatility/thermal runaway and limits on lithium-metal use are a technical stability problem stated by the company."
+      }
+    },
+    {
+      "problem": "Electrochemical stability window of the electrolyte limits which high-performance active materials can be used; additives are being developed to widen it",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://publications.evonik.com/en/innovation/success-stories/current-projects/future-mobility/paving-the-way-of-electromobility-265345.html",
+        "quote": "These additives enhance the electrochemical stability of the electrolyte, allowing for the use of active materials with higher performance and resulting in longer battery life.",
+        "as_of": "web page, undated"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; the limit on electrochemical stability window is implied by 'allowing for the use of active materials with higher performance', though it is framed as marketing benefit."
+      }
+    },
+    {
+      "problem": "Ionic conductivity of solid-polymer electrolytes is traditionally low (transport, not directly barrier/stability; additives aim to raise conductivity and mechanical stability)",
+      "wedge_property": "other",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://publications.evonik.com/en/innovation/success-stories/current-projects/future-mobility/paving-the-way-of-electromobility-265345.html",
+        "quote": "However, ionic conductivity in solid-polymer electrolytes has traditionally been low.",
+        "as_of": "web page, undated"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim; low ionic conductivity of solid-polymer electrolytes is stated, a transport rather than barrier/stability problem as the claim itself notes."
+      }
+    },
+    {
+      "problem": "Designing visible-light photoinitiators: longest-wavelength absorption (excited state) and photobleaching/radical-pathway activity of new bisacyldigermane compound class had to be assigned by DFT and photolysis",
+      "wedge_property": "excited_state",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/cptc.202200107",
+        "quote": "The target compounds were further analyzed via UV/Vis absorption spectroscopy and their longest wavelength absorptions were assigned by DFT calculations. Moreover, we determined the activity of our new photoinitiators by photolysis experiments (photobleaching).",
+        "as_of": "published 2022-05-06 (paper by Evonik Creavis and TU Graz authors; inferred, not a stated difficulty)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The abstract only describes routine characterisation (UV/Vis, DFT assignment, photolysis) in a TU Graz-led paper; it does not state or imply an unsolved technical problem for Evonik, so this is a methods description relabelled as a problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Odo Wunnicke",
+      "role": "Author affiliated with Evonik Operations GmbH, Creavis, Marl (title not stated)",
+      "owns": "photoinitiator research at Creavis (author of bisacyldigermane photoinitiator paper)",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/cptc.202200107",
+        "quote": "The target compounds were further analyzed via UV/Vis absorption spectroscopy and their longest wavelength absorptions were assigned by DFT calculations. Moreover, we determined the activity of our new photoinitiators by photolysis experiments (photobleaching).",
+        "as_of": "published 2022-05-06; affiliation per OpenAlex record"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Wunnicke is a 2022 co-author with Evonik Creavis affiliation per OpenAlex metadata but the quote does not name him, no role/title is given, the source is 4+ years old, and the web search to confirm current role could not be run (tool credits exhausted)."
+      }
+    },
+    {
+      "name": "David Bléger",
+      "role": "Author affiliated with Evonik Operations GmbH, Creavis, Marl (title not stated)",
+      "owns": "photoinitiator research at Creavis (author of bisacyldigermane photoinitiator paper)",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/cptc.202200107",
+        "quote": "The target compounds were further analyzed via UV/Vis absorption spectroscopy and their longest wavelength absorptions were assigned by DFT calculations. Moreover, we determined the activity of our new photoinitiators by photolysis experiments (photobleaching).",
+        "as_of": "published 2022-05-06; affiliation per OpenAlex record"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Bléger is a 2022 co-author with Evonik Creavis affiliation per OpenAlex metadata but the quote does not name him, no role/title is given, the source is 4+ years old, and current employment could not be checked."
+      }
+    },
+    {
+      "name": "Robert Franke",
+      "role": "Author affiliated with Evonik Oxeno GmbH & Co. KG, Marl, and Ruhr-Universitat Bochum Theoretical Chemistry (title not stated)",
+      "owns": "computational catalysis / DFT mechanism work at Oxeno",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1021/acscatal.4c06818",
+        "quote": "In this work, the mechanism for the methanol-to-syngas reaction catalyzed by a Ru-PNP complex was studied using density functional theory.",
+        "as_of": "published 2025-03-12; affiliation per OpenAlex record"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex lists Robert Franke at Evonik Oxeno GmbH & Co. KG and Ruhr-Universitat Bochum Theoretical Chemistry on a March 2025 paper; affiliation supported, no title stated, 'owns' is inferred from authorship."
+      }
+    },
+    {
+      "name": "Jiali Liu",
+      "role": "Author affiliated with Evonik Oxeno GmbH & Co. KG, Marl, and Ruhr-Universitat Bochum Theoretical Chemistry (title not stated)",
+      "owns": "DFT / microkinetic modelling of Ru-PNP catalysis (first author)",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1021/acscatal.4c06818",
+        "quote": "In this work, the mechanism for the methanol-to-syngas reaction catalyzed by a Ru-PNP complex was studied using density functional theory.",
+        "as_of": "published 2025-03-12; affiliation per OpenAlex record"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex lists Jiali Liu as first author at Evonik Oxeno and Bochum Theoretical Chemistry (March 2025); affiliation supported, but likely a junior researcher so 'owns' is a stretch."
+      }
+    },
+    {
+      "name": "Dr. Claudine Mollenkopf",
+      "role": "Chief Operating Officer Advanced Technologies",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.evonik.com/en/company/executive-board.html",
+        "quote": "Dr. Claudine Mollenkopf Chief Operating Officer Advanced Technologies",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Evonik executive board page fetched live 2026-11-03 lists Dr. Claudine Mollenkopf as Chief Operating Officer Advanced Technologies."
+      }
+    },
+    {
+      "name": "Lauren Kjeldsen",
+      "role": "Chief Operating Officer Custom Solutions",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.evonik.com/en/company/executive-board.html",
+        "quote": "Lauren Kjeldsen Chief Operating Officer Custom Solutions",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Evonik executive board page fetched live 2026-11-03 lists Lauren Kjeldsen as Chief Operating Officer Custom Solutions."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "co-authored paper (continuous-flow kinetics of 5-chloromethylfurfural synthesis) with IIT Delhi author Krishna D.P. Nigam; the Evonik affiliation is one author's current address, so the tie is weak",
+      "evidence": {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/cite.202300163",
+        "quote": "Syntheses of alternative platform chemicals, such as 5‐chloromethylfurfural (CMF), from bio‐based starting materials are often associated with complicated kinetic schemes and mass transfer processes.",
+        "as_of": "published 2024; OpenAlex record"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex abstract matches and authorship shows IIT Delhi (Nigam) with Patrick Rojahn whose Evonik address is 'Current address' (work done at Hochschule Darmstadt), so the tie is literally accurate but weak as claimed."
+      }
+    }
+  ],
+  "gaps": [
+    "Executive-board member and Chief Innovation Officer responsible for RD&I are not named on the fetched pages (the report says an executive board member chairs the RD&I council but does not name them); heads of Creavis, analytical, process development and any India R&D centre head not found. Named people are therefore paper authors (no titles stated) plus two COOs.",
+    "Group B: India-specific R&D spend, India revenue and India R&D headcount not disclosed (Evonik India Pvt. Ltd. MCA filings not fetched; report only gives group figures). Thane Research Center headcount not stated.",
+    "EU Industrial R&D Scoreboard lookup unavailable (CSV not downloaded; source returns 403 to non-browser clients); R&D figure comes from the parent annual report only.",
+    "DSIR directory (Dec 2017 snapshot, recognition TU/IV-RD/3599) lists Evonik Catalysts India Pvt. Ltd. (formerly Monarch Catalyst Pvt. Ltd.), R&D location Dombivli (E), Thane, valid upto 31.03.2018. This shows past recognition only; the current DSIR list is blocked (HTTP 403), so current status is unknown.",
+    "Google Patents returned a bot-check (HTTP 503) and Lens.org needs login, so no Evonik patent Background sections were read; patent-based problems are absent. Problem list is limited to company web pages and one paper.",
+    "WebSearch budget was exhausted and Firecrawl credits ran out, so no job-posting searches (computational chemist/modelling roles at Evonik or Evonik India) were run; comp_chem status is signals_only from papers only.",
+    "S2 evidence is thin: TEGO Photoinitiator A 18 is a product page; no Evonik statement of a stability or excited-state difficulty in photoinitiators or UV absorbers was found. UV absorber/light stabiliser products were not confirmed from a primary page.",
+    "S4 segment product list: only additives, polymer electrolyte additives and binders are evidenced; Evonik does not appear to make electrolyte salts or solvents (not evidenced).",
+    "Trusted nodes: no CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT tie found; the single IIT Delhi item is a weak co-author link.",
+    "India sales by customer location appear in the annual report (India 380 EUR million in 2025, table T137) but could not be cleanly quoted from extracted text, so it is not recorded as a value."
+  ],
+  "sources_tried": [
+    "Evonik Financial and Sustainability Report 2025 (PDF, evonik.com)",
+    "Evonik Financials Q4 2025 PDF",
+    "Evonik press release 2026-03-04",
+    "Evonik executive board page",
+    "Evonik India careers page",
+    "Evonik battery success-story page",
+    "TEGO Photoinitiator A 18 product page",
+    "OpenAlex API (institution, works)",
+    "researcher_db.py",
+    "DSIR directory Dec 2017 via dsir_lookup.py",
+    "eu_scoreboard.py (CSV missing)",
+    "Google Patents (blocked, 503)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 1,
+      "unverifiable": 3,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "comp_chem.evidence[1] (bisacyldigermane DFT) is a TU Graz-led collaboration; do not count as Evonik in-house computation",
+      "technical_problems[3] refuted: a characterisation methods sentence, not a stated problem",
+      "named_people[0],[1] are 2022 paper co-authors with no stated role; current employment not verified",
+      "named_people[3] Jiali Liu is likely junior researcher, not a problem owner",
+      "Thane and Mumbai India sites may be the same operation (Evonik India page vs annual report 'innovation hub')",
+      "Battery electrolyte additives and photoinitiator digermanes are R&D-stage (Creavis), not commercial products; India R&D headcount not stated",
+      "Revenue and R&D are both FY2025 consolidated, R&D 3.0% consistent"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

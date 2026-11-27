@@ -1,0 +1,378 @@
+{
+  "company_id": "alivus-life-sciences-formerly-glenmark-life-scienc",
+  "canonical_name": "Alivus Life Sciences Limited (formerly Glenmark Life Sciences Limited)",
+  "legal_entity": "Alivus Life Sciences Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "543322",
+    "nse_symbol": "ALIVUS",
+    "cin": "L74900PN2011PLC139963",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Active pharmaceutical ingredients (180+ APIs; CVS, CNS, diabetes, GI, oncology, pain)",
+        "Process research and CDMO services for API and intermediates",
+        "High-potency APIs, iron complexes, pellets, flow-chemistry products"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.alivus.com/solutions-and-services/apis-cdmo/",
+          "quote": "We leverage our process research, analytical research and chemistry capabilities to provide CDMO services for a range of multinational corporations and specialty companies.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "alivus.com APIs-CDMO page contains the quote on CDMO services."
+          }
+        },
+        {
+          "url": "https://www.alivus.com/solutions-and-services/apis-cdmo/",
+          "quote": "Our product portfolio comprises over 180 APIs across various therapeutic segments.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "alivus.com page states over 180 APIs."
+          }
+        },
+        {
+          "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+          "quote": "The Company is primarily engaged in the development, manufacture, and marketing of active pharmaceutical ingredients.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR notes state the company is primarily engaged in development, manufacture and marketing of APIs; BRSR also says manufacturing."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 25518.32,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+      "quote": "Our revenue from operations increased by 6.9% to ` 25,518.32 million for the F.Y. 2026 from ` 23,868.84 million for the F.Y. 2025.",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+    },
+    "note": "Revenue from operations, source unit INR million (about INR 2,552 crore per the Q4 FY26 concall). Company states it has no subsidiary, joint venture or associate in FY26, so the Company financials are the only basis (recorded as standalone).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 MD&A and standalone statements show Revenue from Operations INR 25,518.32 million vs 23,868.84 million, up 6.9%."
+    }
+  },
+  "rd_spend": {
+    "value": 925.44,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 3.6,
+    "evidence": {
+      "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+      "quote": "R&D expenditures were INR 925 million at 3.6% of sales for FY26. (FY25 - INR 805 million at 3.4%)",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+    },
+    "note": "Revenue (recurring) R&D expenditure INR 925.44 million per Technology Absorption annexure (Board's Report) and Note 26; FY25 804.94. Capital R&D expenditure is separate: INR 561.31 million in FY26 (FY25 82.38), total 1,486.75 million, which the annexure shows as 5.83% of turnover. pct_of_revenue 3.6 is the revenue-expenditure share stated in MD&A. Q4 FY26 concall transcript says INR 91 crore for full year, which appears to be a transcription slip against 925 million.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR states R&D expenditure INR 925.44 million, 3.6% of sales (FY25 INR 805 million, 3.4%); 925/25,518 = 3.6%."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Mahape R&D centre",
+      "city": "Navi Mumbai (Mahape)",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "research and development facilities are located at Mahape, Ankleshwar, and Dahej in India",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR notes list R&D facilities at Mahape, Ankleshwar, Dahej; Mahape is Navi Mumbai per AR/address."
+      }
+    },
+    {
+      "site": "Ankleshwar R&D centre",
+      "city": "Ankleshwar",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "research and development facilities are located at Mahape, Ankleshwar, and Dahej in India",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR sentence lists Ankleshwar."
+      }
+    },
+    {
+      "site": "Dahej R&D centre (flow chemistry scale-up)",
+      "city": "Dahej",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "research and development facilities are located at Mahape, Ankleshwar, and Dahej in India",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR sentence lists Dahej; AR R&D section ties Dahej to flow chemistry scale up."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.alivus.com/infrastructure/research-and-development/",
+        "quote": "Our key chemistry capabilities include polymorphism screening and optimization; pharmaceutical salt screening and optimization; cryogenic reactions; high pressure reactions; high temperature reactions; asymmetric hydrogenation; enzymatic transformations; and particle size distribution studies.",
+        "as_of": "page accessed 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears on R&D page and lists only experimental capabilities; no computational/modelling mention found on site or in AR text, so none_found is consistent (absence evidence only)."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Alivus' and 'Glenmark Life Sciences' (no company institution exists; Glenmark Pharmaceuticals India I4210131532 is a different entity)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Alivus&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Alivus; Glenmark Life Sciences",
+      "n_matches": 0,
+      "note": "0 rows with comp-chem topics; zero rows is not evidence of absence."
+    },
+    "note": "No computational chemistry team, role, software, job posting or paper found in the annual report, company site or databases. Careers page is a generic form with no listed roles. Annual report mentions AI only for IT transformation and enterprise data, not molecular modelling. Experimental solid-state science (polymorph screening) is stated, which is a possible wedge."
+  },
+  "technical_problems": [
+    {
+      "problem": "Control of solid form (polymorphs, salts) of APIs: novel polymorph development and polymorph/salt screening and optimisation, where stability of the crystal form decides product viability",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.alivus.com/infrastructure/research-and-development/",
+        "quote": "Our key chemistry capabilities include polymorphism screening and optimization; pharmaceutical salt screening and optimization;",
+        "as_of": "page accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears; polymorph/salt screening reasonably implies solid-form control as a technical problem, though stability wording is inference."
+      }
+    },
+    {
+      "problem": "Reactions run under demanding conditions (cryogenic, high pressure, high temperature, asymmetric hydrogenation) where selectivity and activation barriers set yield",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.alivus.com/infrastructure/research-and-development/",
+        "quote": "cryogenic reactions; high pressure reactions; high temperature reactions; asymmetric hydrogenation; enzymatic transformations;",
+        "as_of": "page accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is a capability list (cryogenic, high pressure, asymmetric hydrogenation); no problem is stated and the 'activation barriers set yield' framing is the builder's inference."
+      }
+    },
+    {
+      "problem": "Challenging batch processes needing process intensification and flow chemistry for safer scale-up",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "challenging batch processes through process intensification and flow chemistry solutions such as PFR, CSTR, fixed bed reactors, extruders and photochemical reactors. These initiatives support safer process scale-up at higher capacities",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text states R&D developing flow chemistry/process intensification for challenging batch processes and safer scale-up."
+      }
+    },
+    {
+      "problem": "Photochemical route development (photochemical reactors under development for flow processes); excited-state behaviour of intermediates matters",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "extruders and photochemical reactors",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR quote appears; photochemical reactors under development; excited-state relevance is inference but photochemistry makes it reasonable."
+      }
+    },
+    {
+      "problem": "Impurity identification and process safety evaluation across API development (impurity formation and decomposition pathways)",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+        "quote": "from product identification, R&D, impurity identification, methods development and controls, setting specifications and laboratory validation",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is a generic product-lifecycle step list ('impurity identification, methods development'); not a stated technical problem, and 'process safety evaluation/decomposition pathways' wording is not in it."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Palle V R Acharyulu",
+      "role": "Group Vice President Of The Research and Development (R&D)",
+      "owns": "API R&D, project management and intellectual property",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "He leads the research and development team to plan and execute API research and development. He also leads the project management and intellectual property functions of our Company.",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Dr. Palle V R Acharyulu Group VP R&D, leads API R&D, project management and IP; quote verbatim."
+      }
+    },
+    {
+      "name": "Mr. Vinod Naik",
+      "role": "Executive Director and Head - Technical Operations",
+      "owns": "manufacturing plants (API and intermediates production) and supply chain",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "He oversees the daily operations of the manufacturing plants such as production and manufacturing of APIs and intermediates.",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Vinod Naik Executive Director and Head Technical Operations; quote verbatim."
+      }
+    },
+    {
+      "name": "Mr. Navin Kumar Agrawal",
+      "role": "Head - Corporate Quality API",
+      "owns": "global quality and compliance for APIs",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "is leading the Company’s global Quality & Compliance in accordance with cGMP & regulatory requirements for Active Pharmaceutical Ingredients (APIs).",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Navin Kumar Agrawal Head Corporate Quality API; quote supports quality/compliance ownership."
+      }
+    },
+    {
+      "name": "Mr. Mathew George",
+      "role": "Head - Regulatory Affairs",
+      "owns": "DMF and registration dossiers",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "He leads the Regulatory Affairs team to plan and submit Drug Master Files (DMFs) / Registration dossiers with various Regulatory Agencies.",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page names Mathew George VP and Head Regulatory Affairs; quote verbatim."
+      }
+    },
+    {
+      "name": "Dr. Yasir Rawjee",
+      "role": "Managing Director and Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "He leads the overall operations of our Company and is responsible for the overall business strategy of our Company.",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page and AR name Dr. Yasir Rawjee MD and CEO; AR FY26 signed by him."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Alumnus in leadership bio: MD and CEO Dr. Yasir Rawjee holds a B.Sc. (Technology) from the University Department of Chemical Technology, University of Bombay (the institution now called ICT Mumbai; the page uses the old name)",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "a bachelor’s degree in science (technology) from University Department of Chemical Technology, University of Bombay",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page says Rawjee holds BSc (Technology) from University Department of Chemical Technology, University of Bombay (now ICT)."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Alumnus in leadership bio: Head of Regulatory Affairs Mathew George, postgraduate in inorganic chemistry from IIT Bombay",
+      "evidence": {
+        "url": "https://www.alivus.com/about-us/our-leadership-team/",
+        "quote": "post-graduation in Inorganic Chemistry from I.I.T. Bombay",
+        "as_of": "accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page says Mathew George has post-graduation in Inorganic Chemistry from I.I.T. Bombay."
+      }
+    }
+  ],
+  "gaps": [
+    "No computational chemistry evidence found (annual report, careers page, OpenAlex, researcher_db all empty); status none_found, not proof of absence.",
+    "Company patents and their Background sections not reviewed: WebSearch budget exhausted and Firecrawl credits ran out, no patent source fetched. Technical problems are therefore inferred from the company's own R&D descriptions, none is an explicit statement of a failure.",
+    "Q4 FY26 concall transcript fetched and searched; no stated technical difficulty found, only commentary on flow chemistry success.",
+    "R&D headcount: website states 300 R&D personnel across 3 locations, annual report page 19 chart extraction ambiguous; per-site headcount not stated, so null.",
+    "DSIR lookup (2017 snapshot) found no confident match for Glenmark Life Sciences or Alivus; absence from a 2017 list is not evidence of no recognition. Current DSIR directory is blocked (403).",
+    "R&D spend basis: Company has no subsidiaries, so recorded as standalone. Capex on R&D (INR 561.31 million) excluded from value.",
+    "No named computational chemistry, digital R&D or process-development head found; Taloja R&D centre is under construction (not yet an operating site).",
+    "No co-patents, co-papers or MoUs with CSIR-NCL, IISc, CSIR-IICT or IITs found; only alumni links listed."
+  ],
+  "sources_tried": [
+    "https://www.alivus.com/solutions-and-services/apis-cdmo/",
+    "https://www.alivus.com/infrastructure/research-and-development/",
+    "https://www.alivus.com/about-us/our-leadership-team/",
+    "https://www.alivus.com/about-us/what-we-do/",
+    "https://www.alivus.com/infrastructure/manufacturing/",
+    "https://www.alivus.com/investors/reports-and-presentations/",
+    "https://www.alivus.com/investors/financial-results/",
+    "https://www.alivus.com/careers/join-us/",
+    "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus%20Life%20Sciences%20Limited_AR_2026.pdf",
+    "https://alivus.b-cdn.net/alivus_pdfs/investors/financials/reports_presentation/Alivus-Earnings-May15-2026.pdf",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 19,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Financials are standalone FY2025-26 (BRSR standalone; single listed entity) and match the annual report",
+      "technical_problems[1] and [4] are capability/process-step lists, not stated problems",
+      "No evidence of in-house computational chemistry (absence only)",
+      "Named people (except R&D head) own quality/regulatory/ops, not chemistry problems directly"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

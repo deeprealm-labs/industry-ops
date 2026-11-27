@@ -1,0 +1,264 @@
+{
+  "company_id": "sumitomo-chemical-japan-per-ar-2025-26",
+  "canonical_name": "Sumitomo Chemical India Limited",
+  "legal_entity": "Sumitomo Chemical India Limited (SCIL)",
+  "group": "B",
+  "parent": "Sumitomo Chemical Company, Limited, Japan (Holding Company per AR 2025-26)",
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "542920",
+    "nse_symbol": "SUMICHEM",
+    "cin": "L24110MH2000PLC124224",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Herbicides (incl. flumioxazin, glyphosate, Lentigo)",
+        "Insecticides",
+        "Fungicides",
+        "Fumigants (metal phosphides)",
+        "Plant growth regulators",
+        "Technical-grade pesticides (generic/off-patent) and formulations"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+          "quote": "Its extensive product portfolio includes herbicides, insecticides, fungicides, fumigants, and plant growth regulators.",
+          "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in the AR company overview; AR also says SCIL is manufacturer and distributor, and lists own manufacturing at Bhavnagar/Tarapur (technicals), Gajod (metal phosphides, formulations)."
+          }
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+          "quote": "The above efforts enable the Company to develop and commercialise newer generic technical, formulations and combi-formulations using greener and efficient chemistries and enhance product competitiveness.",
+          "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in Annexure I (benefits of R&D efforts); supports generic technicals/formulations; flumioxazin, Lentigo, Mera 71 glyphosate named in MD letter, though Lentigo/Excalia Max are described as from parent's portfolio."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 32383.15,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+      "quote": "Revenue from operations 28 32,383.15 31,485.24",
+      "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+    },
+    "note": "Consolidated revenue from operations, year ended 31 March 2026, INR million as stated in the statement (= INR 3,238.3 crore; not converted in value field). Standalone revenue from operations was 31,857.62 INR million. Group B: this is the listed Indian subsidiary only, not the Japanese parent.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated Statement of P&L (INR million) shows 'Revenue from operations 28 32,383.15 31,485.24' for year ended 31 Mar 2026; value, unit, period and consolidated basis match."
+    }
+  },
+  "rd_spend": {
+    "value": 143.71,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.45,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+      "quote": "(c) Total 143.71",
+      "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+    },
+    "note": "Standalone (Indian company), Board's Report Annexure I Technology Absorption: capital 17.97 + recurring 125.74 = total 143.71 INR million, stated as 0.45% of total turnover. Standalone note 47 splits recurring 125.74 into revenue expenses 114.68 + depreciation/amortisation 11.06; capital expenditure on R&D 17.97. Not converted (= INR 14.4 crore). Parent global R&D not obtained (see gaps).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report Annexure I: capital 17.97 + recurring 125.74 = total 143.71 INR million, 0.45% of total turnover; 143.71/31,857.62 standalone revenue = 0.451%, so basis standalone is right (total includes capex 17.97)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "SCIL DSIR-approved R&D lab, Mumbai",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "DSIR-approved R&D labs situated in Mumbai, Bhavnagar, and Gajod.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR page 'Driving success through unmatched capabilities' says 'three DSIR-approved R&D labs situated in Mumbai, Bhavnagar, and Gajod' (line break only)."
+      }
+    },
+    {
+      "site": "SCIL DSIR-approved R&D lab, Bhavnagar",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "DSIR-approved R&D labs situated in Mumbai, Bhavnagar, and Gajod.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR sentence lists Bhavnagar as a DSIR-approved R&D lab location."
+      }
+    },
+    {
+      "site": "SCIL DSIR-approved R&D lab, Gajod",
+      "city": "Gajod",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "DSIR-approved R&D labs situated in Mumbai, Bhavnagar, and Gajod.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR sentence lists Gajod as a DSIR-approved R&D lab location."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [],
+    "openalex": {
+      "query": "Sumitomo Chemical institution lookup (density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics)",
+      "n_works_5y": null,
+      "url": "https://api.openalex.org/institutions?search=Sumitomo+Chemical"
+    },
+    "researcher_db": {
+      "pattern": "Sumitomo Chemical",
+      "n_matches": 27,
+      "note": "27 rows, all affiliation string 'Sumitomo Chemical (Japan)' (parent group, not SCIL India); 3 with spec comp-chem keywords (broad 5). Topics are paper-level auto tags; not proof of an in-house team, and none are India-based."
+    },
+    "note": "No first-party evidence of modelling software, computational roles or a named computational team at SCIL India in the AR 2025-26 (searched for modelling, DFT, cheminformatics, in-silico: no hits). OpenAlex returned HTTP 429 (daily budget exhausted) so no works count. Job-posting search could not run (web search budget exhausted); the company homepage careers link listed no openings in the fetched text."
+  },
+  "technical_problems": [
+    {
+      "problem": "Purity and impurity profiling of technical-grade molecules needed for domestic and international product registration (impurity formation/decomposition pathways in own actives are an adjacent stability question; interpretive mapping).",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "Purity and impurity profiling of molecules for registration of products for domestic and international markets.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Item viii in the Annexure I R&D focus list reads 'Purity and impurity profiling of molecules for registration of products for domestic and international markets'; the stability/decomposition link is the record's own interpretation, not stated."
+      }
+    },
+    {
+      "problem": "Pilot-scale scale-up of own processes needed to generate technical and safety-related data (thermal/reaction hazard data relates to barrier and decomposition behaviour; interpretive mapping).",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "Pilot level scale-up of processes to generate technical and safety related data.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Item iv in the R&D list reads 'Pilot level scale-up of processes to generate technical and safety related data'; source does not mention thermal/reaction-hazard or barrier data, that mapping is interpretive."
+      }
+    },
+    {
+      "problem": "Need to generate in-house chemistry data for registration of products, and to upgrade synthetic/analytical labs to cater to newer chemistries.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "Upgrading synthetic and analytical laboratories with modern scientific tools in order to cater to newer chemistries.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Item vii in the R&D list reads 'Upgrading synthetic and analytical laboratories with modern scientific tools in order to cater to newer chemistries' and item v covers in-house non-GLP chemistry data for registration."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr Suresh Ramachandran",
+      "role": "Deputy Managing Director (proposed promotion to Managing Director from 01 September 2026)",
+      "owns": "R&D and launch of new crop-protection technologies (stated expertise)",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "Research & development and launch of new technologies in crop protection products and leading business teams",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Notice item 7 particulars for Dr Suresh Ramachandran give the quoted expertise, Deputy MD since 1 Sep 2024, proposed MD from 1 Sep 2026 (AGM 27 Jul 2026); promotion likely effective by today (2026-11-03) so title may now be MD."
+      }
+    },
+    {
+      "name": "Chetan Shah",
+      "role": "Managing Director, Sumitomo Chemical India Ltd (transitioning to non-executive role from 1 September 2026)",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+        "quote": "Chetan Shah Managing Director Sumitomo Chemical India Ltd",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report filed July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD's letter signed 'Chetan Shah, Managing Director, Sumitomo Chemical India Ltd' and states he moves to a non-executive role from 1 Sep 2026; his MD term ended 31 Aug 2026 so he is likely no longer MD today."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Entity: the record covers Sumitomo Chemical India Limited (listed Indian subsidiary, BSE 542920 / NSE SUMICHEM); the AR calls Sumitomo Chemical Company, Limited, Japan the holding company. Parent consolidated R&D and revenue left null: eu_scoreboard.csv is absent (tool reports file not found), the parent's R&D Data page (sumitomo-chem.co.jp/english/rd/data/) renders figures via JS/images with no numbers in fetched text, and the web search budget was exhausted.",
+    "Segment fit is weak: SCIL R&D is process chemistry for off-patent technicals (AR: 'focussed on producing off-patent products for domestic use and global export'); novel molecule discovery stays with the Japanese parent. Only S3 evidenced; the AR does not mention photoinitiators, dyes, electrolytes or pharma process chemistry.",
+    "Technical problems: AR gives no explicit statement of photolysis, hydrolysis or stability failure in own molecules. The three entries are interpretive maps of Technology Absorption items; patents (Background sections) and concall transcripts were not searched (search budget exhausted). Generic business risks (weather, raw-material costs, regulation, counterfeits) deliberately excluded.",
+    "R&D headcount per site not stated; company-wide the AR gives '75+ Qualified & Dedicated Engineers & Scientists' and '30+ PhDs' (not split by site), so headcount null.",
+    "Named people: AR senior-management list (31 Mar 2026) names no head of R&D, CTO, analytical or computational chemistry head; Dr Suresh Ramachandran is the only person tied to R&D by a source. Company website/patent inventor names not searched.",
+    "Computational chemistry: status unknown. OpenAlex HTTP 429 (budget exhausted); job postings not searched; researcher_db hits are the Japanese parent group only.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none found in AR 2025-26 director/management bios or text; patents and papers not searched.",
+    "DSIR: AR states three DSIR-approved R&D labs (Mumbai, Bhavnagar, Gajod). dsir_lookup.py (Dec 2017 snapshot) found no confident match for the company; absence there is not evidence of non-recognition. Current DSIR list is blocked (HTTP 403 per tools README).",
+    "The NSE annual-report PDF was fetched with curl and an honest User-Agent (DeepRealm-Labs-research/1.0) after annual_report.py fetch-url timed out twice; the PDF is saved at ar/sumichem_2526.pdf."
+  ],
+  "sources_tried": [
+    "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+    "https://nsearchives.nseindia.com/corporate/BRSR_542920_01072026145945.pdf (fetched, not used)",
+    "https://www.sumichem.co.in/",
+    "https://www.sumitomo-chem.co.jp/english/rd/",
+    "https://www.sumitomo-chem.co.jp/english/rd/data/",
+    "tools/eu_scoreboard.py (no CSV)",
+    "tools/dsir_lookup.py",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "WebSearch (one query ok, later budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Record is for the listed Indian subsidiary Sumitomo Chemical India Ltd (SCIL), not the Japanese parent; parent global R&D not covered",
+      "Revenue is consolidated (32,383.15 INR m) but R&D 143.71 INR m and 0.45% are standalone (standalone revenue 31,857.62); small basis mismatch",
+      "R&D figure of 143.71 INR m includes 17.97 INR m capital expenditure (revenue spend only is 125.74 incl. depreciation, 114.68 excl.)",
+      "Both named people have leadership changes effective 1 Sep 2026: Chetan Shah moves to non-executive; Ramachandran proposed to become MD, so roles likely stale as of 2026-11-03",
+      "technical_problems are R&D activity items from the Annexure, not stated stuck problems; stability/barrier mapping is interpretive and not in the source",
+      "Some branded products (Lentigo, Excalia Max) come from the parent's portfolio; in-house manufacture of each named active not confirmed",
+      "Live PDF re-download from NSE stalled; verified against locally cached copy of same URL (matching byte size)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

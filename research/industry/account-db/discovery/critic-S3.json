@@ -1,0 +1,108 @@
+{
+  "companies": [
+    {
+      "name": "Indofil Industries Limited",
+      "group": "A",
+      "legal_entity": "Indofil Industries Limited",
+      "product_chemistries": ["dithiocarbamate (EBDC fungicides)", "triazole", "strobilurin"],
+      "evidence_url": "https://www.indofil.com/about/research-development",
+      "evidence_quote": "The R&D has a highly motivated team of more than 60 qualified and dedicated scientists.",
+      "india_footprint": "Head office Mumbai 400059 per company R&D page; R&D recognised by DSIR (as of page fetched 2026-11-03); R&D centre location not stated on the page",
+      "confidence": 85
+    },
+    {
+      "name": "Gharda Chemicals Limited",
+      "group": "A",
+      "legal_entity": "Gharda Chemicals Limited",
+      "product_chemistries": ["agrochemicals", "high performance pigments", "high performance polymers"],
+      "evidence_url": "https://www.chemeurope.com/en/companies/24070/gharda-chemicals-limited.html",
+      "evidence_quote": "Gharda Chemicals Limited (GCL), established in 1967, is a Research and Development Company manufacturing high quality Agrochemicals, High Performance Pigments, High Performance Polymers.",
+      "india_footprint": "R&D centre at Dombivli; five plants (Dombivli-Mumbai, Lote Parshuram-Chiplun, Panoli, Ankleshwar, Samba-Jammu); registered office Mumbai (chemeurope profile; gharda.com failed TLS verification so not used)",
+      "confidence": 80
+    },
+    {
+      "name": "Bhagiradha Chemicals & Industries Limited",
+      "group": "A",
+      "legal_entity": "Bhagiradha Chemicals & Industries Limited",
+      "exchange": "BSE/NSE",
+      "listing_code": "BSE 531719",
+      "product_chemistries": ["agrochemical technicals (insecticides, herbicides, fungicides)", "intermediates", "off-patent molecules"],
+      "evidence_url": "https://www.bhagirad.com/",
+      "evidence_quote": "Our in-house R&D teams focus on developing non-infringing, scalable, and commercially viable processes for off-patent molecules, supported by continuous process optimisation and strong scientific innovation of IICT–CSIR.",
+      "india_footprint": "In-house R&D at company site; IICT-CSIR collaboration; plant/R&D city not confirmed from fetched pages",
+      "confidence": 80
+    },
+    {
+      "name": "GSP Crop Science Limited",
+      "group": "A",
+      "legal_entity": "GSP Crop Science Limited",
+      "exchange": "BSE",
+      "product_chemistries": ["agrochemical technicals", "formulations", "intermediates"],
+      "evidence_url": "https://groww.in/ipo/gsp-crop-ipo",
+      "evidence_quote": "It has dedicated R&D facilities for formulations at Kathwada and for technicals at Odhav, along with a pilot plant commissioned in 2022 to test commercialisation of products",
+      "india_footprint": "R&D facilities at Kathwada (formulations) and Odhav (technicals), Ahmedabad; listing date shown as tentative 24 Mar 2026 on BSE (IPO page, not an exchange filing)",
+      "confidence": 75
+    },
+    {
+      "name": "Tagros Chemicals (India) Limited",
+      "group": "A",
+      "legal_entity": "Tagros Chemicals (India) Limited",
+      "product_chemistries": ["synthetic pyrethroids", "agrochemical actives", "intermediates"],
+      "evidence_url": "https://www.tagros.com/",
+      "evidence_quote": "Largest manufacturer of Synthetic Pyrethroids",
+      "india_footprint": "Manufacturing at Cuddalore (Tamil Nadu), Dahej, Ankleshwar and Panoli (Gujarat) per company site; DSIR R&D status and Chennai HQ not confirmed from a fetched page; parent group not verified",
+      "confidence": 65
+    },
+    {
+      "name": "Aragen Life Sciences",
+      "group": "A",
+      "legal_entity": "Aragen Life Sciences (formerly GVK BIO)",
+      "product_chemistries": ["agrochemical discovery chemistry", "chemical process development", "performance chemicals custom synthesis"],
+      "evidence_url": "https://www.aragen.com/news/aragen-announce-multi-year-partnership-with-fmc-corporation-aims-at-accelerating-agro-chemical-pipeline/",
+      "evidence_quote": "head quartered out of Hyderabad, India, announced a strategic partnership with FMC Corporation",
+      "india_footprint": "Headquartered Hyderabad; June 2021 release says Aragen supports FMC discovery chemistry, discovery biology and chemical process development; customer list for FMC is a 2021 fact, not current",
+      "confidence": 75
+    },
+    {
+      "name": "Jai Research Foundation (JRF)",
+      "group": "A",
+      "legal_entity": "Jai Research Foundation",
+      "product_chemistries": ["GLP environmental fate and metabolism studies", "ecotoxicology", "agrochemical regulatory testing"],
+      "evidence_url": "https://www.jrfglobal.com/",
+      "evidence_quote": "We offer fast, transparent, cost-effective and hassle-free services in Toxicology, Ecotoxicology, Chemistry, Environmental Fate and Metabolism, and other regulatory testing requirements.",
+      "india_footprint": "Located in Vapi, Gujarat per company site; a CRO for degradation/fate data (a service buyer/partner rather than an active maker)",
+      "confidence": 70
+    },
+    {
+      "name": "Atomgrid (Truuchem Technologies Pvt. Ltd.)",
+      "group": "A",
+      "legal_entity": "Truuchem Technologies Pvt. Ltd.",
+      "product_chemistries": ["agrochemical active ingredients", "patented formulations", "route scouting and process development"],
+      "evidence_url": "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+      "evidence_quote": "The Bengaluru centre currently has 15 scientists and researchers, with plans to increase the team to 25 over the next 12 months.",
+      "india_footprint": "New R&D centre in KIADB Industrial Area, Jigani, Bengaluru (April 2026 per article). Named in article: Siddharth Gupta (Co-Founder), Dr. Prabhu Dharmalingam (Director, Research & Development)",
+      "confidence": 70
+    },
+    {
+      "name": "Sharda Cropchem Limited",
+      "group": "A",
+      "legal_entity": "Sharda Cropchem Limited",
+      "exchange": "BSE/NSE",
+      "product_chemistries": ["generic agrochemical actives and formulations (fungicide, herbicide, insecticide)", "dyes and dye intermediates"],
+      "evidence_url": "https://www.screener.in/company/538666/",
+      "evidence_quote": "The company supplies formulations and generic active ingredients across the fungicide, herbicide, and insecticide segments.",
+      "india_footprint": "Mumbai-based per directors report signature; sources product from third-party manufacturers, so a registration-heavy buyer of degradation/stability data rather than a molecule maker; 3,011 product registrations as on 31 March 2026 per FY2025-26 directors report",
+      "confidence": 45
+    }
+  ],
+  "gaps": [
+    "Group B: no new foreign-owned agro R&D centre in India found beyond those already listed (BASF Pune/Navi Mumbai, Syngenta Goa, Corteva, FMC, Bayer, Sumitomo, Nihon Nohyaku and so on). Searches for Nufarm, Mitsui Chemicals Agro, Kumiai, Nissan Chemical and Rotam/Albaugh returned no India R&D centre.",
+    "Excel Crop Care appears to be amalgamated into Sumitomo Chemical India, so it was not added.",
+    "Sharda Cropchem: its own site returned HTTP 403 (not bypassed); no R&D statement found, hence low confidence.",
+    "Scientist.com page for JRF was a login wall (not used); JRF evidence taken from jrfglobal.com. JRF ownership/CIN not verified.",
+    "gharda.com failed TLS certificate verification; evidence from chemeurope profile instead. Tagros DSIR listing page (indiascienceandtechnology.gov.in) returned 404 on fetch.",
+    "No CINs, R&D spend or named R&D owners verified for any company except the two Atomgrid names; all left null.",
+    "Not verified and not added: Hindustan Insecticides (PSU, only secondary sources, no current filing), Godrej Agrovet (R&D via Astec, already listed), Sikko Industries (formulator), Gujarat Insecticides and Kilpest (no results)."
+  ],
+  "search_notes": "Searched web for agro technical makers, DSIR-recognised R&D units, CRO and CDMO players and MNC India agro R&D centres. Nine candidates have verified evidence quotes; seven are reasonably strong. Group B appears well covered already."
+}

@@ -1,0 +1,99 @@
+{
+  "company_id": "tridev-resins-tridev",
+  "canonical_name": "Tridev Resins (India) Pvt. Ltd. (Tridev Group)",
+  "legal_entity": "Tridev Resins (I) Pvt Ltd",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "UV oligomers (epoxy acrylate, polyester acrylate, urethane acrylate) for UV/radiation-cured printing inks, overprint varnishes and coatings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.tridevresins.com/products/uv-oligomers",
+          "quote": "Tridev Resins is a leading manufacturer, exporter, and wholesale supplier of high-quality UV Oligomers, offering innovative solutions for the printing and coating industries.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Rendered page (JS SPA; fetched via headless browser) contains the exact quote plus tables of TUV-EA/PA/UA epoxy, polyester and urethane acrylate grades with printing ink, overprint varnish and coating applications; company states it is a manufacturer."
+          }
+        },
+        {
+          "url": "https://www.tridevresins.com/products",
+          "quote": "Titanium Acetylacetonate Chelate, Fumaric Resin, Rosin Modified Maleic Resins, Dimerized Rosin, Alkyl Phenolic Resin, Rosin Modified Phenolic Resin, Rosin Modified Ester Gum, Phenolic Resin, UV Oligomers, and Water Base Acrylic Emulsion.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Rendered products page contains the exact product list sentence and a product menu including UV Oligomers, described as products of a manufacturer; supports UV oligomer production but not photoinitiator/UV-absorber specifically."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Tridev",
+      "n_matches": 0,
+      "note": "Zero rows in the 2026-06-04 researcher snapshot; zero rows is not evidence of absence. OpenAlex lookup was rate-limited (HTTP 429) so no works count."
+    },
+    "note": "Company R&D page lists 5 research scientists and 2 pilot reactors; no computational or modelling role, software or paper found. A small resin maker; computational need would be via customers' photoinitiator/formulation chemistry, not in-house."
+  },
+  "technical_problems": [],
+  "named_people": [],
+  "trusted_node_links": [],
+  "gaps": [
+    "Segment: only UV oligomers (acrylate binders) evidenced; these are radiation-curing resins, NOT photoinitiators or UV absorbers/light stabilisers, so the S2 fit is weak and indirect. The group is mainly a synthetic-resin maker (ketonic, PVB, polyamide, rosin, phenolic resins) for printing inks, coatings, adhesives. No photoinitiator or UV absorber product found on the pages fetched.",
+    "Revenue: not found. Private limited company, no listing; WebSearch budget was exhausted this session and Firecrawl credits were out, so no rating-agency rationale (ICRA/CARE/CRISIL/Acuite) could be located. Left null.",
+    "R&D spend: undisclosed/not found (unlisted, no annual report located). Company website states only 5 research scientists and 2 dedicated pilot reactors, with no site name or city for R&D. rd_sites_india left empty because the R&D location is not stated separately from the Vapi/Dahej plants.",
+    "Technical problems: none evidenced. Fetched pages are marketing pages with no stated difficulties; no patents, regulatory documents or concall transcripts were reachable (search budget exhausted). Generic claims were not converted into problems.",
+    "Named people: none found. The About Us page names no leadership or R&D heads; website pages fetched had no director or R&D-head names. MCA/Zauba director lists and LinkedIn were not used.",
+    "Trusted-node links (NCL, ICT, IISc, IICT, IIT): none found.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory) returned no confident match for Tridev; absence from a 2017 list is not evidence of no recognition.",
+    "OpenAlex institution search returned HTTP 429 (daily budget used up), so no OpenAlex works count was recorded.",
+    "eu_scoreboard.py CSV not available; not applicable to an unlisted Indian SME in any case.",
+    "Legal entity names: website says Tridev Resins (I) Pvt Ltd (est. 2006, Vapi), Micro Resins Pvt Ltd (Vapi, 2010) and Tridev Industries Pvt Ltd (Dahej, 2018). CIN not obtained.",
+    "Website about-us says 17000 MTPA output potential and 150+ employees; no financials."
+  ],
+  "sources_tried": [
+    "https://www.tridevresins.com/products/uv-oligomers",
+    "https://www.tridevresins.com/about-us",
+    "https://www.tridevresins.com/products",
+    "https://www.tridevresins.com/contact-us",
+    "https://www.tridevresins.com/global-reach",
+    "researcher_db.py (Tridev)",
+    "openalex_company.py (429 rate limit)",
+    "dsir_lookup.py (no match)",
+    "eu_scoreboard.py (CSV missing)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 2,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Only two evidence refs, both from the company's own marketing site (JS-rendered; plain curl/WebFetch return an empty shell)",
+      "UV oligomers are binders for UV inks/coatings, not photoinitiators or UV absorbers, so fit to the photoinitiator/UV-absorber wedge is adjacent rather than direct",
+      "No financial, people or problem claims in this record to verify"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

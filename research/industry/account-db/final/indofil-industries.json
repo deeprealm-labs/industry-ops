@@ -1,0 +1,350 @@
+{
+  "company_id": "indofil-industries",
+  "canonical_name": "Indofil Industries Limited",
+  "legal_entity": "Indofil Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "U24110MH1993PLC070713",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Mancozeb (dithiocarbamate) fungicide technical and formulations",
+        "triazole fungicides",
+        "strobilurin fungicides",
+        "substituted urea insecticides/fungicides",
+        "chiral fungicides",
+        "WDG/SC/WP/EC crop-protection formulations"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indofil.com/about/research-development",
+          "quote": "Indofil has expertise in all facets of this rather difficult chemistry from process development to manufacture that requires a stringent safety regime and an ability to handle hazardous chemicals such as carbon disulphide.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Indofil R&D page text matches: dithiocarbamate chemistry with carbon disulphide, process development to manufacture."
+          }
+        },
+        {
+          "url": "https://www.indofil.com/about/research-development",
+          "quote": "Indofil has successfully developed and commercialized manufacturing process for Triazole fungicides and is in the process of extending this technology.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "R&D page says Indofil developed and commercialized manufacturing process for triazole fungicides; company makes, not distributes."
+          }
+        },
+        {
+          "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+          "quote": "Our journey began in 1962 with the manufacture of Mancozeb at Thane.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual Report 2025-26 (pdftotext) corporate overview: 'Our journey began in 1962 with the manufacture of Mancozeb at Thane.'"
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 3586.24,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+      "quote": "the Company, on a consolidated basis, generated revenue from operations of INR 3,586.24 Crores as compared to INR 3,324.73 Crores in the previous financial year",
+      "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+    },
+    "note": "Standalone revenue from operations FY2025-26 is Rs. 3,245.52 crore (FY2024-25 Rs. 3,073.04 crore), same report. Company is unlisted (CIN begins with U); annual report published on company IR page.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual Report 2025-26 (pdftotext) directors' report: consolidated revenue from operations INR 3,586.24 Crores vs 3,324.73 Crores; unit, period and basis match."
+    }
+  },
+  "rd_spend": {
+    "value": 19.79,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.61,
+    "evidence": {
+      "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+      "quote": "Expenditure on research and development during FY 2025-26 was Rs. 19.79 crore, being 0.61% of revenue from operations, against Rs. 21.34 crore in the preceding year. Of that amount Rs. 3.80 crore was capital expenditure and Rs. 15.99 crore was recurring expenditure.",
+      "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+    },
+    "note": "Directors' Report R&D disclosure (Indofil Industries Limited standalone; 0.61% is of standalone revenue from operations Rs. 3,245.52 crore). Includes Rs. 3.80 crore capex and Rs. 15.99 crore recurring (revenue) expenditure. Prior year Rs. 21.34 crore. Subsidiary R&D, if any, not disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR states Rs. 19.79 crore, 0.61% of revenue from operations (standalone revenue 3,245.52 crore gives 0.61%), of which 3.80 crore capex and 15.99 crore recurring; value is total incl. capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Indofil R&D centre (DSIR-recognised)",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "headcount": 57,
+      "evidence": {
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "The research and development centre of the Company is at Thane and is recognised by the Department of Scientific and Industrial Research. Expenditure on research and development during FY 2025-26 was Rs. 19.79 crore, being 0.61% of revenue from operations, against Rs. 21.34 crore in the preceding year. Of that amount Rs. 3.80 crore was capital expenditure and Rs. 15.99 crore was recurring expenditure. The function employed 57 scientists and technical staff",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says R&D centre at Thane recognised by DSIR and employed 57 scientists and technical staff; matches site and headcount."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "enhanced laboratory safety systems and expanded the use of digital research tools. Innovation is supported through capability development, cross functional collaboration and open innovation. The Company continues to evaluate emerging technologies, including effervescent tablet formulations and advanced digital research platforms, to accelerate product development.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote present in AR (upgraded labs, digital research tools, evaluating advanced digital research platforms); only a weak signal, not evidence of a computational chemistry team."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "in-house customer relationship management platform and AI-enabled research and development systems",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Phrase 'AI-enabled research and development systems' appears in AR IT/SAP section; it is an enterprise-IT mention, not evidence of computational chemistry."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Indofil' (openalex_company.py institution)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Indofil&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Indofil",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero is not evidence of absence."
+    },
+    "note": "Only generic 'digital research tools' / 'AI-enabled R&D systems' mentions; no named computational chemistry role, team or modelling software found. Careers page (fetched) lists no open roles. R&D is synthesis, formulation, plant nutrition and analytical, not computation. Not in_house on this evidence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Aqueous suspension concentrate formulations of the fungicide dodine show low storage stability (viscosity increase on storage, poor pourability, loss of efficacy). Physical/formulation stability, adjacent to the molecular-stability wedge.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2019244065A1/en",
+        "quote": "The conventional aqueous fungicidal formulations comprising dodine are associated with issues such as low storage stability and low pourability.",
+        "as_of": "WO2019244065A1 published 2019-12-26 (Indofil Industries Ltd applicant)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com returned HTTP 503 'Sorry...' bot-check to automated fetch, so the patent text could not be checked and the block was not circumvented. Same patent family not found elsewhere in sources checked."
+      }
+    },
+    {
+      "problem": "Newly synthesised active ingredients must be integrated into technical/formulated products without losing chemical stability or field efficacy.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "ensuring that newly synthesized Active Ingredients seamlessly integrate into diverse agrochemical technicals /formulations without losing stability or field efficacy.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D section states ensuring newly synthesized actives integrate into technicals/formulations without losing stability or field efficacy; chemistry-relevant."
+      }
+    },
+    {
+      "problem": "Route optimisation of technical-grade actives to maximise yield while minimising impurities (selectivity and impurity formation in synthesis).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "Refining synthetic routes to maximize yield while minimizing impurities, ensuring the highest standards of technical-grade purity",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text 'Refining synthetic routes to maximize yield while minimizing impurities' present; a generic process-optimisation goal rather than a specific stuck problem."
+      }
+    },
+    {
+      "problem": "Dithiocarbamate (mancozeb) chemistry described as difficult to run, needing a stringent safety regime and handling of hazardous carbon disulphide (process hazard, not computational yet).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.indofil.com/about/research-development",
+        "quote": "Indofil has expertise in all facets of this rather difficult chemistry from process development to manufacture that requires a stringent safety regime and an ability to handle hazardous chemicals such as carbon disulphide.",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page says dithiocarbamate chemistry is 'rather difficult' requiring stringent safety regime and hazardous carbon disulphide handling; process hazard, not computational."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Rashmi Sharma",
+      "role": "Head - Regulatory Affairs",
+      "owns": "product registrations and regulatory strategy",
+      "evidence": {
+        "url": "https://www.indofil.com/about/management-team",
+        "quote": "Head - Regulatory Affairs Dr. Rashmi holds a Master's in Organic Chemistry from the University of Pune and a PhD in Organic Chemistry from Mumbai University",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management-team page lists Dr. Rashmi Sharma as Head - Regulatory Affairs with the quoted background; page undated but consistent with FY2025-26 AR; regulatory role, a weak owner of chemistry problems."
+      }
+    },
+    {
+      "name": "Mr. Amiya Kumar Bartia",
+      "role": "Head - Strategic Marketing IIS",
+      "owns": "team spanning marketing, regulatory, patent, field R&D, NPD (Innovative Solutions division)",
+      "evidence": {
+        "url": "https://www.indofil.com/about/management-team",
+        "quote": "leading a team of marketing, regulatory, patent, field R&D, NPD and strategic alliances in current role.",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management-team page lists Amiya Kumar Bartia as Head - Strategic Marketing IIS (with Indofil since Oct 2023) leading marketing, regulatory, patent, field R&D, NPD team; note a separate Amit Kumar Singh is also 'Head - Strategic Marketing'; marketing role, not a lab R&D owner."
+      }
+    },
+    {
+      "name": "Jayprakash Gopalkrishnan Rao",
+      "role": "Inventor named on Indofil Industries Ltd dodine formulation patent",
+      "owns": "dodine suspension-concentrate formulation stability",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2019244065A1/en",
+        "quote": "Jayprakash Gopalkrishnan RAO",
+        "as_of": "WO2019244065A1 published 2019-12-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com returned HTTP 503 'Sorry...' bot-check to automated fetch, so the patent text could not be checked and the block was not circumvented."
+      }
+    },
+    {
+      "name": "Sachin Vishwakarma",
+      "role": "Inventor named on Indofil Industries Ltd dodine formulation patent",
+      "owns": "dodine suspension-concentrate formulation stability",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2019244065A1/en",
+        "quote": "Sachin VISHWAKARMA",
+        "as_of": "WO2019244065A1 published 2019-12-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com returned HTTP 503 'Sorry...' bot-check to automated fetch, so the patent text could not be checked and the block was not circumvented."
+      }
+    },
+    {
+      "name": "Narendra Petha",
+      "role": "Inventor named on Indofil Industries Ltd dodine formulation patent",
+      "owns": "dodine suspension-concentrate formulation stability",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2019244065A1/en",
+        "quote": "Narendra PETHA",
+        "as_of": "WO2019244065A1 published 2019-12-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com returned HTTP 503 'Sorry...' bot-check to automated fetch, so the patent text could not be checked and the block was not circumvented. Also a 2019 filing, so inventor roles may not be current."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "CSIR-NCL",
+      "relation": "R&D collaboration on flow chemistry with the National Chemical Laboratory (city not stated in the report; NCL is in Pune)",
+      "evidence": {
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "worked on collaborations covering flow chemistry with the National Chemical Laboratory, packed bed reactor technology with the Institute of Chemical Technology and a product to product arrangement with Privi Lifesciences Private Limited.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says R&D function worked on collaborations covering flow chemistry with the National Chemical Laboratory; AR does not say Pune/CSIR but NCL is CSIR-NCL Pune."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "R&D collaboration on packed bed reactor technology with the Institute of Chemical Technology (campus not stated in the report)",
+      "evidence": {
+        "url": "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+        "quote": "worked on collaborations covering flow chemistry with the National Chemical Laboratory, packed bed reactor technology with the Institute of Chemical Technology and a product to product arrangement with Privi Lifesciences Private Limited.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says collaboration on packed bed reactor technology with the Institute of Chemical Technology; AR does not state the campus, so 'Mumbai' is an inference."
+      }
+    }
+  ],
+  "gaps": [
+    "No head of R&D, CTO or computational/digital R&D lead is named on the management-team page or in the annual report; named people are the regulatory head, a division marketing/NPD head and patent inventors only.",
+    "No computational chemistry team, role or software evidence found; careers page lists no roles; OpenAlex has no Indofil institution (0 works) and the local researcher snapshot has 0 rows. Status signals_only rests on generic 'digital research tools' and 'AI-enabled R&D systems' mentions.",
+    "Technical problems are mostly formulation and process (physical stability, impurities, CS2 hazard); no molecular barrier or excited-state problem found. The mancozeb-regulatory risk in ICRA/Crisil reports is regulatory, not technical, and was not recorded as a problem. A Brazilian dithiocarbamate stability patent found was Adama's, not Indofil's, so excluded.",
+    "Only one Indofil patent (WO2019244065A1) was fetched; annual report says 17 patents filed in FY2025-26 and website says 20 national and international patents; a fuller Lens.org/Google Patents sweep was not done (search budget exhausted).",
+    "R&D spend is standalone only; consolidated R&D (subsidiaries) not disclosed. Revenue is also given standalone (Rs. 3,245.52 crore) in the note.",
+    "DSIR: local dsir_lookup.py (Dec 2017 directory snapshot) shows Indofil Industries Ltd recognition TU/IV-RD/79, R&D location Kolshet, Thane, valid upto 31.03.2018 (not fetched live by this session; DSIR site blocked). Current recognition rests on the annual report statement.",
+    "Website R&D page says 'more than 60' scientists; annual report says 57 scientists and technical staff (and '55+' in another section). Used the annual report figure. The 'Dedicated R&D Office' count of 1 and Thane-only centre matches.",
+    "WebSearch and Firecrawl budgets were exhausted; searching was done with TinyFish search only (few queries). Crisil Apr 2025 and ICRA Jan 2025 rationales (FY2024 revenue Rs 3,070 crore) were fetched but superseded by the FY2025-26 annual report.",
+    "Trusted-node links come from one annual-report sentence; IISc, CSIR-IICT, IIT ties and co-patents not found. Promoter group is KK Modi group (Crisil/ICRA), no academic alumni stated in leadership bios checked."
+  ],
+  "sources_tried": [
+    "https://www.indofil.com/about/research-development",
+    "https://www.indofil.com/",
+    "https://www.indofil.com/about/management-team",
+    "https://www.indofil.com/careers/default",
+    "https://www.indofil.com/investor-relations/annual-report",
+    "https://www.indofil.com/imagehandler/image-handler.ashx?imagepath=investor-relations/pdf/annual-report-202627-80.pdf",
+    "https://patents.google.com/patent/WO2019244065A1/en",
+    "https://patents.google.com/patent/BR102017010745A2/en",
+    "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/IndofilIndustriesLimited_April%2010_%202025_RR_366243.html",
+    "https://www.icra.in/Rating/ShowRationalReportFilePdf/132462",
+    "https://www.icra.in/Rating/RatingDetails?CompanyId=21377 (JS-rendered, no rationale list)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "TinyFish search",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 4,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 3,586.24 crore is CONSOLIDATED but R&D 19.79 crore (0.61%) is on STANDALONE revenue 3,245.52 crore; R&D/consolidated revenue would be about 0.55%.",
+      "R&D 19.79 crore includes 3.80 crore capex; recurring (revenue) R&D is 15.99 crore.",
+      "Patent-sourced claims (dodine stability problem and 3 inventor names) unverifiable: Google Patents returned 503 bot-check.",
+      "Computational chemistry evidence is only generic digital/AI-enabled R&D wording; no evidence of an in-house computational chemistry team.",
+      "Named people are regulatory and marketing heads, not demonstrated owners of chemistry problems; ICT 'Mumbai' campus is inferred."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

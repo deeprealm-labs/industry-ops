@@ -1,0 +1,186 @@
+{
+  "company_id": "daikaffil-chemicals",
+  "canonical_name": "Daikaffil Chemicals India Limited",
+  "legal_entity": "Daikaffil Chemicals India Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE",
+    "bse_scrip": "530825",
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "stilbene derivatives (DNS, DAS, DASDA)",
+        "optical brighteners (textile, paper)",
+        "dye and pigment intermediates (pyrazolones, sulfanilic acid, phenyl hydrazine)",
+        "naphthol AS coupling components"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.daikaffil.com/dye_intermediates.html",
+          "quote": "Manufacture of Direct Dyes, Reactive Dyes, Food Colour etc.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears on dye_intermediates page but as the Application column for pyrazolone intermediates, so it shows Daikaffil makes dye intermediates, not dyes themselves."
+          }
+        },
+        {
+          "url": "https://www.daikaffil.com/",
+          "quote": "Manufacturer of Fluorescent, Whiteners, Optical Brighteners, Naphthols.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Homepage text 'STILBENE DERIVATIVES Manufacturer of Fluorescent, Whiteners, Optical Brighteners, Naphthols.' present."
+          }
+        },
+        {
+          "url": "https://www.screener.in/company/530825/",
+          "quote": "Incorporated in 1992, Daikaffil Chemicals India Ltd manufactures and trades Organic Dyes and Intermediaries",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Screener About text reads 'manufactures and trades Organic Dyes and Intermediaries'; manufacturing confirmed by factory page (Tarapur plant, DNS/DAS/OBA production)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 13.35,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.screener.in/company/530825/",
+      "quote": "Sales&nbsp; + 34.35 27.41 26.44 22.82 16.84 15.72 11.40 8.16 0.64 0.00 7.50 13.35 10.51",
+      "as_of": "FY2025-26 (year ended Mar 2026), page as of 2026-11-03"
+    },
+    "note": "Screener standalone P&L 'Sales', column Mar 2026 (series Mar 2015..Mar 2026, TTM). Aggregator figure; the FY2025-26 annual report PDF (BSE) was blocked (HTTP 403). Tiny revenue; Mar 2024 sales were 0.00.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Screener standalone P&L row Sales shows Mar 2026 = 13.35 (Rs crore; series Mar 2015..Mar 2026, TTM 10.51), page labelled Standalone Figures; matches quote and claimed year."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.daikaffil.com/factory.html",
+        "quote": "The Laboratory and the Testing facilities cover Spectro Photo Meter / HPLC / and other relevant instruments required for stringent quality testing.",
+        "as_of": "2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim on factory.html and describes only QC instruments (spectrophotometer/HPLC), consistent with none_found; absence is not proof."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Daikaffil'",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Daikaffil&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Daikaffil",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 snapshot; zero is not evidence of absence."
+    },
+    "note": "Only QC instrumentation (spectrophotometer, HPLC) is described on company site; no modelling team, software, jobs or papers found. No OpenAlex institution exists."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Mr. Raghuram K Shetty",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.daikaffil.com/board_members.html",
+        "quote": "MR. RAGHURAM K SHETTY Managing Director",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "board_members.html lists MR. RAGHURAM K SHETTY Managing Director; page is undated so currency is plausible but not dated."
+      }
+    },
+    {
+      "name": "Mr. Roshan R Shetty",
+      "role": "Whole Time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.daikaffil.com/board_members.html",
+        "quote": "MR. ROSHAN R SHETTY Whole Time Director",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "board_members.html lists MR. ROSHAN R SHETTY Whole Time Director; page undated."
+      }
+    },
+    {
+      "name": "Mr. Sadashiv K Shetty",
+      "role": "Non Executive Chairperson",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.daikaffil.com/board_members.html",
+        "quote": "MR. SADASHIV K SHETTY Non Executive Chairperson",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "board_members.html lists MR. SADASHIV K SHETTY Non Executive Chairperson; page undated."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: null. FY2025-26 annual report not obtained (BSE attachment URL returned HTTP 403, recorded as blocked; company site has no annual-report PDF link in fetched HTML). Company is a micro-cap with sub-Rs 15 crore sales, so R&D may be nil or undisclosed; not evidenced either way.",
+    "CIN: sources conflict (company site footer shows a truncated 'L2411MH199PLC067309'; a search snippet showed 'L67120MH1995PLC084899'), so left null.",
+    "Revenue is from Screener (aggregator of company filings), not the annual report itself; standalone only, no consolidated shown.",
+    "Technical problems: none evidenced; no annual-report, concall, patent or regulatory text obtained. Company site mentions only Japanese-collaboration process advantages, not difficulties.",
+    "Named people: only board members from the company website; no R&D, process, analytical or computational heads identified. Roles are corporate, so owns is null.",
+    "R&D sites in India: none stated; only one plant (E-4 MIDC Boisar/Tarapur, Maharashtra) with a QC laboratory, no R&D centre named.",
+    "Trusted-node links (NCL, ICT, IISc, IICT, IIT): none found; Japanese technology collaboration only. Patents not searched (web search budget exhausted).",
+    "DSIR directory (Dec 2017 snapshot): no confident match; absence is not evidence of no recognition.",
+    "Segment fit is weak: dye intermediates, naphthols and optical brighteners are commodity-style, export-oriented intermediates; no photoinitiator/OLED chemistry evidenced. Business is shrinking/volatile (sales 0.00 in FY2024), net loss Rs 2.14 crore FY2026.",
+    "Web search tool budget exhausted mid-task, so no additional news, patent or job-posting searches were done."
+  ],
+  "sources_tried": [
+    "https://www.screener.in/company/530825/",
+    "https://www.daikaffil.com/",
+    "https://www.daikaffil.com/about_us.html",
+    "https://www.daikaffil.com/factory.html",
+    "https://www.daikaffil.com/collaboration.html",
+    "https://www.daikaffil.com/board_members.html",
+    "https://www.daikaffil.com/dye_intermediates.html",
+    "https://www.investywise.com/?p=112063",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c601fad4-9950-4eb8-a55d-0616e41dacc1.pdf (blocked 403)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (annual report; second search refused, budget)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 8,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue is Screener aggregator (standalone, Rs 13.35 crore FY2025-26), not the annual report; sales were 0.00 in FY2024 and net loss reported, so business is volatile.",
+      "Segment fit weak: commodity dye/pigment intermediates and optical brighteners, products are intermediates rather than dyes/OLED; 'DASDA' in summary not found on fetched pages (DNS/DAS are).",
+      "Screener describes company as manufactures and trades; board page undated and all named people are corporate directors with no R&D ownership.",
+      "R&D spend, technical problems and R&D sites are empty, so row is thin for outreach."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

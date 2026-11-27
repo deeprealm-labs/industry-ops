@@ -1,0 +1,291 @@
+{
+  "company_id": "tatva-chintan-pharma-chem",
+  "canonical_name": "Tatva Chintan Pharma Chem Limited",
+  "legal_entity": "Tatva Chintan Pharma Chem Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "L24232GJ1996PLC029894",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Electrolyte salts and solutions: quaternary ammonium, pyrrolidinium, piperidinium and imidazolium salts (e.g. DMP-BF4, TEA-BF4, TEMA-BF4, EMIC, AZSP-BF4) for supercapacitors and energy storage (zinc/sodium battery electrolyte salts per broker note)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.tatvachintan.com/tatva-chintan-electrolyte-salts.aspx",
+          "quote": "1,1 DIMETHYL PYRROLIDINIUM TETRAFLUOROBORATE (DMP-BF4)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Company electrolyte-salts product page lists DMP-BF4, EMIC, TEA-BF4, TEMA-BF4 and AZSP-BF4 as its own products (company website, so manufacturer not distributor)."
+          }
+        },
+        {
+          "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+          "quote": "Electrolyte Salts and Solutions are used in the manufacture of supercapacitor batteries and energy storage devices.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR contains the quote verbatim and calls the company the largest producer of supercapacitor electrolyte salts in India; however the 'zinc/sodium battery electrolyte salts per broker note' part of the summary is not supported by this AR or the product page."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Pharmaceutical and agrochemical intermediates and other specialty chemicals (PASC); also PTCs and structure-directing agents as process-enabling catalysts"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+          "quote": "our growing capabilities in complex pharma and agro intermediates reflect deeper chemistry strengths",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in AR (letter/overview section) and the AR reports PASC as a revenue segment, indicating own manufacture."
+          }
+        },
+        {
+          "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+          "quote": "we co‑develop novel and proprietary catalysts, structure‑directing agents, phase‑transfer catalysts, specialty chemicals, and pharmaceutical as well as agrochemical intermediates",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim (non-breaking hyphens only) in AR describing co-development of PTCs, SDAs and pharma/agro intermediates."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 505.86,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+      "quote": "Revenue from operations in FY 2025-26 stood at ` 5,058.58 Million, higher by 32.18% from ` 3,827.14 Million in FY 2024-25.",
+      "as_of": "Annual Report 2025-26, MD&A (Financial Highlights/Review (Consolidated)); year ended 31 March 2026"
+    },
+    "note": "Source figure is INR 5,058.58 million (consolidated revenue from operations), restated to crore by dividing by 10 (=505.858). Standalone revenue from operations is INR 4,962.96 million (Annual Report p.77/p.27). Electrolyte salts and solutions segment revenue INR 164.93 million (3.26% of revenue from operations), up from INR 60.21 million.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 states consolidated revenue from operations of INR 5,058.58 Million (=505.858 crore) vs 3,827.14 Million, +32.18%; standalone is 4,962.96 Million, so consolidated label is right."
+    }
+  },
+  "rd_spend": {
+    "value": 7.784,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 1.57,
+    "evidence": {
+      "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+      "quote": "Revenue expenditure 77.84 83.94",
+      "as_of": "FY2025-26 annual report (year ended 31 March 2026), Board's Report Annexure F item B(iv) and Note 39 to standalone financials"
+    },
+    "note": "Source: INR 77.84 million revenue expenditure on R&D (Annexure F, standalone; the consolidated note on the Holding Company R&D unit shows the same 77.84). Capex on R&D is separate: INR 0.42 million (FY25: 44.45); total R&D capex+revenue INR 78.26 million (FY25: 128.39). Converted to crore by /10. pct_of_revenue = 77.84/4,962.96 standalone revenue = 1.57% (1.54% on consolidated revenue 5,058.58). The prior-session seed (7.83 crore, 1.55%) does not match 77.84 million exactly; the primary document figure is used.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report Annexure R&D (Standalone) table in INR Million: revenue expenditure 77.84 (FY26) vs 83.94 (FY25) = 7.784 crore; 77.84/4,962.96 standalone revenue = 1.57%, so basis is consistent (capex 0.42 excluded)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D Center and Corporate Office (DSIR-recognised R&D facility)",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "headcount": 56,
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "Vadodara Dedicated, state-of-the-art R&D facility recognized by the Department of Scientific and Industrial Research (DSIR) 56 R&D team",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR highlights: 'Vadodara Dedicated, state-of-the-art R&D facility recognized by DSIR' and '56 R&D team'; also '56 R&D employees, including 26 Senior highly qualified scientists as of March 2026'."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Tatva Chintan",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in the 2026-06-04 researcher snapshot (company coverage is thin, so zero is weak evidence)."
+    },
+    "note": "No computational chemistry / modelling / cheminformatics role, team, software or affiliated paper found. Annual report mentions only continuous-flow reactors, autoclaves, GC-MS/LC-MS/ICP-MS and generic data-centric decision-making. Open Positions page (fetched 2026-11-03) lists a Head R&D (Vadodara, PhD Organic Chemistry) and no computational roles. OpenAlex institution lookup failed with HTTP 429 (free daily budget exhausted), so no OpenAlex count was obtained. Web search budget was exhausted so job-board and paper searches were not run."
+  },
+  "technical_problems": [
+    {
+      "problem": "Regioisomer separation and regio-selective halogenation in intermediate synthesis: selectivity (barrier-controlled) problems that the company says it solved with proprietary technologies and scaled from lab to commercial production",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "Safe‑mode Grignard reactions, metal‑based C-C coupling reactions, regio‑selective halogenation, and the separation of regioisomers using novel proprietary technologies have all been successfully scaled up from laboratory to pilot scale and subsequently to commercial production.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in AR; it is a company-stated scale-up capability on selectivity chemistry (regioisomer separation, regioselective halogenation), framed as solved rather than an open pain point, and the 'barrier-controlled' wedge label is our inference."
+      }
+    },
+    {
+      "problem": "Safe operation of photochlorination (a photochemical radical process) needing engineered controls; wedge mapping to excited-state chemistry is our inference, the company states only the safety-control requirement",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "Photochlorination has also been incorporated into Tatva Chintan’s technology portfolio, designed with stringent safety protocols and engineered controls",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in AR (photochlorination with stringent safety protocols, lab to pilot scale); it is a safety-engineering statement, not a stated unsolved problem, and the excited-state wedge mapping is the record's own admitted inference."
+      }
+    },
+    {
+      "problem": "Root-cause analysis of process-related impurities and ppb-level impurity profiling to meet pharmacopoeial and customer purity/stability specifications",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "supports root‑cause analysis of process‑related impurities, and facilitates continuous process optimization.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears in AR in the analytical capability paragraph (PPB-level impurity detection, pharmacopoeial standards, product purity/stability); this is a stated capability/need rather than an explicit unsolved problem."
+      }
+    },
+    {
+      "problem": "Electrolyte performance depends on electrochemical stability of the salt system (stability window, ionic conductivity) for supercapacitor and non-lithium batteries; company is still qualifying customers",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "the electrolyte dictates the ionic conductivity and electrochemical stability of the system.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026), MD&A ESS market overview"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in AR electrolyte section (electrolyte dictates ionic conductivity and electrochemical stability); it is generic product physics, and the claims 'non-lithium batteries' and 'company is still qualifying customers' were not found anywhere in the AR."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Chintan Nitinkumar Shah",
+      "role": "Chairman and Managing Director",
+      "owns": "R&D (among business development, export, marketing, finance and IT)",
+      "evidence": {
+        "url": "https://www.tatvachintan.com/promoters-board-of-directors.aspx",
+        "quote": "He carries an experience of over 28 years of diverse experience in Business Development, R&D, Export, Marketing, finance and Information Technology",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board page names Mr. Chintan Nitinkumar Shah as Chairman and Managing Director with 'over 28 years ... Business Development, R&D, Export, Marketing, finance and IT'; AR FY2025-26 confirms Board composition as of 31 Mar 2026, but quote shows experience, not specific ownership of R&D problems."
+      }
+    },
+    {
+      "name": "Mr. Ajaykumar Mansukhlal Patel",
+      "role": "Whole Time Director",
+      "owns": "Project engineering and development, implementation of new technology",
+      "evidence": {
+        "url": "https://www.tatvachintan.com/promoters-board-of-directors.aspx",
+        "quote": "He carries an experience of over 29 years of diverse experience in Project Engineering & Development and the implementation of new Technology",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board page names Mr. Ajaykumar Mansukhlal Patel as Whole Time Director with 29 years in Project Engineering & Development and implementation of new technology."
+      }
+    },
+    {
+      "name": "Dr. Manher Chimanlal Desai",
+      "role": "Non-Executive, Independent Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.tatvachintan.com/promoters-board-of-directors.aspx",
+        "quote": "He is a Post Graduate in Organic Chemistry and holds Doctorate in Science from the University of Mumbai.",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board page names Dr. Manher Chimanlal Desai as Non-Executive, Independent Director with PG in Organic Chemistry and DSc from Univ. of Mumbai; an independent director is not a problem owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "other",
+      "relation": "Co-development with unnamed Government-approved research laboratories and DSIR-recognised research facilities (specific institution, e.g. NCL/ICT/IICT, not named in the report)",
+      "evidence": {
+        "url": "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+        "quote": "Our focus remains on developing, adapting, and deploying cutting‑edge technologies both in‑house and in collaboration with Government‑approved, reputed research laboratories.",
+        "as_of": "FY2025-26 annual report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says it develops technologies in-house and in collaboration with Government-approved, reputed research laboratories (and mentions DSIR-recognized research facilities elsewhere); no specific institution is named, matching the summary."
+      }
+    }
+  ],
+  "gaps": [
+    "No named head of R&D / CTO: the Open Positions page lists a vacant Head R&D (Vadodara) and the annual report has no senior-management R&D names; only directors named. CFO and company secretary are not relevant to our wedge and omitted.",
+    "Patents not examined (web search budget exhausted; Google Patents/Lens are JS or blocked); no inferred_from_patent problems.",
+    "No concall transcripts or regulatory/registration documents reviewed; technical problems come only from the FY2025-26 annual report Annexure F and MD&A, which describe solved problems and capabilities rather than open difficulties.",
+    "OpenAlex works count not obtained (HTTP 429 free-budget exhausted); researcher_db returned 0 matches (weak evidence).",
+    "Trusted-node links: no named CSIR-NCL/ICT/IISc/IICT/IIT tie found on the company site or annual report; a director holds a University of Mumbai doctorate (not ICT) and is not counted.",
+    "DSIR: the company states its Vadodara R&D unit is DSIR-recognised (Section 35(2AB)); dsir_lookup.py (2017 snapshot) found no confident match, which is not evidence against recognition.",
+    "BSE scrip code 543321 and NSE symbol not confirmed from a fetched primary page in this session (prior-seed value only), so ids.exchange, bse_scrip and nse_symbol are null; CIN L24232GJ1996PLC029894 is confirmed from the annual report.",
+    "The electrolyte business is supercapacitor/hybrid (non-lithium) salts; ESS revenue is only 3.26% of revenue from operations, so S4 is an emerging, not core, segment. S5 label covers pharma/agro intermediates (PASC, 32% of revenue) as the nearest segment; no dyes, photoinitiators or UV-absorber evidence.",
+    "Electrolyte-salt broker note (indianchemicalnews, Sept 2023) was read but only as discovery evidence; the \"inflection from CY25\" claim is a 2023 forecast and is not used as a value."
+  ],
+  "sources_tried": [
+    "https://www.tatvachintan.com//webfiles/FinancialInformation/PDF/26482026054807Annual-Report-2025-26.pdf",
+    "https://www.tatvachintan.com/financial-information-and-other-disclosures.aspx",
+    "https://www.tatvachintan.com/tatva-chintan-electrolyte-salts.aspx",
+    "https://www.tatvachintan.com/our-facilities.aspx",
+    "https://www.tatvachintan.com/promoters-board-of-directors.aspx",
+    "https://www.tatvachintan.com/tatva-chintan-open-position.aspx",
+    "https://www.tatvachintan.com/about-us.aspx",
+    "https://www.indianchemicalnews.com/chemical/lite/new-products-pipeline-maturing-for-tatva-chintan-pharma-chem-icici-securities-19003",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (2017 snapshot, no confident match)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"Tatva Chintan Pharma Chem\",\"scrip\":\"543321\",\"rev_cr\":506,\"rev_basis\":\"consolidated\",\"rd_cr\":7.83,\"rd_pct\":1.55,\"fy\":\"FY2026\",\"note\":\"structure-directing agents, PTCs, electrolyte salts\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend (7.784 crore) and the 1.57% are standalone while revenue (505.86 crore) is consolidated; the % is correctly computed on standalone revenue 4,962.96 Mn, but the two cells are on different bases.",
+      "The AR also says electrolyte salts were 1.57% of revenue (INR 164.93 Mn, 3.26% FY26) - an unrelated coincidence with the R&D intensity; electrolyte is a tiny segment so a battery-electrolyte wedge is small.",
+      "Segment summary mentions 'zinc/sodium battery electrolyte salts per broker note' and problem[3] says 'still qualifying customers' / 'non-lithium batteries': neither appears in the cited sources.",
+      "Technical problems are mostly company-stated capabilities (solved scale-up, safety controls, analytics) rather than open pain points; wedge mapping (barrier/excited state) is inference.",
+      "Named people are board members; no R&D head or computational chemistry lead identified, board page is undated."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

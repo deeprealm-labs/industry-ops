@@ -1,0 +1,251 @@
+{
+  "company_id": "acutaas-chemicals-formerly-ami-organics",
+  "canonical_name": "Acutaas Chemicals Limited (formerly Ami Organics Limited)",
+  "legal_entity": "Acutaas Chemicals Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "543349",
+    "nse_symbol": "ACUTAAS",
+    "cin": "L24100GJ2007PLC051093",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Vinylene Carbonate",
+        "Fluoroethylene Carbonate",
+        "electrolyte additives for lithium-ion batteries"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+          "quote": "The company developed essential electrolyte additives for lithium battery cells, becoming global first non-Chinese player to innovate at a scale. Key products in this segment include Vinylene Carbonate, and Fluoroethylene Carbonate, among others.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR 2024-25 text found verbatim; company develops Vinylene Carbonate/Fluoroethylene Carbonate via subsidiary Ami Organics Electrolytes, so it manufactures rather than distributes."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "advanced pharmaceutical intermediates for regulated and generic APIs",
+        "intermediates for New Chemical Entities (NCEs)",
+        "pharma CDMO"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/AMIORG_30042026123816_PRsigned.pdf",
+          "quote": "Our core strength lies in the research-driven development and manufacturing of advanced pharmaceutical intermediates used in both regulated and generic APIs, as well as intermediates for New Chemical Entities (NCEs).",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "FY26 results press release (30 Apr 2026) 'About' section contains the quote verbatim; core business is pharma intermediates made in-house."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1339.37,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+      "quote": "Revenue from Operations 13,237.92 9,898.35 13,393.67 10,068.75",
+      "as_of": "FY2025-26 (year ended 2026-03-31); Board's Report for 19th AGM, annual report dispatched 2026-08-31"
+    },
+    "note": "Source states INR million: consolidated revenue from operations 13,393.67 million (standalone 13,237.92 million) = 1,339.37 crore (unit rewrite only, 1 crore = 10 million). Column order in table: Standalone FY2025-26, Standalone FY2024-25, Consolidated FY2025-26, Consolidated FY2024-25. Company press release of 2026-04-30 gives the same consolidated figure as Rs 13,394 mn. Page is an IIFL-hosted copy of the Board's Report; the company's own FY2025-26 annual-report PDF was not located.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' report table columns are Standalone FY26 13,237.92 / FY25 9,898.35 and Consolidated FY26 13,393.67 / FY25 10,068.75 (INR million); 13,393.67 mn = 1339.37 crore consolidated, matches."
+    }
+  },
+  "rd_spend": {
+    "value": 17.593,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+      "quote": "Expenditure incurred on Research and Development: (Amount in ? Million) Particulars 2025-26 2024-25 Revenue Expenditure 175.93 132.60 Capital Expenditure 51.72 35.40",
+      "as_of": "FY2025-26 (year ended 2026-03-31) Board's Report, Technology Absorption annexure"
+    },
+    "note": "R&D REVENUE expenditure only: INR 175.93 million = 17.593 crore. Separate R&D CAPEX FY2025-26: INR 51.72 million (5.172 crore); revenue+capex = 227.65 million. FY2024-25 comparatives 132.60 million revenue and 35.40 million capex (FY2024-25 annual report states total R&D spend of 168 million). The annexure does not label standalone or consolidated; it is the parent company's Board's Report annexure so most likely standalone, but this is not stated. Not given as % of revenue because basis is unlabelled (for reference 175.93/13,237.92 standalone revenue = 1.33%, my arithmetic).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' report (Rule 8 disclosure) gives Revenue Expenditure 175.93 mn FY26 (=17.593 crore) plus separate Capex 51.72 mn; value correctly uses revenue spend only, but basis (company-level, likely standalone) is not stated."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "In-house R&D centre, GIDC Sachin (DSIR-recognised)",
+      "city": "Surat (GIDC Sachin)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+        "quote": "Located nearby, the R&D centre in GIDC, Sachin, complements the manufacturing site with robust capabilities in process and analytical development.",
+        "as_of": "FY2024-25 Annual Report, filed 2025-09-01"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2024-25 says R&D centre in GIDC Sachin sits near the manufacturing site; same AR states DSIR recognition/approval of in-house R&D unit."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Ami Organics' (HTTP 429, free daily budget exhausted; no works query run)",
+      "n_works_5y": null,
+      "url": "https://api.openalex.org/institutions?search=Ami+Organics"
+    },
+    "researcher_db": {
+      "pattern": "Acutaas | Ami Organics",
+      "n_matches": 0,
+      "note": "0 rows in the researcher snapshot (2026-06-04); zero rows is not evidence of absence"
+    },
+    "note": "No mention of molecular modelling, DFT, simulation or computational-chemistry roles in the FY2024-25 annual report or the FY2025-26 Board's Report text read. R&D tooling described is wet-lab and process (LCMS, GCMS, ICPMS, DSC, electronic lab notebooks, DCS, continuous flow). Careers page (acutaas.com, Next.js, JS-rendered) could not be read and job-posting search was not possible (WebSearch budget exhausted), so job postings were not checked. OpenAlex returned 429. Treat as 'none found in filings', not a confirmed absence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Photochemistry (excited-state-driven synthesis) is being explored to open cleaner reaction pathways but is still at R&D stage, so reaction outcome and selectivity under irradiation are not yet routine",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+        "quote": "Photochemistry to unlock cleaner reaction pathways and novel compound synthesis. This is currently in R&D stage",
+        "as_of": "FY2024-25 Annual Report, filed 2025-09-01"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text says photochemistry 'to unlock cleaner reaction pathways and novel compound synthesis. This is currently in R&D stage'; the 'selectivity not routine' gloss is an inference but reasonable."
+      }
+    },
+    {
+      "problem": "Battery electrolyte additives must deliver electrode-film stability and prevent thermal runaway, a stability property the additive chemistry has to be designed for",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+        "quote": "These additives enhance stability, significantly extend the battery’s operational life, and improve safety by preventing dangerous thermal runaway events.",
+        "as_of": "FY2024-25 Annual Report, filed 2025-09-01 (MD&A industry section, citing IEA/IMARC)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote is verbatim but sits in the industry-overview section describing electrolyte additives generally, not a company-stated problem; labelled inferred_from_product, weak as a 'stuck problem'."
+      }
+    },
+    {
+      "problem": "Genotoxic and nitrosamine impurity formation in pharma intermediates must be evaluated and controlled (impurity-forming side reactions and degradation)",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+        "quote": "The team conducts extensive genotoxic impurity evaluations and nitrosamine impurity assessments",
+        "as_of": "FY2024-25 Annual Report, filed 2025-09-01"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in AR R&D section (genotoxic impurity and nitrosamine assessments); it describes routine regulatory analytical work, so the 'problem' is inferred, not stated."
+      }
+    },
+    {
+      "problem": "Replacing batch with continuous-flow processes to cut energy and process time, which requires controlling reaction kinetics and safety in new process regimes",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "Through indigenous in-house R&D company focuses to develop continuous process technologies in place of batch process that creates significant reduction in energy consumption, less process times.",
+        "as_of": "FY2025-26 Board's Report (19th Annual Report), year ended 2026-03-31"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY26 directors' report states R&D focus on continuous process technologies in place of batch to cut energy and process time; quote verbatim."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Virendra Nath Mishra",
+      "role": "Whole Time Director (earlier Director - Operations; Production head)",
+      "owns": "Pilot plant development, project planning and capex",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+        "quote": "At present he handles the implementation of strategic business decisions like acquisitions, joint ventures, capex, project planning Inventory control, Cost Control, Pilot Plant development of Company.",
+        "as_of": "FY2024-25 Annual Report, filed 2025-09-01"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2024-25 names Virendra Nath Mishra as Whole Time Director handling capex, project planning and Pilot Plant development; FY26 directors' report confirms he was re-appointed WTD at the Sept 2025 AGM."
+      }
+    },
+    {
+      "name": "Naresh Patel",
+      "role": "Executive Chairman & Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/AMIORG_30042026123816_PRsigned.pdf",
+        "quote": "Commenting on results, Mr. Naresh Patel, Executive Chairman & Managing Director, Acutaas Chemicals Limited, said",
+        "as_of": "Press release 2026-04-30"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY26 press release (Apr 2026) quotes 'Mr. Naresh Patel, Executive Chairman & Managing Director'; directors' report lists Nareshkumar R. Patel as Chairman & MD."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Company's own FY2025-26 annual-report PDF was not located (NSE archive URL not guessable; acutaas.com is JS-rendered; web search budget exhausted). FY2025-26 revenue and R&D come from an IIFL-hosted copy of the 19th Board's Report, fetched 2026-11-03; FY2024-25 content comes from the NSE-hosted FY2024-25 annual report PDF.",
+    "R&D spend basis (standalone vs consolidated) is not labelled in the Board's Report annexure; recorded as unspecified. R&D capex is given separately and excluded from the headline value.",
+    "No named head of R&D, CTO, analytical head or computational chemistry lead found in the annual reports read; the senior management section lists directors and the CFO only. Company website careers/leadership pages not readable (JS-rendered).",
+    "Computational chemistry: no in-house team or software evidence in filings; job postings not checked (search budget exhausted); OpenAlex HTTP 429; researcher_db 0 rows.",
+    "No trusted-node links (CSIR-NCL, ICT Mumbai, IISc, IICT, IITs) found in filings; patent background sections and papers were not searched.",
+    "Patent backgrounds (Lens, Google Patents) not searched, so no inferred_from_patent problems; electrolyte-specific technical problems (for example VC/FEC purity, moisture sensitivity, decomposition) are not stated in the filings read and are left out.",
+    "DSIR: company's in-house R&D centre is stated to be DSIR-approved in the FY2024-25 annual report ('Its in-house R&D centre, approved by the Department of Scientific and Industrial Research (DSIR)'); the Dec 2017 DSIR directory lists AMI Organics Pvt. Ltd., recognition no. TU/IV-RD/3983, R&D location Plot 440/4,5,6 GIDC Sachin, Surat, valid upto 31.03.2018 (historic only).",
+    "FY2025-26 patent count per Board's Report: 29 process patents (10 granted, 9 published, 10 under publication); mostly pharma intermediates, none stated for electrolytes.",
+    "R&D headcount: company-wide R&D team stated as 130+ professionals including 30+ PhDs (FY2024-25 AR: 'Comprising over 130 professionals, including more than 30 doctoralqualified individuals'; FY2025-26 Board's Report: 'a team of over 130 R&D professionals, including more than 30 PhDs'), but not tied to the Sachin centre alone, so site headcount left null."
+  ],
+  "sources_tried": [
+    "https://nsearchives.nseindia.com/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf",
+    "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+    "https://nsearchives.nseindia.com/corporate/AMIORG_30042026123816_PRsigned.pdf",
+    "https://www.acutaas.com/ (JS-rendered, no content)",
+    "https://nsearchives.nseindia.com/corporate/BRSR_543349_29082026203025.pdf (HTTP 404)",
+    "annual_report.py fetch-url (timed out, curl used instead)",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted after first query)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 11,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 17.59 crore is revenue expenditure only (capex 5.17 crore excluded); basis (standalone vs consolidated) not stated while revenue is consolidated",
+      "technical_problems[1] and [2] are inferred from industry/regulatory text, not problems the company says it is stuck on",
+      "Company renamed Ami Organics to Acutaas Chemicals; some source URLs/files still use AMIORG"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

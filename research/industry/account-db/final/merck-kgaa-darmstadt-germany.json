@@ -1,0 +1,308 @@
+{
+  "company_id": "merck-kgaa-darmstadt-germany",
+  "canonical_name": "Merck KGaA, Darmstadt, Germany",
+  "legal_entity": null,
+  "group": "B",
+  "parent": "Merck KGaA, Darmstadt, Germany",
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "OLED materials (triplet emitters, hole transport materials, triplet matrix materials, deuterated OLED materials)",
+        "quantum-dot colour converters for QD-OLED"
+      ],
+      "evidence": [
+        {
+          "url": "https://chemengonline.com/merck-invests-e20-million-to-expand-oled-capacity",
+          "quote": "Sublimation processes are key to ensure the highest quality of OLED materials.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "ChemEngOnline page contains the quote in an article about Merck's EUR 20m OLED materials capacity expansion, supporting that Merck makes OLED materials."
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1002/sdtp.17627",
+          "quote": "Recently deuteration has become a key technology for enhancing lifetime of OLED materials without affecting other performance parameters like efficiency and voltage.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crossref abstract for SID paper 'Deuteration of OLED Materials' (2024) contains the quote, authored by Merck KGaA staff, covering deuterated triplet matrix/EBL materials."
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1002/sdtp.15633",
+          "quote": "This article gives a short review on current development fields of hole transport materials for organic light emitting diodes.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crossref abstract for 'Hole-Transport Materials - Key Enablers for Future OLED Display Evolution' (2022) contains the quote, all authors Merck KGaA."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "specialty and fine chemicals, custom synthesis and catalog products (Merck Life Science, Bengaluru/Jigani site); drug-discovery small molecules (Merck Healthcare)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.bioprocessintl.com/bioregions/merck-kgaa-expands-life-science-manufacturing-hub-in-bengaluru",
+          "quote": "established capabilities in specialty and fine chemicals, custom synthesis, and catalog product manufacturing",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "BioProcess International (18 Sep 2026) says the Jigani site 'already has established capabilities in specialty and fine chemicals, custom synthesis, and catalog product manufacturing'; supports the Bengaluru site claim but not the 'Merck Healthcare drug-discovery small molecules' part, and catalog fine chemicals are not strictly S5 pharma process chemistry."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 21100,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://en.wikipedia.org/wiki/Merck_Group",
+      "quote": "€21.10 billion (2025)",
+      "as_of": "FY2025; Wikipedia infobox fetched 2026-11-03"
+    },
+    "note": "Merck Group (Merck KGaA, Darmstadt) revenue as shown in the Wikipedia infobox ('21.10 billion' converted only in scale to EUR million, not in currency). Secondary source: merckgroup.com returned HTTP 403 to an honestly identified client so the primary annual report could not be read. Treat as indicative, verify against the Annual Report 2025.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Wikipedia infobox wikitext shows 'EUR 21.10 billion (2025)' for Merck Group (consolidated); matches EUR 21,100m, but source is secondary and primary Annual Report was not checked (merckgroup.com blocked)."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "paper",
+        "url": "https://api.crossref.org/works/10.1002/sdtp.16747",
+        "quote": "We propose multiscale material simulations as a tool to elucidate structure‐property relations guiding us towards materials with desired properties. As an example, we present benchmarking and application of a simulation workflow for triplet emitter optical orientation validated by experiment.",
+        "as_of": "2023 paper by Merck Electronics KGaA authors (F. May, A. Auch, P. Stoessel et al.)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Crossref abstract of SID 2023 paper by Merck Electronics KGaA authors (May, Auch, Stoessel et al.) contains the quote on multiscale material simulation workflow validated by experiment."
+        }
+      },
+      {
+        "kind": "paper",
+        "url": "https://api.crossref.org/works/10.1002/sdtp.18080",
+        "quote": "In this study, we demonstrate how the selection and combination of OLED materials across various layers can be aligned to engineer capacitance properties through dielectric spectroscopy and drift‐diffusion simulations.",
+        "as_of": "2025 paper by Electronics business of Merck KGaA authors (dielectric spectroscopy and drift-diffusion simulation)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Crossref abstract (2025, Electronics business of Merck KGaA) contains the quote; note it is device-level drift-diffusion simulation, only loosely molecular computational chemistry."
+        }
+      },
+      {
+        "kind": "software_mention",
+        "url": "https://api.crossref.org/works/10.26434/chemrxiv.15006766/v1",
+        "quote": "we introduce MATCHA (Modelling and AI Toolkit for Chemistry in Healthcare Applications), an open-source Python package for various molecular property prediction algorithms",
+        "as_of": "2026 ChemRxiv preprint, Medicinal Chemistry & Drug Design, Merck Healthcare KGaA",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Crossref record for ChemRxiv MATCHA preprint (July 2026) has the quote, authors at Medicinal Chemistry & Drug Design, Merck Healthcare KGaA; ADMET property prediction toolkit, drug-discovery rather than process chemistry."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 172,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI164928964%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Merck KGaA | EMD Electronics | Merck Life Science | Merck Group",
+      "n_matches": 24,
+      "note": "24 rows, 8 with spec comp-chem keywords (12 broad); all one affiliation string 'Merck KGaA, Darmstadt (Germany)'; mostly life-science/biophysics authors."
+    },
+    "note": "Status in_house rests on company-authored papers: a multiscale OLED materials simulation workflow (Merck Electronics) and the MATCHA property-prediction package (Merck Healthcare, github emdgroup). No career-page or job-posting evidence could be fetched (web search budget exhausted, merckgroup.com 403). Computation is in OLED and drug discovery, not demonstrated for process chemistry. Merck Healthcare KGaA institution I4405266695 has a further 110 works on the same query (not added to avoid double count)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Operational stability and degradation mechanisms of blue TADF OLED emitters require accelerated lifetime tests and in-situ analysis",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.16819",
+        "quote": "Operational stability is one of the most important key properties that are steadily being improved.",
+        "as_of": "2026-11-03 (paper published 2023)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Abstract contains the quote and describes ALTs and in-situ degradation study of a blue TADF OLED, but the paper is led by Fluxim AG (2 of 7 authors from Merck) and concerns the device stack, not specifically emitters, and the quote is a generic statement rather than a Merck-stated problem."
+      }
+    },
+    {
+      "problem": "OLED material lifetime: deuteration of triplet matrix and electron-blocking materials used to extend lifetime without losing efficiency or voltage",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.17627",
+        "quote": "Recently deuteration has become a key technology for enhancing lifetime of OLED materials without affecting other performance parameters like efficiency and voltage.",
+        "as_of": "2026-11-03 (paper published 2024)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Abstract of Merck KGaA 2024 deuteration paper contains the quote and discusses triplet matrix materials and electron-blocking layer; lifetime is the problem being addressed."
+      }
+    },
+    {
+      "problem": "Controlling transition-dipole orientation of phosphorescent triplet emitters (octahedral Ir complexes) to improve light outcoupling",
+      "wedge_property": "excited_state",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.16747",
+        "quote": "Using this we were able to improve the isotropic optical orientation of the phosphorescent triplet emitter Ir(ppy)3 to unprecedented orientation parameters o<0.",
+        "as_of": "2026-11-03 (paper published 2023)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Abstract of 2023 Merck Electronics paper discusses improving orientation of Ir(ppy)3 emitter to o<0.1 (quote truncated at 'o<0.'); problem of transition-dipole orientation for outcoupling is clearly implied, though the paper presents it as solved."
+      }
+    },
+    {
+      "problem": "QD-OLED colour-converter materials need performance and reliability criteria for mass production",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.15478",
+        "quote": "materials and processes yet to be developed and scaled to reach the performance and reliability criteria for a commercially viable mass production",
+        "as_of": "2026-11-03 (paper published 2022)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Abstract of Merck KGaA 2022 QD-OLED paper contains the quote on materials and processes yet to reach performance and reliability criteria for mass production; paper is 4 years old."
+      }
+    },
+    {
+      "problem": "Lateral leakage current between blue and red/green sub-pixels (crosstalk) driven by differing materials and current-voltage behaviour of blue fluorescent vs red/green phosphorescent layers",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.17535",
+        "quote": "This difference in materials is reflected in very different current‐voltage characteristics which can lead to current flowing in the lateral direction from the active blue pixel to neighboring non‐active red/green sub‐pixels causing undesired emission.",
+        "as_of": "2026-11-03 (paper published 2024)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Abstract of Merck KGaA 2024 paper contains the quote on lateral leakage current between blue and red/green sub-pixels; the paper presents new HTMs as the fix, so the problem is historical."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Falk May",
+      "role": "Author, Merck Electronics KGaA (title not stated in source)",
+      "owns": "multiscale material simulation workflow for OLED emitters",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.16747",
+        "quote": "We propose multiscale material simulations as a tool to elucidate structure‐property relations guiding us towards materials with desired properties.",
+        "as_of": "2026-11-03 (paper published 2023)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Falk May is listed with Merck Electronics KGaA on the 2023 paper and also on Merck KGaA 2022, 2024 and 2025 papers, so recurring affiliation is plausible; no job title is given and 'owns' is inferred from authorship."
+      }
+    },
+    {
+      "name": "Daniel Hudson",
+      "role": "Author, Merck KGaA, Darmstadt (title not stated in source)",
+      "owns": "blue TADF OLED accelerated lifetime and degradation",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1002/sdtp.16819",
+        "quote": "Here we present ALTs for a blue thermally activated delayed fluorescent (TADF) OLED and demonstrate the successful determination of the scaling parameters.",
+        "as_of": "2026-11-03 (paper published 2023)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Daniel Hudson is listed as Merck KGaA, Darmstadt author (5th of 7, Fluxim-led) on a 2023 paper; affiliation true but source is 3 years old, no title, and 'owns' the ALT/degradation work is an overreach."
+      }
+    },
+    {
+      "name": "Davide Boldini",
+      "role": "Author, Medicinal Chemistry & Drug Design, Merck Healthcare KGaA",
+      "owns": "MATCHA molecular property prediction toolkit",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.26434/chemrxiv.15006766/v1",
+        "quote": "an open-source Python package for various molecular property prediction algorithms",
+        "as_of": "2026 preprint"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Davide Boldini is first author with Medicinal Chemistry & Drug Design, Merck Healthcare KGaA, Darmstadt on the July 2026 MATCHA preprint; role as stated, date recent."
+      }
+    },
+    {
+      "name": "Dhananjay Singh",
+      "role": "managing director of Merck India's Life Science business",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.bioprocessintl.com/bioregions/merck-kgaa-expands-life-science-manufacturing-hub-in-bengaluru",
+        "quote": "managing director of Merck India's Life Science business",
+        "as_of": "2026-09-18"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "BioProcess International article dated 18 Sep 2026 names Dhananjay Singh as managing director of Merck India's Life Science business; recent and role as stated."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: not obtained. merckgroup.com (annual report, investor pages) returned HTTP 403 to an honestly identified client and was not worked around; EU Scoreboard CSV not available locally; web search budgets (WebSearch, Firecrawl) exhausted; Wikipedia gives only 2018 (EUR 1.6 billion). rd_spend set to null.",
+    "Revenue is from the Wikipedia infobox (secondary), EUR 21.10 billion for 2025, because the primary annual report was blocked. Verify against Merck Annual Report 2025.",
+    "India R&D sites: none evidenced with city and quote. The Bengaluru (Jigani) site is described as manufacturing (biological buffers, diagnostics raw materials) with EUR 13 million expansion, no R&D headcount or R&D-centre label. Wikipedia says only 'other Research and Development units in Taiwan, France, Israel, South Korea, India, and the UK' with no city. DSIR 2017 directory lists 'Merck Ltd.' (TU/IV-RD/320, Nerul, Navi Mumbai, valid upto 31.03.2020) but the link between that entity and Merck KGaA was not verified, so it is not recorded as a site; current DSIR list is blocked (403).",
+    "S5 (pharma process chemistry) is weakly evidenced: the only first-hand quote is Merck Life Science custom synthesis/specialty chemicals at Bengaluru; no process-chemistry (API route, impurity, stability) problem was found. S1 (OLED) is well evidenced.",
+    "Technical problems are from company-authored papers (Crossref abstracts), not patent backgrounds or annual-report text; Google Patents blocked automated queries (503) and no patent was fetched. Pharma-side problems (e.g. PROTAC formulation, biologic stability) were seen but are not small-molecule process chemistry and are excluded.",
+    "Named people: papers give no job titles; only Dhananjay Singh has a stated role. No CTO, head of R&D or head of computational chemistry named because first-party leadership pages were blocked.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none found; no co-patent or MoU evidence fetched.",
+    "No job postings checked (career page and search unavailable); comp_chem status rests on papers only. OpenAlex daily budget was exhausted after the 172-count query.",
+    "Merck Electronics business in India and EMD/Merck Life Science India revenue or headcount: not found."
+  ],
+  "sources_tried": [
+    "merckgroup.com annual report and investor pages (HTTP 403)",
+    "eu_scoreboard.py (CSV missing)",
+    "dsir_lookup.py (Merck Ltd. 2017 hit, link unverified)",
+    "researcher_db.py",
+    "openalex_company.py (institution + works)",
+    "Crossref API (Merck KGaA affiliation papers)",
+    "chemengonline.com",
+    "bioprocessintl.com",
+    "en.wikipedia.org Merck KGaA/Merck Group",
+    "de.wikipedia.org Merck KGaA",
+    "patents.google.com (503 automated-query block)",
+    "WebSearch and Firecrawl search (budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue EUR 21.1bn taken from Wikipedia infobox, not the Annual Report (primary source blocked)",
+      "Named people are paper authors only, no job titles; Daniel Hudson source is from 2023 and ownership is weakly supported",
+      "Problem [0] comes from a Fluxim-led paper with only two Merck co-authors; several problem sources are 2022-2024 and describe problems already addressed",
+      "S5 evidence covers only the Bengaluru catalog/fine-chemicals site, not pharma process chemistry; rd_spend is null"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "company_id": "sun-pharmaceutical-industries",
+  "canonical_name": "Sun Pharmaceutical Industries Limited",
+  "legal_entity": "Sun Pharmaceutical Industries Limited (SPIL)",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "524715",
+    "nse_symbol": "SUNPHARMA",
+    "cin": "L24230GJ1993PLC019050",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Active pharmaceutical ingredients (APIs), including complex APIs, anticancer, hormone, peptide, immunosuppressant and steroidal APIs",
+        "Generic and specialty finished dosage forms"
+      ],
+      "evidence": [
+        {
+          "url": "https://sunpharma.com/innovation/",
+          "quote": "The ability to develop difficult-to-make, complex APIs by using latest technologies is the key differentiating factor of our research.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on sunpharma.com/innovation/ and supports in-house complex API development."
+          }
+        },
+        {
+          "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+          "quote": "We are among the few selected companies that have set up completely integrated manufacturing capability for the production of anticancer, hormones, peptide, immunosuppressant and steroidal drugs.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in the AR Board's report (conservation/technology absorption section) as 'have set up completely integrated manufacturing capability for the production of anticancer, hormones, peptide, immunosuppressant and steroidal drugs' (wording split across PDF columns)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 584620.4,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+      "quote": "₹ 584,620.4 Million",
+      "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+    },
+    "note": "Consolidated revenue from operations, FY ended 31 March 2026, in INR million as stated (= INR 58,462.04 crore; not converted in value field). Standalone revenue from operations was 207,546.4 INR million (consolidated statement of profit and loss, Note 30).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 consolidated revenue from operations FY ended 31 Mar 2026 is Rs 584,620.4 million (standalone is 207,546.4), matching value, unit and basis."
+    }
+  },
+  "rd_spend": {
+    "value": 35540,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 6.1,
+    "evidence": {
+      "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+      "quote": "Overall R&D investments for the year were ₹ 35,540 Million (6.1% of sales)",
+      "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+    },
+    "note": "Consolidated, global (all R&D centres incl. Israel, Canada, USA), covers revenue and capital R&D; consolidated Note 42 splits it as revenue net (excl. depreciation) 34,713.7 and capital 799.1 INR million (sum differs slightly from 35,540 as headline). Standalone (Indian parent) Technology Absorption annexure: total 21,422.6 INR million = revenue 20,817.6 + capital 605.0, stated as 10.32% of standalone turnover. Value in INR million as stated (35,540 million = INR 3,554 crore).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR highlights state 'Overall R&D investments for the year were Rs 35,540 Million (6.1% of sales)' and the 10-year table lists consolidated R&D expenditure FY26 35,540; 35,540/584,620 = 6.08%, consistent with consolidated revenue."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Sun Pharma Advanced Research Centre (SPARC)",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "MAJOR R&D CENTRES 1 India Sun Pharma Advanced Research Centre, F.P.27, Part Survey No. 27, C.S. No.1050, TPS No. 24, Village Tandalja, District, Vadodara - 390 012, Gujarat.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR corporate information lists major R&D centre 1 India as Sun Pharma Advanced Research Centre, Village Tandalja, Vadodara 390 012, Gujarat."
+      }
+    },
+    {
+      "site": "Gurugram R&D centre (Village Sarhaul, Sector-18)",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "2 India Village Sarhaul, Sector-18 , Gurugram - 122 015, Haryana.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists major R&D centre 2 India at Village Sarhaul, Sector-18, Gurugram 122 015, Haryana."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution Sun Pharma (India) I4210133592, 5y)",
+      "n_works_5y": 1,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210133592%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Sun Pharma | Sun Pharmaceutical | Ranbaxy | SPARC",
+      "n_matches": 4,
+      "note": "The 4 substring matches are Fosun Pharma and Zhejiang Hisun (false positives); no Sun Pharma rows. Not evidence of absence."
+    },
+    "note": "No in-house computational chemistry team, role or software named in the FY2025-26 annual report. The one OpenAlex hit is a clinical dermatology paper (noise). The Sun Pharma (India) institution has 183 works in total and Sun Pharma Advanced Research (India) I4210135484 shows 3 hits (a COVID Moonshot-type consortium paper and two non-chemistry papers); consortium-style, not proof of an in-house team. Careers portal (careers.sunpharma.com) is JS-rendered and listings could not be read, so job-posting signal is unchecked. Sun does name PAT tools, reaction calorimetry, automated lab reactors and parallel synthesizers for process development (experimental, not computational)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Process safety understanding and scale-up challenges in API synthesis (exotherms, reaction hazards), addressed with reaction calorimetry, PAT and automated lab reactors",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "Advanced technologies such as Process Analytical Technology (PAT) tools, reaction calorimetry, automated lab reactors (ALRs), and parallel synthesizers are being utilized to improve process safety understanding and address scale-up challenges during process development.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's report states PAT, reaction calorimetry, ALRs and parallel synthesizers are used to improve process safety understanding and address scale-up challenges; the 'exotherms, reaction hazards' wording is the summariser's gloss, not in source."
+      }
+    },
+    {
+      "problem": "Replacing dichloromethane (now ICH Class 1 solvent) with safer solvents in API processes, requiring process redesign and re-validation of reaction outcomes",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "focused initiatives have been undertaken to eliminate hazardous solvents (e.g., dichloromethane, which has been re-designated as a Class 1 solvent from Class 2 under ICH guidelines).",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's report states focused API initiatives to eliminate hazardous solvents e.g. dichloromethane re-designated Class 1 from Class 2 under ICH, via process redesign and safer solvents."
+      }
+    },
+    {
+      "problem": "Achieving desired particle size and physical (solid-form) characteristics of formulations; solid-state modification and batch-to-continuous flow conversion of products",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "advanced solid-state modification technologies are being implemented to achieve desired particle sizes and physical characteristics for formulations.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's report states advanced solid-state modification technologies are being implemented to achieve desired particle sizes and physical characteristics, and a group evaluates batch to continuous flow conversion."
+      }
+    },
+    {
+      "problem": "Nitrosamine impurity formation in ranitidine (Zantac) products, subject of product-liability litigation naming Sun and subsidiaries",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "The lawsuits name over 100 defendants, including brand manufacturers, generic manufacturers, repackagers, distributors, and retailers, involving allegations of injury caused by nitrosamine impurities.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Contingencies note confirms Zantac/Ranitidine MDL naming parent and subsidiaries over alleged nitrosamine impurity injury; it is an allegation (generic defendants' dismissal on appeal) and is litigation, so the chemistry problem is inferred, not stated by Sun."
+      }
+    },
+    {
+      "problem": "Degradation of benzoyl peroxide acne products into benzene (FDA Citizen Petition and class actions naming Taro products)",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "In March 2024, an FDA Citizen Petition was filed alleging the degradation of benzoyl peroxide (“BPO”) products, including Proactiv and Taro products, into benzene.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Contingencies note confirms the March 2024 FDA Citizen Petition alleging BPO product degradation into benzene, including Taro products, with economic-harm class actions (dismissed, appeal pending); also inferred rather than a stated Sun problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "S. Damodharan",
+      "role": "CEO – API Business & Head - R&D Gx",
+      "owns": "API business and generics R&D (process chemistry, API synthesis)",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "S. Damodharan CEO – API Business & Head - R&D Gx",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 leadership page and senior management table list S. Damodharan as CEO - API Business & Head - R&D Gx; document is July 2026."
+      }
+    },
+    {
+      "name": "Sridhar Shankar",
+      "role": "Head - Centre for Global Product and Innovation",
+      "owns": null,
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "Sridhar Shankar Head - Centre for Global Product and Innovation",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 leadership page lists Sridhar Shankar as Head - Centre for Global Product and Innovation."
+      }
+    },
+    {
+      "name": "Dr. Robert Stein",
+      "role": "Senior Advisor - Specialty R&D",
+      "owns": "Specialty R&D",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "Dr. Robert Stein Senior Advisor - Specialty R&D",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 leadership page lists Dr. Robert Stein as Senior Advisor - Specialty R&D; an advisory title, so may not own day-to-day R&D problems."
+      }
+    },
+    {
+      "name": "Reem Malki",
+      "role": "Chief Quality Officer",
+      "owns": "Quality (impurity and stability compliance)",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "Reem Malki Chief Quality Officer",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 leadership page lists Reem Malki as Chief Quality Officer."
+      }
+    },
+    {
+      "name": "Dheeraj Sinha",
+      "role": "Chief Information Officer",
+      "owns": "Digital and AI-enabled tools (enterprise-wide)",
+      "evidence": {
+        "url": "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+        "quote": "Dheeraj Sinha Chief Information Officer",
+        "as_of": "FY2025-26 (year ended 31 March 2026), annual report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 leadership page and senior management table list Dheeraj Sinha as Chief Information Officer."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none evidenced in the FY2025-26 annual report or innovation page; patents and co-authored papers not searched because WebSearch budget was exhausted and Firecrawl credits were out.",
+    "Patent Background sections (Lens/Google Patents) not reviewed: WebSearch limit reached and Google Patents/Lens are JS-driven; technical problems come from the annual report and litigation notes only. The nitrosamine and benzoyl peroxide items are inferred_from_regulation/product, and the BPO product is a Taro (subsidiary) topical drug product, not an API-chemistry difficulty per se.",
+    "Computational capability: careers.sunpharma.com is JS-rendered (listings 'Loading...'), jobs.sunpharma.com not checked; no job-posting evidence either way. Status none_found reflects absence in the annual report and sparse OpenAlex/researcher_db signals, not proof of none.",
+    "India R&D headcount by site not stated; company states 2,700+ R&D professionals worldwide in the annual report (2,900 over 6 centres on the innovation page).",
+    "DSIR: dsir_lookup (Dec 2017 directory) shows 'Sun Pharmaceutical Industries Ltd.' recognition TU/IV-RD/1586, valid upto 31.03.2019, R&D locations listed in Madhya Pradesh (Dewas), Gurgaon and Punjab (Toansa); historical, not current, and not independently re-fetched from DSIR (dsir.gov.in blocked).",
+    "Revenue and R&D are in INR million as published (not converted); the standalone R&D figure (INR 21,422.6 million) is parent-only, consolidated figure is global.",
+    "Named people: no head of computational chemistry or digital R&D named; S. Damodharan's tie to process chemistry specifically is inferred from his role title (R&D Gx, API Business) and annual-report text, not a source sentence linking him to the problems.",
+    "Only the S5 segment evidenced; Sun's dermatology, specialty and generics formulations are not wedge segments."
+  ],
+  "sources_tried": [
+    "https://sunpharma.com/innovation/",
+    "https://sunpharma.com/investors-annual-reports-presentations/",
+    "https://sunpharma.com/wp-content/uploads/2026/07/Sun-Pharma_AR-2025-26.pdf",
+    "https://sunpharma.com/careers/",
+    "https://careers.sunpharma.com/ (JS-rendered, no listings)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D Rs 35,540 mn is consolidated 'overall R&D investments' (likely includes capex; revenue/capital split given only for standalone: capital 605.0, revenue 20,817.6, total 21,422.6 = 10.32% of standalone turnover), so 6.1% is on consolidated revenue and not comparable with the 10.32% standalone figure",
+      "Technical problems [3] and [4] are litigation/allegation-based inferences (Zantac nitrosamine, BPO benzene), not problems Sun states it has; treat as weak leads",
+      "Dr. Robert Stein is a Senior Advisor and Dheeraj Sinha is CIO, so neither is a clear owner of a chemistry problem; S. Damodharan is the strongest contact"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

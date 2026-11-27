@@ -1,0 +1,251 @@
+{
+  "company_id": "bayer-germany-ultimate-per-ar-2025-26",
+  "canonical_name": "Bayer AG (Bayer CropScience Limited, listed Indian subsidiary)",
+  "legal_entity": "Bayer CropScience Limited",
+  "group": "B",
+  "parent": "Bayer AG, Germany (ultimate Holding Company per AR 2025-26)",
+  "ids": {
+    "exchange": "BSE; NSE",
+    "bse_scrip": "506285",
+    "nse_symbol": "BAYERCROP",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Plenexos (ketoenol insecticide)",
+        "Camalus (dual-mode-of-action insecticide for Indian horticulture)",
+        "Mateno More (new-mode-of-action herbicide for Indian wheat)",
+        "Xivana (foliar fungicide, downy mildew in grapes)",
+        "early-stage small-molecule active ingredients"
+      ],
+      "evidence": [
+        {
+          "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+          "quote": "In August, we launched Camalus™, an insecticide that was designed specifically for Indian horticulture farmers and is targeted at premium vegetable markets across key Indian states.",
+          "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR25 text states Bayer launched Camalus in August as an insecticide designed for Indian horticulture; Bayer is the originator/maker."
+          }
+        },
+        {
+          "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+          "quote": "Plenexos™ is a cutting-edge ketoenol insecticide that offers long-lasting control of sucking pests for both broad-acre as well as fruit and vegetable applications.",
+          "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR25 text: 'Plenexos is a cutting-edge ketoenol insecticide...' as the first of Bayer's Ten Blockbusters to launch."
+          }
+        },
+        {
+          "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+          "quote": "In 2025, we launched confirmatory technical proof-of-concept field studies for three new small-",
+          "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR25 text states confirmatory technical proof-of-concept field studies launched in 2025 for three new small-molecule active ingredients and plant traits (footnote 3); wording matches across the line break."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 45575,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+      "quote": "Sales of the Bayer Group increased by 1.1% (Fx & portfolio adj.) to €45,575 million in 2025",
+      "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03"
+    },
+    "note": "Parent global (Bayer Group), EUR million not converted. Crop Science division sales 2025 EUR 21,622 million (2024: 22,259). Indian listed subsidiary Bayer CropScience Limited (no subsidiaries, standalone): revenue from operations INR 56,750 million in FY2025-26 vs INR 54,734 million in FY2024-25 (= INR 5,675 crore), per its Directors' Report at https://www.indiainfoline.com/company/bayer-cropscience-ltd/reports/directors-report .",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR25 PDF text: 'Sales of the Bayer Group increased by 1.1% (Fx & portfolio adj.) to EUR 45,575 million in 2025' (reported -2.2%); consolidated Group, calendar 2025."
+    }
+  },
+  "rd_spend": {
+    "value": 5769,
+    "unit": "EUR million",
+    "period": "FY2025 (calendar 2025)",
+    "basis": "consolidated",
+    "pct_of_revenue": 12.7,
+    "evidence": {
+      "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+      "quote": "Research and development (R&D) expenses decreased by 7.1% to €5,769 million, while the ratio of R&D expenses to sales came in at 12.7% (2024: 13.3%).",
+      "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03"
+    },
+    "note": "Parent global, IFRS P&L R&D expense (EUR million, not converted); before special items the company states R&D spend of EUR 6,035 million (2024: 5,860). Crop Science division R&D expenses 2025 = EUR 2,013 million (2024: 2,611) per the division key-data table; Pharmaceuticals 3,456; Consumer Health 223. India-specific R&D spend: Bayer CropScience Limited Directors' Report FY2025-26 points to Annexure B (Technology Absorption) but the annexure text was not obtainable (BSE/NSE/bayer.in blocked 403), so Indian R&D spend is null.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR25 Combined Management Report p.64: R&D expenses decreased 7.1% to EUR 5,769 million, 12.7% of sales (2024: 13.3%); 5,769/45,575 = 12.66%, consolidated Group denominator correct."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Global formulation technology laboratory, Bayer Vapi Pvt Ltd (separate Bayer group entity, not the listed company)",
+      "city": "Vapi",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.business-standard.com/content/b2b-chemicals/bayer-opens-global-formulation-technology-lab-at-vapi-116092800861_1.html",
+        "quote": "Bayer on Tuesday opened a global formulation technology laboratory at its Vapi (Gujarat) facility, which is a production site for active ingredients for the crop science division of Bayer globally, with expertise in analytics and formulation development.",
+        "as_of": "Business Standard article dated 2016-09-28 (opening of lab); current status not re-verified"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "business-standard.com returned HTTP 403 (not bypassed), but BioSpectrum (biospectrumindia.com/news/95/8578) reports the same 2016 inauguration of the global Formulation Technology Lab at Bayer Vapi; site is operated by Bayer Vapi Pvt Ltd, a separate group entity, and the lab is a 2016 fact not re-checked as still operating, though Bayer's current Vapi site page reportedly still lists it."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "outsourced_or_partnered",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+        "quote": "The collaboration will tap into the potential of AI to design and optimize crop protection chemistry, developing a broad-spectrum herbicide with a novel sustainable mode of action for farmers",
+        "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR25 collaboration table row for AgPlenus Ltd. contains the quote; it supports an external/partnered AI chemistry collaboration, not an in-house team."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Bayer CropScience|Bayer AG",
+      "n_matches": 2,
+      "note": "2 rows, 0 with comp-chem topics (both Bayer AG pharma/omics, Germany); a broad 'Bayer' substring gives 112 rows but mostly Bavarian institutions (Bayerisches/Bayern), so not usable. Snapshot is academic-biased."
+    },
+    "note": "Evidence is parent-level (AgPlenus AI collaboration for crop protection chemistry, listed in Bayer AR 2025 Crop Science collaborations table); no named in-house computational chemistry team, role or software found, and nothing for India. OpenAlex institution query returned HTTP 429 (shared daily budget exhausted) so no works count. Treat as unconfirmed for India."
+  },
+  "technical_problems": [
+    {
+      "problem": "Persistence, mobility and bioaccumulation of a new active molecule and its metabolites are decisive for whether a crop-protection product is developed at all (environmental stability/degradation profile of the molecule)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+        "quote": "Critical substance-specific parameters such as the persistence, mobility and bioaccumulation of a molecule and metabolites are therefore crucial for the decision on whether to develop a new product.",
+        "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote present in AR25 (wrapped across lines near the environmental-risk-assessment passage): persistence, mobility and bioaccumulation of a molecule and metabolites are crucial to the decision whether to develop a new product; this is a regulatory-inferred stability/degradation criterion, not a stated unsolved problem."
+      }
+    },
+    {
+      "problem": "Resistance management for herbicide modes of action in Indian wheat, addressed with a new mode of action product (biological resistance, not directly barrier/excited-state/stability)",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+        "quote": "Mateno™ More is specifically engineered for Indian farming conditions, where resistance management is a growing concern, particularly in wheat-growing regions.",
+        "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote present in AR25 (Mateno More, Indian wheat); however it is agronomic/biological resistance management, not a barrier, excited-state or stability chemistry problem, as the record itself concedes."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Rodrigo Santos",
+      "role": "member of the Bayer Board of Management and head of the Crop Science Division",
+      "owns": null,
+      "evidence": {
+        "url": "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf",
+        "quote": "Rodrigo Santos has been a member of the Bayer Board of Management and head of the Crop Science Division since January 1, 2022.",
+        "as_of": "Bayer Annual Report 2025 (FY2025, calendar year), fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR25 board biographies: Rodrigo Santos member of the Board of Management and head of Crop Science since 1 January 2022; 2025 report so role plausibly current (owns no specific problem)."
+      }
+    },
+    {
+      "name": "Simon-Thorsten Wiebusch",
+      "role": "Vice Chairman & Managing Director and Chief Executive Officer (Bayer CropScience Limited)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/bayer-cropscience-ltd/reports/directors-report",
+        "quote": "the Key Managerial Personnel of the Company as on March 31, 2026, are Mr. Simon-Thorsten Wiebusch, Vice Chairman & Managing Director and Chief Executive Officer",
+        "as_of": "Bayer CropScience Ltd Directors' Report FY2025-26 (year ended 31 March 2026), page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "IIFL directors' report page lists Mr. Simon-Thorsten Wiebusch as Vice Chairman & MD and CEO among Key Managerial Personnel as on 31 March 2026; this is Bayer CropScience Limited (listed Indian subsidiary), not Bayer AG."
+      }
+    },
+    {
+      "name": "K R Sekhar",
+      "role": "managing director, Bayer Vapi Private Ltd",
+      "owns": "Vapi site incl. formulation technology laboratory (as of 2016)",
+      "evidence": {
+        "url": "https://www.business-standard.com/content/b2b-chemicals/bayer-opens-global-formulation-technology-lab-at-vapi-116092800861_1.html",
+        "quote": "K R Sekhar, managing director, Bayer Vapi Private Ltd, added, “The laboratory is the culmination of fantastic team work across different functions within Bayer.",
+        "as_of": "Business Standard article dated 2016-09-28; role may have changed"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Source (business-standard 403-blocked; BioSpectrum corroborates) is a September 2016 article naming K R Sekhar as MD of Bayer Vapi Pvt Ltd, about 10 years old, so the role is not plausibly current and was not re-confirmed."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Bayer CropScience Limited Annual Report FY2025-26 PDF (and Annexure B Technology Absorption, MD&A, senior management page) not obtained: bayer.in and BSE (bseindia.com AnnualReport and AttachHis) returned HTTP 403, NSE archive guess 404; not worked around. Only the Directors' Report body text via a third-party mirror (indiainfoline) was read; it states Annexure B holds R&D/technology absorption details. Indian R&D spend therefore null.",
+    "Discovery evidence quote ('actively evaluating several early-stage compounds under global development for potential introduction in India', BSE attachment) could not be fetched (403) and is not used as evidence; the AR 2025 independently supports segment S3 and Indian launches.",
+    "Indian R&D sites: listed company has no disclosed R&D centre in what was fetched. DSIR Dec 2017 directory (recognition numbers valid to 2018-2020 only) lists Bayer Vapi Pvt Ltd TU/IV-RD/1943 (Vapi, valid upto 31.03.2018), Bayer Bioscience Pvt Ltd TU/IV-RD/1204 (Hyderabad/Palwal) and Bayer Seeds Pvt Ltd TU/IV-RD/2271 (Bangalore), all group entities and mostly seeds; no match for Bayer CropScience Ltd; current recognition unknown (dsir.gov.in blocked).",
+    "Bayer AR 2025 lists Crop Science R&D sites as Chesterfield (US), Lyon (France), Monheim (Germany) only; small-molecule chemistry R&D is global and centred in Germany. Likely India role is formulation, registration and field testing, so computational chemistry buyer is probably in Monheim, not India.",
+    "No named head of R&D, process development, analytical or computational chemistry found (Indian or global small-molecule discovery) in fetched sources.",
+    "Technical problems limited to two: no stated stability/barrier/excited-state problem in the company's own chemistry found; the persistence/metabolite criterion is a generic regulatory screening statement.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT): none found in fetched sources.",
+    "OpenAlex works count not obtained (HTTP 429 from shared daily budget); EU R&D Scoreboard CSV not available locally, so no scoreboard cross-check. Parent R&D taken from Bayer AR 2025. Job-posting search not done (WebSearch budget exhausted).",
+    "CIN (L24210MH1958PLC011173 per listing hint) not verified on a fetched page, left null. The 'ultimate Holding Company Bayer AG' statement is from the task hint; fetched screener page says the Bayer group holds a 68.58% stake.",
+    "Business Standard Vapi lab article is from 2016; headcount and current status of the lab not verified."
+  ],
+  "sources_tried": [
+    "https://www.bayer.in/en/investors/annual-reports (403)",
+    "https://www.bayer.in/en-IN/media/news/2026/Bayer-CropScience-Limited-Reports-Q4-and-Annual-Results (403)",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/debc6b8a-8fd2-4d09-aa94-293a2afc7ac2.pdf (403)",
+    "https://www.bseindia.com/bseplus/AnnualReport/506285/73799506285.pdf (403)",
+    "https://www.bayer.com/en/about-us/innovation/science-research-and-innovation (403)",
+    "https://www.bayer.com/sites/default/files/260602-crop-science-divisional-profile-2026-en-3.pdf (403)",
+    "https://www.indiainfoline.com/company/bayer-cropscience-ltd/reports/directors-report (fetched)",
+    "https://www.screener.in/company/BAYERCROP/consolidated/ (fetched)",
+    "https://reports.bayer.com/annual-report-2025/en/_assets/downloads/entire-bayer-ar25.pdf (fetched)",
+    "DSIR directory Dec 2017 via dsir_lookup.py",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "eu_scoreboard.py (no data file)",
+    "WebSearch (budget exhausted), Firecrawl (no credits), TinyFish search"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 11,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue and R&D (EUR 45,575m / EUR 5,769m, 12.7%) are Bayer Group consolidated, spanning Pharma, Consumer Health and Crop Science; Bayer AG standalone R&D is only EUR 2,104m; crop-science-only R&D is not isolated.",
+      "K R Sekhar (Bayer Vapi MD) is sourced to a 2016 article; role likely stale.",
+      "Business Standard URL for the Vapi lab and Sekhar returns 403; corroborated via BioSpectrum instead.",
+      "India R&D site (Vapi lab) and Wiebusch belong to Indian group entities (Bayer Vapi Pvt Ltd, Bayer CropScience Ltd), not Bayer AG.",
+      "technical_problems[1] (herbicide resistance) is biological, not a wedge chemistry problem; comp_chem evidence is an external AgPlenus collaboration, not an in-house team."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "company_id": "dr-reddys-laboratories",
+  "canonical_name": "Dr. Reddy's Laboratories Limited",
+  "legal_entity": "Dr. Reddy's Laboratories Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE, NSE IFSC, NYSE",
+    "bse_scrip": "500124",
+    "nse_symbol": "DRREDDY",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Active pharmaceutical ingredients and intermediates (PSAI segment)",
+        "Novel non-infringing manufacturing processes and polymorphs",
+        "CDMO process and analytical development for drug substance (Aurigene Pharmaceutical Services)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+          "quote": "The research and development group within our API business contributes to our business by creating intellectual properties, principally by developing novel and non-infringing manufacturing processes and polymorphs.",
+          "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found (wrapped across lines) in the API business section; DRL itself develops/manufactures APIs and exports to 70+ countries."
+          }
+        },
+        {
+          "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+          "quote": "The focus is to leverage our skills in discovery, CDMO (process and analytical development for drug substance and formulation), and large scale commercial manufacturing to serve outsourcing needs of global pharmaceutical and biotechnology companies.",
+          "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found; the same 20-F describes the PSAI segment offering CDMO process and analytical development, supporting the CDMO claim."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 335933,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+      "quote": "Revenues U.S.$ 3,580 Rs. 335,933 Rs. 325,535 Rs. 279,164",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+    },
+    "note": "Rs. 335,933 million = Rs. 33,593 crore, IFRS consolidated, whole company (Global Generics 89%, PSAI 10%). PSAI segment (S5-relevant) revenue was Rs. 34,773 million (about Rs. 3,477 crore). Source is the Form 20-F filed May 2026; the Indian Integrated Annual Report PDF was not located.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "20-F income statement shows consolidated revenues Rs.335,933 million for FY ended 31 Mar 2026 (text at 'Our overall consolidated revenues were Rs.335,933 million')."
+    }
+  },
+  "rd_spend": {
+    "value": 24058,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 7.2,
+    "evidence": {
+      "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+      "quote": "Our research and development expenses were Rs.24,058 million for the year ended March 31, 2026, a decrease of 12% compared to Rs.27,380 million for the year ended March 31, 2025.",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+    },
+    "note": "IFRS consolidated R&D expense in the statement of income (Rs. 24,058 million = Rs. 2,406 crore); whole company, dominated by Global Generics and biosimilars, not API/process chemistry alone. R&D capex is not separated here; 20-F says capex of Rs. 23,017 million went to PPE across manufacturing and R&D facilities. Statutory Technology Absorption annexure (Indian Board's report) not obtained.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "20-F states R&D expenses Rs.24,058 million for FY2026 (consolidated income statement line); 24,058/335,933 = 7.16%, so 7.2% is right."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Technology Development Centre (FTDC2)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Technology Development Centre (FTDC2) Hyderabad, Telangana, 8 India 86,261 Global Generics and PSAI",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Properties table lists Technology Development Centre (FTDC2), Hyderabad, 86,261 sq ft, Global Generics and PSAI; the table is of properties, but the name and R&D context support it as an R&D site."
+      }
+    },
+    {
+      "site": "Integrated Product Development Center (IPDO)",
+      "city": "not stated in source",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Integrated Product Development Center, Telangana, India 271,379 Global Generics, PSAI and Others",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Row 23 of properties table reads Integrated Product Development Center, Telangana, 271,379 sq ft (a separate row 9 pilot plant also exists); location Telangana is stated, though city not given."
+      }
+    },
+    {
+      "site": "Aurigene Pharmaceutical Services Limited (CDMO)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Aurigene Pharmaceutical Services Limited, Hyderabad, Telangana, 24 India (CDMO) 50,480 PSAI",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Row 24 matches: Aurigene Pharmaceutical Services Limited, Hyderabad (CDMO), 50,480 sq ft, PSAI; 20-F also mentions R&D centers at Hyderabad and Bengaluru."
+      }
+    },
+    {
+      "site": "Aurigene Oncology Limited (discovery)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Aurigene Oncology Limited, Bengaluru, Karnataka, India 630,462 Others",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Row 22 matches: Aurigene Oncology Limited, Bengaluru, 630,462 sq ft, Others; the 20-F describes AOL as discovery-stage oncology/inflammation biotech (biology-led, not small-molecule physical chemistry)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "paper",
+        "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210117495%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year",
+        "quote": "Efficient Synthesis, Anticancer Evaluation of Triazole‐Thiadiazole/Benzo[d]Oxazole Scaffolds, and Investigation of Their Reactivity Properties Using Density‐Functional Theory Calculations and In Silico Docking",
+        "as_of": "2026-11-03 (paper dated 2025)",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "OpenAlex API returned a rate-limit error for the quoted query so the paper title could not be re-fetched; I confirmed only that institution I4210117495 is Dr. Reddy's Laboratories (India), and a single DFT-plus-docking synthesis paper is at best a weak signal of an in-house team."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution I4210117495, Dr. Reddy's Laboratories India)",
+      "n_works_5y": 23,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210117495%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Dr. Reddy / Dr Reddy (substring)",
+      "n_matches": 21,
+      "note": "21 rows; 2 with spec comp-chem keywords, 6 broad (snapshot 2026-06-04). Mostly synthesis/crystallography authors; sampled OpenAlex hits are DFT or docking add-ons to synthesis papers, so this is signal not proof of a team."
+    },
+    "note": "No named computational chemistry team, role or software found in the 20-F. Job postings were not checked (web search budget and Firecrawl credits exhausted this session). Status limited to signals_only."
+  },
+  "technical_problems": [
+    {
+      "problem": "NDMA (nitrosamine) formed above FDA limits in generic ranitidine, forcing a US recall and withdrawal of the product class; a formation and decomposition-stability problem in the drug substance/product.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "On October 1, 2019, the Company initiated a voluntary nationwide recall in the United States of its generic ranitidine products, at the retail level for over-the-counter products and at the consumer level for prescription products, due to the presence of N-Nitrosodimethylamine (“NDMA”) above levels established by the U.S. Food and Drug Administration",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "20-F confirms the 1 Oct 2019 ranitidine recall due to NDMA above FDA levels and the FDA withdrawal request of April 2020; the formation/decomposition-stability framing is analyst inference, not in the source, and the problem is historical."
+      }
+    },
+    {
+      "problem": "Regulatory acceptable-intake limits for nitrosamine impurities require API processes and storage conditions that avoid nitrosamine formation (barrier to N-nitrosation, impurity stability).",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "It also issued final guidance in August 2023 on acceptable intake limits for nitrosamine impurities",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote exists in the US regulatory overview; it is an industry-wide FDA guidance statement not specific to DRL, so the DRL process-barrier problem is inference only (labelled so)."
+      }
+    },
+    {
+      "problem": "Class I product recalls in the US (Sapropterin Dihydrochloride powder and Levetiracetam injection) from product quality failure; the root cause is not stated in the source.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "during the year ended March 31, 2025, we had a Class I recall of Sapropterin Dihydrochloride (Javygtor) Powder for Oral Solution and Levetiracetam Injection in the United States",
+        "as_of": "FY2024-25 event, reported in FY2025-26 Form 20-F"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Class I recall of Sapropterin and Levetiracetam appears only as an example in a generic risk-factor bullet on supply failures; the source gives no root cause, so it is neither a stated technical chemistry problem nor clearly implied as one."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Krishna Venkatesh",
+      "role": "Global Head of the Integrated Product Development Organization (IPDO)",
+      "owns": "integrated product development, process engineering and technology transfer",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Mr. Krishna Venkatesh serves as our Global Head of the Integrated Product Development Organization (“IPDO”). With over 29 years of experience in the pharmaceutical industry, he brings deep expertise across product development, process engineering, technology transfer, quality, and manufacturing operations.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Bio at 20-F states Krishna Venkatesh is Global Head of IPDO; footnote says effective 1 Apr 2026 (predecessor resigned May 2026), so current as of the May 2026 filing."
+      }
+    },
+    {
+      "name": "Mr. Deepak Sapra",
+      "role": "Chief Executive Officer of API and Services",
+      "owns": "API business and Aurigene Pharmaceutical Services (CDMO)",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Mr. Deepak Sapra is the Chief Executive Officer of API and Services. As part of his role, he heads our API business, the Aurigene Pharmaceutical Services Limited (“APSL”) business, public health initiatives and business-to-business collaborations for our company.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "20-F bio states Deepak Sapra is CEO of API and Services and heads the API business and APSL; 2026 filing so recent."
+      }
+    },
+    {
+      "name": "Mr. Phanimitra B.",
+      "role": "Chief Digital and Information Officer",
+      "owns": "digital transformation and analytics (no tie to computational chemistry stated)",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Mr. Phanimitra B. serves as the Chief Digital and Information Officer of our company. In this role, he has global responsibility for Digital Transformation, Process Excellence and Information Technology Management of our company.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "20-F states Phanimitra B. is Chief Digital and Information Officer with responsibility for digital transformation, process excellence and IT; no computational chemistry tie, as the record already notes."
+      }
+    },
+    {
+      "name": "Mr. M.S. Madhu Sundar",
+      "role": "Global Head - Quality and Pharmacovigilance",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Mr. M.S. Madhu Sundar was elevated as Global Head of Quality and Pharmacovigilance",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "20-F footnote 8 says Madhu Sundar elevated to Global Head of Quality and Pharmacovigilance effective 1 Apr 2026; a quality role, weak as an R&D problem owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Chief Operations Officer Sanjay Sharma holds a chemical engineering degree from IIT Delhi (alumnus in leadership bio; not an R&D owner)",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "Sanjay holds a bachelor’s degree in Chemical Engineering from IIT Delhi",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "20-F bio states Sanjay holds a B.Tech in Chemical Engineering from IIT Delhi and is Chief Operations Officer (effective 1 Apr 2026); not an R&D owner."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Global Head of Quality and Pharmacovigilance Madhu Sundar holds an M.Tech (IIT) (alumnus in leadership table)",
+      "evidence": {
+        "url": "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+        "quote": "M. Tech (IIT) 52 28 October 23, 2017",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Form 20-F"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management table lists Madhu Sundar with M. Tech (IIT) and the bio specifies M.Tech in Chemical Analysis from IIT Delhi."
+      }
+    }
+  ],
+  "gaps": [
+    "Primary discovery page https://api.drreddys.com/research-and-development-capabilities returned HTTP 403 to an honest-UA request; treated as blocked and not worked around. The nitrosamine-free process development claim there is therefore not evidenced here.",
+    "Indian Integrated Annual Report FY2025-26 PDF (Technology Absorption annexure, standalone R&D, capex split) not located; web search budget exhausted. R&D and revenue come from the consolidated IFRS Form 20-F and cover the whole group (Global Generics, biosimilars), not API/process chemistry alone. Amounts in INR million as reported, not converted.",
+    "Headcount of India R&D sites not stated in the 20-F; IPDO city not stated.",
+    "No job postings or career-page evidence checked for computational chemist roles (search budget and Firecrawl credits exhausted); comp_chem status is signals_only from OpenAlex and researcher snapshot counts.",
+    "Technical problems limited to 20-F text; no patent Background sections or concall transcripts were reviewed. The sapropterin/levetiracetam recall cause is not stated.",
+    "No CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT ties found in the 20-F; only IIT alumni mentions in leadership bios.",
+    "Sushrut Kulkarni (former IPDO head) resigned effective 8 May 2026 and is excluded. No named head of API process chemistry or analytical development found in the filing.",
+    "DSIR: Directory of Dec 2017 lists Dr. Reddy's Laboratories Ltd, recognition TU/IV-RD/2312, valid upto 31.03.2019 (R&D at Miyapur, Jeedimetla and IPDO Hyderabad). Current recognition not verifiable (current directory blocked).",
+    "EU Scoreboard lookup unavailable (data file not fetched); not needed for Group A."
+  ],
+  "sources_tried": [
+    "https://www.drreddys.com/cms/sites/default/files/2026-05/Form_20F_March_2026.pdf",
+    "https://api.drreddys.com/research-and-development-capabilities (403)",
+    "https://www.drreddys.com/cms/sites/default/files/2026-06/DRLIR2026_BRSR_Finalv2_300626.pdf (BRSR, no R&D spend figure)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 1,
+      "unverifiable": 1,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "comp_chem evidence unverifiable (OpenAlex rate-limited); one DFT/docking paper is only a weak signal of an in-house computational team",
+      "technical_problems[2] refuted: Class I recall root cause not stated, generic risk-factor example",
+      "technical_problems[0]/[1] are NDMA/nitrosamine items: ranitidine recall is historical (2019-20) and the guidance item is industry-wide, not DRL-specific",
+      "rd_sites_india are drawn from the 20-F properties table, not an explicit R&D-centre list; Aurigene Oncology is biology-led discovery, not a chemistry-wedge site",
+      "named_people owner relevance is mixed: only Venkatesh (IPDO) and Sapra (API/CDMO) plausibly own process-chemistry problems; Sharma, Phanimitra and Sundar are ops/IT/quality",
+      "all financials are consolidated FY2025-26 (Rs.335,933m revenue, Rs.24,058m R&D), consistent basis"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "company_id": "dharmaj-crop-guard",
+  "canonical_name": "Dharmaj Crop Guard Limited",
+  "legal_entity": "Dharmaj Crop Guard Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "543687",
+    "nse_symbol": "DHARMAJ",
+    "cin": "L24100GJ2015PLC081941",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Pyrethroid technicals: alpha-cypermethrin, bifenthrin, cypermethrin, lambda-cyhalothrin, permethrin",
+        "Other technicals: chlorantraniliprole, metalaxyl, pymetrozine, thiamethoxam, tebuconazole, thiophanate methyl",
+        "Pyrethroid intermediates: CMAC, high-cis CMAC, high-trans CMAC, high-trans CMA powder",
+        "Agrochemical formulations (insecticides, fungicides, herbicides, plant growth regulators, micro-fertilizers), branded B2C and institutional B2B"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+          "quote": "Dharmaj today operates as a fully integrated agrochemicals company, a transformation completed with the commissioning of our active ingredients manufacturing facility at Saykha in January 2024.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR p.11 (fully integrated, Saykha AI plant commissioned Jan 2024); AR pp.21-22 list the manufactured pyrethroid technicals (alpha-cypermethrin, bifenthrin, cypermethrin, lambda-cyhalothrin, permethrin), other technicals (chlorantraniliprole, metalaxyl, pymetrozine, thiamethoxam, tebuconazole, thiophanate methyl) and CMAC intermediates, so the company manufactures, not just distributes."
+          }
+        },
+        {
+          "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+          "quote": "Our portfolio spans insecticides, fungicides, herbicides, plant growth regulators, and micro-fertilizers",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote about insecticides, fungicides, herbicides, plant growth regulators and micro-fertilizers appears in the AR; B2C branded and B2B institutional channels also appear in the AR."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 11379.65,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+      "quote": "The Company recorded its highest-ever Standalone Revenue from Operations at ` 11,379.65 million, a growth of 19.65% over ` 9,510.44 million in FY25.",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+    },
+    "note": "Source unit INR million (= INR 1,137.97 crore). Consolidated revenue from operations for FY2025-26 is the same 11,379.65 million in the Board's Report financial-results table because the wholly owned subsidiary DCGL Industries Limited is listed as 'yet to commence operations'. Whole-company revenue (formulations plus active ingredients), all agrochemical (S3).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 MD&A text states highest-ever Standalone Revenue from Operations of Rs 11,379.65 million (+19.65% over Rs 9,510.44 million in FY25); unit, year and standalone basis all match."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "R&D Department / R&D laboratory with pilot work, Unit-2 (technical manufacturing facility)",
+      "city": "Saykha, Bharuch",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "The R&D Department at Unit-2, Saykha, works across process development, plant troubleshooting and new molecule development.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states the R&D Department at Unit-2, Saykha works across process development, plant troubleshooting and new molecule development, with a lab and pilot-scale evaluation; Saykha is in Bharuch district (not itself stated in the quote); headcount not given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Dharmaj' (not obtained: OpenAlex returned HTTP 429, free daily budget exhausted, so no count exists)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Dharmaj&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Dharmaj",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "The FY2025-26 annual report describes R&D as wet-lab process development, pilot work and plant troubleshooting (list of reactions and separations) with no mention of modelling, computational chemistry or software. Careers page (dharmajcrop.com/career) fetched 2026-11-03 has only a generic resume-upload form, no computational role. OpenAlex count not obtained (429), so n_works_5y=0 here means 'not measured'. Public job-board search not possible (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Stereochemical (cis/trans) control in pyrethroid acid-chloride intermediates (CMAC, sold as high-cis and high-trans grades) which feed alpha-cypermethrin, bifenthrin, cypermethrin, lambda-cyhalothrin; the R&D lab lists epimerization and Favorskii rearrangement among its process capabilities. Isomer ratio depends on epimerization/rearrangement barriers. Inferred from product, not a stated difficulty.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "Cyanation and Cyanide Chemistry, Epimerization, Reductive Alkylation and the Sandmeyer Reaction.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Quote only lists R&D process capabilities (cyanation, epimerization, reductive alkylation, Sandmeyer; Favorskii appears in a separate list) and CMAC cis/trans grades are listed, but the source states no stereochemical-control difficulty; the claim is the record's own inference."
+      }
+    },
+    {
+      "problem": "Plant-scale process troubleshooting and process-condition optimisation of the new multi-purpose technical plant (yield/purity), handled by R&D with pilot-scale evaluation. The report does not name the specific chemistry that is difficult; the wedge mapping is weak.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "These capabilities support the development and evaluation of chemical processes and the resolution of process-related issues at the plant.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says R&D capabilities support 'resolution of process-related issues at the plant' (matches quote), but it is generic troubleshooting with no named chemistry, so the wedge relevance is weak."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Prakash Patel",
+      "role": "President (Technical - Regulatory Affairs)",
+      "owns": "technical and regulatory affairs (technicals registrations)",
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/our-team/",
+        "quote": "Mr. Prakash Patel, a BE (Chemical), brings over 34 years of extensive experience in the agrochemicals sector.",
+        "as_of": "company website, page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Our-team page has the quoted '34 years' sentence and title President (Technical - Regulatory Affairs); AR FY2025-26 KMP/SMP list (2026) shows the same title, so role is current; the 'owns technicals registrations' attribution is an inference from the title."
+      }
+    },
+    {
+      "name": "Jitendra Modha",
+      "role": "Deputy General Manager - Quality",
+      "owns": "quality control (QC/QA incl. method development and validation)",
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "Mr. Jitendra Modha Deputy General Manager - Quality",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 lists Jitendra Modha as Deputy General Manager - Quality (team page shows DGM since 2018); the QC/QA method-development ownership is inferred from title, not stated."
+      }
+    },
+    {
+      "name": "Bhupendra Varasada",
+      "role": "Head of Operations - Saykha Unit",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "Mr. Bhupendra Varasada Head of Operations - Saykha Unit",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 Senior Management Personnel table lists Bhupendra Varasada, Head of Operations - Saykha Unit."
+      }
+    },
+    {
+      "name": "Vishal Domadia",
+      "role": "Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+        "quote": "Mr. Vishal Domadia Chief Executive Officer",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), signed 7 August 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 and the team page list Vishal Domadia as Chief Executive Officer."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: the Technology Absorption annexure (Annexure F, Board's Report) for FY2025-26 gives no R&D expenditure figure (only energy-saving tables and qualitative text) and no R&D % of turnover; the notes to accounts show no R&D expense line. rd_spend is null. A missing line is not evidence of zero spend.",
+    "No named head of R&D, process development or analytical chemistry found in the annual report or website; the annual report only says there is a 'dedicated R&D team'. R&D headcount not stated.",
+    "Computational chemistry: no evidence found in annual report or career page; status none_found rests on absence only. OpenAlex institution search hit HTTP 429 (free daily budget exhausted), so no works count was obtained. DSIR directory (Dec 2017 snapshot) has no match for Dharmaj (best fuzzy hit 0.38 is a different company); the company was incorporated 2015 and the snapshot is partial, so this is not evidence of no current recognition.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none found in the annual report or management bios (bios cite Gujarat Agricultural University, Junagadh Agricultural University, Saurashtra University). Patent search (Lens/Google Patents) not done: web search budget exhausted. The annual report discloses a pending patent-infringement suit in Delhi High Court (contingent liability INR 20.20 million) but not the molecule or the technical issue.",
+    "Technical problems: the company does not state any barrier/excited-state/stability difficulty in its own chemistry; the two entries are an inferred stereochemistry item and a generic process-troubleshooting statement. Concall transcripts, registration dossiers and patent Background sections were not examined (search budget exhausted).",
+    "Segments: only S3 evidenced. The listed screener.in discovery page was not fetched in this session; segment evidence is from the company's own annual report.",
+    "Revenue of INR 11,379.65 million is whole-company; the active-ingredients share was not extracted. Web search budget was exhausted, so third-party sources (concalls, rating rationales) were not consulted."
+  ],
+  "sources_tried": [
+    "https://www.dharmajcrop.com/wp-content/uploads/2026/08/AR-_FY2025-26.pdf",
+    "https://www.dharmajcrop.com/investor/annual-reports/",
+    "https://www.dharmajcrop.com/our-team/",
+    "https://www.dharmajcrop.com/management/",
+    "https://www.dharmajcrop.com/career/",
+    "tools/dsir_lookup.py (Dec 2017 directory)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "WebSearch (one query; budget then exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 9,
+      "refuted": 0,
+      "unverifiable": 1,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "technical_problems[0] (cis/trans control in CMAC) is the record's own inference; the AR lists only process capabilities, no stated difficulty",
+      "technical_problems[1] is generic plant troubleshooting with no named chemistry, so it is a weak wedge signal",
+      "revenue is standalone (Rs 11,379.65 million, FY2025-26); no consolidated figure was checked",
+      "owns-fields for people are inferred from titles, not stated in sources"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

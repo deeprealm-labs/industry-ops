@@ -1,0 +1,229 @@
+{
+  "company_id": "kiri-industries",
+  "canonical_name": "Kiri Industries Limited",
+  "legal_entity": "Kiri Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "532967",
+    "nse_symbol": "KIRIINDUS",
+    "cin": "L24231GJ1998PLC034094",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Reactive dyes",
+        "Acid dyes",
+        "Direct dyes",
+        "Disperse dyes",
+        "Dye intermediates (H Acid, Vinyl Sulphone)",
+        "Basic chemicals"
+      ],
+      "evidence": [
+        {
+          "url": "https://kiriindustries.com/business/kiri-dyes-chemicals/",
+          "quote": "Kiri Dyes & Chemicals Limited stands as one of India’s leading manufacturers and exporters of dyes, dye intermediates, and basic chemicals.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Kiri website page contains this sentence verbatim and it supports Kiri making dyes, dye intermediates and basic chemicals."
+          }
+        },
+        {
+          "url": "https://kiriindustries.com/business/kiri-dyes-chemicals/",
+          "quote": "Installed Capacity – Over 18,000 TPA of Reactive Dyes catering to global markets across Asia, Europe, and the Americas.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Kiri website page states 'Installed Capacity - Over 18,000 TPA of Reactive Dyes', supporting own manufacture of reactive dyes."
+          }
+        },
+        {
+          "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+          "quote": "Our H Acid Plant is a fully DCS-based, automated plant, the first of its kind to be introduced in India.",
+          "verification": {
+            "verdict": "refuted",
+            "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the H Acid Plant quote is not in it; Kiri's own site does not list Disperse dyes, H Acid, Vinyl Sulphone or S1 (it lists Reactive, Acid, Direct dyes, intermediates, basic chemicals generically)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 839.65,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+      "quote": "consolidated operational revenue of ` 839.65 crore during FY 2025–26, as compared to ` 740.03 crore in FY 2024–25",
+      "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+    },
+    "note": "Standalone revenue from operations INR 777.94 crore FY2025-26. Whole company is dyes, dye intermediates and basic chemicals (basic chemicals sales rose 129% on price and volume); copper smelting and fertilizer businesses are pre-revenue projects. Reported profit is dominated by an exceptional gain of INR 5,881.23 crore from the en bloc sale of the 37.57% DyStar stake; this is not operating revenue. Segment split of revenue not extracted.",
+    "verification": {
+      "verdict": "refuted",
+      "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the quote '839.65 crore' / '740.03 crore' does not appear anywhere in it."
+    }
+  },
+  "rd_spend": {
+    "value": 0.71,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+      "quote": "Expenditure incurred on Research and Development  ` 0.71 Crore",
+      "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+    },
+    "note": "Single figure from Annexure D (Technology Absorption) of the Board's Report; the annexure does not state standalone or consolidated, nor split revenue vs capex. Derived (not stated by company): about 0.09% of standalone revenue from operations INR 777.94 crore. BRSR Principle 2 shows R&D share of spend going to environmental or social improvement as 0% in FY2025-26 versus 4% in FY2024-25.",
+    "verification": {
+      "verdict": "refuted",
+      "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the quote is absent; the only '0.71' hit is a shareholder percentage, and the Board's report in that PDF states R&D expenditure 'Nil'."
+    }
+  },
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+        "quote": "The Company’s Research & Development (R&D) department plays a pivotal role in advancing process technologies across various product segments, particularly in the dyes category.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)",
+        "verification": {
+          "verdict": "refuted",
+          "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the 'R&D department plays a pivotal role in advancing process technologies' sentence is absent."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://kiriindustries.com/career/",
+        "quote": "From our R&D labs to our production floors, we encourage curiosity and empower our teams to challenge the status quo",
+        "as_of": "Fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears on Kiri careers page, but it is generic culture text; it neither shows nor contradicts a computational chemistry team (consistent with none_found)."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Kiri Industries'",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Kiri+Industries&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Kiri Industries | Kiri Dyes",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; zero rows is not evidence of absence."
+    },
+    "note": "No computational or modelling mention in the 2025-26 annual report R&D sections (R&D described as customer-specific formulation, process yield and effluent work), no computational job postings seen on the first-party careers page (no open-positions list was rendered), OpenAlex has no Kiri institution record, researcher snapshot has 0 matches. Status is none_found, not proof of absence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Dye synthesis process yield and resource consumption: R&D is directed at higher-yield process routes for the dyes portfolio (process chemistry rather than molecular-property problem; no barrier or stability issue stated).",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+        "quote": "aimed at improving yields and reducing resource consumption",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the 'improving yields and reducing resource consumption' quote is absent, so the stated problem is unsupported."
+      }
+    },
+    {
+      "problem": "Salt-laden waste streams from dye-intermediate manufacture needing recovery and reuse (MVR salt recovery, ZLD); process and environmental engineering, outside the barrier/excited-state/stability wedge.",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+        "quote": "Installation of Mechanical Vapor Recompression (MVR) technology at the intermediate facility for the recovery of salt, which is subsequently reused in the manufacturing of dyes.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; the MVR salt-recovery quote is absent, so the stated problem is unsupported."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Girish Tandel",
+      "role": "Whole Time Director; Chief Technology Officer since June 2015",
+      "owns": "Technology / R&D function (new product development and process improvement across dyes)",
+      "evidence": {
+        "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+        "quote": "has served as KIL's Chief Technology Officer since June 2015.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; no 'Girish Tandel' or 'Chief Technology Officer since June 2015' text appears in it."
+      }
+    },
+    {
+      "name": "Mr. Yagnesh Mankad",
+      "role": "Whole Time Director; oversees the Company's overall dyes business",
+      "owns": null,
+      "evidence": {
+        "url": "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf",
+        "quote": "continues to oversee the Company's overall dyes business.",
+        "as_of": "Annual Report 2025-26 (FY ended 31 March 2026; Directors' report dated 12 Aug 2026; PDF posted Sep 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The cited PDF is Bhageria Industries Limited's Annual Report 2025-26 (114 pages; 170 mentions of Bhageria, zero of Kiri), not Kiri's; no 'Yagnesh Mankad' or 'oversee the Company's overall dyes business' text appears in it."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D sites in India: no named R&D centre, city or headcount found; the annual report names only an 'R&D department' and works at Vatva (Ahmedabad) and Padra (Vadodara), Gujarat. rd_sites_india left empty.",
+    "R&D spend INR 0.71 crore is a single Annexure D figure with no stated basis or capex/revenue split; pct_of_revenue left null (derived ~0.09% standalone noted in rd_spend.note).",
+    "Technical problems: no barrier, excited-state or stability problem stated in the annual report, no concall transcript or regulatory document reviewed, and patent Background sections could not be reached (Google Patents returned HTTP 503 'automated queries' block to an honest-UA request; not worked around; Lens.org not tried). The two listed problems are process/effluent items with wedge 'other'.",
+    "Web search tool budget was exhausted in this session and Firecrawl credits were out, so no concall transcripts, news, patent-search, job-board or rating-agency searches were run; only first-party site pages and the annual report were used.",
+    "Computational capability: no first-party open-positions list was visible on the careers page (rendered without job listings); job-posting evidence not obtained.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none evidenced in the annual report or fetched website pages; board bio for Dr Tandel names no academic institution.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory snapshot) found no confident match for Kiri Industries; this is not evidence of no recognition (current directory blocked, HTTP 403).",
+    "Segment fit: Kiri makes textile/leather reactive, acid, direct and disperse dyes (S1 only in the sense of dyes); no OLED, organic-electronic or pigment chemistry evidenced. Group is also diversifying into copper smelting and fertilizers (not in wedge).",
+    "Only two named people with R&D or technology relevance found; no heads of analytical, process development or digital R&D named on the company's pages."
+  ],
+  "sources_tried": [
+    "https://kiriindustries.com/business/kiri-dyes-chemicals/",
+    "https://kiriindustries.com/investor/",
+    "https://kiriindustries.com/investor/financial-reports/",
+    "https://kiriindustries.com/wp-content/uploads/2026/09/2025-26.pdf (Annual Report 2025-26, 354 pp, via annual_report.py fetch-url)",
+    "https://kiriindustries.com/about-us/",
+    "https://kiriindustries.com/career/",
+    "https://kiriindustries.com/business-lines/",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "patents.google.com xhr query (blocked, HTTP 503)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 3,
+      "refuted": 8,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Source PDF for revenue, R&D, H Acid, problems and both named people is Bhageria Industries' FY2025-26 annual report, not Kiri's; the Kiri figures (839.65 cr revenue, 0.71 cr R&D) are unsupported and the 0.71 appears to be a mis-read shareholding percentage.",
+      "Kiri's actual annual report was not located (investor page lists no PDFs), so revenue, R&D, people and problems need re-sourcing from a genuine Kiri filing.",
+      "Only generic dyes/reactive-dye capacity claims from Kiri's own website survived."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

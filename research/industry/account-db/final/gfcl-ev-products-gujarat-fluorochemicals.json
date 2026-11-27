@@ -1,0 +1,202 @@
+{
+  "company_id": "gfcl-ev-products-gujarat-fluorochemicals",
+  "canonical_name": "GFCL EV Products Limited",
+  "legal_entity": "GFCL EV Products Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "LiPF6 electrolyte salt",
+        "electrolyte additives VC and FEC",
+        "customised electrolyte formulations (Li-ion, Na-ion, solid-state)",
+        "LiFSI and NaPF6 (R&D focus)"
+      ],
+      "evidence": [
+        {
+          "url": "https://gfclev.co.in/battery-chemicals",
+          "quote": "GFCL EV offers LiPF6 salt with good solubility, high purity and a higher degree of ion conductivity.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "gfclev.co.in/battery-chemicals contains the exact LiPF6 sentence; GFCL EV itself offers it (own site, TSS request)."
+          }
+        },
+        {
+          "url": "https://gfclev.co.in/battery-chemicals",
+          "quote": "Fluoroethylene Carbonate (FEC) is also a commonly used SEI former additive",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Exact FEC sentence is on the GFCL EV product page; VC, electrolyte formulations, LiFSI and NaPF6 are also listed there as offered products."
+          }
+        },
+        {
+          "url": "https://assets-002.noviams.com/novi-file-uploads/naatbatt/Conference_Material/2024/Session_1B/1B-4-GFL-Americas.pdf",
+          "quote": "R&D focus on LiFSI and NaPF6",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "NAATBatt 2024 deck says 'R&D focus on LiFSI and NaPF6' with goal to commercialize 2H'24; deck is from 2024 so the R&D-vs-commercial status may have moved on (GFCL EV site now lists both as products)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 33,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "segment",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.investywise.com/gujarat-fluorochemicals-limited-audited-financial-results-for-fy26/",
+      "quote": "EV Products Segment Revenue: ₹33 crore",
+      "as_of": "year ended 31 March 2026 (parent GFL audited results, May 2026)"
+    },
+    "note": "GFCL EV Products Limited is unlisted; this is the 'EV Products' reporting segment in Gujarat Fluorochemicals Limited's FY2026 audited results, as reported by a secondary results-summary site (not the filing itself). Company's own Q4FY26 investor presentation (nsearchives.nseindia.com, 26 May 2026) shows Battery Materials segment revenue Rs 11 crore for Q4FY26; Q1FY27 presentation (gfl.co.in) shows Rs 14 crore for Q1FY27. Parent consolidated revenue from operations FY2025-26 was Rs 4,996 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "investywise page contains 'EV Products Segment Revenue: ₹33 crore' for year ended 31 Mar 2026 (Chemicals 5,030, total 5,063); it is a secondary summary of parent GFL segment results, not an entity-level or primary filing figure."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "GFCL EV in-house performance testing lab / EV Performance Testing & AD Lab (GFCL EV site at Jolva)",
+      "city": "Jolva",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://assets-002.noviams.com/novi-file-uploads/naatbatt/Conference_Material/2024/Session_1B/1B-4-GFL-Americas.pdf",
+        "quote": "EV Performance Testing & AD Lab",
+        "as_of": "NAATBatt 2024 conference presentation"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Deck lists 'EV Performance Testing & AD Lab' as a 2024-onwards milestone and the GFCL EV intro slide shows 'First site at Jolva, Gujarat' plus 'In-house Performance Testing Lab'; location of the lab at Jolva is implied by slide layout, not stated in one sentence, and it is a testing lab rather than a documented computational/R&D centre."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "GFCL EV | Gujarat Fluorochemicals",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in local researcher snapshot (2026-06-04); zero is not proof of absence"
+    },
+    "note": "No computational chemist job posting, paper or software mention found. gfclev.co.in career page lists only placeholder electrical-manager openings. OpenAlex lookup attempted 2026-11-03 but returned HTTP 429 (daily budget exhausted), so no count is recorded."
+  },
+  "technical_problems": [
+    {
+      "problem": "LiPF6 and electrolyte customers require a tight free-acid (HF) and moisture specification; LiPF6 is hydrolytically unstable so HF and moisture control sets product stability/quality",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://assets-002.noviams.com/novi-file-uploads/naatbatt/Conference_Material/2024/Session_1B/1B-4-GFL-Americas.pdf",
+        "quote": "Free acid as HF (ppm)",
+        "as_of": "NAATBatt 2024 conference presentation"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote 'Free acid as HF (ppm)' appears in the typical electrolyte properties table (moisture <25 ppm, HF <50 ppm); the source does not state customer requirements or LiPF6 hydrolytic instability, so the problem is an inference from product spec (honestly labelled inferred_from_product)."
+      }
+    },
+    {
+      "problem": "Battery-material qualification: commercial-plant LiPF6 and electrolyte samples must pass lengthy customer validation, audits and quality-control testing before sales",
+      "wedge_property": "other",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://gfl.co.in/upload/pages/aefb8365f6af68fe9cfce58cd683aba8.pdf",
+        "quote": "we have reached the benchmark quality. And now, the sample from the commercial plant is being tested by our customers.",
+        "as_of": "Q2FY26 earnings call, 11 November 2025"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in the 11 Nov 2025 Q2FY26 call transcript, and lines 423-426 say qualification takes time and covers audits, manufacturing capability and quality control tests; this is a qualification-process issue, not a molecular-property problem (wedge_property 'other'), so it is only weakly a chemistry problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Rajiv Rao",
+      "role": "Business Head, Battery Materials, Gujarat Fluorochemicals Limited",
+      "owns": "Battery materials business (GFCL EV products: LiPF6, electrolyte, binders, LFP CAM)",
+      "evidence": {
+        "url": "https://gfl.co.in/upload/pages/aefb8365f6af68fe9cfce58cd683aba8.pdf",
+        "quote": "MR. RAJIV RAO – BUSINESS HEAD, BATTERY MATERIALS, GUJARAT FLUOROCHEMICALS LIMITED",
+        "as_of": "Q2FY26 earnings call, 11 November 2025"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Transcript lists 'MR. RAJIV RAO – BUSINESS HEAD, BATTERY MATERIALS, GUJARAT FLUOROCHEMICALS LIMITED' and the CEO introduces him as Business Head of Battery Materials; source is dated 11 Nov 2025, about 12 months old, so role should be rechecked before outreach."
+      }
+    },
+    {
+      "name": "Dr. Bir Kapoor",
+      "role": "Chief Executive Officer and Deputy Managing Director, Gujarat Fluorochemicals Limited",
+      "owns": null,
+      "evidence": {
+        "url": "https://gfl.co.in/upload/pages/aefb8365f6af68fe9cfce58cd683aba8.pdf",
+        "quote": "DR. BIR KAPOOR – CHIEF EXECUTIVE OFFICER AND DEPUTY MANAGING DIRECTOR, GUJARAT FLUOROCHEMICALS LIMITED",
+        "as_of": "Q2FY26 earnings call, 11 November 2025"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Transcript lists Dr. Bir Kapoor as CEO and Deputy Managing Director of GFL and he leads the call; source dated 11 Nov 2025 and he is parent-company CEO, not a GFCL EV technical owner."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: GFCL EV Products Limited is an unlisted subsidiary; its own annual report was not fetched (gfclev.co.in/investors lists an Annual Report section with no retrievable links) and a secondary blog (unlistedzone.com) says no R&D spend is reported; not recorded as null-vs-zero, left null.",
+    "Revenue is the FY2025-26 EV Products segment of parent GFL from a secondary results summary (investywise.com); GFL's own annual report/results filing for FY2025-26 was not retrieved (NSE fetch timed out once; gfl.co.in investors page 404). Segment revenue is not necessarily identical to legal-entity standalone revenue. A StockAnalysis table was reported ambiguously and not used.",
+    "CIN, exchange identifiers: GFCL EV is unlisted; the listed parent is Gujarat Fluorochemicals Limited (NSE FLUOROCHEM, BSE 542812) but this record is the subsidiary, so ids left null. CIN not found on any fetched page.",
+    "Parent field left null: the subsidiary is Indian (Group A); parent is Gujarat Fluorochemicals Limited (stated 100% subsidiary on gfclev.co.in/overview; a secondary blog reports 96.89% after IFC investment).",
+    "Named people: gfclev.co.in/management lists template-looking names (CEO and Founder, Chairman) with no corroboration in filings; not used. No named heads of R&D, process development, analytical or computational chemistry found. The two people listed are GFL group executives from the earnings-call transcript.",
+    "Technical problems: no patents or regulatory documents reviewed; the stability problem is inferred from the HF/moisture spec in the product presentation (LiPF6 hydrolysis chemistry is background knowledge, not stated in the quote). Patent Backgrounds not searched for lack of a company-specific patent list.",
+    "Computational capability: no job postings, papers or software mentions found; OpenAlex returned HTTP 429. DSIR 2017 directory has no confident match for Gujarat Fluorochemicals (weak matches only); absence does not mean no recognition.",
+    "R&D site: the lab appears in the 2024 conference presentation timeline and 'In-house Performance Testing Lab' near 'First site at Jolva, Gujarat'; the lab's exact location is not stated, so city Jolva is an inference. Headcount not stated. Parent GFL presentation describes a DST-approved Fluoropolymers R&D centre (not GFCL EV).",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, IITs): a web search found none for GFCL EV.",
+    "EU R&D scoreboard not applicable (Group A unlisted subsidiary)."
+  ],
+  "sources_tried": [
+    "https://gfclev.co.in/battery-chemicals",
+    "https://gfclev.co.in/ (home, overview, management, career, investors, newsroom)",
+    "https://assets-002.noviams.com/novi-file-uploads/naatbatt/Conference_Material/2024/Session_1B/1B-4-GFL-Americas.pdf",
+    "https://gfl.co.in/upload/pages/aefb8365f6af68fe9cfce58cd683aba8.pdf (Q2FY26 call transcript)",
+    "https://gfl.co.in/upload/pages/a7e3acf233ee6d358211e9f5d4175cea.pdf (Q1FY27 investor presentation)",
+    "https://nsearchives.nseindia.com/corporate/FLUOROCHEM_26052026164956_GFCL_Investor_Presentation_26May2026.pdf",
+    "https://www.investywise.com/gujarat-fluorochemicals-limited-audited-financial-results-for-fy26/",
+    "https://unlistedzone.com/gfcl-ev-products-fy2026-results",
+    "researcher_db.py, openalex_company.py (HTTP 429), dsir_lookup.py",
+    "web searches for annual report, patents and trusted-node links"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 9,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue Rs 33 crore is the EV Products segment of listed parent GFL from a secondary site (investywise), not GFCL EV Products Limited's own standalone accounts or a primary filing",
+      "Parent consolidated revenue is Rs 4,996 crore vs segment total Rs 5,063 crore (segment figures before eliminations)",
+      "Both named people are parent GFL executives from a Nov 2025 transcript (about 12 months old); neither is an identified R&D or computational chemistry owner",
+      "Technical problem 0 is inferred from a spec table; problem 1 is a customer-qualification process issue, not a molecular-property problem",
+      "No R&D spend and no computational chemistry evidence in record (gaps noted by collector)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

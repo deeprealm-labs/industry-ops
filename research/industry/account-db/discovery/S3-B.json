@@ -1,0 +1,174 @@
+{
+ "companies": [
+  {
+   "name": "BASF (BASF India Limited; BASF Agricultural Solutions)",
+   "group": "B",
+   "legal_entity": "BASF India Limited (Agricultural Solutions business being demerged into wholly owned subsidiary BASF Agricultural Solutions India Limited, per AR 2025-26)",
+   "parent": "BASF SE, Germany (Ultimate Holding Company and Promoter per AR 2025-26)",
+   "product_chemistries": [
+    "herbicides",
+    "fungicides",
+    "insecticides (research compounds, photocatalytic/UV degradation studies)",
+    "organic chemical intermediates and process development (DSIR-recognised R&D Centre)"
+   ],
+   "india_footprint": "Agricultural Research Station at Lonikand near Pune (opened May 2015; global research on herbicides, fungicides, insecticides, per BASF India Backgrounder 2021 https://www.basf.com/dam/jcr:dcb6f922-b9ba-3466-867c-f80331057b2b/basf/www/in/documents/en/about-us/2021/BASF%20India%20Backgrounder%20-%202021.pdf: 'The site conducts global agricultural research on herbicides, fungicides, and insecticides'); Innovation Campus Mumbai (opened March 2017, second-largest R&D site in Asia Pacific, up to 300 scientists, same backgrounder; serves Performance Chemicals, Care Chemicals, Pigments & Dispersions); Mangalore coatings technical centre. BASF India Ltd R&D Centre is recognised by the Ministry of Science and Technology; expenditure on R&D (net) stated as Rs. 47.8 million in the Board's report in AR 2025-26 (standalone company-level figure, as stated; the larger campus spend sits in global BASF). Corporate data as of AR 2025-26: revenue from operations Rs. 149,440.0 million for FY ended 31 March 2026 (BASF India press release 19 May 2026).",
+   "exchange": "BSE; NSE",
+   "listing_code": "BSE 500042; NSE BASF",
+   "cin": "L33112MH1943FLC003972",
+   "evidence_url": "https://www.basf.com/dam/jcr:8b359afe-840e-40a5-9dc7-de8a8bc9c19c/basf/www/in/documents/en/investor-relations/annual-reports/Annual-Report-2025-2026.pdf?vid=rVMpf71ED8ArCF09eQ2xyHPsTBMHuIZ7",
+   "evidence_quote": "UV studies were carried out by spraying research compounds under UV tunnel cultivation while comparing to open field cultivation to understand the photocatalytic degradation of certain new compounds.",
+   "confidence": 3
+  },
+  {
+   "name": "Bayer (Bayer CropScience Limited)",
+   "group": "B",
+   "legal_entity": "Bayer CropScience Limited",
+   "parent": "Bayer AG, Germany (ultimate Holding Company per AR 2025-26)",
+   "product_chemistries": [
+    "herbicides",
+    "fungicides",
+    "insecticides (crop protection formulations; early-phase compounds evaluated in India)"
+   ],
+   "india_footprint": "Registered/corporate office Thane (West), Maharashtra; AR 2025-26 reports R&D (technology absorption annexure) expenditure Rs. 1,160 million (capital 386 + recurring 774), stated as 2.04% of revenue from operations, FY2025-26 (company-level, as stated). India R&D described as evaluation of early-stage compounds under global development and mixtures across crops; discovery chemistry itself is run in Bayer global R&D (not verified in India). Not verified: location of any India chemistry lab.",
+   "exchange": "BSE; NSE",
+   "listing_code": "BSE 506285; NSE BAYERCROP",
+   "cin": "L24210MH1958PLC011173",
+   "evidence_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/debc6b8a-8fd2-4d09-aa94-293a2afc7ac2.pdf",
+   "evidence_quote": "it is actively evaluating several early-stage compounds under global development for potential introduction in India.",
+   "confidence": 3
+  },
+  {
+   "name": "Sumitomo Chemical (Sumitomo Chemical India Limited)",
+   "group": "B",
+   "legal_entity": "Sumitomo Chemical India Limited",
+   "parent": "Sumitomo Chemical Company, Limited, Japan (Holding Company per AR 2025-26)",
+   "product_chemistries": [
+    "agrochemical generic technicals (off-patent actives)",
+    "formulations and combi-formulations",
+    "insecticides, herbicides, fungicides for crop protection and household/public health"
+   ],
+   "india_footprint": "Three DSIR-approved R&D labs in Mumbai, Bhavnagar and Gajod (AR 2025-26); manufacturing in Gujarat, Maharashtra and Silvassa. R&D expenditure Rs. 143.71 million (capital 17.97, recurring 125.74), 0.45% of turnover, FY2025-26 (standalone, as stated in Board's report). R&D focus: pilot scale-up of processes, purity and impurity profiling of molecules for registration, formulation development; team stated as focused on off-patent products.",
+   "exchange": "BSE; NSE",
+   "listing_code": "BSE 542920; NSE SUMICHEM",
+   "cin": "L24110MH2000PLC124224",
+   "evidence_url": "https://nsearchives.nseindia.com/annual_reports/AR_29546_SUMICHEM_2025_2026_U_17023545_03072026105431.pdf",
+   "evidence_quote": "The above efforts enable the Company to develop and commercialise newer generic technical, formulations and combi-formulations using greener and efficient chemistries and enhance product competitiveness.",
+   "confidence": 3
+  },
+  {
+   "name": "Syngenta (Syngenta Group; Syngenta India, Syngenta Bioscience Pvt Ltd Goa)",
+   "group": "B",
+   "legal_entity": "Syngenta Bioscience Private Limited (SBPL, Goa); Syngenta India (legal form not verified)",
+   "parent": "Syngenta Group (Syngenta AG)",
+   "product_chemistries": [
+    "novel crop protection active ingredients (herbicides, fungicides, insecticides)",
+    "sustainable synthesis routes",
+    "agrochemical formulations (formulation research scientist role at Goa)"
+   ],
+   "india_footprint": "Research & Technology centre in Goa (SBPL; one of three global Syngenta R&T centres per job description; syngenta.co.in page says Goa RTC established 2006 but that site returned HTTP 403 to automated access so it was not used); crop protection R&D site in Hyderabad (Syngenta Group release dated 18 May 2026: global CP R&D head toured Hyderabad centre, laboratories and site development plans https://www.global-agriculture.com/india-region/india-emerging-as-global-hub-for-agricultural-innovation/); Pune Global Capability Center (digital/AI, not chemistry). R&D spend for India not found.",
+   "evidence_url": "https://www.talentmate.com/jobs/india/panaji/Research_Scientist/2606-38065-9",
+   "evidence_quote": "Syngenta Bioscience Private Limited (SBPL) is one of Syngenta's three global Research & Technology centers, our Goa facility stands at the forefront of agricultural innovation. Our world-class team specializes in developing novel active ingredients, pioneering sustainable synthesis routes and advancing cutting-edge chemical technologies.",
+   "confidence": 2
+  },
+  {
+   "name": "FMC Corporation (FMC India)",
+   "group": "B",
+   "legal_entity": "FMC India (headquartered Mumbai; exact legal name not verified)",
+   "parent": "FMC Corporation, USA",
+   "product_chemistries": [
+    "novel crop protection actives (discovery hits to leads; mode-of-action work)",
+    "process optimization of late-stage discovery programs",
+    "insecticides, herbicides, fungicides"
+   ],
+   "india_footprint": "India Innovation Center (IIC), Hyderabad (discovery research group, part of FMC global discovery organization; acquired via 2017 DuPont deal per secondary reports); FMC India HQ Mumbai, regional office Gurugram; formulation plant Savli, Gujarat; field evaluation station SAFES at Vadodara; ~610 employees (FMC India about page, accessed 2026-11-03). R&D spend not found.",
+   "evidence_url": "https://ag.fmc.com/in/en/india-innovation-center-iic-hyderabad",
+   "evidence_quote": "India Innovation Center (IIC), Hyderabad is an integral pillar of the global discovery organization at FMC. Our mission is to discover the next generation crop protection solutions to help farmers worldwide.",
+   "confidence": 3
+  },
+  {
+   "name": "Corteva Agriscience (India)",
+   "group": "B",
+   "legal_entity": "Corteva Agriscience India entity (legal name not verified)",
+   "parent": "Corteva, Inc., USA",
+   "product_chemistries": [
+    "crop protection actives and formulations (e.g. Mavilon GR with triflumezopyrim 0.45% + chlorantraniliprole 0.5%, launched 25 May 2026 per global-agriculture.com)",
+    "seed-applied crop protection technology"
+   ],
+   "india_footprint": "As of Sept 2022 (The Hindu): three manufacturing units, five R&D facilities, >1,400 employees; Toopran Research Centre (TRC) near Hyderabad on 17 acres plus 160-acre breeding facility at Wargal. Post-separation of seed business (Vylor) reported 2026; which India sites carry crop-protection chemistry R&D is not verified. Corteva global crop-protection R&D about USD 400 million a year (businessline, 2026).",
+   "evidence_url": "https://www.thehindu.com/news/cities/Hyderabad/corteva-upbeat-on-india-operations-to-ramp-up-footprint-headcount/article65943173.ece",
+   "evidence_quote": "In India, the firm has three manufacturing units, five research and development facilities and more than 1,400 employees.",
+   "confidence": 2
+  },
+  {
+   "name": "ADAMA (ADAMA India Pvt Ltd)",
+   "group": "B",
+   "legal_entity": "ADAMA India Pvt. Ltd. (formerly Makhteshim-Agan India Pvt. Ltd)",
+   "parent": "ADAMA Ltd (member of Syngenta Group since 2020)",
+   "product_chemistries": [
+    "herbicides",
+    "insecticides",
+    "fungicides (portfolio of >300 active ingredients globally)"
+   ],
+   "india_footprint": "Listed as a 'Private Sector - DSIR Registered Institute' at IKP Knowledge Park, Genome Valley, Turkapally, Shameerpet, Hyderabad 500078 (India Science and Technology portal, https://www.indiascienceandtechnology.gov.in/allstinstitutions/adama-india-pvt-ltd-formerly-makhteshim-agan-india-pvt-ltd-0, quote 'Institute Category: Private Sector - DSIR Registered Institute'). adama.com/india returned HTTP 403 to automated access, so company India page not used. Note: ADAMA is part of Syngenta Group, same ultimate group as the Syngenta entry; kept separate because ADAMA is a separate listed parent.",
+   "evidence_url": "https://www.syngentagroup.com/about/adama",
+   "evidence_quote": "The company leverages its portfolio of more than 300 active ingredients to produce end-use products, providing farmers with a comprehensive range of herbicides, insecticides and fungicides.",
+   "confidence": 2
+  },
+  {
+   "name": "Nihon Nohyaku (Nichino India Pvt Ltd)",
+   "group": "B",
+   "legal_entity": "Nichino India Private Limited (and Nichino Chemical India Private Limited, technicals)",
+   "parent": "Nihon Nohyaku Co., Ltd, Japan (Adeka Corporation group)",
+   "product_chemistries": [
+    "pesticide technicals (e.g. carbendazim, cypermethrin initially)",
+    "pesticide formulations"
+   ],
+   "india_footprint": "Registered at A-24/25 APIE, Balanagar, Hyderabad 500037 with technical plants and formulation facilities; website states an in-house R&D division (size, spend and sites not stated). Nihon Nohyaku Japan lists Nichino India as 99.94% subsidiary.",
+   "evidence_url": "https://www.nichinoindia.com/",
+   "evidence_quote": "Our Technical plants and formulation facilities are designed and engineered to produce wide range of technical grade pesticides and pesticides formulations which is a one-stop-shop for meeting all plant protection requirements of the customer.",
+   "confidence": 3
+  },
+  {
+   "name": "Eurofins (Eurofins Advinus / Eurofins Advinus AgroSciences Services India Pvt Ltd)",
+   "group": "B",
+   "legal_entity": "Eurofins Advinus AgroSciences Services India Pvt Ltd (Bangalore); Eurofins Advinus Limited",
+   "parent": "Eurofins group (ultimate parent entity name not verified on fetched pages)",
+   "product_chemistries": [
+    "contract environmental-fate studies for agrochemicals: hydrolysis, aqueous and soil photolysis, mobility, biodegradability",
+    "metabolism, residue, physical-chemical property and formulation-related testing"
+   ],
+   "india_footprint": "Laboratory at 21 & 22 Peenya Industrial Area Phase II, Bangalore 560058; page lists AgroSciences services incl. environmental fate studies and metabolism. Contract research organisation, so it studies clients' molecules rather than owning actives.",
+   "evidence_url": "https://www.advinus.com/services/agrochemical-development-services/environmental-fate/",
+   "evidence_quote": "These studies are designed to evaluate the environmental persistence, transformation products, and transport behavior of chemical substances—critical data required for regulatory submissions under REACH, OECD, EPA, and other global guidelines.",
+   "confidence": 2
+  },
+  {
+   "name": "Albaugh (Albaugh India; Rotam Crop Protection Pvt Ltd)",
+   "group": "B",
+   "legal_entity": "Rotam Crop Protection Private Ltd and Rotam Agrochemicals Private Ltd (Albaugh Group companies since 2022)",
+   "parent": "Albaugh, LLC, USA",
+   "product_chemistries": [
+    "dicamba (herbicide) manufacture in India",
+    "generic crop protection actives and formulations",
+    "first patented fungicide TANDEM launched in India (May 2026)"
+   ],
+   "india_footprint": "India manufacturing unit (entered India 2015 for dicamba; Rotam Crop Protection manufacturing unit registered 2023); India office Mumbai. A dedicated R&D facility, the proposed Albaugh Innovative Technology Centre, was announced as a plan at Samvardhana 2026 (agrospectrumindia.com, 18 May 2026), not confirmed built. Group R&D reported as China and India for Rotam but only via search snippet, not verified.",
+   "evidence_url": "https://www.albaugh.com/in/who-is-albaugh/about-us",
+   "evidence_quote": "2015 We entered India to produce Dicamba, addressing its growing demand with integrated manufacturing.",
+   "confidence": 2
+  }
+ ],
+ "gaps": [
+  "Syngenta: syngenta.co.in/research-and-development returned HTTP 403 to an ordinary request; recorded as blocked. Goa RTC establishment year (2006) appears only in a search-engine snippet of that page. Syngenta India legal-entity name, CIN, R&D spend not captured.",
+  "ADAMA: adama.com/india (page and About ADAMA India PDF) returned HTTP 403; recorded as blocked. India R&D unit evidenced only via DSIR-registered listing on the India S&T portal. No India R&D spend.",
+  "Corteva: no first-party fetched page identifying India crop-protection chemistry R&D (only The Hindu 2022 on five R&D facilities). Seed business reportedly separated into Vylor in 2026, so post-split India entity structure unverified. Legal entity and CIN not captured.",
+  "FMC: legal entity name/CIN for FMC India not verified; R&D spend and headcount at IIC not found.",
+  "BASF: R&D figure (Rs 47.8 million net) is the standalone BASF India Ltd figure; Agricultural Solutions business is being demerged into BASF Agricultural Solutions India Limited, so the listed entity for this segment will change. Lonikand/Mumbai figures are from the 2021 BASF India Backgrounder (the 2023 backgrounder URL returned 404).",
+  "Bayer: India R&D is compound evaluation and registration; no evidence fetched of an India synthesis/stability lab. No named R&D owners captured for any company (not sought from filings in this pass).",
+  "Excluded as not evidenced in this pass: Dow, DuPont, Merck KGaA, Syensqo, Henkel, 3M, LG Chem, Samsung, Shell, ExxonMobil, Unilever, P&G, Novartis, AstraZeneca, Pfizer, Sanofi, GSK, Lonza, Thermo Fisher, Eli Lilly (no agro-active manufacturing or R&D in India evidenced; pharma and electronics names belong to other segments).",
+  "Adjuvant/co-formulant suppliers (Clariant, Evonik, Croda India, which has a Hyderabad Global Technical Centre) were seen but excluded: they make formulation excipients, not actives, so they fail the 'makes molecules in this segment' rule. Could be reconsidered for formulation-stability work.",
+  "Nissan Chemical (Nissan Bharat Rasayan JV, Ryzonic herbicide plant planned FY2028), Kumiai (PI Industries JV, bispyribac sodium), Nufarm, Sipcam, Gowan, Mitsui Chemicals India, Nippon Soda India: only manufacturing/JV or sales evidence found via search snippets; the fetch of the Nissan article failed (HTTP 404/405). Not included.",
+  "No R&D spend, patent counts or named R&D owners were collected for Syngenta, FMC, Corteva, ADAMA, Nichino, Eurofins, Albaugh from fetched documents."
+ ],
+ "search_notes": "As of 2026-11-03. Evidence pages fetched with plain curl (honest UA) and quotes verified by exact substring match against extracted text; syngenta.co.in and adama.com/india returned 403 and were not circumvented. Search used Firecrawl and WebSearch snippets for discovery only. Group B parents are one entry each; Syngenta and ADAMA share Syngenta Group as owner. Currency figures are INR million as stated in each company's AR 2025-26 Board's report (standalone)."
+}

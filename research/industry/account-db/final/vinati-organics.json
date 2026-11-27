@@ -1,0 +1,288 @@
+{
+  "company_id": "vinati-organics",
+  "canonical_name": "Vinati Organics Limited",
+  "legal_entity": "Vinati Organics Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "524200",
+    "nse_symbol": "VINATIORGA",
+    "cin": "L24116MH1989PLC052224",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "Veenox 1010 / 1076 / 1098 / L135 / 1135 (sterically hindered phenolic primary antioxidants)",
+        "Veenox 168 (phosphite secondary antioxidant / processing stabiliser)",
+        "Veenox B215 / B225 antioxidant blends"
+      ],
+      "evidence": [
+        {
+          "url": "https://vinatiorganics.com/antioxidants/",
+          "quote": "By effectively inhibiting degradation caused by heat and light, VEENOX 1010 extends the longevity and stability of the end products.",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears on vinatiorganics.com/antioxidants (Veenox 1010 degradation/longevity text); company-owned product page, Vinati is the manufacturer."
+          }
+        },
+        {
+          "url": "https://vinatiorganics.com/antioxidants/",
+          "quote": "manufacturing Primary (Phenolic) Antioxidants 1010, 1076, 1098, L135 and Secondary (Phosphite) Antioxidant 168",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Page states Mahad plant manufactures phenolic 1010/1076/1098/L135 and phosphite 168; blends B215/B225 are also listed as offered by Vinati."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2226.89,
+    "unit": "INR crore",
+    "period": "FY2025-26 (year ended 31 March 2026)",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_156867_12052026153418_iXBRL_WEB.html",
+      "quote": "Revenue from operations 60,392.00 2,22,689.00",
+      "as_of": "NSE integrated filing, board meeting 12-05-2026; rounding in Lakhs, year column 01-04-2025 to 31-03-2026"
+    },
+    "note": "Source reports INR lakh: 2,22,689.00 lakh = Rs 2,226.89 crore (converted only between INR lakh and INR crore). Row has two cells: quarter ended 31-03-2026 (60,392.00) and year (2,22,689.00). Standalone FY2025-26 revenue from operations is Rs 2,228.22 crore per the company's results PDF https://vinatiorganics.com/wp-content/uploads/2025/08/Financial-Results-31.03.2026.pdf (image-only PDF, read visually, not text-verifiable). The prior seed of 2227 consolidated is consistent (rounded).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "NSE iXBRL Q4 FY26 filing: consolidated, audited, YTD 01-04-2025 to 31-03-2026 revenue from operations 2,22,689 lakh = 2226.89 crore; unit lakhs checked."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Vinati Organics supported the establishment of the Centre for Modeling and Simulation at ICT, inaugurated by Chairman Shri Vinod Saraf.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)",
+        "kind": "annual_report",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote is in AR 2024-25 (CSR section) but shows only sponsorship of an ICT centre, not an in-house computational chemistry team; correctly treated as a signal only."
+        }
+      },
+      {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Enhanced process knowledge and advanced simulations led to increased production volumes, improved product quality, and significant energy savings.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)",
+        "kind": "annual_report",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Wording found in AR Annexure A1 (conservation of energy); it refers to process/plant simulation, not molecular computational chemistry, so it is a weak signal."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Vinati Organics' (no institution id exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Vinati+Organics&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Vinati",
+      "n_matches": 0,
+      "note": "substring match on affiliation in researchers_latest.db (snapshot 2026-06-04); zero rows is not evidence of absence"
+    },
+    "note": "No named computational chemistry team, role, job posting or modelling software found. The signals are (a) CSR funding of an academic modelling and simulation centre at ICT Mumbai (digital twins, CFD, molecular modelling), and (b) an annual-report statement that 'advanced simulations' supported process work (type of simulation unspecified; likely process or plant level, not quantum chemistry). Careers page lists only generic student/graduate opportunities."
+  },
+  "technical_problems": [
+    {
+      "problem": "Phosphite antioxidant Veenox 168 must resist hydrolysis (hydrolytic stability of the P(III) stabiliser) while still reacting with polymer hydroperoxides during processing; stability of the stabiliser itself is a core product-performance property.",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://vinatiorganics.com/antioxidants/",
+        "quote": "VEENOX 168 is a hydrolytically stable phosphite processing stabilizer for various materials, especially polymers, during processing and long-term use.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote about hydrolytically stable phosphite 168 reacting with hydroperoxides is on the page; it is a product property from which the problem is inferred (explicitly labelled inferred), not a stated Vinati problem."
+      }
+    },
+    {
+      "problem": "Hindered phenolic antioxidants (Veenox 1010 etc.) are sold to prevent heat- and light-driven polymer degradation; durability of the antioxidant and discolouration/staining are product-performance questions (e.g. 'non-discolouring', 'non-staining' claims).",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://vinatiorganics.com/antioxidants/",
+        "quote": "VEENOX 1076, a sterically hindered phenolic antioxidant offered by Vinati Organics, is a highly efficient, non-discolouring stabilizer for organic substrates such as plastics, synthetic fibres, elastomers and adhesives.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is a marketing claim that VEENOX 1076 is non-discolouring; the source states no unsolved problem about antioxidant durability or discolouration, so the problem is not supported as worded."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Prashant Barve",
+      "role": "Independent Director; founder and director of the innovation center (per source)",
+      "owns": "innovation centre / process innovation (as described in the bio)",
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "As founder and director of the innovation center, he continues to spearhead advancements in chemical technology and pharmaceutical processes.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Barve is Independent Director with 'founder and director of the innovation center' in both AR 2024-25 and the live board page; but as an independent director he does not obviously own technical problems, and whose innovation centre is unclear."
+      }
+    },
+    {
+      "name": "Prof. M. Lakshmi Kantam",
+      "role": "Independent Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Previously, she led as Director of CSIR-IICT, Hyderabad, a premier research institute.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR and board page list Prof. Mannepalli Lakshmi Kantam as Independent Director; the 'Previously ... Director of CSIR-IICT' wording is in the AR (board page says 'served as Director at CSIR-IICT')."
+      }
+    },
+    {
+      "name": "Mr. Amit Thanawala",
+      "role": "Whole Time Director; appointed Chief Operating Officer (COO) on May 17, 2024",
+      "owns": null,
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "The Board at its meeting held on May 17, 2024, appointed Mr. Amit Thanawala as the Chief Operating Officer (COO)",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Board's Report states the Board on 17 May 2024 appointed Thanawala as COO, and live board page lists him as Whole Time Director (COO title not on board page; AR is Sept 2025, so current COO status not rechecked)."
+      }
+    },
+    {
+      "name": "Ms. Vinati Saraf Mutreja",
+      "role": "Managing Director & Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://vinatiorganics.com/board-of-directors/",
+        "quote": "Managing Director & CEO",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Live board page lists Ms. Vinati Saraf Mutreja as Managing Director & CEO."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Company supported (CSR) the establishment of ICT's Centre for Modeling and Simulation (digital twins, CFD, molecular modelling) and funded 2 PhD scholars at ICT",
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Vinati Organics supported the establishment of the Centre for Modeling and Simulation at ICT, inaugurated by Chairman Shri Vinod Saraf.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2024-25 p.28 states Vinati supported the ICT Centre for Modeling and Simulation (digital twins, CFD, molecular modelling) and '2 PhD scholars were funded'."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "Independent director Prof. M. Lakshmi Kantam is the Dr. B. P. Godrej Distinguished Professor of Green Chemistry and Sustainability Engineering at ICT Mumbai",
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "she serves as the Dr. B. P. Godrej Distinguished Professor of Green Chemistry and Sustainability Engineering at the Institute of Chemical Technology, Mumbai",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text: 'Today, she serves as the Dr. B. P. Godrej Distinguished Professor of Green Chemistry and Sustainability Engineering at the Institute of Chemical Technology, Mumbai'."
+      }
+    },
+    {
+      "node": "CSIR-IICT",
+      "relation": "Independent director Prof. Kantam previously Director of CSIR-IICT Hyderabad",
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Previously, she led as Director of CSIR-IICT, Hyderabad, a premier research institute.",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR: 'Previously, she led as Director of CSIR-IICT, Hyderabad'; board page also says she served as Director at CSIR-IICT."
+      }
+    },
+    {
+      "node": "CSIR-NCL",
+      "relation": "Independent director Dr. Prashant Barve worked in process development and engineering at NCL; also ICT (UDCT) alumnus",
+      "evidence": {
+        "url": "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+        "quote": "Dr. Prashant Barve, an esteemed alumnus of the University Department of Chemical Technology, Mumbai University",
+        "as_of": "Annual Report 2024-25 (published Sept 2025)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says Barve is an alumnus of UDCT Mumbai University and made contributions to process development and engineering at National Chemical Laboratory; board page repeats NCL role."
+      }
+    }
+  ],
+  "gaps": [
+    "R&D spend: null. The Technology Absorption annexure (C. Research & Development) in the Annual Report 2024-25 gives qualitative text only and no expenditure figure; no R&D expense line found in notes (grep for research/R&D). FY2025-26 annual report (filed ~31 Aug 2026 per search snippet) was not found on vinatiorganics.com financial-information page (latest AR listed is 2024-25), so the FY2025-26 annexure could not be read. Prior seed also says R&D not disclosed.",
+    "Revenue evidence is the NSE integrated-filing iXBRL results (12 May 2026), not the FY2025-26 annual report. Company's own results PDF is image-only; tesseract has no English data here, so it was viewed as an image.",
+    "R&D sites in India: none stated with a location. AR mentions an 'R&D unit' and an 'innovation center' but no city, address or headcount; manufacturing plants at Mahad and Lote (Maharashtra) are not R&D sites. DSIR 2017 directory has no match for Vinati (not proof of no recognition).",
+    "Segment: only S2-adjacent evidence. Vinati makes hindered phenol and phosphite polymer antioxidants (thermal/oxidative stabilisers); no photoinitiators, UV absorbers or HALS found on the antioxidants page. Its larger businesses (ATBS, IBB, IB, butyl phenols) are outside the five segments. S2 retained as best-supported; the original discovery blog URL was not fetched.",
+    "Technical problems: only two weak product-inferred items. No Background sections of the company's own patents were obtained (Google Patents returned HTTP 503 to a plain request, Firecrawl credits exhausted, WebSearch budget exhausted); no concall transcripts or regulatory incident documents were fetched. Do not treat these as stated company problems.",
+    "Named people: no head of R&D, CTO or analytical/computational lead is named on the company site or annual report senior-management table (Chairman, MD & CEO, Director CSR, WTD/COO, CFO, Exec President Finance, CS). Listed people are board members, owns set only where the bio ties them.",
+    "No job postings, papers with Vinati affiliation or modelling-software mentions found; openalex has no Vinati institution; researcher_db 0 rows.",
+    "Investor-relations 'annual-reports' URL returned 404; wealth.truedata.in, sharpely and other aggregators surfaced by search were not used."
+  ],
+  "sources_tried": [
+    "https://vinatiorganics.com/investors-home/",
+    "https://vinatiorganics.com/financial-information/",
+    "https://vinatiorganics.com/research-development/",
+    "https://vinatiorganics.com/antioxidants/",
+    "https://vinatiorganics.com/board-of-directors/",
+    "https://vinatiorganics.com/opportunities-available/",
+    "https://vinatiorganics.com/wp-content/uploads/2025/09/Vinati-Organics-AR-2024-25_Revised-CtoC_V5_Sept-01-2025-interactive.pdf",
+    "https://vinatiorganics.com/wp-content/uploads/2025/08/Financial-Results-31.03.2026.pdf",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_156867_12052026153418_iXBRL_WEB.html",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py (2017 snapshot, no match)",
+    "annual_report.py rd/rev",
+    "patents.google.com xhr (HTTP 503, not worked around)",
+    "Firecrawl search (out of credits)",
+    "WebSearch (one query ok, then budget exhausted)"
+  ],
+  "prior_seed": "{\"name\": \"Vinati Organics\", \"scrip\": \"524200\", \"rev_cr\": 2227, \"rev_basis\": \"consolidated\", \"rd_cr\": null, \"rd_pct\": null, \"fy\": \"FY2026\", \"note\": \"R&D not disclosed\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 14,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 2226.89 crore is FY2025-26 consolidated (source in lakhs, converted correctly)",
+      "No in-house computational chemistry team evidenced: only CSR support of ICT's modelling centre and plant process simulation",
+      "technical_problems[1] refuted: marketing claim, not a stated problem; technical_problems[0] is inferred from product description",
+      "All named people are board members (3 independent/whole-time directors plus MD); none is an R&D head owning a stated technical problem; people sources are AR 2024-25 (Sept 2025), not rechecked against a FY26 report"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

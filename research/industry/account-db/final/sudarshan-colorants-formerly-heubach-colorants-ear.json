@@ -1,0 +1,210 @@
+{
+  "company_id": "sudarshan-colorants-formerly-heubach-colorants-ear",
+  "canonical_name": "Sudarshan Colorants India Limited (formerly Heubach Colorants India Limited, earlier Clariant Chemicals (India) Limited)",
+  "legal_entity": "Sudarshan Colorants India Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "506390",
+    "nse_symbol": "SUDARCOLOR",
+    "cin": "L24110MH1956PLC010806",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "organic pigments (azo, phthalocyanine blue)",
+        "quinacridone, dioxazine, benzimidazolone, DPP, isoindolinone pigment classes (plastics offering)",
+        "pigment preparations (e.g. Hostatint 100-IN)"
+      ],
+      "evidence": [
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+          "quote": "Colorants” or “the Company,” is among the world’s leading producers of organic pigments.",
+          "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote 'among the world's leading producers of organic pigments' is in the report; the pigment classes (quinacridone, dioxazine, benzimidazolone, DPP, isoindolinone, phthalocyanine blue) and Hostatint 100-IN are listed as the company's own products."
+          }
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+          "quote": "The Company operates a dedicated R&D center in Navi Mumbai, along with advanced application and analytical laboratories across India, to develop pigments and preparations for applications across paints, inks, plastics, and other specialized segments.",
+          "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote about dedicated R&D center in Navi Mumbai plus application and analytical labs to develop pigments and preparations appears verbatim."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 780.63,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+      "quote": "For the Financial Year ended March 31, 2026, revenue from operations stood at ₹780.63 Crore, down 5.4% from ₹825.06 Crore in previous year.",
+      "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+    },
+    "note": "Year ended 31 March 2026. Company reports no subsidiary (Board's Report: 'The Company did not have any Subsidiary Company during the year under review'), so the figure is standalone. Pigments are essentially the whole business, so S1 share is not separately stated.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "FY26 annual report (standalone Directors' report table, Rs crore) shows revenue from operations 780.63 vs 825.06, quote appears verbatim, ESG reporting is standalone."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "R&D center (dedicated), with application and analytical laboratories across India",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "The Company operates a dedicated R&D center in Navi Mumbai, along with advanced application and analytical laboratories across India, to develop pigments and preparations for applications across paints, inks, plastics, and other specialized segments.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same quote appears verbatim; Navi Mumbai dedicated R&D centre is stated, headcount not given."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Sudarshan Colorants' / 'Heubach': no company institution id in OpenAlex; works count not obtainable",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Sudarshan+Colorants&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Sudarshan Colorants | Heubach Colorants India | Clariant Chemicals (India)",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; zero is not evidence of absence (academic-biased snapshot)."
+    },
+    "note": "No in-house modelling team, role or software named in the FY2025-26 annual report, and no job postings found (sudarshan.com careers page failed TLS verification when fetched; web search budget and Firecrawl credits were exhausted). The company states it leverages the parent Sudarshan Chemical group's R&D infrastructure, so any computation, if present, probably sits at group level."
+  },
+  "technical_problems": [
+    {
+      "problem": "Recycling-compatible pigments and low-migration, food-contact-compliant pigment grades are the stated near-term R&D targets; migration, heat and recyclate stability of pigments in polymer are the underlying chemistry questions (inference of wedge link is ours).",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "The most exciting near-term opportunities in India are recycling-compatible pigments, driven by tightening packaging regulations, and low-migration, food-contact compliant grades, where domestic demand is expanding quickly.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote is in the MD letter; it states recycling-compatible and low-migration food-contact grades as opportunities/R&D targets, so the migration/stability problem is an implied (acknowledged as inferred) link, not an explicit problem statement."
+      }
+    },
+    {
+      "problem": "Difficulty in creating environmentally friendly products through R&D (company-listed environmental risk; no chemistry specifics given).",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "Difficulty in creating environmentally friendly products through research & development.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is verbatim from the risk table ('Environmental Risk'), but it is a generic business-risk line with no chemistry specifics, so it is not a technical chemistry problem."
+      }
+    },
+    {
+      "problem": "Black plastics cannot be sorted by NIR recycling systems because carbon-black pigment is NIR-absorbing; company introduced three NIR-detectable black solutions (optical-absorption problem, adjacent to but not clearly an excited-state calculation).",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "Black plastics have long been invisible to automated recycling systems, their carbon-black composition rendering them undetectable by standard NIR sorting technology.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote about black plastics undetectable by NIR sorting due to carbon black and the three NIR-detectable black solutions is in the report; it is a real optical-absorption problem though not an excited-state/barrier problem."
+      }
+    },
+    {
+      "problem": "Fastness (light/weather durability) of red pigment for seed-treatment and crop-protection uses (Novotex Red ARCY, EPA-registered): fastness is a stability property of the chromophore.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "Novotex Red ARCY is an EPA-registered red pigment with a distinctive bright bluish undertone and outstanding fastness properties.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is verbatim but only says Novotex Red ARCY has outstanding fastness for seed treatment/crop protection; it states a product strength, not a problem the company is stuck on."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Sambit Roy",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+        "quote": "Mr. Sambit Roy is a seasoned professional in the specialty chemical industry, holding a degree in Chemical Engineering from NIT (REC) Jaipur.",
+        "as_of": "FY2025-26 annual report (69th), filed with NSE 27 Jul 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mr. Sambit Roy (DIN 08291664) is Managing Director, re-appointed Nov 25, 2025 to Nov 24, 2030, in the July 2026 FY26 report; quote is a bio sentence, but role is stated nearby."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: Board's Report Technology Absorption annexure (Companies Rules 8(3)) states 'The expenditure incurred on Research and Development: Nil' for FY2025-26 (standalone), despite a dedicated Navi Mumbai R&D centre. Treated as non-informative and recorded as null; BRSR also gives 'R&D Nil' for environmental/social-technology R&D share. Real R&D cost is likely inside employee/other expenses or borne at group level (company says it leverages ONE Sudarshan's R&D infrastructure).",
+    "No head of R&D / CTO / process development / analytical head named in the annual report; senior-management personnel table lists only MD, Company Secretary and interim CFO. Not guessed.",
+    "No R&D headcount stated.",
+    "No computational chemistry evidence found: no career-page or job-posting check possible (sudarshan.com TLS verification failed; web search budget used up; Firecrawl out of credits). OpenAlex has no institution for Sudarshan/Heubach; researcher_db 0 matches.",
+    "No trusted-node (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT) links found in the annual report (director bios checked: MIT Pune, Ohio University, NIT Jaipur, University of Mumbai only). Patents not searched (no search budget).",
+    "Company's own patents not reviewed, so no inferred_from_patent problems. Product-chemistry classes in the plastics list (quinacridone, dioxazine, DPP etc.) come from the annual report page layout; not quoted because multi-column text is not a clean quote.",
+    "DSIR: Dec 2017 directory has 'Heubach Colour Pvt. Ltd.' (TU/IV-RD/3078, Ankleshwar, valid upto 31.03.2019) and 'Clariant India Ltd.' (TU/IV-RD/4096, Airoli, Navi Mumbai, valid upto 31.03.2019); weak name matches only, entity link to Sudarshan Colorants India Ltd not established; no current DSIR list obtainable (dsir.gov.in returns 403).",
+    "Corporate context: Sudarshan Chemical Industries acquired the Heubach group's global pigment business (completed 3 March 2025); promoter group is now Sudarshan. Group R&D (Europe/Germany) is outside this record and may be the true buyer location for computation.",
+    "Revenue is standalone only; Indian company reports no subsidiaries. Group consolidated revenue of Sudarshan Chemical not collected here."
+  ],
+  "sources_tried": [
+    "https://nsearchives.nseindia.com/corporate/CLNINDIA_27072026182941_SCIL-SEIntimation_AR-FY26complete.pdf",
+    "https://www.screener.in/company/SUDARCOLOR/ (search result only)",
+    "https://www.sudarshan.com/careers (TLS verification error)",
+    "researcher_db.py",
+    "openalex_company.py (no institution)",
+    "dsir_lookup.py (2017 directory, weak matches)",
+    "Firecrawl search (no credits)",
+    "WebSearch (budget exhausted after first query)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 7,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue is standalone FY2026 Rs 780.63 crore (company has no consolidated statements here); no R&D spend figure was checked in this record",
+      "technical_problems[1] is a generic risk-table line and technical_problems[3] is a product-strength statement, neither a stated chemistry problem",
+      "technical_problems[0] and [2] are implied from product/opportunity statements, not explicit problem statements"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

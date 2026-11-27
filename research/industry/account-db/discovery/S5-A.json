@@ -1,0 +1,350 @@
+{
+ "companies": [
+  {
+   "name": "Divi's Laboratories",
+   "group": "A",
+   "legal_entity": "Divi's Laboratories Limited",
+   "product_chemistries": [
+    "generic APIs",
+    "API intermediates",
+    "custom synthesis of APIs",
+    "nutraceutical ingredients"
+   ],
+   "evidence_url": "https://www.divislabs.com/pharmaceutical-company/world-largest-api-manufacturing-facility/",
+   "evidence_quote": "Divi’s operates three world-class manufacturing facilities located near Hyderabad, Visakhapatnam, and Kakinada in India. Unit 2 in Visakhapatnam is well-known as the world’s largest API manufacturing facility. The third facility, near Kakinada, commenced operations in January 2025. Together, the three units house 76 production buildings and 70 pharma suites, with a total reaction capacity exceeding 18,600 M³. Divi’s is a commercial-scale manufacturer of APIs, capable of delivering volumes ranging from gram-scale to thousands of tons, all within strict cGMP standards across all stages.",
+   "confidence": 3,
+   "india_footprint": "Three manufacturing facilities near Hyderabad, Visakhapatnam and Kakinada; head office Gachibowli, Hyderabad (as stated on page, fetched 2026-11-03)"
+  },
+  {
+   "name": "Laurus Labs",
+   "group": "A",
+   "legal_entity": "Laurus Labs Limited",
+   "product_chemistries": [
+    "APIs",
+    "custom synthesis (CDMO)",
+    "generic formulations",
+    "veterinary APIs",
+    "agrochemicals"
+   ],
+   "evidence_url": "https://en.wikipedia.org/wiki/Laurus_Labs",
+   "evidence_quote": "Laurus Labs is an Indian multinational pharmaceutical and biotechnology company headquartered in Hyderabad . Its focus areas include active pharmaceutical ingredients (APIs), generic formulations , custom synthesis (CDMO)",
+   "confidence": 2,
+   "india_footprint": "Headquartered in Hyderabad (Wikipedia)"
+  },
+  {
+   "name": "Syngene International",
+   "group": "A",
+   "legal_entity": "Syngene International Limited",
+   "product_chemistries": [
+    "small-molecule process research and development",
+    "process safety and scale-up",
+    "API/intermediate manufacturing (CRDMO)"
+   ],
+   "evidence_url": "https://www.syngeneintl.com/solutions/chemical-development/",
+   "evidence_quote": "Syngene has a strong team of more than 900 experienced process chemists, process engineers, analytical scientists, safety professionals, and manufacturing experts with an unparalleled track record.",
+   "confidence": 2
+  },
+  {
+   "name": "Neuland Laboratories",
+   "group": "A",
+   "legal_entity": "Neuland Laboratories Limited",
+   "product_chemistries": [
+    "generic APIs",
+    "custom/CDMO small-molecule APIs",
+    "peptides"
+   ],
+   "evidence_url": "https://www.neulandlabs.com/",
+   "evidence_quote": "Global CDMO for Small Molecule APIs & Peptides From route scouting and process development to commercial API manufacturing",
+   "confidence": 2
+  },
+  {
+   "name": "Sai Life Sciences",
+   "group": "A",
+   "legal_entity": "Sai Life Sciences Limited",
+   "product_chemistries": [
+    "small-molecule drug substance (CRDMO)",
+    "process development",
+    "API manufacturing",
+    "animal-health APIs"
+   ],
+   "evidence_url": "https://www.sailife.com/",
+   "evidence_quote": "Hyderabad, India Unit 2 – Integrated R&D Center & Unit 8 More info Virtual tour 3 of 4 « Previous Next » Bidar, India Unit 4 – API Manufacturing Facility Unit 6 – Animal Health API Manufacturing Facility",
+   "confidence": 3,
+   "india_footprint": "Integrated R&D Centre (Unit 2, Unit 8) in Hyderabad; API manufacturing at Bidar (Unit 4, Unit 6)"
+  },
+  {
+   "name": "Anthem Biosciences",
+   "group": "A",
+   "legal_entity": "Anthem Biosciences Limited",
+   "product_chemistries": [
+    "APIs",
+    "advanced intermediates",
+    "synthetic route design",
+    "flow chemistry/biocatalysis"
+   ],
+   "evidence_url": "https://anthembio.com/small-molecules/gmp-manufacturing/",
+   "evidence_quote": "Anthem specializes in the design, development and manufacturing of APIs and Advanced intermediates, providing comprehensive support from clinical development to commercial-scale production.",
+   "confidence": 2
+  },
+  {
+   "name": "Cohance Lifesciences (formerly Suven Pharmaceuticals)",
+   "group": "A",
+   "legal_entity": "Cohance Lifesciences Limited",
+   "product_chemistries": [
+    "generic APIs and intermediates",
+    "small-molecule API CDMO",
+    "key starting materials",
+    "ADC payloads/linkers",
+    "nucleosides and phosphoramidites"
+   ],
+   "evidence_url": "https://www.cohance.com/facilities",
+   "evidence_quote": "API Unit-I, Jaggaiahpet Andhra Pradesh, India USFDA, EDQM, PMDA, KFDA and other regulatory authorities Generic APIs & intermediates manufacturing Discover More API Unit-II, Atchutapuram Andhra Pradesh, India EDQM, DCA Generic APIs & intermediates manufacturing Discover More API Unit-III, Ankaleshwar Gujarat, India US FDA, EDQM, PMDA Generic APIs & intermediates manufacturing Discover More API R&D Unit-I, Genome Valley Telangana, India Process R&D, Analytical R&D Discover More API R&D Unit-II, Ankaleshwar Gujarat, India Process R&D, Analytical R&D",
+   "confidence": 3,
+   "india_footprint": "20+ facilities across India and US; Indian sites include Jaggaiahpet and Atchutapuram (Andhra Pradesh), Ankaleshwar (Gujarat), Genome Valley, Suryapet, Jeedimetla (Telangana)",
+   "cin": "L24299MH2018PLC422236"
+  },
+  {
+   "name": "Hikal",
+   "group": "A",
+   "legal_entity": "Hikal Limited",
+   "product_chemistries": [
+    "APIs",
+    "intermediates",
+    "crop-protection actives",
+    "custom manufacturing"
+   ],
+   "evidence_url": "https://www.hikal.com/",
+   "evidence_quote": "Hikal has rich experience in developing active pharmaceutical ingredients and intermediates Learn More",
+   "confidence": 2
+  },
+  {
+   "name": "Aarti Drugs",
+   "group": "A",
+   "legal_entity": "Aarti Drugs Limited",
+   "product_chemistries": [
+    "APIs (ciprofloxacin, metronidazole, metformin, ketoconazole, ofloxacin)",
+    "pharma intermediates",
+    "specialty chemicals"
+   ],
+   "evidence_url": "https://www.aartidrugs.co.in/",
+   "evidence_quote": "Aarti Drugs Ltd. was established in the year 1984 and forms part of $900 Million Aarti Group of Industries with robust R&D Division at Tarapur, Maharashtra Industrial Development Corporation (MIDC) in close vicinity to manufacturing locations. The Company is engaged in the manufacturing of Active Pharmaceutical Ingredients (APIs), Pharma Intermediates, Specialty Chemicals and also produces Formulations with its wholly-owned subsidiary – Pinnacle Life Science Private Limited. Products under APIs includes Ciprofloxacin Hydrochloride, Metronidazole, Metformin HCL, Ketoconazole, Ofloxacin etc.",
+   "confidence": 3,
+   "india_footprint": "R&D division at MIDC Tarapur, Maharashtra, near manufacturing locations"
+  },
+  {
+   "name": "Solara Active Pharma Sciences",
+   "group": "A",
+   "legal_entity": "Solara Active Pharma Sciences Limited",
+   "product_chemistries": [
+    "APIs"
+   ],
+   "evidence_url": "https://www.solara.co.in/about-us",
+   "evidence_quote": "With three decades in pure-play API manufacturing, Solara Active Pharma has been guided by a pursuit to improve patients’ lives. Our dynamic and entrepreneurial spirit allows us to unify technology, science, and innovation to deliver value-based products and focus on customer needs. 01 R&D centre 06 Manufacturing sites",
+   "confidence": 2
+  },
+  {
+   "name": "SMS Pharmaceuticals",
+   "group": "A",
+   "legal_entity": "SMS Pharmaceuticals Limited",
+   "product_chemistries": [
+    "APIs",
+    "intermediates",
+    "CRAMS"
+   ],
+   "evidence_url": "https://www.smspharma.com/",
+   "evidence_quote": "SMS Pharmaceuticals Ltd. is a global player in API manufacturing having a strong research and manufacturing team supported by state of the art facilities.",
+   "confidence": 2
+  },
+  {
+   "name": "Orchid Pharma",
+   "group": "A",
+   "legal_entity": "Orchid Pharma Limited",
+   "product_chemistries": [
+    "cephalosporin APIs and intermediates (7-ACA)",
+    "novel beta-lactam enmetazobactam (NCE)"
+   ],
+   "evidence_url": "https://www.orchidpharma.com/",
+   "evidence_quote": "API Manufacturing World-class ingredient production from the ground up India's largest cephalosporin portfolio with backward integration from intermediates to finished APIs.",
+   "confidence": 3,
+   "india_footprint": "Manufacturing sites in Chennai, Manesar, Keshwana and Jammu (stated on page)"
+  },
+  {
+   "name": "Jubilant Pharmova",
+   "group": "A",
+   "legal_entity": "Jubilant Pharmova Limited",
+   "product_chemistries": [
+    "APIs",
+    "CDMO / contract research and manufacturing",
+    "drug discovery services"
+   ],
+   "evidence_url": "https://www.jubilantpharmova.com/",
+   "evidence_quote": "Contract Research Development & Manufacturing Organisation Drug Discovery Service Active Pharmaceutical Ingredients Generics",
+   "confidence": 2,
+   "india_footprint": "Corporate office Noida, Uttar Pradesh; registered office Gajraula, Uttar Pradesh",
+   "cin": "L24116UP1978PLC004624"
+  },
+  {
+   "name": "Piramal Pharma",
+   "group": "A",
+   "legal_entity": "Piramal Pharma Limited",
+   "product_chemistries": [
+    "CDMO small-molecule development",
+    "commercial supply of APIs",
+    "highly potent APIs",
+    "ADCs"
+   ],
+   "evidence_url": "https://www.piramalpharma.com/businesses/pharma-solutions",
+   "evidence_quote": "Piramal Pharma Solutions (PPS) is a Contract Development and Manufacturing Organization (CDMO) offering end-to-end development and manufacturing solutions across the drug life cycle. PPS serves customers through a globally integrated network of facilities in North America, Europe, and Asia. This enables PPS to offer a comprehensive range of services, including drug discovery solutions, process and pharmaceutical development services, clinical trial supplies, commercial supply of APIs , and finished dosage forms.",
+   "confidence": 2
+  },
+  {
+   "name": "Aurobindo Pharma",
+   "group": "A",
+   "legal_entity": "Aurobindo Pharma Limited",
+   "product_chemistries": [
+    "APIs (Apitoria business)"
+   ],
+   "evidence_url": "https://www.aurobindo.com/",
+   "evidence_quote": "Apitoria (API) Eugia (Speciality products) Curateq (Biosimilars)",
+   "confidence": 2,
+   "india_footprint": "Registered office Ameerpet, Hyderabad; corporate office Hyderabad Knowledge City (stated on page)"
+  },
+  {
+   "name": "Granules India",
+   "group": "A",
+   "legal_entity": "Granules India Limited",
+   "product_chemistries": [
+    "APIs",
+    "pharmaceutical formulation intermediates (PFIs)",
+    "finished dosage forms"
+   ],
+   "evidence_url": "https://en.wikipedia.org/wiki/Granules_India",
+   "evidence_quote": "Granules India Limited is an Indian pharmaceutical manufacturing company headquartered in Hyderabad , Telangana , India. The company is involved in the manufacture and sale of finished dosage forms (FDs), pharmaceutical formulation intermediates (PFIs), active pharmaceutical ingredients (APIs).",
+   "confidence": 2,
+   "india_footprint": "Headquartered in Hyderabad, Telangana (Wikipedia)"
+  },
+  {
+   "name": "Hetero (Hetero Drugs / Hetero Labs)",
+   "group": "A",
+   "legal_entity": "Hetero Drugs Limited (unlisted)",
+   "product_chemistries": [
+    "APIs",
+    "custom pharmaceutical services",
+    "anti-retroviral drugs",
+    "biosimilars"
+   ],
+   "evidence_url": "https://en.wikipedia.org/wiki/Hetero_Drugs",
+   "evidence_quote": "Hetero Drugs is an Indian pharmaceutical company headquartered in Hyderabad and the world's largest producer of anti-retroviral drugs. Hetero's business includes APIs , generics , biosimilars , custom pharmaceutical services, and branded generics.",
+   "confidence": 2,
+   "india_footprint": "Headquartered in Hyderabad (Wikipedia)"
+  },
+  {
+   "name": "MSN Laboratories",
+   "group": "A",
+   "legal_entity": "MSN Laboratories (unlisted)",
+   "product_chemistries": [
+    "APIs",
+    "formulations",
+    "CDMO/contract manufacturing"
+   ],
+   "evidence_url": "https://www.msnlabs.com/",
+   "evidence_quote": "Powering Healthcare with APIs We partner with global healthcare leaders to deliver life-saving medicines to patients faster, leveraging our expertise as leading Active Pharmaceutical Ingredients manufacturers.",
+   "confidence": 1
+  },
+  {
+   "name": "Blue Jet Healthcare",
+   "group": "A",
+   "legal_entity": "Blue Jet Healthcare Limited",
+   "product_chemistries": [
+    "contrast-media intermediates",
+    "pharmaceutical intermediates and APIs (CDMO)",
+    "protected amino acids and derivatives",
+    "saccharin"
+   ],
+   "evidence_url": "https://www.bluejethealthcare.com/",
+   "evidence_quote": "Leading manufacturer of Contrast Media Intermediates and Saccharin (Artificial Sweeteners) in India, supplying global pharmaceutical and FMCG customers Pharmaceutical Intermediates & APIs Scaling complex pharmaceutical intermediates and APIs for generics and NCE programs with reliable manufacturing capabilities.",
+   "confidence": 3,
+   "india_footprint": "Leading manufacturer in India (page statement)"
+  },
+  {
+   "name": "Supriya Lifescience",
+   "group": "A",
+   "legal_entity": "Supriya Lifescience Limited",
+   "product_chemistries": [
+    "APIs",
+    "finished dosages"
+   ],
+   "evidence_url": "https://www.supriyalifescience.com/",
+   "evidence_quote": "Supriya Lifescience Limited headquartered in Mumbai, India is a public listed generic pharmaceutical company established in 1987 dedicated to developing, commercializing APIs & FDFs to treat patients with various diseases and infections. The API facility located at Lote, Maharashtra, India is multiple times USFDA, EDQM/EUGMP approved, and Health Canada approved.",
+   "confidence": 3,
+   "india_footprint": "Headquartered in Mumbai; API facility at Lote, Maharashtra"
+  },
+  {
+   "name": "Morepen Laboratories",
+   "group": "A",
+   "legal_entity": "Morepen Laboratories Limited",
+   "product_chemistries": [
+    "small-molecule APIs",
+    "CDMO / custom development",
+    "key intermediates"
+   ],
+   "evidence_url": "https://www.morepen.com/",
+   "evidence_quote": "Morepen's manufacturing network in Himachal Pradesh supports small-molecule APIs and CDMO programs for domestic and international customers.",
+   "confidence": 3,
+   "india_footprint": "Manufacturing network in Himachal Pradesh (Baddi, Masulkhana)"
+  },
+  {
+   "name": "Dishman Carbogen Amcis",
+   "group": "A",
+   "legal_entity": "Dishman Carbogen Amcis Limited",
+   "product_chemistries": [
+    "CRAMS",
+    "highly potent APIs",
+    "niche APIs",
+    "quaternary salts"
+   ],
+   "evidence_url": "https://www.dishmangroup.com/",
+   "evidence_quote": "We are a global outsourcing partner for pharmaceutical companies, offering a portfolio of products and development, scale-up and manufacturing services.",
+   "confidence": 2
+  },
+  {
+   "name": "Honour Lab",
+   "group": "A",
+   "legal_entity": "Honour Lab Limited",
+   "product_chemistries": [
+    "small-molecule CDMO",
+    "route scouting and process development",
+    "APIs (NCEs and generics)",
+    "specialty chemicals"
+   ],
+   "evidence_url": "https://www.honourlab.com/",
+   "evidence_quote": "Route Scouting & Process Development hii Analytical Method Development & Validation hii Non-GMP Material Supply hii Toxicology Batch Manufacturing Clinical Supply (Phase I–III) hii GMP Manufacturing for Clinical Trials hii Scale-Up & Tech Transfer hii Regulatory Documentation (CMC support) Commercial Manufacturing & Tech Transfer hii API Manufacturing (NCEs & Generic APIs)",
+   "confidence": 2,
+   "india_footprint": "Registered office Raidurg, Hyderabad, Telangana (page footer)"
+  },
+  {
+   "name": "Ipca Laboratories",
+   "group": "A",
+   "legal_entity": "Ipca Laboratories Limited",
+   "product_chemistries": [
+    "APIs",
+    "formulations"
+   ],
+   "evidence_url": "https://www.ipca.com/",
+   "evidence_quote": "Ipca has emerged as one of India’s top API exporters.",
+   "confidence": 2
+  }
+ ],
+ "gaps": [
+  "BLOCKED (HTTP 403 to an ordinary identified request, not circumvented): drreddys.com and sunpharma.com home pages. Dr. Reddy's (API/process-chemistry heavy) and Sun Pharma are therefore not listed; recover via annual reports or another legitimate source.",
+  "Not enumerated (page was JS-only/empty text, unreachable, or only a bare nav mention, so no verbatim product evidence obtained): Cipla (page returned no text), Lupin, Alkem, Zydus, Biocon, Natco, Wockhardt, Indoco, Alembic (only a 1999 API-start milestone line), Unichem (API backward integration line only), Kopran, Concord Biotech (fermentation/semi-synthetic APIs, weak fit for synthetic process chemistry), Ami Organics/Acutaas (JS-only), Sequent Scientific (site unreachable), Gland, Vivimed, Virchow, Optimus Drugs (HTTP 525), Dishman is included at confidence 2 only.",
+  "Not systematically searched in this run: Pharmexcil/Indian Chemical Council member lists, PLI bulk-drug beneficiary list, DSIR-recognised R&D units, patent-assignee searches (C07D, C07B, C07C, A61K 31). Candidate list comes from sector knowledge plus company sites, so many mid-size and unlisted API/intermediate makers (Gujarat, Telangana, Andhra Pradesh clusters) are missing.",
+  "Listing exchange and listing codes left null for all companies: no fetched page gave a quotable exchange plus ticker for any company. CIN given only for Cohance (L24299MH2018PLC422236) and Jubilant Pharmova (L24116UP1978PLC004624), each as printed on the company's own home page.",
+  "India footprint is null where the fetched evidence page did not state it. Where given, footprint text comes from the same fetched page as the evidence_url but may sit outside the quoted passage (Divi's, Cohance, Jubilant Pharmova, Aurobindo, Morepen, Honour Lab, Orchid). Indian-HQ status is not stated on any page fetched for Anthem, MSN, Syngene, Neuland, Hikal, Solara, SMS, Piramal Pharma, Dishman and Ipca, so their group A membership is from general knowledge and unverified (MSN confidence 1).",
+  "Granules India, Hetero and Laurus Labs rely on Wikipedia (secondary source, confidence 2) because their own pages were JS-only or lacked an India statement. Hetero's own page lacked an explicit Indian-HQ line.",
+  "Ownership check not done: Cohance Lifesciences (formerly Suven) may be PE-controlled; Indian-headquartered per CIN prefix (MH) and Indian facilities, but promoter status not verified. Syngene is a listed subsidiary of Biocon per Wikipedia (not separately quoted).",
+  "Not collected in this task (out of scope or not verified): revenue, R&D spend, in-house computational chemistry team, patent counts, named people.",
+  "Dishman Carbogen Amcis includes Swiss/UK sites (Carbogen Amcis); only the Indian operations are in scope. Syngene, Sai Life, Piramal Pharma and Jubilant Pharmova have large non-synthesis (biologics, sterile, radiopharma, allergy) businesses; only their small-molecule API/CDMO activity is relevant."
+ ],
+ "search_notes": "Fetched company websites with plain curl requests using an honest User-Agent (DeepRealm Labs research) on 2026-11-03; text extracted and each evidence_quote programmatically verified as a verbatim substring of the fetched page text (8-600 chars). Wikipedia used for Laurus, Granules, Hetero (confidence 2). Two WebSearch snippets (Anthem HQ at Bommasandra, Bengaluru; Granules HQ Hyderabad) were consulted but are not used as evidence since they were search results, not fetched pages. CIN evidence: Cohance home page https://www.cohance.com/ text 'Cohance Lifesciences Limited (Formerly, Suven Pharmaceuticals Limited) CIN: L24299MH2018PLC422236'; Jubilant Pharmova home page https://www.jubilantpharmova.com/ text 'CIN: L24116UP1978PLC004624'. As-of: page content at 2026-11-03 (Laurus page shows FY2025-26 results). Final list is 24 companies; the segment likely holds many more."
+}

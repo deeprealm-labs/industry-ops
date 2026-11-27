@@ -1,0 +1,271 @@
+{
+  "company_id": "best-agrolife",
+  "canonical_name": "Best Agrolife Limited",
+  "legal_entity": "Best Agrolife Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "539660",
+    "nse_symbol": "BESTAGRO",
+    "cin": "L74110DL1992PLC116773",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Topramezone (herbicide technical, 18-stage synthesis at Gajraula)",
+        "Insecticide, herbicide and fungicide formulations/combinations (SC, SG, SE, ZC, GR, WG, MEC) incl. patented combinations Best Man, Fetagen, Shot Down",
+        "Technicals (20 active ingredients) and 6 intermediates at Gajraula",
+        "Plant-growth regulators and public health products",
+        "Nano Urea; biostimulants (adjacent, not S3)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.bestagrolife.com/company-profile",
+          "quote": "With a wide range of product offerings starting from Technicals, Intermediates & novel Formulations in the form of Insecticides, Herbicides, Fungicides, Plant-Growth Regulators, and Public Health Products",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Company-profile page contains the quote; the AR separately shows Gajraula producing 20 active ingredients and 6 intermediates, so the company makes technicals itself, not just distributing."
+          }
+        },
+        {
+          "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+          "quote": "The intellectual property portfolio expanded with seven patents covering insecticides, fungicides, herbicides and the Company’s proprietary Nano Urea.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR states seven patents covering insecticides, fungicides, herbicides and Nano Urea (wrapped across columns in the PDF text)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1256.67,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+      "quote": "I Revenue from operations 27 1,256.67 1,814.31",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Revenue from operations, consolidated, year ended 31 March 2026 (FY2024-25: 1,814.31). Standalone FY2025-26: 907.27 crore (FY2024-25: 1,143.65). Source: Consolidated Statement of Profit and Loss, Annual Report 2025-26.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated P&L and Financial Highlights in the FY2025-26 annual report both show 1,256.67 INR crore (vs 1,814.31 prior year); standalone is 907.27."
+    }
+  },
+  "rd_spend": {
+    "value": 5.55,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 0.44,
+    "evidence": {
+      "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+      "quote": "During FY26, the Company invested ₹5.55 crore in research and development, equivalent to 0.44% of revenue from operations.",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Revenue-expense line 'Research and development' 5.55 in the consolidated notes (FY2024-25: 8.54); 5.55/1256.67 = 0.44%, so the 0.44% is on consolidated revenue. Standalone R&D expense line is 3.70 (FY2024-25: 2.23). R&D capex not separately disclosed. Caution: the statutory Technology Absorption annexure in the Directors' Report states 'The expenditure incurred on Research and Development: NIL' (standalone, R&D is done in subsidiaries) and the BRSR R&D line is blank.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Quote is on the R&D page of the AR; consolidated Note 34 shows 'Research and development 5.55' (8.54 prior year) and 5.55/1256.67 = 0.44%, so the denominator is the consolidated revenue."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Gajraula synthesis R&D centre (NABL-accredited research facility)",
+      "city": "Gajraula",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "The Gajraula facility concentrates on the synthesis of technical molecules and the improvement of manufacturing processes",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says the Gajraula facility concentrates on synthesis of technical molecules and houses an NABL-accredited research facility."
+      }
+    },
+    {
+      "site": "Greater Noida pilot plant and formulation research centre (9,060 sq ft)",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "The Greater Noida facility houses a fully operational pilot plant and a dedicated formulation research centre engaged in the development of new and proprietary products.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states the Greater Noida pilot plant and formulation research centre, with a 9,060 sq ft formulation R&D centre."
+      }
+    },
+    {
+      "site": "Jammu manufacturing unit laboratories (Kashmir Chemicals)",
+      "city": "Jammu",
+      "state": "Jammu & Kashmir",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "Research infrastructure at Gajraula, Greater Noida and Jammu is supported by",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Jammu among sites with research infrastructure supported by NABL-accredited laboratories; Jammu is the Kashmir Chemicals (99% subsidiary) formulation unit, so it is a weak R&D site (labs only)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "The Company’s research is carried out by a team of scientists, chemists and formulation specialists",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote is in the AR and describes a scientists/chemists/formulation team; no mention of computational chemistry, modelling or simulation anywhere in the AR or earnings transcript, consistent with none_found."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Best Agrolife; Sahyog Multibase",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; the snapshot is academic-biased so zero is weak evidence."
+    },
+    "note": "No mention of computational chemistry, molecular modelling, cheminformatics or simulation software found in the FY26 Annual Report, Q4 FY26 and Q1 FY27 concall transcripts, AGM 2026 transcript, July 2026 corporate presentation or the company website. R&D is described as synthesis, process and formulation work by scientists, chemists and formulation specialists. Careers page returned HTTP 500, so job postings were not checked. Absence of evidence only."
+  },
+  "technical_problems": [
+    {
+      "problem": "Multi-stage synthesis of technical molecules: the company describes the 18-stage Topramezone route (and three other new technicals) as demanding to develop and run at Gajraula. Process-route yield and selectivity problem adjacent to our barrier wedge; mapping to barrier is our inference, so tagged other.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "During FY26, synthesis and manufacturing processes were successfully developed for four new technical molecules, including the demanding eighteen-stage process for Topramezone produced at Gajraula facility in FY26.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states synthesis processes were developed for four new technicals including the demanding eighteen-stage Topramezone process at Gajraula; the barrier-wedge mapping is the record's own inference and is disclosed as such."
+      }
+    },
+    {
+      "problem": "R&D challenge of producing complex technical molecules at a cost competitive with China-sourced material (process efficiency of complex synthesis). Cost framing; only the process-chemistry part is in our wedge.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/transcript-earning-calls-q1-fy-26-27-on-urgent-basis.pdf",
+        "quote": "to be able to have these complex molecules being produced at a price point, which is comparable or competitive with China.",
+        "as_of": "Q1 FY2026-27 earnings call (31 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Q1 FY26-27 earnings call transcript has Surendra Sai saying the R&D challenge is producing complex molecules at a price comparable or competitive with China; the wording is cost competitiveness, so only partly a technical chemistry problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Surendra Sai Nallamalli",
+      "role": "Whole-time Director (called Executive Director on earnings calls)",
+      "owns": "Research initiatives and digital transformation",
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "he leads the Company’s research initiatives and digital transformation, supporting the development of advanced manufacturing capabilities.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR (dated 27 May 2026) lists Surendra Sai Nallamalli as Whole-time Director, joined Board 2 July 2025, leading research initiatives; the Q1 FY27 transcript calls him Executive Director."
+      }
+    },
+    {
+      "name": "Vimal Kumar",
+      "role": "Founder and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "As Founder and Managing Director of Best Agrolife Limited, Mr. Vimal Kumar has played a central role in shaping the Company’s strategic direction and growth.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR names Vimal Kumar Founder and Managing Director, re-appointed from 14 Aug 2025 to 13 Aug 2030."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Alumnus in leadership bio: non-executive director Pramod Narayan Karlekar is a Chemical Engineer from UDCT (University Department of Chemical Technology, the former name of ICT Mumbai; the equivalence is our knowledge, not stated in the source). Prior roles at Rallis India, Atul Ltd, Deepak Nitrite, Cheminova/FMC.",
+      "evidence": {
+        "url": "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+        "quote": "Mr. Pramod Narayan Karlekar is a Chemical Engineer from UDCT and holds a management qualification from Mumbai University.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says Karlekar is a Chemical Engineer from UDCT with prior roles at Rallis, Atul, Deepak Nitrite and Cheminova/FMC; UDCT being ICT Mumbai's former name is outside knowledge (correct) and is flagged as such in the record."
+      }
+    }
+  ],
+  "gaps": [
+    "Stability, excited-state or degradation problems: none stated in the FY26 Annual Report, concalls or AGM transcript. Both listed problems are process-synthesis and cost issues tagged 'other'. Wedge fit for S3 is unproven for this company.",
+    "Patent Background sections not read: Google Patents returned HTTP 503 'automated queries' block to a plain request (recorded as blocked, not worked around); WebSearch budget exhausted and Firecrawl out of credits. Company patents are mostly synergistic pesticide combinations, so formulation-stability problems may exist but are not evidenced.",
+    "OpenAlex: HTTP 429 (shared daily budget exhausted), so the works count is null, not zero.",
+    "R&D headcount per site not disclosed. No named head of R&D, CTO, process-development or analytical head found; the Annual Report names only board members, CFO and Company Secretary. Company website management page not checked for lower-level R&D heads.",
+    "R&D spend is tiny (0.44% of revenue) and the statutory annexure says NIL; treat the 5.55 crore as the only disclosed figure.",
+    "DSIR lookup: no match in the Dec 2017 directory (weak, partial source); current recognition status unknown. Absence is not evidence of no recognition.",
+    "Careers page (bestagrolife.com/careers) returned HTTP 500, so no job postings checked.",
+    "No evidence found of ties to CSIR-NCL, IISc, CSIR-IICT or IITs; the only trusted-node link is the director's UDCT degree."
+  ],
+  "sources_tried": [
+    "https://www.bestagrolife.com/investors",
+    "https://www.bestagrolife.com/company-profile",
+    "https://www.bestagrolife.com/infrastructure",
+    "https://www.bestagrolife.com/investorss/annual-report-2025-26.pdf",
+    "https://www.bestagrolife.com/investorss/audited-financial-results-31032026.pdf",
+    "https://www.bestagrolife.com/investorss/transcript-earning-calls-q4-fy-25-26.pdf",
+    "https://www.bestagrolife.com/investorss/transcript-earning-calls-q1-fy-26-27-on-urgent-basis.pdf",
+    "https://www.bestagrolife.com/investorss/transcript-agm-2026.pdf",
+    "https://www.bestagrolife.com/investorss/corporate-presentation-30072026.pdf",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (429)",
+    "tools/dsir_lookup.py (no confident match)",
+    "patents.google.com (blocked)",
+    "TinyFish search (snippets only)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (no credits)",
+    "https://www.bestagrolife.com/careers (HTTP 500)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 13,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Board's report Conservation/Technology Absorption section states 'expenditure incurred on Research and Development: NIL' while Note 34 and the R&D page show Rs 5.55 crore; the 5.55 crore is booked as an expense line within other expenses (R&D spend is tiny, 0.44% of revenue, and fell from 8.54 crore)",
+      "Consolidated revenue fell about 31% (1,814.31 to 1,256.67 crore); standalone revenue is 907.27 crore, so check which basis any downstream R&D % uses",
+      "Jammu is a formulation unit of subsidiary Kashmir Chemicals, a weak R&D site",
+      "technical_problems[1] is a cost-competitiveness vs China statement, only loosely a technical chemistry problem",
+      "No evidence of in-house computational chemistry"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

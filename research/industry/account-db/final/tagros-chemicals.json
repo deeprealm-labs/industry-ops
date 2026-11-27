@@ -1,0 +1,274 @@
+{
+  "company_id": "tagros-chemicals",
+  "canonical_name": "Tagros Chemicals India Private Limited",
+  "legal_entity": "Tagros Chemicals India Private Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "synthetic pyrethroids (cypermethrin, alpha-cypermethrin, deltamethrin, lambda-cyhalothrin, permethrin)",
+        "sulfentrazone (herbicide)",
+        "pyrethroid intermediates (cypermethric acid chemistry)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.tagros.com/",
+          "quote": "Largest manufacturer of Synthetic Pyrethroids",
+          "as_of": "tagros.com fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Tagros homepage contains 'Largest manufacturer of Synthetic Pyrethroids' and lists alpha-cypermethrin, deltamethrin, lambda-cyhalothrin; CRISIL calls it a manufacturer of sulfentrazone and pyrethroids incl. permethrin, so the company makes (not just distributes) these."
+          }
+        },
+        {
+          "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/TagrosChemicalsIndiaPrivateLimited_December%2011,%202023_RR_331866.html",
+          "quote": "Tagros is one of the leading players in the Indian agrochemical industry with healthy market position in pyrethroids range of insecticides",
+          "as_of": "Crisil rationale 2023-12-11",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Exact sentence appears in the CRISIL rating rationale."
+          }
+        },
+        {
+          "url": "https://patents.google.com/patent/US11634392B2/en",
+          "quote": "is an important commercial herbicide in agriculture",
+          "as_of": "US11634392B2 (filed 2020-10-06)",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Google Patents returned a bot-check ('Sorry...') page and Justia/FPO were also blocked, so the quote could not be checked; not worked around. (CRISIL separately confirms Tagros makes sulfentrazone, so the segment claim itself is supported elsewhere.)"
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2523,
+    "unit": "INR crore",
+    "period": "FY2022-23",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/TagrosChemicalsIndiaPrivateLimited_December%2011,%202023_RR_331866.html",
+      "quote": "Operating Income Rs Crore 2523 2500",
+      "as_of": "Crisil rating rationale dated 2023-12-11"
+    },
+    "note": "Crisil operating income for year ended 31 Mar 2023 (FY2022: Rs 2,500 crore), Crisil-combined with listed foreign subsidiaries; company is a Private Limited (unlisted). Latest primary figure found; stale (FY2025-26 not obtained). A trade-press article (agrolatam.com, Sep 2026) lists Tagros FY2025-26 revenue as US$226.48 million, -14.89% in USD, but it is a third-party compilation with unclear basis, not used as the value.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "CRISIL (Dec 2023) key financial indicators table shows Operating Income Rs Crore 2523 for FY ended Mar 2023 (2500 for FY22), on a consolidated basis per its annexure of consolidated subsidiaries; unit crore and year match."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Tagros R&D centre, Maraimalai Nagar",
+      "city": "Maraimalai Nagar (near Chennai)",
+      "state": "Tamil Nadu",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/TagrosChemicalsIndiaPrivateLimited_December%2011,%202023_RR_331866.html",
+        "quote": "Additionally. it has an R&D centre in Maraimalai Nagar, near Chennai.",
+        "as_of": "Crisil rating rationale dated 2023-12-11"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "CRISIL text: 'Additionally. it has an R&D centre in Maraimalai Nagar, near Chennai.' headcount not claimed."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "other",
+        "url": "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/TagrosChemicalsIndiaPrivateLimited_December%2011,%202023_RR_331866.html",
+        "quote": "the company has a strong in-house R&D team which focuses on new product launches and process improvement",
+        "as_of": "Crisil rationale 2023-12-11",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote is in CRISIL; it shows a generic in-house R&D team and does not mention computational chemistry, consistent with the 'none_found' finding (absence not provable from this source)."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution search 'Tagros')",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Tagros&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Tagros",
+      "n_matches": 0,
+      "note": "0 affiliation matches in local researcher snapshot (2026-06-04); zero is not evidence of absence"
+    },
+    "note": "No OpenAlex institution record for Tagros (0 institutions match). No job postings, career-page or annual-report modelling-software mentions found; search budget limited and no first-party careers page located. In-house R&D team exists (process chemistry) but no evidence of a computational team."
+  },
+  "technical_problems": [
+    {
+      "problem": "Control of cis/trans isomer ratio (epimerisation/stereochemical outcome) in cypermethric acid for high-trans pyrethroids such as Renofluthrin; trans content depends on isolation temperature",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://www.quickcompany.in/patents/process-for-the-preparation-of-renofluthrin",
+        "quote": "The content of the Trans isomers of CMA is dependent on the temperature at which the final product is isolated.",
+        "as_of": "Indian patent application filed 2015-08-27 (status: withdrawn)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quickcompany Renofluthrin patent application text states the trans content of CMA depends on isolation temperature (90% trans at 0-5 C, lower at 20-22 C); it is an isomer-ratio chemistry problem; applicant Tagros Chemicals India Limited, filed 27 Aug 2015."
+      }
+    },
+    {
+      "problem": "Process impurities in the esterification route to Renofluthrin (cypermethric acid anhydride, a severe eye-irritant benzyl chloride) requiring tedious work-up to meet regulatory purity",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://www.quickcompany.in/patents/process-for-the-preparation-of-renofluthrin",
+        "quote": "This reaction sequence results in the formation of impurities like Cypermethric acid anhydride, 4-methoxymethyl-2,3,5,6-tetrafluorobenzyl chloride which is a severe eye irritant.",
+        "as_of": "Indian patent application filed 2015-08-27 (status: withdrawn)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote present verbatim, and the following text says removal of impurities needs a 'very tedious work up' and the process is not industrially viable, matching the stated problem."
+      }
+    },
+    {
+      "problem": "Sulfentrazone synthesis leaves by-products (unreacted amine precursors, mono-chloro analogue) that must be removed because of off-target crop injury and environmental persistence, and product colour/consistency affect stable formulations",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/US11634392B2/en",
+        "quote": "several of these impurities are undesired due to their potential to cause injury to off-target crops or their unnecessary persistence in the environment",
+        "as_of": "US11634392B2, priority 2020-10-06"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Google Patents blocked automated access (bot-check page) and alternates were Cloudflare/blocked; quote and the sulfentrazone by-product/colour wording could not be checked."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Devkishan Jhaver",
+      "role": "Whole Time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://tagros.com/leadership-and-management/",
+        "quote": "Mr.Devkishan Jhaver Whole Time Director DIN – 00415238",
+        "as_of": "tagros.com fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "tagros.com leadership page lists 'Mr.Devkishan Jhaver Whole Time Director DIN – 00415238' (page is undated; footer archive hint Oct 2021, so currency of role is not independently confirmed)."
+      }
+    },
+    {
+      "name": "Mr. Parikshith Jhaver",
+      "role": "Whole Time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://tagros.com/leadership-and-management/",
+        "quote": "Mr.Parikshith Jhaver Whole Time Director DIN – 00341448",
+        "as_of": "tagros.com fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "tagros.com leadership page lists 'Mr.Parikshith Jhaver Whole Time Director DIN – 00341448' (page is undated; footer archive hint Oct 2021, so currency of role is not independently confirmed)."
+      }
+    },
+    {
+      "name": "Mr. Abhimanyu Jhaver",
+      "role": "Whole Time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://tagros.com/leadership-and-management/",
+        "quote": "Mr.Abhimanyu Jhaver Whole Time Director DIN – 02330095",
+        "as_of": "tagros.com fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "tagros.com leadership page lists 'Mr.Abhimanyu Jhaver Whole Time Director DIN – 02330095' (page is undated; footer archive hint Oct 2021, so currency of role is not independently confirmed)."
+      }
+    },
+    {
+      "name": "Rajaiah Srikrishnan",
+      "role": "Inventor, Renofluthrin process patent application (2015)",
+      "owns": "pyrethroid process chemistry (isomer-ratio control)",
+      "evidence": {
+        "url": "https://www.quickcompany.in/patents/process-for-the-preparation-of-renofluthrin",
+        "quote": "1. RAJAIAH SRIKRISHNAN",
+        "as_of": "Indian patent application filed 2015-08-27"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quickcompany page lists RAJAIAH SRIKRISHNAN (Chennai) as inventor 1 on Tagros's 2015 Renofluthrin application; role as inventor is accurate but 11 years old, so current employment is unverified and 'owns' is an inference."
+      }
+    },
+    {
+      "name": "S. Ramesh",
+      "role": "Inventor, Renofluthrin process patent application (2015)",
+      "owns": "pyrethroid process chemistry (isomer-ratio control)",
+      "evidence": {
+        "url": "https://www.quickcompany.in/patents/process-for-the-preparation-of-renofluthrin",
+        "quote": "2. S.RAMESH",
+        "as_of": "Indian patent application filed 2015-08-27"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quickcompany page lists S.RAMESH (Chennai) as inventor 2 on the same 2015 application; same staleness caveat, 'owns' is an inference."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: Tagros Chemicals India Private Limited is unlisted; no public annual report found on tagros.com (investors page lists an Annual Report section but no document links in the fetched HTML); Crisil rationale gives no R&D figure. rd_spend null.",
+    "Revenue is FY2022-23 (Crisil, Dec 2023). Later Crisil/ICRA rationales exist (ICRA 'reaffirmed and withdrawn') but ICRA page was JS-rendered with no rationale text under plain fetch; Crisil later rationale not located in search; India Ratings, CARE, Acuite not checked.",
+    "Legal name: task gave 'Limited'; Crisil and the company website use 'Private Limited'; the 2015 patent applicant is styled 'Limited'. CIN/ids not found (no MCA source fetched).",
+    "DSIR: local dsir_lookup.py (Dec 2017 directory, not fetched live) lists 'Tagros Chemicals India Ltd.' recognition TU/IV-RD/2428, R&D location New SIDCO Industrial Area, Maraimalai Nagar, valid upto 31.03.2018. Historical only; current recognition status unknown.",
+    "Named people: no CTO, head of R&D, process development, analytical or digital-R&D leader found on first-party pages; leadership page lists only directors. Patent inventors are from a 2015 withdrawn Indian application; current roles unknown.",
+    "Comp chem: no job postings, careers page, papers or software mentions found; web-search budget partly exhausted and Firecrawl credits out, so absence is weakly evidenced.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, IICT, IIT): none found. Google Patents WO2019141230A1 (sulfentrazone synthesis) returned HTTP 503 to plain curl and was not read; its assignee/inventors/co-applicants were not checked.",
+    "Technical problems are inferred from patent background sections (up to 2020), not from stated company R&D disclosures; Crisil-noted China raw-material dependence and Dahej fire (7 Apr 2020) were treated as non-wedge and excluded.",
+    "R&D headcount not stated anywhere found."
+  ],
+  "sources_tried": [
+    "https://www.tagros.com/ and subpages (about-us, crop-protection, environment-science, investors, leadership-and-management, news)",
+    "https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/TagrosChemicalsIndiaPrivateLimited_December%2011,%202023_RR_331866.html",
+    "https://www.quickcompany.in/patents/process-for-the-preparation-of-renofluthrin",
+    "https://patents.google.com/patent/US11634392B2/en",
+    "tools/researcher_db.py (Tagros: 0)",
+    "tools/openalex_company.py institution search (0)",
+    "tools/dsir_lookup.py (2017 snapshot hit)",
+    "https://www.icra.in/Rationale/ShowRationaleReport?Id=81661 (no rationale text in plain HTML)",
+    "https://www.agrolatam.com/usa/news/india-crop-protection-exports-us-market/ (third-party revenue, not used)",
+    "WebSearch (budget exhausted), Firecrawl (credits exhausted), TinyFish search"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 0,
+      "unverifiable": 2,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue (Rs 2523 cr) is FY2023 from a Dec 2023 CRISIL rating of 'Tagros Chemicals India Private Limited' (consolidated); stale versus today (Nov 2026) and entity name differs from 'Tagros Chemicals (India) Limited'.",
+      "Both Google Patents-sourced refs (sulfentrazone evidence, technical_problems[2]) could not be verified because of bot-blocking.",
+      "Named people: directors from an undated website page (archive hint Oct 2021); patent inventors are from a 2015 filing, so neither is shown to be current; no person is verified as owner of a technical problem.",
+      "No evidence of an in-house computational chemistry team: comp_chem rests on a generic 'strong in-house R&D team' statement."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

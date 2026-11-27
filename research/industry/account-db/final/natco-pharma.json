@@ -1,0 +1,390 @@
+{
+  "company_id": "natco-pharma",
+  "canonical_name": "NATCO Pharma Limited",
+  "legal_entity": "NATCO Pharma Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "524816",
+    "nse_symbol": "NATCOPHARM",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs (over 75 developed; oncology core, CNS, pain, cardiovascular)",
+        "complex multi-step synthesis and scale-up, high-potency APIs",
+        "peptide (solid phase) and oligonucleotide APIs",
+        "Apixaban, Bortezomib, Imatinib, Ibrutinib, Lenalidomide-class oncology APIs and generics (Para IV / first-to-file)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.natcopharma.co.in/our-business/active-pharmaceutical-ingredients",
+          "quote": "NATCO Pharma has over three decades of expertise in developing and commercializing niche Active Pharmaceutical Ingredients (APIs), with a focus on quality, cGMP compliant drug substances. We have successfully developed over 75 APIs, with Oncology as our core therapeutic area",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Natco API page (text is in the page's embedded JSON) says over three decades, over 75 APIs, oncology core, expanding into CNS, pain, cardiovascular, and two API manufacturing facilities; the named molecules (Apixaban, Bortezomib etc.) are not on this page but appear in the AR/patent."
+          }
+        },
+        {
+          "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+          "quote": "a well-established process safety engineering lab. Our R&D capabilities are demonstrated by complex and niche product filings in formulations and API segments.",
+          "as_of": "Annual Report 2025-26 (Board's Report dated 14 Aug 2026; FY ended 31 Mar 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR Board's report text matches (complex multi-step synthesis, HPAPI containment, solid-phase peptide, oligonucleotide, process safety engineering lab, complex API filings); Apixaban, Ibrutinib (as US reference product), Imatinib, Lenalidomide appear elsewhere in the AR."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Chlorantraniliprole (CTPR) and Cyantraniliprole technicals",
+        "Pyraclostrobin, Boscalid, Pinoxaden technicals",
+        "pheromone-based mating disruption",
+        "crop-protection formulations (OD, CS, SE, WG, ZC)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.natcopharma.co.in/our-business/crop-health-sciences/agro-technicals",
+          "quote": "The division has successfully introduced Chlorantraniliprole (CTPR)-based products, in key agricultural regions across India.",
+          "as_of": "fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Agro Technicals page contains the quote and publishes technical-grade spec sheets for Chlorantraniliprole, Pyraclostrobin, Boscalid, Pinoxaden, Cyantraniliprole, and AR lists agrochemical production facilities; but the quote itself only says CTPR-based products were introduced, so in-house technical synthesis is inferred."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 40783,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+      "quote": "(a) Revenue from operations 22 40,783 44,295",
+      "as_of": "Consolidated Statement of Profit and Loss, year ended 31-03-2026 (Annual Report 2025-26, p.297)"
+    },
+    "note": "Source unit is INR million (INR 4,078.3 crore). Standalone revenue from operations is 35,946 INR million (standalone P&L, same report). Revenue is whole-company (formulations, API, crop health); the API/agro split was not extracted. Home page states 'For FY 2026, NATCO delivered a revenue of US$ 462 million' (not used).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 Consolidated Statement of Profit and Loss shows revenue from operations H 40,783 million (FY26) vs 44,295 (FY25); standalone is 35,946, so consolidated label is correct."
+    }
+  },
+  "rd_spend": {
+    "value": 4086,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 11.4,
+    "evidence": {
+      "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+      "quote": "R&D Expenditure 4,086 3,733 R&D Expenditure as percentage of standalone revenue from operations 11.4 9.12",
+      "as_of": "Board's Report Annexure, Technology Absorption / Expenditure on R&D, year ended 31 Mar 2026"
+    },
+    "note": "Standalone company; the annexure does not split revenue spend from R&D capex, so treat as total R&D expenditure as the company reports it. INR 408.6 crore (website: 'Crores Spent on R&D as of 31st March 2026'; home page: 'INR 4,086 million invested in R&D'). 11.4% is the company's figure on standalone revenue (4,086/35,946). Annual report p.59 shows an 'R&D Spend (in %)' series ending 10.5 for FY26, consistent with a consolidated denominator, not used. Covers pharma R&D incl. NCE/investee programmes as reported; Crop Health Sciences R&D is not broken out.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR Board's report Annexure (conservation of energy/technology absorption) gives R&D expenditure H 4,086 million vs 3,733 and 11.4% of STANDALONE revenue (4,086/35,946=11.37%); value, year and basis match, though the source does not split revenue vs capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "NATCO Research Centre (NRC)",
+      "city": "Hyderabad (Sanathnagar)",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+        "quote": "Established NATCO Research Centre (NRC) at Sanathnagar, Hyderabad, Telangana",
+        "as_of": "Annual Report 2025-26, milestones timeline"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR company timeline reads 'Established NATCO Research Centre (NRC) at Sanathnagar, Hyderabad, Telangana'; NRC also confirmed as Natco affiliation in OpenAlex author records (Sanathnagar, Hyderabad)."
+      }
+    },
+    {
+      "site": "R&D Division, Kothur",
+      "city": "Kothur (Rangareddy District)",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+        "quote": "R&D Division Kothur Post & Mandal, Rangareddy District -509 228 Telangana, India.",
+        "as_of": "Annual Report 2025-26, Corporate Governance Report, plant locations"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR corporate governance section lists 'R&D Division, Kothur Post & Mandal, Rangareddy District - 509 228, Telangana' among Natco locations; headcount not stated (None is accurate)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "paper",
+        "url": "https://api.openalex.org/works/doi:10.1080/10826068.2026.2720083?select=id,doi,display_name,publication_date,abstract_inverted_index,authorships",
+        "quote": "In the first stage, a new A7G point mutation was introduced to the 3D structure of rhG-CSF by means of computational design.",
+        "as_of": "2026-08-21",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "OpenAlex abstract contains the quote and an author is affiliated with Natco Pharma, but the work is structure-based protein design of rhG-CSF (biologic, Microbiology & Biotechnology dept), not small-molecule computational chemistry, so it is only a weak signal."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution Natco Pharma (India) I4210149203, works since 2021-11-03)",
+      "n_works_5y": 5,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210149203%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Natco Pharma | Natco (substring)",
+      "n_matches": 0,
+      "note": "0 rows in the local researcher snapshot (2026-06-04); zero is not evidence of absence (snapshot is academic-biased)."
+    },
+    "note": "Only signal is one 2026 paper on structure-based design of a protein (rhG-CSF mutant), a biologics topic outside the small-molecule wedge. OpenAlex hits (5) are mostly add-ons: the other cited samples are synthesis/formulation papers, not computational chemistry. The 2025-26 annual report text has no hit for computational, in silico, modelling, docking or cheminformatics. Careers page is generic. No small-molecule QM/barrier work seen. No job-posting search result found (search returned only generic pages)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Bortezomib polymorph forms I and II were not reproducible at 50 g scale and the solid developed impurities on storage (purity fell below 99.5% from >99.8%); a new, more stable Form N had to be found.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2014097306A1/en",
+        "quote": "However during scale-up work on this drug substance it has been observed that these polymorphic forms I and II are not consistently reproducible particularly on batch sizes of 50g and above. Although the chemical purity is initially >99.8% the product was found to develop impurities on storage (purity < 99.5%).",
+        "as_of": "published 2014-06-26 (priority 2012-12-21)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Direct Google Patents fetch returned 503 (automated-query block, not bypassed); a web search result for the same WO2014097306A1 (Natco, stable polymorphic form of bortezomib) corroborates non-reproducibility of Forms I/II at 50 g and above and a new Form N, but the exact '<99.5%' wording was not seen."
+      }
+    },
+    {
+      "problem": "Ibrutinib tablets: drug substance degrades under alkaline and oxidative stress, producing three previously unknown degradation impurities that needed isolation and structure elucidation.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://api.openalex.org/works/doi:10.1093/chromsci/bmae002?select=id,doi,display_name,publication_date,abstract_inverted_index,authorships",
+        "quote": "The results indicate that the drug substance is susceptible to alkaline and oxidative stress. The oxidation degradation led to the identification of three significant unknown degradation impurities.",
+        "as_of": "paper published 2024-01-20 (Natco authors)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex abstract (J Chromatogr Sci 2024) contains the quote verbatim and authors are Natco Research Centre staff; it is a drug-product degradation/impurity study, a genuine stability chemistry problem."
+      }
+    },
+    {
+      "problem": "Vildagliptin and metformin tablets: a new inner-salt impurity appeared under stability storage conditions and had to be isolated and characterized.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://api.openalex.org/works/doi:10.1002/jssc.70218?select=id,doi,display_name,publication_date,abstract_inverted_index,authorships",
+        "quote": "The aim of the work is to identify a new impurity which was detected in vildagliptin and metformin tablets under stability storage conditions by using high-performance liquid chromatography (HPLC).",
+        "as_of": "paper published 2025-07-01 (Natco authors)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex abstract (J Sep Sci 2025) states the aim verbatim: new impurity detected in vildagliptin/metformin tablets under stability storage; authors from Natco Research Centre."
+      }
+    },
+    {
+      "problem": "Apixaban process: an alternative synthetic route for key intermediate stages was developed with the aim of lowering environmental attributes by about 50% versus the existing route (route-selection / reactivity question; not a stated barrier problem).",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+        "quote": "Our R&D team has successfully developed an alternative synthetic route for key intermediate stages of the Apixaban production process.",
+        "as_of": "Annual Report 2025-26 (Board's Report dated 14 Aug 2026; FY ended 31 Mar 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states the alternative Apixaban route and LCA showing about 50% reduction in environmental attributes; this is a delivered green-chemistry improvement, not an open barrier problem, and 'aim' is the record's paraphrase."
+      }
+    },
+    {
+      "problem": "Safer reagents and reaction conditions needed to mitigate process hazards in generic API research (reaction-hazard control; computational relevance uncertain).",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/research-development/pharma-research-development",
+        "quote": "Mitigating hazards through ‘safer’ reagents/reaction conditions.",
+        "as_of": "fetched 2026-11-03 (FY2026 page)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Natco pharma R&D page JSON contains 'Mitigating hazards through safer reagents/reaction conditions' under 'Green & Safe Technologies'; it is a generic capability statement, not a specific unsolved problem."
+      }
+    },
+    {
+      "problem": "Poorly soluble or poorly absorbable drugs and NCEs need complex delivery formulations (liposomes, nanoparticles, micro particulate systems).",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/research-development/pharma-research-development",
+        "quote": "These delivery systems help address the formulation problems associated with poorly soluble drugs as well as improve the safety and efficacy of the drugs.",
+        "as_of": "fetched 2026-11-03 (FY2026 page)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Natco pharma R&D page contains the sentence verbatim and mentions poorly soluble or poorly absorbable in-house NCEs; it is a formulation (physical pharmacy) challenge more than molecular-chemistry."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. D. Linga Rao",
+      "role": "Director and President (Technical Affairs)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "Dr. D. Linga Rao Director and President (Technical Affairs)",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Natco management page JSON and AR (Director & President (Tech. Affairs), reappointed as Director, remuneration table) both list Dr. D. Linga Rao; AR dated May-Sept 2026 so role is current."
+      }
+    },
+    {
+      "name": "Dr. Rampalli Sriram",
+      "role": "Senior Vice President - CRD",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "Dr. Rampalli Sriram Senior Vice President - CRD",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page JSON lists 'Dr. Rampalli Sriram, Senior Vice President - CRD' and AR 2025-26 management team shows the same."
+      }
+    },
+    {
+      "name": "Gnanadeva Chalapathy Gudipati",
+      "role": "Senior Vice President - Analytical Research & Development",
+      "owns": "Analytical Research & Development function",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "Gnanadeva Chalapathy Gudipati Senior Vice President - Analytical Research & Development",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page JSON and AR show Gnanadeva Chalapathy Gudipati as SVP - Analytical Research & Development w.e.f. 06.07.2026 (replacing Dr. Gopalakrishnan Vaidyanathan, superannuated 30.09.2025)."
+      }
+    },
+    {
+      "name": "K.M.V. Narayana Rao",
+      "role": "Vice President – ARD",
+      "owns": "Analytical R&D (ARD) function",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "K.M.V. Narayana Rao Vice President – ARD",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page JSON and AR list Dr. K.M.V. Narayana Rao as Vice President - ARD."
+      }
+    },
+    {
+      "name": "Madhava Rao Karicherla",
+      "role": "Vice President, Formulation Research & Development",
+      "owns": "Formulation R&D function",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "Madhava Rao Karicherla Vice President, Formulation Research & Development",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page JSON lists Madhava Rao Karicherla, VP Formulation Research & Development; AR lists 'K. Madhava Rao, VP - FR&D w.e.f. 06.07.2026' (surname form differs but consistent)."
+      }
+    },
+    {
+      "name": "Rajesh Chebiyam",
+      "role": "Executive Vice President, Crop Health Sciences",
+      "owns": "Crop Health Sciences division (agro chemistry)",
+      "evidence": {
+        "url": "https://www.natcopharma.co.in/about-us/management",
+        "quote": "Rajesh Chebiyam Executive Vice President, Crop Health Sciences",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page JSON and AR list Rajesh Chebiyam as Executive Vice President, Crop Health Sciences."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Co-authored review paper (2023, Pharmaceutics) by a Natco Pharma author (Pradip Thakor) with Indian Institute of Technology (BHU) authors, on co-crystals to improve stability of moisture-sensitive APIs; affiliations per OpenAlex authorship metadata.",
+      "evidence": {
+        "url": "https://api.openalex.org/works/doi:10.3390/pharmaceutics15010189?select=id,doi,display_name,publication_date,abstract_inverted_index,authorships",
+        "quote": "Among the various approaches, crystal engineering and specifically co-crystals, have a proven ability to increase the stability of moisture-sensitive APIs.",
+        "as_of": "paper published 2023-01-05"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "OpenAlex shows the 2023 Pharmaceutics review with Pradip Thakor (Natco Research Center) co-authored with IIT (BHU) Varanasi authors and the abstract contains the quote; link is a 2023 co-authorship, not an ongoing relationship."
+      }
+    }
+  ],
+  "gaps": [
+    "Revenue is in INR million as printed in the annual report; not converted. API and Crop Health segment revenue not extracted.",
+    "R&D capex vs revenue spend not split in the Technology Absorption annexure; consolidated R&D spend not located (standalone figure only). Note-to-accounts R&D lines not read.",
+    "CIN and LEI not found in fetched material (null).",
+    "Sources for the IDs: NSE symbol NATCOPHARM and BSE scrip 524816 come from search-result URLs (nsearchives.nseindia.com annual report file name, bseindia.com result title), not from a page read in full.",
+    "No small-molecule computational chemistry team, role, software, or job posting found. Job-posting search returned only generic pages; careers page is generic. Status is signals_only on one protein-design paper; could be none_found for small-molecule QM.",
+    "DSIR directory (Dec 2017 snapshot) fuzzy-match returned no Natco entry; recognition status not determined (current DSIR list blocked per tools README).",
+    "R&D headcount per site not stated; website gives about 500 researchers and scientists across 2 R&D centres (FY2026). Crop Health Sciences R&D centre location not confirmed (agro page says 1 R&D centre).",
+    "Role 'CRD' for Dr. Rampalli Sriram is not expanded on fetched pages; owns left null.",
+    "Technical problems rely on a 2012-priority patent and Natco-authored papers; no concall transcript or MD&A technical-difficulty statement was read. Generic business risks excluded by design.",
+    "WebSearch budget and Firecrawl credits were exhausted; TinyFish search and fetch were used instead. Google Patents and OpenAlex pages fetched with ordinary requests; no blocking encountered.",
+    "No trusted-node link to CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT found; AR mentions CSIR only as part of investee Cellogen's ecosystem (not a direct tie)."
+  ],
+  "sources_tried": [
+    "https://www.natcopharma.co.in/ (home, API page, management, facilities, careers, pharma R&D, agro R&D, agro technicals)",
+    "https://admin.natcopharma.co.in/wp-content/uploads/2026/09/Natco_AR_04.09.2026-two-page-view.pdf",
+    "TinyFish search: Natco annual report; Natco patents (Google Patents WO2014097306A1, US8269003B2 [Cipla, not Natco], WO2012131707A2 [Laurus, not Natco])",
+    "OpenAlex institutions/works API (Natco Pharma (India) I4210149203)",
+    "tools/researcher_db.py; tools/openalex_company.py; tools/dsir_lookup.py",
+    "WebSearch (budget exhausted), Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 21,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend (4,086 INR mn) and its 11.4% are STANDALONE (denominator 35,946) while revenue field is CONSOLIDATED (40,783); R&D/consolidated revenue is about 10.0%; AR does not split R&D revenue spend vs capex.",
+      "Comp-chem evidence is a protein (rhG-CSF) design paper from a biotech group, not small-molecule computational chemistry; treat as no confirmed in-house comp-chem team.",
+      "Bortezomib patent claim could not be read directly (Google Patents blocked automated access); confirmed only via secondary search snippet.",
+      "Technical problems [3] and [4] are green-chemistry/process-safety capability statements, not open barrier problems; [5] is formulation, not molecular chemistry.",
+      "Agro technicals manufacturing is inferred from spec sheets and AR production facilities; cited quote only says CTPR-based products launched (formulations).",
+      "Analytical R&D leadership changed recently (Vaidyanathan superannuated Sep 2025; Gudipati in role from Jul 2026)."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "company_id": "alembic-pharmaceuticals",
+  "canonical_name": "Alembic Pharmaceuticals Limited",
+  "legal_entity": "Alembic Pharmaceuticals Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "533573",
+    "nse_symbol": "APLLTD",
+    "cin": "L24230GJ2010PLC061123",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Active pharmaceutical ingredients (APIs) for generics, 3 API plants at Panelav and Karkhadi, Gujarat",
+        "Novel polymorphs, salts and non-infringing processes for first-to-file opportunities",
+        "Peptide API block (commissioned FY2025-26)",
+        "Finished formulations (oral solids, injectables, ophthalmics, derma) built on in-house API"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.alembicusa.com/research-development.aspx",
+          "quote": "Alembic Research Center at Vadodara is focused on novel chemistry including new polymorphs, salts, process for a possible first to file opportunity.",
+          "as_of": "company US website, fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "alembicusa.com R&D page contains the quote verbatim and says Alembic Research Center at Vadodara works on APIs, polymorphs and salts."
+          }
+        },
+        {
+          "url": "https://alembicpharmaceuticals.com/active-pharmaceutical-ingredients",
+          "quote": "As a vertically integrated drugs manufacturer, backed by world-class facilities, we are developing APIs in-house for select formulation products.",
+          "as_of": "company website, fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "API page states 'As a vertically integrated drugs manufacturer ... we are developing APIs in-house' and that APIs are made at 3 plants in Panelav and Karkhadi, Gujarat (Alembic makes, not distributes)."
+          }
+        },
+        {
+          "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+          "quote": "We also commenced operations of a dedicated peptide block during this year",
+          "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report MD&A says 'We also commenced operations of a dedicated peptide block during this year'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 7344.9,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+      "quote": "Our revenue from operations stood at H7,345 crore, supported by healthy volume growth across key business segments.",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Consolidated revenue from operations Rs 7,344.90 crore (Consolidated Statement of Profit and Loss, FY2025-26; the PDF text renders the rupee sign as H). Standalone revenue from operations was Rs 6,651.38 crore. Whole-company figure: formulations (US, India, ex-US) plus API; the API business share was not separately extracted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Chairman/MD text says revenue from operations ~H7,345 crore, and the consolidated statement shows 7,344.90 (FY26) vs 6,672.08 (FY25); standalone is 6,651.38, so consolidated basis is correct."
+    }
+  },
+  "rd_spend": {
+    "value": 705.71,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 9.6,
+    "evidence": {
+      "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+      "quote": "Research and Development Expenses (included in Profit and Loss) 705.71 521.91",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+    },
+    "note": "Consolidated revenue R&D expense charged to P&L (note 6 to the consolidated financial statements), excluding R&D capex; 705.71/7,344.90 = 9.6%. Other bases in the same report: MD&A and Board's report headline 'R&D investment during the year stood at H712 crore, representing 10% of revenue' (total investment, consolidated). Statutory Technology Absorption annexure (standalone, Company only): capital 6.18 + recurring 650.39 = total 656.57 Rs crore, 10% of turnover (FY2024-25: 504.73). Whole-company R&D across formulations, injectables, peptides and API, not API process chemistry alone. Management guided R&D to remain Rs 750-800 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated note 6 shows R&D expenses 705.71 (FY26) vs 521.91 (FY25) in crore; 705.71/7344.90 = 9.61% on a consolidated denominator; standalone figure is 650.39 and the line includes 44.85 crore depreciation."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Alembic Research Centre (Vadodara R&D centre; API development, OSD formulations, injectables)",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "headcount": 779,
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "779 Vadodara centre 229 Team size Team size 19,410 5,855 Sq. Mtrs. Sq. Mtrs. Hyderabad centre Focus: API development, OSD formulations and injectable platforms serving global regulated markets.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D page shows team size 779 for the Vadodara centre (19,410 sq m) with focus 'API development, OSD formulations and injectable platforms'; alembicusa.com names it Alembic Research Center at Vadodara."
+      }
+    },
+    {
+      "site": "Hyderabad R&D centre (AG Research; OSD incl. oncology, derma, peptide and NCE research)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": 229,
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Focus: OSD including Oncology, Dermaceuticals, Specialty products, Peptide and NCE research.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR shows Hyderabad centre team size 229 with the quoted focus line; alembicusa.com identifies 'AG Research, Alembic's R&D unit in Hyderabad'."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 5,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210121895%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics"
+    },
+    "researcher_db": {
+      "pattern": "Alembic Pharmaceuticals",
+      "n_matches": 1,
+      "note": "1 researcher row (S. Rengaraju, Alembic Pharmaceuticals (India), asymmetric synthesis topics); 0 with comp-chem topics."
+    },
+    "note": "No named computational chemistry team, role, software or job posting was found. OpenAlex's 5 matching works (institution I4210121895, 79 works total) are pharmaceutics, bioinformatics review and formulation papers, not quantum or barrier calculations. The Annual Report's AI/ML mentions are enterprise (SAP Joules, Copilot, data lake, digital twin of manufacturing), not molecular modelling. Careers page static HTML showed no computational-chemistry roles, but it may be JavaScript-rendered, and a web-search sweep for job postings could not be run (search budget exhausted), so treat as not found rather than confirmed absent."
+  },
+  "technical_problems": [
+    {
+      "problem": "Out-of-specification results observed during stability analysis led to 7 voluntary product recalls in FY2025-26 (formulated products; stability of drug product).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Voluntary recalls 7 Out of specification (OOS) results observed during stability analysis",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "BRSR table lists 7 voluntary recalls with reason 'OOS results observed during stability analysis' and text says these were FY25-26 recalls; it is drug-product stability, reasonably technical."
+      }
+    },
+    {
+      "problem": "Polymorph and solid-form stability of apremilast: known crystalline forms suffer conversion into other forms, solvate toxicity and limited solubility, which Alembic's own patent set out to circumvent with novel forms.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2017085568A1/en",
+        "quote": "stability issues of polymorphic forms due to conversation into the other form",
+        "as_of": "WO2017085568A1, published 2017-05-26 (Alembic Pharmaceuticals Limited)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com returned a captcha/503 to automated fetches (not bypassed) and the quote could not be found elsewhere; apremilast patent text and Alembic assignee not checked."
+      }
+    },
+    {
+      "problem": "Hygroscopicity and crystal-form control of agomelatine form I: Alembic claims a crystallisation process giving less hygroscopic, pure form I crystals.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2014001939A1/en",
+        "quote": "the crystals of polymorph form I of Agomelatine obtained by the process of the present invention have a specific surface and are therefore less hygroscopic than the crystals of polymorph form I of Agomelatine obtained by other processes",
+        "as_of": "WO2014001939A1, published 2014-01-03 (Alembic Pharmaceuticals Limited)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com blocked automated fetch (captcha/503, not bypassed); agomelatine quote and assignee could not be checked."
+      }
+    },
+    {
+      "problem": "Dabigatran etexilate intermediate purification: oily, impurity-rich intermediate and no crystallisation solvent found in the prior route, driving Alembic's improved purification process.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/WO2014020555A2/en",
+        "quote": "We did not manage to find a solvent that would enable purification of this substance by crystallization.",
+        "as_of": "WO2014020555A2, published 2014-02-06 (Alembic Pharmaceuticals Limited)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "patents.google.com blocked automated fetch (captcha/503, not bypassed); dabigatran intermediate quote and assignee could not be checked."
+      }
+    },
+    {
+      "problem": "Rapidly evolving regulatory expectations on nitrosamine controls in drug substances and products (impurity formation and decomposition pathways).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Rapidly evolving regulatory expectations on quality, data integrity and nitrosamine controls.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The quote exists but is a generic compliance-risk row in the risk table ('regulatory expectations on quality, data integrity and nitrosamine controls'); it does not state impurity formation/decomposition pathways and is a regulatory business risk, not a technical chemistry problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. P. Y. Naidu",
+      "role": "Head–R&D (Sterile Formulations)",
+      "owns": "Sterile formulation R&D",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Dr. P. Y. Naidu Head–R&D (Sterile Formulations)",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 Senior Management table (changes listed through 1 Apr 2026) names Dr. P. Y. Naidu as Head–R&D (Sterile Formulations) with no change during the year, so role is plausibly current; the 'owns' scope is an inference from the title."
+      }
+    },
+    {
+      "name": "Dr. Rahul Dabre",
+      "role": "Head-R&D (Formulations)",
+      "owns": "Formulation R&D",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Dr. Rahul Dabre Head-R&D (Formulations)",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 Senior Management table (changes listed through 1 Apr 2026) names Dr. Rahul Dabre as Head-R&D (Formulations) with no change during the year, so role is plausibly current; the 'owns' scope is an inference from the title."
+      }
+    },
+    {
+      "name": "Dr. Ramesh Kumar",
+      "role": "Head-IPR",
+      "owns": "Intellectual property and patent filings (polymorph and first-to-file strategy)",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Dr. Ramesh Kumar Head-IPR",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 Senior Management table (changes listed through 1 Apr 2026) names Dr. Ramesh Kumar as Head-IPR with no change during the year, so role is plausibly current; the 'owns' scope is an inference from the title."
+      }
+    },
+    {
+      "name": "Mr. Pradeep Chakravarthy",
+      "role": "Head-Global Quality",
+      "owns": "Global quality function (stability and recall oversight)",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Mr. Pradeep Chakravarthy Head-Global Quality",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 Senior Management table (changes listed through 1 Apr 2026) names Mr. Pradeep Chakravarthy as Head-Global Quality with no change during the year, so role is plausibly current; the 'owns' scope is an inference from the title."
+      }
+    },
+    {
+      "name": "Mr. Nitin Saxena",
+      "role": "Head-Regulatory Affairs –(API)",
+      "owns": "API regulatory affairs (DMF filings)",
+      "evidence": {
+        "url": "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+        "quote": "Mr. Nitin Saxena Head-Regulatory Affairs –(API)",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 Senior Management table (changes listed through 1 Apr 2026) names Mr. Nitin Saxena as Head-Regulatory Affairs –(API) with no change during the year, so role is plausibly current; the 'owns' scope is an inference from the title."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Latest R&D and revenue taken from the FY2025-26 Annual Report (published about Q2 FY2026-27); R&D is whole-company and not split into API process chemistry versus formulations.",
+    "No head of API process R&D or analytical development is named in the Annual Report senior-management table; only formulation R&D heads, Head-IPR, Head-Global Quality and Head-Regulatory Affairs (API) are listed. Patent inventors exist (for example on WO2014001939A1 and WO2017085568A1) but are not recorded as owners since no role is stated.",
+    "Computational chemistry: no team, role or software found; job-posting search could not be run because the WebSearch budget was exhausted and Firecrawl credits were out; the careers page static HTML showed nothing. No LinkedIn was used.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none evidenced in the Annual Report text (only Mahindra University management-development partnership, not a chemistry node); a Google Patents assignee query for co-assignment with ICT, NCL, IIT or CSIR returned 0 results.",
+    "DSIR: the Dec 2017 directory snapshot lists Alembic Pharmaceuticals Ltd., recognition TU/IV-RD/507, R&D at Vadodara (Alembic Road and Karakhadi) and Panelav (Halol), valid upto 31.03.2020; current recognition could not be checked (dsir.gov.in returns 403).",
+    "Patent counts in our wedge not systematically compiled (Lens.org not queried); the three patent backgrounds cited are examples from a Google Patents assignee search for polymorph, not a full landscape. Annual Report states 789 patents filed for APIs and intermediates and 6 applications for 2 NCEs.",
+    "Hyderabad centre headcount (229) and Vadodara (779) are 'team size' as shown in an infographic with multi-column layout; mapping of figures to centres follows the page layout and the stated focus lines.",
+    "EU R&D Scoreboard not used (Group A; scoreboard CSV unavailable per tools README)."
+  ],
+  "sources_tried": [
+    "https://alembicpharmaceuticals.com/webfiles/pdf/investor/annual-reports/2025-2026/Q2/annual-report-2025-26.pdf",
+    "https://www.alembicusa.com/research-development.aspx",
+    "https://alembicpharmaceuticals.com/active-pharmaceutical-ingredients",
+    "https://alembicpharmaceuticals.com/investors",
+    "https://alembicpharmaceuticals.com/careers",
+    "https://patents.google.com/patent/WO2017085568A1/en",
+    "https://patents.google.com/patent/WO2014001939A1/en",
+    "https://patents.google.com/patent/WO2014020555A2/en",
+    "https://patents.google.com/xhr/query (assignee Alembic Pharmaceuticals, polymorph)",
+    "OpenAlex institution I4210121895",
+    "researcher_db.py",
+    "dsir_lookup.py (Dec 2017 directory)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 13,
+      "refuted": 1,
+      "unverifiable": 3,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Three of five technical problems (apremilast, agomelatine, dabigatran patents) are unverified because Google Patents blocks automated access; re-check manually.",
+      "technical_problems[4] (nitrosamine) is a generic regulatory-compliance risk, not a chemistry problem; refuted.",
+      "R&D 705.71 crore is consolidated (standalone 650.39) and includes depreciation of 44.85 crore; 9.6% matches consolidated revenue 7,344.90.",
+      "No evidence in sources of an in-house computational chemistry team; Alembic is mostly generics API/formulation (process/polymorph focus)."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

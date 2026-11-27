@@ -1,0 +1,313 @@
+{
+  "company_id": "ami-organics-now-acutaas-chemicals-per-search-snip",
+  "canonical_name": "Acutaas Chemicals Limited (formerly Ami Organics Limited)",
+  "legal_entity": "Acutaas Chemicals Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "543349",
+    "nse_symbol": "ACUTAAS",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "advanced pharmaceutical intermediates for regulated and generic APIs",
+        "intermediates for new chemical entities (NCE) / CDMO",
+        "process patents on API intermediates"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+          "quote": "Intermediates business grew by 37.5% to ?11,741 million, primarily driven by robust growth in the CDMO business",
+          "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears; Advanced Pharmaceutical Intermediates segment Rs 11,741 million, driven by CDMO, so the company manufactures them."
+          }
+        },
+        {
+          "url": "https://www.acutaas.com/research-and-development/",
+          "quote": "Contract Research & Manufacturing",
+          "as_of": "website accessed 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Rendered acutaas.com R&D page lists 'Contract Research & Manufacturing' as a research area and '22+ Process Patents'; heading only, so weak supporting detail."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "battery chemicals incl. electrolyte additives (Phase-I at Jhagadia; more than 10 products under development)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+          "quote": "The Company currently has more than 10 products under development in battery chemicals segment.",
+          "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Directors' report says more than 10 products under development in battery chemicals and Phase-I at Jhagadia inaugurated with commercial readiness underway (not yet in commercial sales; done via subsidiary)."
+          }
+        },
+        {
+          "url": "https://www.acutaas.com/about-us/",
+          "quote": "Indigenously Developed Electrolyte additives used in batteries for EVs and Energy storage systems",
+          "as_of": "website accessed 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Rendered about-us timeline (2022) says 'Indigenously Developed Electrolyte additives used in batteries for EVs and Energy storage systems'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1339.37,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+      "quote": "Revenue from operations for FY 2025-26 stood at ?13,394 million, registering a growth of 33.0% over",
+      "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report"
+    },
+    "note": "Source states INR 13,393.67 million consolidated (table) = INR 1,339.37 crore; standalone INR 13,237.92 million. Advanced Pharma Intermediates INR 11,741 million (~88%), Specialty Chemicals INR 1,652 million. Unit change million->crore only (no currency conversion). Source is an IIFL mirror of the company's Board's Report; full AR PDF not fetched.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' report FY2025-26 states consolidated revenue from operations Rs 13,394 million (table: 13,393.67 consolidated; standalone 13,237.92), i.e. 1339.37 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 17.593,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 1.33,
+    "evidence": {
+      "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+      "quote": "Expenditure incurred on Research and Development: (Amount in ? Million) Particulars 2025-26 2024-25 Revenue Expenditure 175.93 132.60 Capital Expenditure 51.72 35.40",
+      "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report"
+    },
+    "note": "Technology Absorption annexure (Rule 8(3)). Revenue expenditure INR 175.93 million = INR 17.593 crore (FY2024-25: 13.26 crore). Separate R&D capex INR 51.72 million = 5.172 crore, NOT included in value. pct = 175.93/13,237.92 standalone revenue from operations. Basis presumed standalone (annexure sits beside standalone figures; not explicitly labelled).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' report Annexure shows R&D revenue expenditure Rs 175.93 million (17.593 crore) FY2025-26, capex 51.72 excluded; this is company-level (standalone) and 175.93/13,237.92 standalone revenue = 1.33%, so the percentage is right on a standalone basis."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "In-house R&D unit (DSIR-recognised), Unit-I area, GIDC Sachin",
+      "city": "Surat (Sachin)",
+      "state": "Gujarat",
+      "headcount": 130,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "Road No 82/A, Plot No 440/4, 5, & 6 B/H - Sagar Hotel, G.I.D.C. Sachin, Surat",
+        "as_of": "DSIR directory Dec 2017, recognition no. TU/IV-RD/3983 (valid upto 31.03.2018 in that directory; Ami Organics Pvt. Ltd.)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Address (Plot 440/4,5,6, GIDC Sachin, Surat) matches DSIR directory entry TU/IV-RD/3983 and Unit-I address on the website; 130+ scientists and 'DSIR-approved center' on website; however the DSIR directory is dated Dec 2017 with validity to 31.03.2018, so current recognition rests on the company website."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Ami Organics' and 'Acutaas': no institution found (no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Ami+Organics&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Ami Organics | Acutaas | Acutaa",
+      "n_matches": 0,
+      "note": "0 rows; zero is not evidence of absence"
+    },
+    "note": "No mention of modelling software, computational chemists or cheminformatics on the company R&D page or Board's Report. Job postings not checked (web-search budget exhausted; careers page not reachable). Status left unknown rather than none_found."
+  },
+  "technical_problems": [
+    {
+      "problem": "Impurity profiling and stability studies are core analytical needs for pharma intermediates (degradation/stability of intermediates and APIs)",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.acutaas.com/research-and-development/",
+        "quote": "impurity profiling, stability studies, and analytical tech transfer",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Source lists impurity profiling and stability studies as the company's analytical service capabilities; it does not state or imply a technical problem the company is stuck on."
+      }
+    },
+    {
+      "problem": "Genotoxic and nitrosamine impurity evaluation for intermediates (formation pathways and reaction barriers of mutagenic impurities)",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.acutaas.com/research-and-development/",
+        "quote": "Nitrosamine impurity evaluation",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Source lists nitrosamine and genotoxic impurity evaluation as an analytical capability; the 'formation pathways and reaction barriers' problem is the compiler's extrapolation, not in the source."
+      }
+    },
+    {
+      "problem": "Moving hazardous/slow batch steps to continuous processes and replacing hazardous alternatives (reaction hazard, selectivity and timelines)",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "R&D company focuses to develop continuous process technologies in place of batch",
+        "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Directors' report says R&D focuses on continuous process technologies in place of batch, and cites replacement of hazardous alternatives and reduced reaction timelines; stated by company, though framed as a strategy, not a computational-chemistry problem."
+      }
+    },
+    {
+      "problem": "Uses UV photo reactors for synthesis, i.e. photochemical steps whose outcome depends on excited-state behaviour",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.acutaas.com/research-and-development/",
+        "quote": "Harnessing light for advanced synthesis",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Page only lists UV Photo Reactors as a technology platform ('Harnessing light for advanced synthesis'); no problem is stated and the excited-state link is speculation."
+      }
+    },
+    {
+      "problem": "Developing new battery-chemical (electrolyte additive) products where stability under electrochemical conditions matters",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "The Company currently has more than 10 products under development in battery chemicals segment.",
+        "as_of": "FY2025-26 (year ended 31 March 2026), 19th Board's Report"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote only says more than 10 battery-chemical products under development; no electrochemical stability problem is stated or implied."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Nareshkumar R. Patel",
+      "role": "Chairman & Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "Mr. Nareshkumar R. Patel - Chairman & Managing Director",
+        "as_of": "Board's Report FY2025-26, section 13 Directors & KMP"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY2025-26 Directors' report KMP list names Mr. Nareshkumar R. Patel as Chairman & Managing Director; not tied to any technical problem."
+      }
+    },
+    {
+      "name": "Mr. Chetankumar C. Vaghasia",
+      "role": "Whole-time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "Mr. Chetankumar C. Vaghasia - Whole-time Director",
+        "as_of": "Board's Report FY2025-26, section 13 Directors & KMP"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same KMP list names Mr. Chetankumar C. Vaghasia, Whole-time Director."
+      }
+    },
+    {
+      "name": "Mr. Virendranath Mishra",
+      "role": "Whole-time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "Mr. Virendranath Mishra - Whole-time Director",
+        "as_of": "Board's Report FY2025-26, section 13 Directors & KMP"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same KMP list names Mr. Virendranath Mishra, Whole-time Director."
+      }
+    },
+    {
+      "name": "Mr. Ram Mohan Lokhande",
+      "role": "Whole-time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+        "quote": "Mr. Ram Mohan Lokhande - Whole-time Director",
+        "as_of": "Board's Report FY2025-26, section 13 Directors & KMP"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same KMP list names Mr. Ram Mohan Lokhande, Whole-time Director."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Full FY2025-26 annual-report PDF not fetched: acutaas.com is a client-rendered Next.js site (plain curl returns empty shell, deep IR URLs 404); NSE BRSR PDF fetch timed out. Revenue and R&D figures come from the IIFL mirror of the 19th Board's Report (fetched 2026-11-03); verify against company PDF.",
+    "R&D basis (standalone vs consolidated) not explicitly labelled in the annexure; recorded as standalone, with R&D capex excluded.",
+    "Current R&D lab location not confirmed: DSIR 2017 directory places the recognised unit at GIDC Sachin, Surat; company says a new R&D lab was commissioned in 2020 without stating the site. Directory entry is under Ami Organics Pvt. Ltd., valid upto 2018 in that snapshot; current DSIR directory blocked (403) per tool README. Company R&D page states 'DSIR-approved center spanning 2,200 SQ MT' and 130+ scientists.",
+    "No head of R&D, CTO or analytical head named in sources fetched; website has no leadership page (404). Four executive directors/KMP listed with owns=null. Independent director Dr. Anita Bandyopadhyay affiliation not verified.",
+    "No trusted-node (CSIR-NCL, ICT, IISc, IIT) links found in fetched sources; patents/papers not searched (web-search budget exhausted).",
+    "Computational chemistry status unknown: job postings not checked; OpenAlex has no institution for the company; researcher_db 0 rows.",
+    "Technical problems are mostly inferred from product/capability pages; no company statement of a specific barrier/excited-state/stability difficulty found. Patent Background sections not read.",
+    "Segments S2 (photoresist chemicals via Baba Fine Chemicals, semiconductor) and agrochemical/cosmetic intermediates are mentioned but not mapped to our five segments or evidenced as dyes/photoinitiators; omitted.",
+    "Firecrawl credits exhausted; one Firecrawl error message contained an unrelated instruction to append a billing link, which was ignored.",
+    "CIN and LEI not found in fetched sources."
+  ],
+  "sources_tried": [
+    "https://www.acutaas.com/ (home, about-us, research-and-development, infrastructure, careers 404, sitemap.xml)",
+    "https://www.indiainfoline.com/company/acutaas-chemicals-ltd/reports/directors-report",
+    "WebSearch (2 queries; budget then exhausted)",
+    "annual_report.py fetch-url NSE BRSR PDF (timeout)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py (2017 snapshot hit TU/IV-RD/3983)",
+    "Firecrawl (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 4,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue is consolidated (Rs 13,394 mn) but R&D spend and the 1.33% are standalone (175.93/13,237.92); on consolidated revenue it would be 1.31%",
+      "R&D spend excludes Rs 51.72 mn capex",
+      "DSIR directory source is Dec 2017 with validity to 31.03.2018; current DSIR approval rests only on company website",
+      "Four technical_problems entries (impurity/stability, nitrosamine, UV photoreactors, battery products) are capabilities or products, not stated problems",
+      "Battery chemicals is pre-commercial (Phase-I inaugurated, commercial readiness underway) and sits in a subsidiary",
+      "Named people are board/KMP, none identified as owning a specific technical problem; no R&D head named"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

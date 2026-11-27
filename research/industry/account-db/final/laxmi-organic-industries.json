@@ -1,0 +1,311 @@
+{
+  "company_id": "laxmi-organic-industries",
+  "canonical_name": "Laxmi Organic Industries Limited",
+  "legal_entity": "Laxmi Organic Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "543277",
+    "nse_symbol": "LXCHEM",
+    "cin": "L24200MH1989PLC051736",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Diketene/ketene-derived and other intermediates for herbicides, herbicide safeners and SDHI seed-treatment actives",
+        "Intermediates for pesticides, insecticides, plant growth regulators and fertilizers"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.laxmi.com/applications/crop-sciences.aspx",
+          "quote": "Our intermediates are used for the manufacturing of selective post-emergence herbicides, herbicide safeners, in pickling during seed treatment as a succinate dehydrogenase inhibitor.",
+          "as_of": "laxmi.com page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crop-sciences page says its intermediates are used for post-emergence herbicides, herbicide safeners and SDHI seed treatment; the company makes intermediates (not finished actives), and the 'diketene' wording in the summary is not in this quote."
+          }
+        },
+        {
+          "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+          "quote": "Integrated as suppliers of intermediates of active ingredient used in fertilizers to improve soil health, in pesticides to protect crops, in herbicides to manage weed growth, in plant growth regulators to enhance agricultural output, and in insecticides for crop protection",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR p.9 text 'Integrated as suppliers of intermediates of active ingredient used in fertilizers... pesticides... herbicides... plant growth regulators... insecticides' is present verbatim."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Intermediates for pigments (company states pigment, API and agro intermediates; supplier of intermediates, not finished pigments, per sources fetched)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.laxmi.com/capabilities/",
+          "quote": "Over the years, our scientists have developed numerous and cost-effective processes for intermediates of several well-known APIs, agrochemicals and pigments.",
+          "as_of": "laxmi.com page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Capabilities page says scientists developed cost-effective processes for intermediates of well-known APIs, agrochemicals and pigments; it supports pigment intermediates only, not pigments, dyes or OLED materials."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Intermediates and solvents for API synthesis (ethyl acetate, diketene derivatives); custom synthesis and contract development"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+          "quote": "Used in the synthesis of active pharmaceutical ingredients and formulations, our intermediates and solvents play a critical role across the pharmaceutical value chain.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR corporate overview says intermediates and solvents are used in API and formulation synthesis; the summary's 'ethyl acetate, diketene derivatives' and CDMO claims are not in this quote, though the capabilities page lists contract research and development."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2846.67,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+      "quote": "CONSOLIDATED STATEMENT OF PROFIT AND LOSS FOR THE YEAR ENDED MARCH 31, 2026 (All figures in ` in Million, unless otherwise stated) ... Revenue from operations 22 28,466.67 29,854.42",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+    },
+    "note": "Source states INR 28,466.67 million (consolidated, FY2025-26; prior year 29,854.42 million); shown as INR crore = million/10 (same currency, unit change only). Standalone revenue from operations is INR 28,085.32 million (29,446.06 prior year). Matches the prior-seed 2847 consolidated.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 consolidated revenue from operations is Rs 28,466.67 million (FY25 29,854.42) in the P&L and MD&A table, i.e. 2846.67 crore; standalone is 28,085.32 million."
+    }
+  },
+  "rd_spend": {
+    "value": 39.43,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 1.4,
+    "evidence": {
+      "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+      "quote": "The Company has incurred following expenditure on R&D: ... a) Capital 210.45 355.06 b) Recurring 183.85 169.04 Total ( a + b) 394.30 524.10 Total R&D Expenditure as % of Total Turnover 1.4% 1.8%",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+    },
+    "note": "Board's Report Annexure G (Rule 8(3) Technology Absorption), INR million: capital 210.45 + recurring 183.85 = 394.30 million = INR 39.43 crore for FY2025-26 (FY2024-25: 524.10 million, 1.8%). Includes R&D CAPEX (21.05 crore, new Mahape centre); recurring/revenue R&D alone is 18.385 crore (about 0.65% of standalone revenue). Entity is 'the Company' (standalone); 394.30/28,085.32 = 1.40%. No consolidated R&D figure found. Separately the AR says R&D investments are approximately 2% of Specialties Business Unit revenue.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure G (standalone) gives capital 210.45 + recurring 183.85 = total 394.30 million = 39.43 crore and 1.4% of turnover (394.30/28,085.32=1.40%); note the total includes 21.05 crore capex, recurring only 18.39 crore."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Global Innovation Center (Mahape R&D centre; DSIR-accredited per AR)",
+      "city": "Mahape, Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "We bring a landmark US$ 8 Million investment in our state-of-the-art Global Innovation Center in Mahape to strengthen our technological future. In this facility, 90% of efforts are dedicated to Specialties portfolio, of which around 70–80% is specifically focused on advanced fluorine derivatives. The center harnesses the combined capabilities of more than 100 specialized scientists and engineers",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR contains the Mahape Global Innovation Center quote (US$8M, 90% specialties, 100+ scientists and engineers) and describes it as DSIR-accredited; the same AR elsewhere says 65+ scientists, so headcount is inconsistent and was rightly left null."
+      }
+    },
+    {
+      "site": "Lote pilot plant and kilo-lab facilities (R&D piloting)",
+      "city": "Lote",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "The piloting facilities have been enhanced with additional capabilities at Mahape – over and above those existing at Lote.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Annexure G says piloting facilities were enhanced at Mahape over and above those existing at Lote; the AR also mentions DSIR-certified R&D centres, kilo lab and pilot plants."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "url": "https://www.laxmi.com/capabilities/",
+        "quote": "R & D department is equipped with lab-scale and pilot-scale units, supported with excellent in-house analytical capabilities.",
+        "as_of": "laxmi.com page fetched 2026-11-03",
+        "kind": "website",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Capabilities page contains the quote about lab/pilot-scale units and in-house analytical capability; a search of the AR and website found no computational chemistry, DFT, modelling or cheminformatics, so none_found is consistent (absence only)."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Laxmi Organic",
+      "n_matches": 0,
+      "note": "researcher_db.py snapshot 2026-06-04: 0 affiliation rows (0 comp-chem). Zero rows is not evidence of no computation."
+    },
+    "note": "No mention of computational chemistry, molecular modelling, DFT, simulation or cheminformatics software found in the FY2025-26 annual report text (searched for computational, modelling/modeling, simulation, machine learning, software). R&D is described as experimental (lab, kilo-lab, pilot, ECF). OpenAlex lookup returned HTTP 429 (free daily budget exhausted), so no works count; careers page https://www.laxmi.com/careers/ was blocked to the fetch tool, so job postings were not checked."
+  },
+  "technical_problems": [
+    {
+      "problem": "Process sludge from the company's own chemistry poses hazards of temperature, reactivity and stability in storage and handling; the company developed a hydrolysis process to neutralise it (process-waste stability, not a product stability problem; segment S3 assigned as discovery segment)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "The sludge produced poses hazards related to temperature, reactivity, stability, storage, and handling. To mitigate these risks, we have developed state-of-the-art technology that completely neutralizes the hazards by hydrolyzing the sludge.",
+        "as_of": "BRSR, Annual Report FY2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR sludge hydrolysis unit text is verbatim; it is a company-stated process-waste hazard problem (reactivity, stability, storage), only loosely relevant to the product-stability wedge."
+      }
+    },
+    {
+      "problem": "A global agro innovator's incumbent process for an intermediate faced a regulatory issue (supply-disruption risk); Laxmi had to develop and scale an alternative route using ethylene oxide as raw material (route/process-barrier problem; exact molecule not disclosed)",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "Developed A global Agro Innovator seeking for a solution to mitigate the risk of supply disruption due to a regulatory issue in the incumbent process. We successfully developed an alternative route using ethylene oxide as a raw material and scaled to commercial level",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR case study 'A global Agro Innovator... regulatory issue in the incumbent process... alternative route using ethylene oxide' is verbatim; the problem is a customer regulatory-driven route change, and the molecule is not disclosed."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Milind Vaidya",
+      "role": "President - Technology & Growth (leadership page); Executive Vice President - Marketing Specialities and R&D (Annual Report FY2025-26)",
+      "owns": "Specialties marketing and R&D",
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "Dr. Milind Vaidya Executive Vice President – Marketing Specialities and R&D",
+        "as_of": "Annual Report FY2025-26, senior management"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Dr. Milind Vaidya as EVP - Marketing Specialities and R&D (FY2025-26, filed July 2026) and the leadership page lists him as President - Technology & Growth, so the title appears to have been upgraded and is recent."
+      }
+    },
+    {
+      "name": "Dr. Rajan Venkatesh",
+      "role": "Managing Director & Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.laxmi.com/about-us/leadership-team.aspx",
+        "quote": "Dr. Rajan Venkatesh Managing Director & Chief Executive Officer",
+        "as_of": "laxmi.com page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Dr. Rajan Venkatesh as Managing Director & CEO (joined April 2023), and the AR lists him as MD & CEO."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Alumnus in leadership bio: MD & CEO Dr. Rajan Venkatesh holds a master's in chemistry from ICT-Mumbai",
+      "evidence": {
+        "url": "https://www.laxmi.com/about-us/leadership-team.aspx",
+        "quote": "His academic foundation spans three leading institutions: a master’s in chemistry from ICT-Mumbai, an M.Phil. in Polymer Science and Technology from the University of Manchester",
+        "as_of": "laxmi.com page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership bio says 'a master's in chemistry from ICT-Mumbai' for Dr. Rajan Venkatesh."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Alumnus in senior-management bio: Dr. Milind Vaidya (head of Specialties marketing and R&D) holds an MS in Organic Chemistry from IIT Mumbai and PhD from UDCT (now ICT)",
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "Dr. Milind Vaidya holds a Ph.D. in Organic Chemistry from UDCT, an MS in Organic Chemistry from IIT Mumbai",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR bio says Dr. Milind Vaidya holds a PhD from UDCT and an MS in Organic Chemistry from IIT Mumbai; the IIT label is correct, and the UDCT PhD is also an ICT link."
+      }
+    },
+    {
+      "node": "other",
+      "relation": "Company-sponsored projects at national laboratories, Indian universities and CSIR institutes (specific institute, e.g. CSIR-NCL, not named)",
+      "evidence": {
+        "url": "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+        "quote": "R&D team continually interacts with academia and sponsors projects in National laboratories, premier Indian universities and CSIR institutes to accelerate our product and process development cycle.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; filed 14 July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Annexure G says the R&D team sponsors projects in national laboratories, premier Indian universities and CSIR institutes; no specific institute such as NCL is named, as the record states."
+      }
+    }
+  ],
+  "gaps": [
+    "Technical problems are thin: no concall transcript, patent Background or registration document was read (WebSearch budget exhausted; time-boxed), so only two problems from the annual report. Laxmi sells intermediates; wedge fit (barrier/excited state/stability of final molecules) is indirect.",
+    "No Laxmi patents reviewed (no patent search done), so no inferred_from_patent problems.",
+    "OpenAlex works count not obtained: openalex_company.py returned HTTP 429 (free daily budget exhausted, resets midnight UTC).",
+    "Careers page https://www.laxmi.com/careers/ was blocked to fetch-url; no job postings checked, so computational-chemistry hiring signals unknown. Status none_found rests on annual-report text only.",
+    "Revenue is stated in INR million in the source and shown here in INR crore (divided by 10). R&D 39.43 crore includes capex of 21.05 crore; revenue-only R&D is 18.385 crore; no consolidated R&D disclosed. R&D headcount: AR gives both '65+ scientists' and 'more than 100 specialized scientists and engineers' for the Mahape centre; left null.",
+    "DSIR: AR FY2025-26 says DSIR-accredited R&D centre. Local dsir_lookup.py (Dec 2017 directory, not current) lists Laxmi Organic Industries Ltd., recognition TU/IV-RD/3138, R&D location B-2/2, 3/1/1, 3/1/2 MIDC, Mahad, Raigad, valid up to 31.03.2019; current DSIR list is blocked (403) so present recognition number/site not verified.",
+    "Segment S1/S5 evidence is as intermediate supplier only; no evidence that Laxmi makes finished dyes, OLED materials or APIs. S3 is the best supported.",
+    "Named people limited to two; no named heads of analytical, process development, or computational/digital R&D found in sources fetched. Dr. Keshav Ruthiya and other leaders have roles not tied to R&D in the sources read.",
+    "No CSIR-NCL/IISc/CSIR-IICT co-patent or co-paper evidence found."
+  ],
+  "sources_tried": [
+    "https://www.laxmi.com/documents/default.aspx?f=investor-relations/annual-report-20252026-557.pdf",
+    "https://www.laxmi.com/about-us/leadership-team.aspx",
+    "https://www.laxmi.com/capabilities/",
+    "https://www.laxmi.com/applications/crop-sciences.aspx",
+    "https://www.laxmi.com/investors/annual-report",
+    "https://www.laxmi.com/careers/ (blocked)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "tools/dsir_lookup.py (Dec 2017 directory)",
+    "WebSearch (annual report; later search budget exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"Laxmi Organic Industries\",\"scrip\":\"543277\",\"rev_cr\":2847,\"rev_basis\":\"consolidated\",\"rd_cr\":39.43,\"rd_pct\":1.4,\"fy\":\"FY2026\",\"note\":\"\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend Rs 39.43 crore (1.4%) is standalone and includes Rs 21.05 crore capex; recurring R&D is only Rs 18.39 crore (about 0.65% of standalone revenue)",
+      "Revenue Rs 2846.67 crore is consolidated while R&D % uses standalone turnover",
+      "Dyes/pigments segment evidence supports pigment intermediates only, not pigments or OLED materials",
+      "Laxmi's R&D focus is fluorine/ECF specialties; agro, pigment and pharma evidence is intermediates supply",
+      "Technical problem [0] is process-waste hazard, a weak fit for the molecule-stability wedge",
+      "AR gives 65+ scientists in one place and 100+ at the Mahape center in another",
+      "No computational chemistry found (absence of evidence only)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

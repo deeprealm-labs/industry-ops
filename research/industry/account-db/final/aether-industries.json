@@ -1,0 +1,342 @@
+{
+  "company_id": "aether-industries",
+  "canonical_name": "Aether Industries Limited",
+  "legal_entity": "Aether Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "543534",
+    "nse_symbol": "AETHER",
+    "cin": "L24100GJ2013PLC073434",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Lithium-ion battery electrolyte additives (one additive in commercial supply finalisation, three more in discussion as of Dec 2023)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.pv-magazine-india.com/2023/12/19/aether-industries-secures-electrolyte-additive-contract-with-lithium-battery-producer/",
+          "quote": "marking its entry into the electrolyte additives and battery space. The agreement includes the commercial supply finalization of one specific electrolyte additive and initiates the discussion on three others.",
+          "as_of": "2023-12-19",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "pv-magazine India 19 Dec 2023 contains the quote verbatim (commercial supply finalization of one additive, discussion on three others); it is a 2023 announcement and no later source confirms volume supply."
+          }
+        },
+        {
+          "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+          "quote": "developments in lithium-ion battery electrolyte additives, carbon-capture-based solutions,",
+          "as_of": "FY2025-26 Annual Report (published 2026-08)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in FY26 AR but only as forward-looking investment intent ('will continue to invest in developments in lithium-ion battery electrolyte additives'), so it shows development interest, not proof of commercial manufacture."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Pharmaceutical advanced intermediates and specialty chemicals (LSM and CRAMS/CEM multi-step synthesis)"
+      ],
+      "evidence": [
+        {
+          "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+          "quote": "We design and manufacture advanced intermediates and specialty chemicals for critical sectors, including pharmaceuticals, agrochemicals, material sciences, coatings, high-performance photography, additives, and oil",
+          "as_of": "FY2025-26 Annual Report (published 2026-08)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "FY26 AR 'About Aether' states verbatim that the company designs and manufactures advanced intermediates and specialty chemicals for pharmaceuticals, agrochemicals etc."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 11601.41,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+      "quote": "The revenue from operations in Fiscal Year 2026 amounted to ₹11,601.41 MM, as against ₹8,405.48 MM",
+      "as_of": "FY2025-26 Annual Report (published 2026-08)"
+    },
+    "note": "= INR 1,160.14 crore, year ended 31 March 2026. Standalone revenue from operations in the same report is INR 9,401.69 million (AR p18 and standalone P&L). Source unit is INR million (MM); not converted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "FY26 AR text and the consolidated financial table both give revenue from operations Rs 11,601.41 MM (FY25 8,405.48); consolidated basis correct (standalone is 9,401.69)."
+    }
+  },
+  "rd_spend": {
+    "value": 862.13,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 7.3,
+    "evidence": {
+      "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+      "quote": "R&D investment stood at ₹862.13 million (7.3% of revenue)",
+      "as_of": "FY2025-26 Annual Report (published 2026-08)"
+    },
+    "note": "Company states R&D Expenditure is 'revenues plus capital' (AR p37: 'R&D Expenditure (revenues plus capital) of Rs. 862 million'); revenue spend and capex are NOT split in the text read. The 7.3% ratio matches consolidated total revenue (about INR 11,8xx million), not standalone revenue from operations. The statutory Technology Absorption annexure (AR p51-52) carries no R&D spend table, so the figure comes from the MD&A/Board narrative. Source unit INR million, not converted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR states 'Total R&D expenditure for FY2026 stood at INR 862.13 million, equivalent to 7.3% of revenue'; 7.3% is computed on consolidated total income 11,810.68 (862.13/11,810.68=7.30%), not revenue from operations (=7.43%), and it is not the standalone figure (would be 9.2%)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D centre and Pilot Plant at Manufacturing Facility 1",
+      "city": "Sachin, Surat",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "Our advanced R&D centre and Pilot Plant are located at Manufacturing Facility 1 in Sachin, Surat, Gujarat.",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says the advanced R&D centre and Pilot Plant are at Manufacturing Facility 1, Sachin, Surat, Gujarat; AR also mentions 'two R&D Centres' but only this site is named in the quote; headcount not claimed."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "c. Expanded computational chemistry and process simulation capabilities to accelerate development timelines.",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim in the AR R&D section, but that section's narrative opens 'In FY 2024-25', so the text may be carried over from the prior year's report; it names no team, role or software."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "We continued to expand the use of data analytics, process simulation, and predictive modelling tools to de-risk and accelerate development",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote appears verbatim in the AR Digital-First Innovation paragraph; it describes analytics/process simulation/predictive modelling, which is not specifically computational chemistry."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Aether Industries",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; zero is not evidence of no computation (academic-biased snapshot)."
+    },
+    "note": "Annual report states expanded 'computational chemistry and process simulation capabilities' and predictive modelling, but names no team, role, head or software, so not rated in_house. Careers page (aether.co.in/recruitment, fetched 2026-11-03) lists only software developers and organic-chemistry research scientists/chemists, no computational chemist or modelling role. OpenAlex lookup returned HTTP 429 (daily budget exhausted), so no paper count recorded. The 38 p text is in an FY2025-26 report but its narrative paragraph says 'In FY 2024-25', so it may be carried over from the prior year's report."
+  },
+  "technical_problems": [
+    {
+      "problem": "Developing Li-ion electrolyte additive molecules that meet a global battery producer's specification (one additive in supply finalisation, three more under discussion). Additive value depends on electrochemical/decomposition stability, but the source does not state a stability problem; this is inferred.",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.pv-magazine-india.com/2023/12/19/aether-industries-secures-electrolyte-additive-contract-with-lithium-battery-producer/",
+        "quote": "We have been developing products for this field for a long time but wanted to make it public knowledge only after securing a substantial commercial contract",
+        "as_of": "2023-12-19"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Quote exists in pv-magazine but only says Aether developed products for this field; no specification, stability or any technical problem is stated or clearly implied, so the problem as worded is the record's own inference."
+      }
+    },
+    {
+      "problem": "Exothermic reaction chemistry (alongside Grignard/organolithium, ethylene oxide, high-pressure and cryogenic work) is a listed core competency, implying thermal-hazard/reaction-energetics control in scale-up. Inferred from the competency list, not a stated problem.",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://aether.co.in/core-competency/",
+        "quote": "Exothermic Chemistry",
+        "as_of": "2026-11-03 (website)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Core-competency page lists 'Exothermic Chemistry' as a capability; this is a competency, not a stated problem, and the thermal-hazard scale-up difficulty is the record's inference."
+      }
+    },
+    {
+      "problem": "Photochemistry added as a capability for demanding CRAMS projects (company also serves high-performance photography); photochemical steps depend on excited-state behaviour. Inferred; no excited-state difficulty is stated.",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "we extended our capabilities in areas such as photochemistry",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "AR says capabilities were extended in photochemistry, continuous flow, catalysis and fluorination (quote text present, interleaved with column text); it states no excited-state difficulty, so the problem is inferred."
+      }
+    },
+    {
+      "problem": "CTO states reaction optimisation, catalyst systems and impurity control as non-negotiable priorities when moving complex chemistry from concept to pilot to scale; this is a stated priority rather than a stated failure.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "Precision in reaction optimisation, catalyst systems, impurity control, continuous processing,",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR CTO letter (Dr Ringer) states 'Precision in reaction optimisation, catalyst systems, impurity control, continuous processing, and process intensification remains non-negotiable'; it is a stated priority, not a stated failure, as the record itself says."
+      }
+    },
+    {
+      "problem": "Process risk is currently found at scale-up; company is adding predictive modelling and process simulation to see process risk before it reaches the plant floor and to test parameters virtually before using pilot-plant time.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "giving our teams sharper visibility into process risk",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says process simulation/predictive modelling lets teams test parameters virtually before committing pilot-plant time and gives 'sharper visibility into process risk before it materialises on the plant floor'; 'currently found at scale-up' is a mild inference and the risk is process-engineering generic rather than molecule-specific."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Aman Desai",
+      "role": "Promoter and Whole Time Director",
+      "owns": "R&D, pilot plant, production operations, new projects and technical business development; also quoted as lead on the electrolyte-additive contract",
+      "evidence": {
+        "url": "https://aether.co.in/core-management-team/",
+        "quote": "Dr. Aman Desai is a Promoter and Whole Time Director of our Company. He is responsible for our R&D,",
+        "as_of": "2026-11-03 (website)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page says Dr. Aman Desai, Promoter and Whole Time Director, is responsible for R&D, pilot plant, production operations, new projects and technical business development; FY26 AR lists him as Director (Research & Operations) and pv-magazine quotes him on the electrolyte contract."
+      }
+    },
+    {
+      "name": "Dr. James (Jim) W. Ringer",
+      "role": "Chief Technology Officer (CTO)",
+      "owns": "Technology and R&D leadership (CTO since 1 March 2024)",
+      "evidence": {
+        "url": "https://aether.co.in/core-management-team/",
+        "quote": "Aether is thrilled to announce the appointment of Dr. James (Jim) W. Ringer as its new Chief Technology",
+        "as_of": "2026-11-03 (website)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page announces Dr. James (Jim) W. Ringer as CTO from 1 March 2024; FY26 AR (Aug 2026) carries his CTO message, so the role is current."
+      }
+    },
+    {
+      "name": "Ashwin Desai",
+      "role": "Founding Promoter, Managing Director",
+      "owns": "Continuous reaction and flow technology core competency; R&D, pilot plant and production process engineering",
+      "evidence": {
+        "url": "https://aether.co.in/core-management-team/",
+        "quote": "responsible for leading our core competency in continuous reaction and flow technology.",
+        "as_of": "2026-11-03 (website)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page says Ashwin Desai, Founding Promoter and MD, leads the continuous reaction and flow technology competency and focuses on R&D, pilot plant and production process engineering; FY26 AR signed by him as Managing Director (DIN 00038386)."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "CSIR-NCL",
+      "relation": "R&D collaboration and sponsored PhD programme (Board's Report)",
+      "evidence": {
+        "url": "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+        "quote": "Laboratory (NCL, Pune), Institute of Chemical Technology (ICT, erstwhile UDCT, Mumbai), Uka",
+        "as_of": "FY2025-26 Annual Report (published 2026-08)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's Report says the company has associated with NCL Pune, ICT Mumbai, UTU and SVNIT on R&D and runs its own sponsored PhD programmes with these institutes; quote is truncated but supports the claim."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "R&D collaboration and sponsored PhD programme; Managing Director Ashwin Desai and Dr. Aman Desai are ICT alumni per leadership bios",
+      "evidence": {
+        "url": "https://aether.co.in/core-management-team/",
+        "quote": "Chemical Engineering from Institute of Chemical Technology (ICT, formerly University Department of Chemical Technology, UDCT, Mumbai, 1974)",
+        "as_of": "2026-11-03 (website)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Management page shows Ashwin Desai (ICT/UDCT 1974) and Aman Desai (ICT 2005) as ICT alumni; the cited quote covers Ashwin only, but Aman's bio on the same page and the AR Board's Report cover the rest."
+      }
+    }
+  ],
+  "gaps": [
+    "Company website: the domain aether-industries.com in the discovery list is a parked page; the real site is aether.co.in (used here).",
+    "Segments S1, S2, S3 not evidenced and dropped: company makes agrochemical intermediates (12.2% of FY26 revenue) but no stability/degradation-focused actives; no dyes, OLED, photoinitiator or UV absorber products found.",
+    "R&D spend is 'revenues plus capital' combined (INR 862.13 million); revenue vs capex split not stated in the pages read. Technology Absorption annexure (AR p51-52) has no R&D table. R&D % uses consolidated total revenue, not standalone.",
+    "Technical problems are mostly inferred from product and capability statements; no concall or AR statement of a specific barrier, excited-state or stability failure was found. FY2025-26 Q4 and FY2026-27 Q1 earnings-call transcripts (aether.co.in) were fetched and have no mention of battery, stability, impurity, degradation or modelling.",
+    "Patents (Google Patents, Lens.org): Google Patents returned HTTP 503 bot check to an honest-UA request (blocked, not bypassed); Lens not tried. No patent-background evidence collected.",
+    "Battery additive chemistry (which molecules) is undisclosed; only the existence of the contract (Dec 2023) and 'work on battery-related additives' in FY26 AR (p37) are sourced.",
+    "OpenAlex works count not obtained: API returned HTTP 429 (shared daily budget used up). Re-run openalex_company.py after reset (midnight UTC).",
+    "DSIR: FY26 AR (p98) says R&D facilities are DSIR-recognised in-house R&D centres; local dsir_lookup.py (Dec 2017 snapshot) had no confident match for Aether (weak 0.55 to unrelated names), which is expected as recognition postdates 2017.",
+    "R&D headcount is company-wide, not per site: AR p37 says the R&D organisation is approximately 350 scientists and engineers; p28 says 160 scientists and 196 process engineers. A second R&D centre is implied by 'two state-of-the-art R&D Centres' (p38) but a second location is not named; new R&D facility (15 labs, ~120 fume hoods) is being built next to the current one, due by Q2 FY2027-28.",
+    "No evidence found of IISc, CSIR-IICT or IIT ties; co-patents/co-papers not searched (patent sources blocked).",
+    "BSE annual-report PDF (via screener.in link) returned HTTP 403 to the annual_report.py tool and was not retried; the company's own copy on aether.co.in was used.",
+    "AR text is ligature-damaged in extraction (fi/fl dropped), quotes were chosen from clean lines only."
+  ],
+  "sources_tried": [
+    "https://aether.co.in/wp-content/uploads/2026/08/Annual%20Report%20FY%202025-26.pdf",
+    "https://aether.co.in/investor-relations/",
+    "https://aether.co.in/core-management-team/",
+    "https://aether.co.in/core-competency/",
+    "https://aether.co.in/recruitment/",
+    "https://aether.co.in/infrastructure/",
+    "https://www.pv-magazine-india.com/2023/12/19/aether-industries-secures-electrolyte-additive-contract-with-lithium-battery-producer/",
+    "https://www.screener.in/company/AETHER/consolidated/",
+    "https://aether.co.in/wp-content/uploads/2026/05/11.%20Transcript%20of%20the%20Earning%20Call%20-%2021.05.2026.pdf",
+    "https://aether.co.in/wp-content/uploads/2026/08/26.%20Transcript%20of%20the%20Earning%20Call%20-%2007.08.2026.pdf",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py (2017 snapshot)",
+    "patents.google.com (HTTP 503 bot check)",
+    "bseindia.com annual report (HTTP 403)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 3,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 7.3% is computed on consolidated total income (11,810.68 MM), not revenue from operations (7.43%); R&D 862.13 MM and revenue 11,601.41 MM are both consolidated FY2025-26, standalone revenue is 9,401.69 MM.",
+      "Three of five technical_problems (electrolyte stability, exothermic chemistry, photochemistry) are the record's inferences from capabilities, not stated problems; marked unverifiable.",
+      "Computational-chemistry signal sits in an AR section whose narrative says 'In FY 2024-25', so it may be recycled from the prior year; no named computational team or role, status should stay signals_only.",
+      "Battery electrolyte additive claim rests on a Dec 2023 press item; the FY26 AR mentions it only as forward-looking investment.",
+      "Management-page leadership bios are undated, though the FY26 AR (Aug 2026) corroborates all three named roles."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

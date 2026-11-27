@@ -1,0 +1,133 @@
+{
+ "segment": "S4",
+ "window": "2016-01-01/2026-11-03",
+ "method": "Attempted plain, honestly identified fetches (curl with descriptive User-Agent, WebFetch) of Google Patents, Espacenet, WIPO PATENTSCOPE, Lens public search and Justia Patents. All were blocked or returned no result data, so no counts and no patent samples could be obtained. Nothing was estimated.",
+ "blocked_sources": [
+  "Google Patents (patents.google.com): HTTP 503 'Sorry...' automated-access block on both search page and individual patent page (curl and WebFetch)",
+  "Espacenet (worldwide.espacenet.com): HTTP 403",
+  "WIPO PATENTSCOPE (patentscope.wipo.int): HTTP 403 on result page (302 first)",
+  "Lens.org public search: HTTP 200 but only a JS app shell containing captcha/login scaffolding; no result data served to a plain fetch",
+  "Justia Patents (patents.justia.com): HTTP 403 Cloudflare challenge 'Just a moment...'",
+  "Firecrawl search: connected account out of credits",
+  "WebSearch: session search budget exhausted"
+ ],
+ "companies": [
+  {
+   "company_id": "exide-energy-exide-industries-li-ion-cell-arm",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Exide+Energy+(Exide+Industries+group;+Li-ion+cell+arm)&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Exide Energy (Exide Industries group; Li-ion cell arm)"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "evonik-industries-germany",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Evonik&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Evonik",
+    "Evonik Industries AG (Evonik India Pvt. Ltd.)"
+   ],
+   "ambiguity": "Evonik files very large numbers of patents across all segments; an assignee-only count would need CPC filtering (H01M 10/05x) which could not be run.",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "anupam-rasayan",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Anupam+Rasayan+India&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Anupam Rasayan India",
+    "Anupam Rasayan India Ltd",
+    "Anupam Rasayan India Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "balaji-amines",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Balaji+Amines+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Balaji Amines Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "syensqo-belgium",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Syensqo+(Solvay+spin-off)&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Syensqo (Solvay spin-off)",
+    "Syensqo Specialties India Private Limited (SSIPL)",
+    "Syensqo (formerly Solvay specialty business)"
+   ],
+   "ambiguity": "Syensqo is a 2023 spin-off of Solvay; pre-2023 filings are under Solvay SA / Solvay Specialty Polymers, which would need separate variants and were not queried.",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "neogen-chemicals-incl-subsidiary-neogen-ionics",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Neogen+Chemicals+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Neogen Chemicals Limited",
+    "Neogen Ionics Limited"
+   ],
+   "ambiguity": "Name 'Neogen' is shared with unrelated Neogen Corp (food safety, US); exact-name matching required.",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "acutaas-chemicals-formerly-ami-organics",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Acutaas+Chemicals+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Acutaas Chemicals Limited",
+    "Ami Organics Limited"
+   ],
+   "ambiguity": "Renamed from Ami Organics; both names needed.",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "gfcl-ev-products-gujarat-fluorochemicals",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=GFCL+EV+Products+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "GFCL EV Products Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "aether-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Aether+Industries+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Aether Industries Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  },
+  {
+   "company_id": "tatva-chintan-pharma-chem",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Tatva+Chintan+Pharma+Chem+Limited&after=filing:20160101&before=filing:20261103",
+   "assignee_variants": [
+    "Tatva Chintan Pharma Chem Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtained: all legitimate public patent sources blocked automated access (see blocked_sources). The query_url shown is the intended query, not one that returned results."
+  }
+ ]
+}

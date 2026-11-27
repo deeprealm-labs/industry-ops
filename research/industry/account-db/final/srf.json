@@ -1,0 +1,357 @@
+{
+  "company_id": "srf",
+  "canonical_name": "SRF Limited",
+  "legal_entity": "SRF Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "503806",
+    "nse_symbol": "SRF",
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Fluorinated agro intermediates (trifluoro -CF3, difluoro -CHF2, chlorodifluoro products)",
+        "Intermediates for new agrochemical Active Ingredients (contract synthesis and manufacturing)",
+        "Ethyl-4,4,4-trifluoroacetoacetate, trifluoroacetic acid, 2,3,5,6-tetrafluorobenzyl alcohol (listed products)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.srf.com/business-solutions/specialty-chemicals",
+          "quote": "Our expertise spans development, contract synthesis, and manufacturing of advanced intermediates-specifically tailored for Agro, Pharma, Electronics, Battery Chemicals, and Specialty Performance Applications.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+          }
+        },
+        {
+          "url": "https://www.srf.com/r-and-d-and-innovation",
+          "quote": "Its key focus is on the development of intermediates for new Active Ingredients (AI) in pharmaceutical and agrochemical industries and new-generation refrigerants.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+          }
+        },
+        {
+          "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+          "quote": "We launched one new Active Ingredient (AI), three new Agro and one new Pharma product",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Fluorinated pharma intermediates and active-ingredient intermediates (process design, scale-up, commercialisation)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+          "quote": "CTG's R&D efforts are centred on high-value products, particularly strategic intermediates supporting agrochemical and pharmaceutical applications.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+          }
+        },
+        {
+          "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+          "quote": "Operating from Bhiwadi and Gurugram, CTG focusses on advancing capabilities in process design, scale-up, and commercialisation across complex chemistries.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 15786.51,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155714_05052026224132_iXBRL_WEB.html",
+      "quote": "Revenue from operations 4,61,517.00 15,78,651.00",
+      "as_of": "Audited results for year ended 31-03-2026, board approved 05-05-2026"
+    },
+    "note": "Consolidated revenue from operations, year ended 31 Mar 2026, from NSE integrated filing (Ind-AS, amounts in Lakhs: 15,78,651 lakh = Rs 15,786.51 crore; second column is year-to-date). Annual-report microsite states Rs 15,787 crore. Standalone turnover per BRSR: Rs 12,420.51 crore. Group revenue spans chemicals, films, textiles; Chemicals Business is about 49% of FY26 revenue per Screener (third-party, not used as a value).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "NSE iXBRL filing (audited, Consolidated, year 01-04-2025 to 31-03-2026, rounding in Lakhs) shows Revenue from operations 15,78,651.00 lakh = 15,786.51 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 165,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.srf.com/annual-report-2025-26/",
+      "quote": "₹165 crore R&D spends",
+      "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+    },
+    "note": "Company-stated headline figure in the FY2025-26 annual report microsite (Intellectual Capital highlight, all businesses combined). The Board's Report Technology Absorption annexure could not be fetched, so standalone vs consolidated and revenue vs capex split are unverified. Prior session value was 165.09 crore (1.05% of consolidated revenue); the extra decimals are unverified here. If the figure is rounded from 165.09, it is 1.05% of consolidated revenue and 1.33% of standalone turnover.",
+    "verification": {
+      "verdict": "unverifiable",
+      "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked. Search found no secondary source for 165 crore (a Motilal Oswal note puts FY25 R&D at ~1.5b INR); basis (revenue vs capex, standalone vs consolidated) is also unspecified in the record."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Chemicals Technology Group (CTG) R&D facility, Bhiwadi",
+      "city": "Bhiwadi",
+      "state": "Rajasthan",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "Operating from Bhiwadi and Gurugram, CTG focusses on advancing capabilities in process design, scale-up, and commercialisation across complex chemistries.",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    },
+    {
+      "site": "Chemicals Technology Group (CTG) R&D facility, Gurugram",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.srf.com/r-and-d-and-innovation",
+        "quote": "R&D facilities at Bhiwadi & Gurugram; and pilot plant facilities, CTG is persistently working towards improving SRF’s capabilities of process development, scale-up and commercialisation",
+        "as_of": "Company website, retrieved 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    },
+    {
+      "site": "Performance Films & Foil R&D centre, Indore",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "Our state-of-the-art R&D centre, located at our facility in Indore, is a cornerstone of this innovation journey.",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    },
+    {
+      "site": "Technical Textiles R&D facility, Manali",
+      "city": "Manali (Chennai)",
+      "state": "Tamil Nadu",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "We have a dedicated R&D facility at our Technical Textiles Business manufacturing location in Manali, near Chennai.",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "Capabilities Digital & Data-Driven R&D Highly skilled R&D professionals Strong product funnel Cutting-edge solutions Collaborative Ecosystem State-of-the-art facilities",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked. Also a 'none_found' claim, which a single website page cannot establish."
+        }
+      },
+      {
+        "kind": "job_posting",
+        "url": "https://career.srf.com/Joblisting",
+        "quote": "Research Scientist I Age: 32 - 40 Years Qualification: M.Sc, Phd/ Doctorate, B.Sc R&D Bhiwadi",
+        "as_of": "Company careers page, retrieved 2026-11-03 (11 listings, none for computational or modelling roles)",
+        "verification": {
+          "verdict": "unverifiable",
+          "note": "career.srf.com/Joblisting returns an Angular SPA shell (HTTP 200) with no job listings in static HTML, so the Research Scientist I quote cannot be checked; absence of computational-chemist postings is a negative claim not established by one listing."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'SRF Limited' and 'SRF Ltd' (no company institution id found, so works count not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=SRF+Limited&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "SRF Limited | SRF Ltd | SRF (whole word)",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero rows is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "No named computational chemistry team, role, software or job posting found on first-party pages checked. The annual report lists 'Digital & Data-Driven R&D' as a capability heading but gives no detail. Annual report Board's Report and concall transcripts could not be fetched, so a modelling-software mention there is not ruled out."
+  },
+  "technical_problems": [
+    {
+      "problem": "Fluorination chemistry run under extreme conditions (about 60 bar, up to 1000 C, down to -90 C): reaction energetics, selectivity and stability of fluorinated intermediates are central to route design (inferred from the capability the company advertises, not an admitted difficulty).",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "We are among the few global players with a comprehensive portfolio of fluorination capabilities.",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked. The problem is an inference, not stated by the company, as the record itself labels it."
+      }
+    },
+    {
+      "problem": "High attrition from development to commercialisation of new intermediates (over 50 molecules in development, over 35 in scale-up, about half commercialised), implying route and process-feasibility risk where early barrier or stability prediction could prune candidates.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/intellectual-capital.html",
+        "quote": "During the year, more than 50 molecules progressed through development stages, over 35 entered scale-up, and around half were commercialised across multipurpose and dedicated facilities.",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked. The problem is an inference, not stated by the company, as the record itself labels it."
+      }
+    },
+    {
+      "problem": "CTG says its pipeline technologies are increasingly complex in nature, a company statement that process chemistry difficulty is rising (no specific technical failure mode named).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.srf.com/about-us/leadership-team",
+        "quote": "some of the technologies that we are now working on are of an extremely complex nature and will ensure that we keep building on the distance between our competitors and us",
+        "as_of": "Company website, retrieved 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked. Quote is generic complexity language rather than a named chemistry failure mode."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Ashish Bharat Ram",
+      "role": "Chairman and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.srf.com/annual-report-2025-26/",
+        "quote": "Ashish Bharat Ram Chairman and Managing Director SRF Limited",
+        "as_of": "FY2025-26 Annual Report (published 2026-06-06)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    },
+    {
+      "name": "Sanjay Rao",
+      "role": "Chief Information Officer (also heads the Shared Services Centre)",
+      "owns": "IT, digitalisation and information security (not chemistry R&D)",
+      "evidence": {
+        "url": "https://www.srf.com/about-us/leadership-team",
+        "quote": "Sanjay Rao also heads the Shared Services Centre (SSC) for SRF, which currently provides financial services to the Indian businesses.",
+        "as_of": "Company website, retrieved 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Alumnus in leadership bio: head of Fluorochemicals Business (first name Prashant only on the fetched page) is a chemical engineer from University of Roorkee (IIT-R)",
+      "evidence": {
+        "url": "https://www.srf.com/about-us/leadership-team",
+        "quote": "A chemical engineer from the University of Roorkee (currently known as IIT-R), Prashant also took it upon himself to complete his PGCBM from XLRI Jamshedpur while working with SRF.",
+        "as_of": "Company website, retrieved 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "Alumnus in leadership bio: CIO Sanjay Rao holds a chemical engineering degree from IIT-BHU",
+      "evidence": {
+        "url": "https://www.srf.com/about-us/leadership-team",
+        "quote": "Sanjay Rao completed his schooling from Apeejay School, New Delhi and earned a degree in Chemical Engineering from IIT-BHU.",
+        "as_of": "Company website, retrieved 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Source host www.srf.com fails TLS verification from this environment (incomplete certificate chain, curl exit 60 and WebFetch 'unable to verify the first certificate'); not bypassed, quote could not be checked."
+      }
+    }
+  ],
+  "gaps": [
+    "Board's Report Technology Absorption annexure and Notes to accounts not read: bseindia.com annual-report PDF returned HTTP 403 (blocked, not worked around); srf.com has an incomplete TLS certificate chain so annual_report.py/curl cannot fetch it (verification not bypassed); a third-party page fetcher could read srf.com HTML pages but reported 'target_unreachable' for every srf.com PDF (Board's Report, MD&A, full AR, concall transcripts).",
+    "R&D spend Rs 165 crore is the company's headline figure from the annual-report microsite; basis (standalone vs consolidated) and revenue-vs-capex split unverified. pct_of_revenue left null for that reason.",
+    "BRSR (NSE filing, fetched) shows standalone turnover Rs 12,420.51 crore and R&D share of environmental/social technology investment as nil for FY2025-26; it gives no R&D amount.",
+    "Prior-seed note '521 patents filed' not verified as stated: the company R&D page says 'filed over 500 patent applications to date' and 'granted more than 150 patents', while the FY26 annual report says 40 filed and 5 secured in FY26, 'bringing the total patent count to 156'. Patent activity in our wedge (photoinitiators, dyes, electrolytes, agro stability) not analysed; no Lens.org/Google Patents search done this session.",
+    "Web search budget was exhausted mid-task: no concall-transcript, regulatory/registration, patent-background or press search was done, so technical problems are limited to three weak inferences from the annual report and website; no problem is an explicit admitted failure of the company's chemistry.",
+    "Named people: leadership page text returned first names only for the CTG/Specialty Chemicals head (Anurag), Fluorochemicals head (Prashant), CFO (Samir) and others; surnames and exact titles not shown in the fetched text, so they are not recorded (never guessed). No named head of R&D, analytical, computational or digital R&D found. Ashish Bharat Ram is included only as Chairman and MD.",
+    "Segments: S4 (battery chemicals) and S2/S1 not evidenced beyond a generic 'Battery Chemicals' / 'Electronics' target-application mention on the specialty chemicals page; dropped. SRF supplies intermediates (not final actives) to agro/pharma innovators, so the S3 fit is as a contract-manufacturer of fluorinated agro intermediates; its stability/degradation problems are largely the customers'.",
+    "R&D site headcount not stated per site; CTG total is 'over 500 professionals' (all CTG sites combined, annual report) and the annual report highlights '500+ Strong R&D workforce'.",
+    "DSIR directory (Dec 2017 snapshot, local dsir_lookup.py, source cdnbbsr.s3waas.gov.in PDF): SRF Ltd. recognition no. TU/IV-RD/640, valid upto 31.03.2020, R&D locations include Jiwana (Tijara, Alwar, Rajasthan), Manali Chennai, CTG Gurugram, SEZ Indore Pithampur. Historical only, not current recognition.",
+    "Trusted-node links: only alumni mentions (IIT-R, IIT-BHU) in leadership bios; no co-patent, co-paper or MoU with CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT found.",
+    "Computational capability: OpenAlex has no company institution for SRF (0 results), researcher snapshot has 0 rows, careers page shows no computational roles; status none_found, not proof of absence."
+  ],
+  "sources_tried": [
+    "https://www.srf.com/business-solutions/specialty-chemicals (fetched via page fetcher)",
+    "https://www.srf.com/investor-relations/investor-overview (headline revenue Rs 15,894 crore, likely total income)",
+    "https://www.srf.com/annual-report-2025-26/ and intellectual-capital.html, financial-capital.html",
+    "https://www.srf.com/r-and-d-and-innovation",
+    "https://www.srf.com/about-us/leadership-team",
+    "https://career.srf.com/Joblisting",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155714_05052026224132_iXBRL_WEB.html (FY26 audited results, fetched)",
+    "https://nsearchives.nseindia.com/corporate/ekta_maheshwari_06062026135325_BRSRF.pdf (BRSR FY2025-26, fetched)",
+    "https://www.screener.in/company/SRF/ (third party, used only for document links and cross-check)",
+    "bseindia.com annual report PDF 73315503806.pdf (HTTP 403 blocked)",
+    "srf.com annual report/Board's report/MD&A/concall PDFs (TLS chain incomplete; page fetcher target_unreachable)",
+    "tools: researcher_db.py, openalex_company.py, dsir_lookup.py, annual_report.py fetch-url",
+    "Firecrawl (credits exhausted), WebSearch (budget exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"SRF\",\"scrip\":\"503806\",\"rev_cr\":15787,\"rev_basis\":\"consolidated\",\"rd_cr\":165.09,\"rd_pct\":1.05,\"fy\":\"FY2026\",\"note\":\"521 patents filed\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 1,
+      "refuted": 0,
+      "unverifiable": 19,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Only revenue (15,786.51 crore, consolidated FY2025-26) could be verified; srf.com has a broken TLS chain so R&D spend (165 crore), segments, sites, problems and people are unverified",
+      "R&D spend 165 crore has no stated basis (revenue vs capex, consolidated vs standalone) and no secondary corroboration",
+      "Named people are CMD and CIO only; CIO Sanjay Rao does not own chemistry R&D, and no R&D head is named",
+      "Computational chemistry 'none_found' rests on one website page and an unrenderable JS job board",
+      "technical_problems are mostly inferred from product, not admitted by the company"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

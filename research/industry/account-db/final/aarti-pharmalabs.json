@@ -1,0 +1,360 @@
+{
+  "company_id": "aarti-pharmalabs",
+  "canonical_name": "Aarti Pharmalabs Limited",
+  "legal_entity": "Aarti Pharmalabs Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": "L24100GJ2019PLC110964",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs (incl. corticosteroid and oncology APIs)",
+        "regulatory starting materials and intermediates",
+        "xanthine derivatives (caffeine, theophylline, etofylline, aminophylline)",
+        "small-molecule CDMO/CMO",
+        "peptides and oligonucleotides (TIDES)",
+        "HPAPIs and payload-linker conjugates",
+        "asymmetric synthesis, hydrogenation, organometallic, cyanation, flow chemistry"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.aartipharmalabs.com/facilities/",
+          "quote": "This R&D centre supports the CDMO projects of innovator pharma and biotechnology companies",
+          "as_of": "website page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on facilities page; site also describes APL as a leading Indian manufacturer with API, caffeine/xanthine, TIDES, HPAPI, flow chemistry offerings, so the company makes (not distributes) these."
+          }
+        },
+        {
+          "url": "https://www.aartipharmalabs.com/r-and-d/",
+          "quote": "Expertise in developing stereoselective synthetic routes to generate chiral molecules with high enantioselectivity and diastereoselectivity, supporting the efficient development of complex pharmaceutical compounds.",
+          "as_of": "website page fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on r-and-d page and supports the asymmetric synthesis item; r-and-d page also lists hydrogenation, organometallic, cyanation, flow chemistry, HPAPI and TIDES (peptides/oligos)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1819.4,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+      "quote": "During FY 2025-26, the Company reported consolidated operational revenue of `18,194 million.",
+      "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07)"
+    },
+    "note": "Source states INR 18,194 million (= INR 1,819.4 crore); consolidated statement of P&L shows Revenue from Operations 1,81,944.25 lakh (p248). Not comparable with FY2024-25 (2,11,507.45 lakh) because Ganesh Polychem Limited became an equity-accounted JV from 1 April 2025. Standalone revenue from operations FY2025-26 is 1,79,755.17 lakh (INR 1,797.55 crore), p172/p223.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY2025-26 MD&A states consolidated operational revenue of Rs 18,194 million (= 1,819.4 crore); consolidated income from operations 1,81,944 lakh matches; not comparable to FY25 due to Ganesh Polychem JV deconsolidation."
+    }
+  },
+  "rd_spend": {
+    "value": 82.39,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+      "quote": "Recurring Expenditure (see note No 32) 3,285.16 3,283.21 Capital expenditure (a) Tangible Assets (see note No 4) 1,060.23 493.94 (b) Intangible Assets (see note No 4) 3,893.80 4,184.10 Total 8,239.19 7,961.25",
+      "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07); Note 37 to standalone financial statements, INR lakh"
+    },
+    "note": "Standalone Note 37, INR lakh: recurring (revenue) R&D 3,285.16 (INR 32.85 crore, about 1.83% of standalone revenue from operations 1,79,755.17 lakh) + capex tangible 1,060.23 + capex intangible (capitalised R&D) 3,893.80 = total 8,239.19 lakh (INR 82.39 crore, about 4.58% of standalone revenue). The Directors' Report Technology Absorption annexure shows 'Revenue (Intangible)' 3,893.80 + 'Capital (incl. of WIP)' 1,060.23 = 4,954.03 lakh, which excludes the 3,285.16 recurring spend. The Annual Report corporate overview separately headlines 'R&D Spend 65 Crores' and '7.4% of API, Intermediates, and CDMO sales' without a reconciliation to Note 37; basis of that figure unknown. pct_of_revenue left null because revenue basis (consolidated) differs from R&D basis (standalone). Consolidated Note 37 also exists (p302) but was not read.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Standalone Note 37 (Rs lakh) total 8,239.19 = recurring 3,285.16 + tangible capex 1,060.23 + intangible capex 3,893.80, so 82.39 crore is correct arithmetic but includes capex; recurring revenue R&D is only 32.85 crore, the AR headline says Rs 65 Crores, and Directors' Report table shows 4,954.03 lakh."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Nerul R&D centre (CDMO)",
+      "city": "Nerul, Navi Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/facilities/",
+        "quote": "Our R&D centres are located in Nerul (Navi Mumbai), Dombivli (Mumbai), and Vapi (Gujarat).",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Facilities page lists R&D centres in Nerul (Navi Mumbai), Dombivli (Mumbai) and Vapi (Gujarat) verbatim; note r-and-d page says 'two' facilities while facilities page and AR say three."
+      }
+    },
+    {
+      "site": "Dombivli R&D centre (Unit-I)",
+      "city": "Dombivli, Mumbai",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/facilities/",
+        "quote": "Our R&D centres are located in Nerul (Navi Mumbai), Dombivli (Mumbai), and Vapi (Gujarat).",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same verbatim quote on facilities page lists Dombivli (Mumbai); 'Unit-I' label not in quote but plausible."
+      }
+    },
+    {
+      "site": "Vapi R&D centre",
+      "city": "Vapi",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/facilities/",
+        "quote": "Our R&D centres are located in Nerul (Navi Mumbai), Dombivli (Mumbai), and Vapi (Gujarat).",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same verbatim quote lists Vapi (Gujarat); AR also gives a Vapi GIDC R&D centre address."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Aarti Pharmalabs' (0 institutions found, so no works query was possible); intended works query: density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Aarti+Pharmalabs&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Aarti Pharmalabs | Aarti Industries (substring)",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero rows is not evidence of absence (snapshot is academic-biased)."
+    },
+    "note": "No computational chemist, modelling software or cheminformatics role found in the FY2025-26 annual report text (searched for computational, in silico, molecular model, quantum, DFT, cheminformatics, machine learning) or on the company R&D and job-openings pages (no such roles listed). The annual report mentions 'AI-enabled process optimisation' only in sector commentary, not as a company capability. Absence of evidence only; company may use unpublished tools."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermal and reaction hazard of process chemistry (decomposition/exotherm risk) must be screened for every process; internal lab ran 468 thermal screening and 132 reaction calorimetry trials in FY2025-26",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+        "quote": "APL maintains a centralised Process Safety Laboratory utilising sophisticated technologies like Thermal Screening Units (TSu) and Reaction Calorimeter (RC1mx).",
+        "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR text on the centralised Process Safety Laboratory (TSu, RC1mx) and 468 TSu analyses / 132 RC1mx trials in FY2025-26 confirmed; thermal/exotherm hazard is a technical chemistry issue but the problem wording is inferred, not company-stated."
+      }
+    },
+    {
+      "problem": "Safe handling and scale-up of organolithium, Grignard and cryogenic reactions involving highly reactive intermediates",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/r-and-d/",
+        "quote": "Our expertise covers reaction optimization, heat-transfer considerations, reagent addition strategies, and safe handling of highly reactive intermediates.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim on r-and-d page under Cryogenic Reactions alongside Grignard/organolithium listings; this is a stated capability so the 'problem' framing is inferred."
+      }
+    },
+    {
+      "problem": "Stereocontrol (enantio- and diastereoselectivity) in asymmetric synthesis, hydrogenation and chiral catalysis for complex APIs; selectivity is set by competing transition-state barriers",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/r-and-d/",
+        "quote": "Expertise in developing stereoselective synthetic routes to generate chiral molecules with high enantioselectivity and diastereoselectivity, supporting the efficient development of complex pharmaceutical compounds.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim on r-and-d page; it describes a capability, so stereocontrol as a stuck problem and the transition-state-barrier framing are the researcher's inference, not company-stated."
+      }
+    },
+    {
+      "problem": "Company states lab-to-plant scale-up is where complex molecules succeed or fail and its R&D exists to solve complex process challenges",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+        "quote": "Our three R&D centres bridge the critical gap between laboratory chemistry and plant-scale production, the point at which most complex molecules succeed or fail.",
+        "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 'Translating Science into Scalable Solutions' text says R&D centres bridge lab to plant scale, 'the point at which most complex molecules succeed or fail', and solve complex process challenges; this is marketing prose, only loosely a specific chemistry problem."
+      }
+    },
+    {
+      "problem": "Exploring photocatalysis (light-driven, excited-state reactivity) and electrochemistry as new routes; no difficulty stated, this is an exploratory area adjacent to the excited-state wedge",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/r-and-d/",
+        "quote": "Exploring light-driven chemical transformations to enable novel reaction pathways and efficient synthesis of complex molecules.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is verbatim on r-and-d page but only says photocatalysis is being explored as a future area; no difficulty or problem is stated or implied, so it should not be listed as a technical problem (at most an adjacency signal)."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. BS Patravale",
+      "role": "R&D/ President",
+      "owns": "R&D function (process development across the three R&D centres)",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+        "quote": "1 Dr. BS Patravale R&D/ President",
+        "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07); Corporate Governance Report, Particulars of Senior Management"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 (Aug 2026) senior management table lists Dr. BS Patravale, R&D/ President."
+      }
+    },
+    {
+      "name": "Shri Mayur Jasani",
+      "role": "General Manager/ Quality Assurance / Quality Control",
+      "owns": "Quality assurance and quality control",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+        "quote": "4 Shri Mayur Jasani General Manager/ Quality Assurance / Quality Control",
+        "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07); Corporate Governance Report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR senior management table lists Shri Mayur Jasani, General Manager/ Quality Assurance / Quality Control; AR is recent."
+      }
+    },
+    {
+      "name": "Dr. S. Subramanian",
+      "role": "Regulatory Affairs/ Sr. General Manager",
+      "owns": "Regulatory affairs",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+        "quote": "6 Dr. S. Subramanian Regulatory Affairs/ Sr. General Manager",
+        "as_of": "FY2025-26 (Annual Report 2025-26, Directors' Report dated 2026-08-07); Corporate Governance Report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR senior management table lists Dr. S. Subramanian, Regulatory Affairs/ Sr. General Manager."
+      }
+    },
+    {
+      "name": "Narendra Salvi",
+      "role": "Managing Director",
+      "owns": "Operations, projects and quality",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/leadership/",
+        "quote": "Narendra Salvi is vastly experienced in the chemicals and pharma industry with an experience spanning over three decades. He is presently leading the operations, projects and quality.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Narendra Salvi as Managing Director with the quoted bio; AR corporate info also lists Shri Narendra J. Salvi as Managing Director (company has two MDs, Rashesh Gogri is Vice Chairperson and MD)."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in leadership bio (Independent Director Vilas Gaikar, PhD Chemical Engineering, ICT, 190+ publications)",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/leadership/",
+        "quote": "Vilas Gaikar holds a Ph.D. degree in Chemical Engineering from Institute of Chemical Technology (ICT) [formerly known as University Department of Chemical Technology].",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Vilas Gaikar, Independent Director, with Ph.D. in Chemical Engineering from ICT (formerly UDCT) and 190+ publications."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in leadership bio (Non-executive Director Parimal Desai, chemical engineer, UDCT)",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/leadership/",
+        "quote": "A chemical engineer from UDCT, Mumbai, Parimal Desai has more than 34 years of experience in development and project implementation in the chemical and pharma industry.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Parimal Desai, Non-executive Director, as chemical engineer from UDCT Mumbai with 34+ years experience."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in leadership bio (Chairman Emeritus and founder of Aarti group, UDCT Distinguished Alumnus Award 1995)",
+      "evidence": {
+        "url": "https://www.aartipharmalabs.com/leadership/",
+        "quote": "Shri Chandrakant V. Gogri had been awarded the prestigious “Distinguished Alumnus Award” from UDCT (UICT) in the year 1995 for his excellent performance as an Entrepreneur in the Chemical Industry.",
+        "as_of": "website page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page quote verbatim: Chandrakant V. Gogri, Chairman Emeritus, UDCT Distinguished Alumnus Award 1995; the page does not say he studied at UDCT, only that he received the alumni award."
+      }
+    }
+  ],
+  "gaps": [
+    "Patents (company's own, 63 filed / 29 granted per annual report) not searched in this run (WebSearch budget exhausted; Lens/Google Patents not fetched), so no inferred_from_patent problems and no CSIR-NCL/IIT co-patent check.",
+    "NSE/BSE symbols and exchange not recorded: no fetched source gave them (CIN from company website only).",
+    "No named heads of analytical development, process safety lab, or site heads of the three R&D centres found in filings or website; R&D head Dr. BS Patravale (President) only listed in the Corporate Governance Report senior-management table. Headcount per R&D centre not stated (company-wide: 122 R&D process scientists and 21 PhDs per annual report; website says 200+ process and analytical scientists).",
+    "R&D spend headline 'INR 65 Crores' (corporate overview p14) does not reconcile with Note 37 (INR 82.39 crore incl. capex; INR 32.85 crore recurring); consolidated R&D (Note 37 p302) not read.",
+    "No company-stated technical difficulties (concall transcripts, regulatory documents, product-quality incidents) were reviewed; problems recorded are mostly inferred from product/process descriptions and are weak signals.",
+    "DSIR directory (Dec 2017 snapshot) has no match for Aarti Pharmalabs (weak match to Aarti Drugs Ltd. only); absence from a 2017 list is not evidence of no recognition; current DSIR site blocked (HTTP 403).",
+    "Company /investors/ URL returned HTTP 403 to plain request; annual report taken from /annual-reports/ page link instead.",
+    "Computational capability: only absence-of-evidence from annual report, R&D page and job-openings page; OpenAlex has no institution record for the company; researcher_db 0 rows."
+  ],
+  "sources_tried": [
+    "https://www.aartipharmalabs.com/facilities/",
+    "https://www.aartipharmalabs.com/r-and-d/",
+    "https://www.aartipharmalabs.com/leadership/",
+    "https://www.aartipharmalabs.com/annual-reports/",
+    "https://www.aartipharmalabs.com/job-openings/",
+    "https://www.aartipharmalabs.com/wp-content/uploads/2026/09/annual-report-fy-2025-26-1.pdf",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "WebSearch (budget exhausted, no results)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 18,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "rd_spend 82.39 crore is the standalone Note 37 total including capex (tangible + capitalised intangible); recurring revenue R&D is 32.85 crore; the AR headline figure is Rs 65 crore and the Directors' Report table gives 49.54 crore, so R&D figures are not reconciled",
+      "revenue is consolidated (1,819.4 crore) while R&D is standalone; FY26 consolidated not comparable to FY25 (Ganesh Polychem JV)",
+      "technical_problems[4] (photocatalysis) is an exploratory area, not a stated problem; refuted as a problem",
+      "most technical_problems are capabilities marketing text with problem framing inferred by the researcher",
+      "Company is a pharma API/CDMO player, no direct dyes/photoinitiator/electrolyte exposure; wedge fit is process chemistry only"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

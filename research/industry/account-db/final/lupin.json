@@ -1,0 +1,296 @@
+{
+  "company_id": "lupin",
+  "canonical_name": "Lupin Limited",
+  "legal_entity": "Lupin Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs (tuberculosis, cephalosporins, select anti-infectives)",
+        "complex drug substances, peptides and GLP-1 intermediates (Lupin Manufacturing Solutions CDMO)",
+        "high-potency oncology APIs",
+        "new chemical entities (oncology, immunology, metabolic)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.lupin.com/integrated-report-2026/business-review.html",
+          "quote": "Lupin Manufacturing Solutions (LMS) extends our API and manufacturing capabilities into a dedicated, independent Contract Development and Manufacturing Organization (CDMO) platform.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Business-review page says LMS is an API-based CDMO subsidiary (est. 2023), so Lupin itself makes APIs/drug substances."
+          }
+        },
+        {
+          "url": "https://www.lupin.com/integrated-report-2026/business-review.html",
+          "quote": "We also diversified into peptides and GLP-1 intermediates and commissioned an oncology-focused manufacturing facility at Visakhapatnam, strengthening capabilities in high-potency APIs.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim; supports peptides, GLP-1 intermediates and high-potency API oncology facility at Visakhapatnam."
+          }
+        },
+        {
+          "url": "https://www.lupin.com/about-us/our-science",
+          "quote": "Our globally spread R&D centers and team of scientists bring deep domain knowledge across complex generics, specialty formulations, active pharmaceutical ingredients (API) and novel therapies.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found verbatim on our-science page; supports API R&D but is generic; TB/cephalosporin API sales confirmed separately in business-review, NCE claim is only loosely supported by 'novel therapies'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 27958.03,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.lupin.com/integrated-report-2026/img/reports/boards-report.pdf",
+      "quote": "On a consolidated basis, revenue from operations for FY26 was ₹ 279,580.3 million, higher by 23.1% over FY25.",
+      "as_of": "FY2025-26 (year ended 31 March 2026; Board's Report dated 7 May 2026)"
+    },
+    "note": "Source states INR 279,580.3 million; converted only by unit (million to crore, divide by 10). Standalone sales FY26 INR 190,444.2 million (Board's Report financial results table). Company is whole-pharma; S5 (API/CDMO) is a small share and its revenue is not separately extracted here.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report states consolidated revenue from operations FY26 Rs 279,580.3 million = 27,958.03 crore; matches."
+    }
+  },
+  "rd_spend": {
+    "value": 2063.1,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 7.5,
+    "evidence": {
+      "url": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html",
+      "quote": "In FY26, we invested INR 20,631 Mn in R&D, representing 7.5% of total sales, reinforcing our long-term commitment to innovation and portfolio expansion.",
+      "as_of": "FY2025-26 (Integrated Report 2025-26)"
+    },
+    "note": "Source states INR 20,631 Mn (converted by unit only). Basis presumed consolidated (7.5% of total sales; not labelled consolidated in the sentence); whether capex is included is not stated. Statutory Technology Absorption annexure (standalone Lupin Limited, Board's Report) reports a lower figure: Capital INR 515.7 million + Recurring excluding depreciation INR 11,468.1 million = Total INR 11,983.8 million (INR 1,198.38 crore), which is about 6.3% of standalone sales of INR 190,444.2 million. The company-wide figure includes biosimilar, inhalation, injectable and NCE R&D, so API/process-chemistry R&D is a minor part; the annexure also notes API R&D business in India was transferred to subsidiary Lupin Manufacturing Solutions Limited during the year.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Integrated report states INR 20,631 Mn (2,063.1 crore) R&D, 7.5% of total sales; 7.5% matches R&D / consolidated Sales (274,875.4 mn), not the revenue-from-operations denominator (7.38%); note Board's report shows only Rs 11,983.8 mn R&D (capital 515.7 + recurring 11,468.1), likely standalone, so the two sources differ in basis."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Lupin Research Park",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.lupin.com/integrated-report-2026/img/reports/boards-report.pdf",
+        "quote": "Lupin Research Park, Pune:",
+        "as_of": "FY2025-26 (Board's Report, Conservation of Energy annexure)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "'Lupin Research Park, Pune:' appears in the Board's report, but only as a heading in the energy-conservation section; it supports the site name and location and not an R&D function or headcount."
+      }
+    },
+    {
+      "site": "Lupin Manufacturing Solutions R&D center",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.lupin.com/integrated-report-2026/business-review.html",
+        "quote": "Our manufacturing footprint includes facilities at Dabhasa and Visakhapatnam, complemented by an R&D center in Pune, providing strong technical depth and development capabilities across APIs and complex drug substances.",
+        "as_of": "FY2025-26 (Integrated Report 2025-26)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Business-review page quote found verbatim: LMS has an R&D center in Pune for APIs and complex drug substances."
+      }
+    },
+    {
+      "site": "Lupin Bioresearch Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.lupin.com/lupin-bioresearch-center-receives-zero-observations-from-u-s-fda-after-successful-inspection-and-assessment",
+        "quote": "has completed an onsite clinical inspection from November 3 to November 6, 2025, at its Bioresearch Centre in Pune that concluded with zero 483 observations.",
+        "as_of": "2025-11-08 press release"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Lupin press release (Nov 2025) confirms US FDA inspection of the Bioresearch Centre in Pune; it is a clinical/bioanalytical site, not a chemistry R&D lab."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://lupin.com/about-us/our-science/research-and-development",
+        "quote": "We are embedding advanced data analytics and artificial intelligence across our drug discovery and development lifecycle to drive smarter decisions, shorten timelines, and unlock new scientific insights.",
+        "as_of": "2026-11-03 (page fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found on R&D page; it is generic AI/data-analytics language and does not show an in-house computational chemistry team, so 'unknown' is appropriate."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institutions I21675474 Lupin Pharmaceuticals (India): 6 works; I4210121222 Lupin Pharmaceuticals (US): 5 works)",
+      "n_works_5y": 6,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI21675474%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Lupin (substring)",
+      "n_matches": 1,
+      "note": "1 row, a false positive (Dumlupinar University); 0 comp-chem rows. Snapshot is academic-biased, so not evidence of absence."
+    },
+    "note": "No named computational-chemistry team, role or modelling software found. The OpenAlex hits are bioanalytical, biosimilar and biology papers, not computational chemistry. Public job postings were not checked (web search budget exhausted), so status is unknown rather than none_found. Lupin states enterprise AI/GenAI use across research but nothing chemistry-specific."
+  },
+  "technical_problems": [
+    {
+      "problem": "Nitrosamine drug-substance-related impurity (N-nitroso-quinapril) formed above the FDA acceptable intake limit in quinapril tablets, forcing a recall of four lots; an impurity-formation and stability problem of the API in the dosage form.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.aarp.org/health/conditions-treatments/info-2022/quinapril-blood-pressure-medication-recall.html",
+        "quote": "Lupin Pharmaceuticals has recalled four lots of the blood pressure medication Quinapril after detection of the cancer-causing impurity nitrosamine above the acceptable daily intake level set by the Food and Drug Administration (FDA).",
+        "as_of": "2022-12-22 (secondary news report of FDA-posted recall; primary FDA notice not fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AARP (published 22 Dec 2022) states Lupin recalled four quinapril lots for N-nitroso-quinapril above FDA acceptable intake; this is a real chemistry impurity problem but dated (2022), and 'formed/stability' wording is an inference."
+      }
+    },
+    {
+      "problem": "Reformulating pMDI inhalers onto a near-zero GWP propellant (HFO-1234ze) requires re-establishing drug-propellant formulation stability and performance; Lupin has regulatory filings underway.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html",
+        "quote": "we are progressing towards next-generation pressurized metered-dose inhalers (pMDIs) with near-zero global warming potential. Regulatory filings are underway in key global markets to support timely commercialization.",
+        "as_of": "FY2025-26 (Integrated Report 2025-26)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found verbatim in the integrated report along with Solstice Air HFO-1234ze mention; formulation-stability framing is an inference but reasonable and the company's low-GWP pMDI work is stated."
+      }
+    },
+    {
+      "problem": "Hydrogenation steps at the Tarapur API site need added automation to control process safety (reaction hazard control in API manufacture).",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.lupin.com/integrated-report-2026/img/reports/boards-report.pdf",
+        "quote": "PLC-based automation for monitoring and control of hydrogenation processes at the Tarapur site is being implemented to strengthen process safety and operational control.",
+        "as_of": "FY2025-26 (Board's Report, Technology Absorption annexure)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's report states PLC automation of Tarapur hydrogenation is being implemented to strengthen process safety; this is a company-stated safety upgrade, not an explicitly stated unsolved chemistry problem, so 'need' is an inference."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Shahin Fesharaki",
+      "role": "Chief Scientific Officer",
+      "owns": "Research and development (CSO)",
+      "evidence": {
+        "url": "https://www.lupin.com/about-us/leadership",
+        "quote": "Dr. Shahin Fesharaki Chief Scientific Officer",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page (fetched today) lists Dr. Shahin Fesharaki as Chief Scientific Officer; also signs the R&D section of the FY26 integrated report."
+      }
+    },
+    {
+      "name": "Dr. Ranjana Pathak",
+      "role": "Chief Quality Officer",
+      "owns": "Quality function (impurity and product-quality control)",
+      "evidence": {
+        "url": "https://www.lupin.com/about-us/leadership",
+        "quote": "Dr. Ranjana Pathak Chief Quality Officer",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page (fetched today) lists Dr. Ranjana Pathak as Chief Quality Officer."
+      }
+    },
+    {
+      "name": "Ramesh Swaminathan",
+      "role": "Executive Director, Global CFO, Head of IT and API Plus SBU",
+      "owns": "API Plus business (API portfolio)",
+      "evidence": {
+        "url": "https://www.lupin.com/integrated-report-2026/about-lupin.html",
+        "quote": "Ramesh Swaminathan Executive Director, Global CFO, Head of IT and API Plus SBU",
+        "as_of": "FY2025-26 (Integrated Report 2025-26)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page and FY26 integrated report both list Ramesh Swaminathan as Executive Director, Global CFO, Head of IT and API Plus SBU; API Plus covers select API business so ownership fits."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Computational chemistry: no job-posting check possible (WebSearch budget exhausted, Firecrawl out of credits); no team or software found on fetched pages; status left as unknown.",
+    "No named head of API process development, Lupin Manufacturing Solutions R&D, or digital/computational R&D found on fetched company pages; LMS leadership not identified.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none evidenced in the fetched Board's Report or Integrated Report pages; co-patent and co-paper search not done.",
+    "Revenue and R&D are company-wide (pharma incl. formulations, biosimilars); no S5/API segment revenue or API-specific R&D extracted. Integrated Report states API R&D business in India transferred to Lupin Manufacturing Solutions Limited (subsidiary) in FY26 (secretarial audit, Board's Report).",
+    "R&D spend basis: INR 20,631 Mn (Integrated Report, 7.5% of sales) differs from statutory annexure total INR 11,983.8 mn (standalone); capex inclusion in the 20,631 figure not stated.",
+    "Quinapril NDSRI recall evidenced via secondary news (AARP); primary FDA notice not fetched (guessed FDA/Lupin URLs returned 404). Desloratadine NDSRI recall (Dec 2023) seen only in a search snippet, not recorded.",
+    "Technical problems are weak proxies for the wedge; no company statement found on barrier, excited-state or degradation modelling needs. Patent Background sections not mined (no search capacity).",
+    "Identifiers (CIN, BSE scrip, NSE symbol, LEI) not verified on a fetched primary page, so left null.",
+    "DSIR directory Dec 2017 (partial snapshot, not current): Lupin Ltd. recognition no. TU/IV-RD/708, valid upto 31.03.2021, with Pune R&D locations; current recognition status unverified (dsir.gov.in blocked)."
+  ],
+  "sources_tried": [
+    "https://www.lupin.com/integrated-report-2026/img/reports/boards-report.pdf (annual_report.py fetch-url)",
+    "https://www.lupin.com/integrated-report-2026/intellectual-capital.html",
+    "https://www.lupin.com/integrated-report-2026/business-review.html",
+    "https://www.lupin.com/integrated-report-2026/about-lupin.html",
+    "https://www.lupin.com/integrated-report-2026/risk-management.html",
+    "https://www.lupin.com/about-us/our-science",
+    "https://lupin.com/about-us/our-science/research-and-development",
+    "https://www.lupin.com/about-us/leadership",
+    "https://www.aarp.org/health/conditions-treatments/info-2022/quinapril-blood-pressure-medication-recall.html",
+    "https://www.fox35orlando.com/news/company-recalling-blood-pressure-pills-because-of-potential-impurity-presence",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "eu_scoreboard.py (not applicable, group A)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 15,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D Rs 2,063.1 crore (integrated report, consolidated) differs from Board's report R&D Rs 1,198.4 crore (likely standalone); 7.5% is against consolidated Sales, 7.4% against revenue from operations",
+      "Quinapril nitrosamine recall source is from Dec 2022 and may be historic",
+      "comp_chem is unknown; the AI/analytics quote is generic and not evidence of a computational chemistry team",
+      "Lupin Research Park, Pune quote is from an energy-conservation section, not an R&D description; Bioresearch Centre is a clinical site"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

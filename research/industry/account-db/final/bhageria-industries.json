@@ -1,0 +1,199 @@
+{
+  "company_id": "bhageria-industries",
+  "canonical_name": "Bhageria Industries Limited",
+  "legal_entity": "Bhageria Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE/BSE",
+    "bse_scrip": "530803",
+    "nse_symbol": "BHAGERIA",
+    "cin": "L40300MH1989PLC052574",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "H-Acid",
+        "Gamma Acid",
+        "Vinyl Sulphone",
+        "Sulpho Vinyl Sulphone",
+        "Tobias Acid / Sulpho Tobias Acid (amino naphthalene derivatives)",
+        "dye intermediates and dyestuffs"
+      ],
+      "evidence": [
+        {
+          "url": "https://bhageriagroup.com/",
+          "quote": "Bhageria Industries Limited is engaged in manufacturing of Dye and Dye-Intermediates, Pharmaceutical and Solar. The company has its plant located at Vapi and Tarapur. Vinyl Sulphone, H-Acid and Gamma Acid are major products of the company.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Company homepage says it is engaged in manufacturing Dye and Dye-Intermediates, Pharmaceutical and Solar, with Vinyl Sulphone, H-Acid and Gamma Acid as major products; Tobias/Sulpho Tobias and SVS are corroborated in the FY26 annual report business review."
+          }
+        },
+        {
+          "url": "https://bhageriagroup.com/wp-content/uploads/2025/08/Transcript-of-36th-Annual-General-Meeting-of-Bhageria-Industries-Limited.pdf",
+          "quote": "Currently our dye intermediates are only used in organic dye segment.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AGM transcript (2 Aug 2025) Q&A contains the exact quote and also lists J/H/Gamma/Tobias acid and Vinyl Sulphone as its dye intermediates, supporting manufacture of intermediates; the company is primarily an intermediates maker, with its own dye sales less evidenced."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 87396.49,
+    "unit": "INR lakh",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://bhageriagroup.com/wp-content/uploads/2026/07/ANNUAL-REPORT-2025-26-.pdf",
+      "quote": "Revenue from Operations 31 87,396.49 59,461.09",
+      "as_of": "year ended 31 March 2026 (Integrated Annual Report 2025-26, consolidated statement of profit and loss, Rs in lakhs)"
+    },
+    "note": "Source unit is INR lakh (= INR 873.96 crore). Standalone revenue from operations is 87,143.39 lakh. FY2024-25 consolidated: 59,461.09 lakh. Chemical segment standalone revenue 82,955.50 lakh (Q4 FY26 results filing); revenue is overwhelmingly dye intermediates, not finished dyes or OLED materials.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "FY2025-26 Annual Report consolidated statement of P&L (Rs in Lakhs) shows Revenue from Operations 87,396.49 (FY25 59,461.09); standalone figure is 87,143.39, so the consolidated label is correct."
+    }
+  },
+  "rd_spend": {
+    "value": 0,
+    "unit": "INR lakh",
+    "period": "FY2025-26",
+    "basis": "unspecified",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://bhageriagroup.com/wp-content/uploads/2026/07/ANNUAL-REPORT-2025-26-.pdf",
+      "quote": "Expenditure incurred on Research and Development Nil.",
+      "as_of": "year ended 31 March 2026 (Annexure IV to Directors' Report, Technology Absorption)"
+    },
+    "note": "Statutory Rule 8(3) disclosure in the Board's Report states R&D expenditure as Nil (company-level; standalone/consolidated not specified). This is a reported statutory figure, not proof of zero lab activity: the same report mentions in-house R&D capability and pharma R&D in Vitamins and Steroids. No R&D capex figure disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' Report Annexure IV item iv states 'Expenditure incurred on Research and Development: Nil' for FY ended 31 Mar 2026, though the same report cites 'in-house research and development capabilities'."
+    }
+  },
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Bhageria' (no company institution found; works count not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Bhageria&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Bhageria",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot 2026-06-04; zero is not evidence of absence."
+    },
+    "note": "No computational chemistry team, role, software mention, job posting or paper found. The company's website has no careers page and the annual report cites no modelling software. Web search was unavailable (budget exhausted), so job-posting search was not performed."
+  },
+  "technical_problems": [
+    {
+      "problem": "Vitamin B12 API is a technology-intensive, temperature-sensitive molecule; the company is still developing manufacturing technology and currently makes only the methylcobalamin and hydroxocobalamin acetate salts.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://bhageriagroup.com/wp-content/uploads/2025/08/Transcript-of-36th-Annual-General-Meeting-of-Bhageria-Industries-Limited.pdf",
+        "quote": "We are working on technology for the B12 manufacturing as the same is highly technological & temperature sensitive product.",
+        "as_of": "36th AGM, 2025 (FY2024-25 Q&A)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AGM transcript says 'We are working on technology for the B12 manufacturing as the same is highly technological & temperature sensitive product' and that it currently makes the Methylcobalamin and Hydroxocobalamin Acetate salts."
+      }
+    },
+    {
+      "problem": "Dexamethasone API (200 kg/month capacity) needs stability studies before full-scale commercial selling; company expects about a year.",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://bhageriagroup.com/wp-content/uploads/2025/08/Transcript-of-36th-Annual-General-Meeting-of-Bhageria-Industries-Limited.pdf",
+        "quote": "currently as the product requires various studies and stability so for going full-fledge will take a year.",
+        "as_of": "36th AGM, 2025 (FY2024-25 Q&A)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AGM transcript gives Dexamethasone capacity of 200 Kgs a month, commercial batches started, and 'the product requires various studies and stability so for going full-fledge will take a year'."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Prof. (Dr.) G. D. Yadav",
+      "role": "Independent Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://bhageriagroup.com/key-members/",
+        "quote": "Independent Director, Bhageria Industries Limited",
+        "as_of": "company website, accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Company key-members page lists Mr. G.D. Yadav as Independent Director and the FY26 annual report lists Prof. (Dr.) G. D. Yadav as Independent Director (DIN 02235661, since 21/10/2019); he is a board member, not an owner of any technical problem."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Independent Director Prof. G. D. Yadav is the Founding Vice Chancellor of ICT Mumbai and currently Emeritus Professor of Eminence and J.C. Bose National Fellow at ICT (alumnus/faculty link in leadership bio on company's own site)",
+      "evidence": {
+        "url": "https://bhageriagroup.com/g-d-yadav/",
+        "quote": "As the Founding Vice Chancellor of the Institute of Chemical Technology (ICT), Mumbai, he played a transformative role",
+        "as_of": "company website, accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Company bio page at /g-d-yadav/ states he was Founding Vice Chancellor of ICT Mumbai and is now Emeritus Professor of Eminence and J.C. Bose National Fellow at ICT."
+      }
+    }
+  ],
+  "gaps": [
+    "Segment: evidence supports S1 only as dye intermediates (H-Acid, Gamma Acid, Vinyl Sulphone), not OLED or organic-electronic materials, photoinitiators, agro actives, battery electrolytes or pharma process chemistry at scale. Pharma (Vitamins, Steroids APIs) is small (API revenue Rs 5.5 crore in FY25 per AGM transcript) and not assigned to S5 with evidence of process-chemistry difficulties beyond the two stated stability items.",
+    "R&D spend is reported as Nil in the statutory annexure; true internal R&D cost is undisclosed. Standalone vs consolidated not specified in the annexure.",
+    "R&D sites in India: none named in the annual report or website; only a generic reference to in-house R&D capabilities. Plants are at Vapi (Gujarat) and Tarapur (Maharashtra).",
+    "Named people: no CTO, head of R&D, process development, analytical or computational lead is named in the annual report or website. Only the Independent Director with academic standing (Prof. G. D. Yadav) is listed, owning no function.",
+    "Technical problems limited to two company-stated pharma API stability items; no patents were searched (no patent tool access and WebSearch budget exhausted), so no inferred_from_patent items. Effluent-treatment cost increases and anti-dumping or demand headwinds are business risks, deliberately excluded.",
+    "Comp-chem: web search and job-posting search could not be run (WebSearch budget exhausted, Firecrawl credits exhausted); status none_found rests on the annual report, AGM transcript, website, researcher_db (0) and OpenAlex (no institution).",
+    "DSIR: dsir_lookup.py against the Dec 2017 directory gave no confident match for Bhageria; the current directory is blocked (403), so DSIR recognition is unknown.",
+    "Trusted-node links: no co-patents or co-papers with CSIR-NCL, IISc, CSIR-IICT or IITs searched or found."
+  ],
+  "sources_tried": [
+    "https://bhageriagroup.com/",
+    "https://bhageriagroup.com/key-members/",
+    "https://bhageriagroup.com/g-d-yadav/",
+    "https://bhageriagroup.com/financial-information/",
+    "https://bhageriagroup.com/wp-content/uploads/2026/07/ANNUAL-REPORT-2025-26-.pdf",
+    "https://bhageriagroup.com/wp-content/uploads/2025/08/Transcript-of-36th-Annual-General-Meeting-of-Bhageria-Industries-Limited.pdf",
+    "https://bhageriagroup.com/wp-content/uploads/2026/05/RESULT-Q4-25-26.pdf",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 8,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Board report states R&D expenditure Nil for FY2025-26 even though the company claims in-house R&D capability, so R&D spend 0 likely understates real effort and R&D intensity is not usable",
+      "Only named person is an Independent Director (Prof. G. D. Yadav, ICT Mumbai link), not an operational owner of any technical problem",
+      "Revenue is consolidated 87,396.49 lakh; standalone is 87,143.39 lakh",
+      "Company is mainly a dye intermediates maker (H-Acid, Gamma Acid, Vinyl Sulphone) rather than a finished dye or OLED player; Dexamethasone and B12 problems are pharma API stability and process issues"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

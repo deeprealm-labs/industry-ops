@@ -1,0 +1,24 @@
+{
+  "companies": [
+    {
+      "name": "Exide Energy (Exide Industries group; Li-ion cell arm)",
+      "group": "A",
+      "product_chemistries": ["lithium-ion electrolyte formulations", "electrolyte additives (scouting and synthesis for newer battery chemistries)"],
+      "evidence_url": "https://researchersjob.com/rd-scientist-electrolyte-formulations/",
+      "evidence_quote": "Exide Energy is hiring a R&D Scientist to plan and execute a research program on electrolytes for lithium batteries",
+      "confidence": 50,
+      "india_footprint": "Posting location line reads 'Exide Energy, India'. Parent Exide Industries R&D Centre at Kolkata is DSIR-recognised since April 1977 (https://www.exideindustries.com/about/research-development.aspx: 'Our proprietary Research and Development Centre at Kolkata, West Bengal'). Posting date not shown; electrolyte work is not confirmed on the Exide corporate page."
+    }
+  ],
+  "gaps": [
+    "Exide Energy: the fetched job-board page names only 'Exide Energy, India'. The link to Exide Industries Limited / Exide Energy Solutions Limited was not confirmed from a fetched page, so no legal_entity, CIN or listing_code is given. Posting date unknown, so the program may be stale. Exide is a cell maker; its electrolyte work is formulation research, not molecule manufacture, hence low confidence.",
+    "Tata Chemicals: Pune Innovation Centre and battery R&D MoUs (CSIR-CECRI, C-MET) were found only in search snippets. The tatachemicals.com energy-storage page returned 404 and no source tied the company to electrolytes, so it was not added.",
+    "Agratas (Tata Sons): electrolyte roles found in search are in Oxford, UK. The job page fetch returned 404 and no India electrolyte role was seen, so it was not added.",
+    "Epsilon Advanced Materials and Himadri Speciality Chemical: battery work found is anode and cathode only. No electrolyte evidence, so out of segment.",
+    "Navin Fluorine, SRF, Jubilant Ingrevia, Laxmi Organic, Vinati, Clean Science: no battery electrolyte evidence found. One final search batch for these names was blocked because the shared web-search budget was exhausted.",
+    "Group B: no foreign electrolyte maker (Mitsubishi Chemical / MU Ionic Solutions, UBE, Arkema, Merck KGaA, Honeywell, Stella Chemifa, Kanto Denka, Soulbrain, Capchem, Tinci) was found with a confirmed India R&D centre for electrolyte chemistry. Merck sold its electrolyte business to BASF in 2012 (already listed). Mitsubishi Chemical has an India expansion plan but no R&D centre found.",
+    "scanx.trade returned HTTP 403 and was recorded as blocked. No workaround attempted. A second-source page (researchersjob.com) was fetched only through ordinary WebFetch; two attempts at a raw fetch were denied by the permission layer and were not retried by other means.",
+    "Offgrid Energy Labs (IIT Kanpur-incubated, zinc-gel electrolyte) surfaced in search but is outside scope (zinc, not Li or Na) and was not fetched."
+  ],
+  "search_notes": "Searched patent-class, news, trade and PLI angles for Indian electrolyte salt, solvent and additive makers and for MNC electrolyte makers with India R&D. The listed set (Neogen, GFCL EV, Anupam, Acutaas, Aether, Balaji Amines, Tatva Chintan, Indi Energy, Inventus) already covers the Indian players that sources name as making electrolyte salts or additives. Only one gap with fetched evidence was found: Exide Energy, at low confidence. Group B candidates could not be confirmed. Web-search budget ran out before the last query, so Jubilant, SRF and Laxmi Organic were not fully checked. Treat the list as close to complete for Indian players, and weakly checked for MNC India R&D centres."
+}

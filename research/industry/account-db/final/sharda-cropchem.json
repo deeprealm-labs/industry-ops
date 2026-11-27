@@ -1,0 +1,217 @@
+{
+  "company_id": "sharda-cropchem",
+  "canonical_name": "Sharda Cropchem Limited",
+  "legal_entity": "Sharda Cropchem Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "538666",
+    "nse_symbol": "SHARDACROP",
+    "cin": "L51909MH2004PLC145007",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "generic crop protection actives and formulations: herbicides, fungicides, insecticides, biocides (sourced from third-party manufacturers, mainly China; company does not manufacture)"
+      ],
+      "evidence": [
+        {
+          "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+          "quote": "We offer a broad crop protection portfolio comprising fungicides, herbicides, insecticides and biocides",
+          "verification": {
+            "verdict": "refuted",
+            "note": "Quote is present (AR p2 intro) but only says the company offers a crop protection portfolio; the AR states elsewhere it is non-manufacturing, so it does not support the segment claim that the company makes these products."
+          }
+        },
+        {
+          "url": "https://shardacropchem.com/about-sharda-cropchem/",
+          "quote": "The Company has an asset-light business model whereby it focuses on identifying generic molecules, preparing dossiers, seeking registrations, marketing and distributing formulations",
+          "verification": {
+            "verdict": "refuted",
+            "note": "Quote appears on the About page, but it describes an asset-light model of identifying generic molecules, registering, marketing and distributing, i.e. a distributor, not a maker; BRSR note says 'The Company does not undertake manufacturing or in-house research and development activities'."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 5267.59,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+      "quote": "Revenue from operations 20 5,26,758.52 4,31,985.30",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+    },
+    "note": "Source states Rs 5,26,758.52 lakh (consolidated statement of profit and loss, p211 of PDF) = Rs 5,267.59 crore (same currency, lakh to crore only); the Annual Report highlights say Rs 5,268 Cr. Standalone revenue from operations Rs 4,63,051.18 lakh. Agrochemicals Rs 4,717 Cr (90%), non-agrochemicals Rs 551 Cr (10%).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated statement of profit and loss (AR p208-211) and Board's report table show Revenue from operations 5,26,758.52 lakh for FY2025-26 = 5,267.59 crore; standalone is 4,63,051.18 lakh so consolidated basis is correctly labelled."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Sharda Cropchem' (no company institution exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Sharda+Cropchem&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Sharda Cropchem | Sharda International",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "The company states in its FY2025-26 BRSR (PDF p114): 'The Company does not undertake manufacturing or in-house research and development activities.' It is an asset-light registration and distribution business; R&D and manufacturing are partner-led. Annual Report has no mention of modelling software or computational chemistry. Company career page (shardacropchem.com/carrer/, fetched 2026-11-03) is a generic CV-upload form with no openings listed. Public job-board search not done (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Residue and environmental-fate profile of the sourced off-patent active ingredients must satisfy tightening export-market residue requirements (EU MRLs); this is a regulatory-dossier concern for the company's registered actives, not a stated in-house chemistry problem. Weak mapping to stability (degradation/persistence).",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "Growers are also increasingly prioritising export-compliant chemistry to align with evolving residue requirements in international markets.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is in the AR's global market-outlook commentary (growers prioritising export-compliant chemistry), not a problem stated by or about the company; 'EU MRLs' and degradation/persistence are inferred, and it is a regulatory/market trend rather than a technical chemistry problem."
+      }
+    },
+    {
+      "problem": "Biodiversity and environmental risk of applied agrochemicals (human health and surrounding environment) named as a principal risk; mitigation cites 'investing in R&D for sustainable products' although the company reports no in-house R&D. Generic risk; weak mapping to environmental degradation/stability.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "The application of agrochemicals poses threats to human health and the surrounding environment.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is in the AR principal-risk table verbatim, but it is a generic environmental/biodiversity risk, not a technical chemistry problem, and the company states it does no in-house R&D so it is not a problem the company is stuck on."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Ramprakash V. Bubna",
+      "role": "Chairman and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "An alumnus of IIT Bombay with a Bachelor’s Degree in Chemical Engineering, Mr. Bubna brings over 58 years of experience across the chemicals and agrochemicals sectors.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Ramprakash V. Bubna is shown as Chairman and Managing Director with the quoted IIT Bombay chemical engineering bio in the FY2025-26 AR (published July 2026); owns is null."
+      }
+    },
+    {
+      "name": "Ashish R. Bubna",
+      "role": "Whole-Time Director",
+      "owns": "product registrations and dossier development",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "He has been instrumental in driving early investments in product registrations and dossier development",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Ashish R. Bubna is Whole-Time Director in AR p34 and the quote is verbatim, though it says 'early investments', so 'owns product registrations' is a loose inference about a past contribution, not a stated current function."
+      }
+    },
+    {
+      "name": "Manish R. Bubna",
+      "role": "Whole-Time Director",
+      "owns": "IT, logistics and documentation functions",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "He currently oversees IT, logistics, and documentation functions",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Manish R. Bubna is Whole-Time Director in AR p34 and 'currently oversees IT, logistics, and documentation functions' appears verbatim; the owned functions are not chemistry problems."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Founder-CMD is an IIT Bombay chemical engineering alumnus (leadership bio)",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "An alumnus of IIT Bombay with a Bachelor’s Degree in Chemical Engineering",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p34 states Mr. Bubna (CMD) is an alumnus of IIT Bombay with a Bachelor's in Chemical Engineering."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "Whole-Time Director Manish R. Bubna is an alumnus of the University Department of Chemical Technology, Bombay University (the former name of ICT Mumbai; AR uses the old name) per leadership bio",
+      "evidence": {
+        "url": "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+        "quote": "Mr. Bubna holds a Bachelor’s Degree in Chemical Engineering from the University Department of Chemical Technology, Bombay University",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p34 says Manish R. Bubna holds a BE in Chemical Engineering from the University Department of Chemical Technology, Bombay University (quote spans a line break); mapping UDCT to the former name of ICT Mumbai is correct but is the researcher's inference."
+      }
+    }
+  ],
+  "gaps": [
+    "R&D spend: null. Board's Report annexure states Rule 8(3) technology-absorption provisions are 'not applicable to the Company'; BRSR reports R&D and capex on environmental/social technologies as Nil and says the company undertakes no in-house R&D. Registration costs (field trials, lab testing, dossier preparation) are outsourced and not broken out as R&D spend. Not zero evidence of dossier spend; just not disclosed as R&D.",
+    "R&D sites in India: none. Company is asset-light and partner-led for research, manufacturing and formulation; no R&D centre named in the Annual Report. DSIR directory (Dec 2017 snapshot) has no confident match; current DSIR directory blocked (HTTP 403).",
+    "Segment truth: only S3 (agrochemicals) is evidenced, and as a registrant/distributor of third-party-made generic actives, not as a molecule maker. Non-agro lines (dyes and dye intermediates, industrial chemicals, conveyor belts, 10% of revenue) are sourced products with no research evidence, so S1 was dropped. This is a poor fit for the barrier/excited-state/stability wedge as a direct R&D buyer; possible angle is dossier-side data (storage stability, photolysis/hydrolysis fate) via its accredited-lab partners.",
+    "Technical problems are weak: the two recorded items are generic regulatory/environmental statements from the Annual Report, not difficulties in the company's own chemistry. No concall transcripts, patent Background sections or product-quality incidents were read (web search and Firecrawl budgets exhausted); company states 'We continuously monitor patent landscapes' but no own patents were located.",
+    "Named people: no CTO, head of R&D, process development, analytical or computational chemistry person exists in the Annual Report senior-management list (10 names: 4 promoter-directors, 4 independent directors, CFO Shailesh Anant Mehendale, Company Secretary Jetkin Gudhka). The three people recorded are board members whose bios tie them to registrations or documentation; none is an R&D owner.",
+    "Trusted-node links limited to alumni mentions in leadership bios; no co-patents, co-papers or MoUs with CSIR-NCL, IISc, CSIR-IICT found. ICT Mumbai link relies on UDCT being the former name of ICT (not stated in the source).",
+    "Computational capability: none_found is based on the company's own statement of no in-house R&D plus absence of any modelling mention; job postings and OpenAlex/researcher_db returned 0.",
+    "Revenue unit conversion: statements are in Rs lakh; converted to Rs crore (divide by 100) without any currency change."
+  ],
+  "sources_tried": [
+    "https://shardacropchem.com/wp-content/uploads/2026/07/1.-Annual-Report.pdf",
+    "https://shardacropchem.com/annual-report/",
+    "https://shardacropchem.com/about-sharda-cropchem/",
+    "https://shardacropchem.com/carrer/",
+    "tools/annual_report.py rd and rev",
+    "tools/dsir_lookup.py",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)",
+    "https://www.screener.in/company/538666/ (discovery hint, not fetched)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 6,
+      "refuted": 4,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Sharda is a non-manufacturing, asset-light registrant/distributor with no in-house R&D (AR BRSR note), so the S3 'makes' segment claim and both technical problems are refuted; poor target for computational chemistry wedge.",
+      "Revenue is consolidated (Rs 5,267.59 crore) and correct; standalone is Rs 4,630.51 crore.",
+      "Ashish Bubna 'owns' field rests on a past-tense bio line; named people do not own any chemistry problem."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

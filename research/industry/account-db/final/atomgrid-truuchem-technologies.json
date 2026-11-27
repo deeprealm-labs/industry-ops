@@ -1,0 +1,178 @@
+{
+  "company_id": "atomgrid-truuchem-technologies",
+  "canonical_name": "Atomgrid (Truuchem Technologies Pvt. Ltd.)",
+  "legal_entity": "Truuchem Technologies Pvt. Ltd.",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "agrochemical active ingredients (high-purity, cost-efficient)",
+        "patented agrochemical formulations"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+          "quote": "Atomgrid, operated by Truuchem Technologies Pvt. Ltd., works across the agrochemical value chain, from active ingredients to formulations",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Fetched 2026-04-21 article; quote says Atomgrid (Truuchem) works across the agrochemical value chain from active ingredients to formulations; supports AI/formulation work, though 'works across' is slightly less explicit than 'manufactures'."
+          }
+        },
+        {
+          "url": "https://www.indianchemicalnews.com/rd/lite/atomgrid-bets-big-on-rd-as-global-chemicals-supply-chains-shift-away-from-china-30134",
+          "quote": "The focus is on high-purity, cost-efficient active ingredients and patented formulations",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Indian Chemical News 2026-04-23 opens with 'The focus is on high-purity, cost-efficient active ingredients and patented formulations' (sentence continues re process chemistry and quality systems)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Atomgrid R&D centre, KIADB Industrial Area, Jigani",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": 15,
+      "evidence": {
+        "url": "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+        "quote": "The Bengaluru centre currently has 15 scientists and researchers, with plans to increase the team to 25 over the next 12 months.",
+        "as_of": "2026-04-21"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Article of 2026-04-21 places the centre in KIADB Industrial Area, Jigani, Bengaluru and states 15 scientists and researchers currently (plan to reach 25)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Atomgrid' and 'Truuchem' (no OpenAlex institution exists; works query not runnable)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Atomgrid&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Atomgrid | Truuchem",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot; zero is not evidence of absence (startup founded 2023)"
+    },
+    "note": "No computational chemistry hiring, papers, software or team found on company pages or press coverage fetched. Company is a 2023 startup; R&D framed as route scouting, process development and tech transfer. Job-posting search not run because web search budget was exhausted."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Dr. Prabhu Dharmalingam",
+      "role": "Director – Research & Development",
+      "owns": "R&D centre: route scouting, process development, technology transfer",
+      "evidence": {
+        "url": "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+        "quote": "Dr. Prabhu Dharmalingam, Director – Research & Development, said the centre aims to bridge laboratory innovation with large-scale manufacturing through process systems and quality infrastructure.",
+        "as_of": "2026-04-21"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Dr. Prabhu Dharmalingam named as Director - Research & Development in 2026-04-21 article; recent enough to be plausibly current; owned-problem scope (route scouting, process development, tech transfer) is inferred from the centre's stated aims rather than stated for him personally."
+      }
+    },
+    {
+      "name": "Siddharth Gupta",
+      "role": "Co-Founder",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+        "quote": "Siddharth Gupta, Co-Founder of Atomgrid, said the company is focused on developing proprietary processes for active ingredients and patented formulations for international markets",
+        "as_of": "2026-04-21"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Siddharth Gupta named as Co-Founder of Atomgrid in the 2026-04-21 article."
+      }
+    },
+    {
+      "name": "Lakshit Bansal",
+      "role": "Co-Founder",
+      "owns": null,
+      "evidence": {
+        "url": "https://chemanager-online.com/en/topics/building-india-039-s-global-agrochemicals-platform",
+        "quote": "Co-founded by Siddharth Gupta and Lakshit Bansal",
+        "as_of": "2026-09-24"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Chemanager article (2026-09-24) says 'Co-founded by Siddharth Gupta and Lakshit Bansal'; he is a co-founder, no further title given."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "co-founders are IIT-BHU alumni (alumnus link only, no collaboration evidenced)",
+      "evidence": {
+        "url": "https://thebiostartups.com/news/7/887/merak-leads-rs-10-cr-seed-round-for-specialty-chemical-manufacturing-platform-atomgrid.html",
+        "quote": "co-founded by IIT-BHU alumni Lakshit Bansal, Siddharth Gupta, and Pratik Chowdhury",
+        "as_of": "2024-05-10"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TheBioStartups (2024-05-10) states Atomgrid is co-founded by IIT-BHU alumni Lakshit Bansal, Siddharth Gupta and Pratik Chowdhury; alumnus link only, as the record notes."
+      }
+    }
+  ],
+  "gaps": [
+    "Revenue: no filed or rated figure found. Company is unlisted and young (first operating year FY25); only press says revenue grew 3X FY25 to FY26 with no absolute value (YourStory 2026-07-01). No rating rationale found; web search budget and Firecrawl credits were exhausted so rating-agency search not completed.",
+    "R&D spend: undisclosed; no annual report or MCA financials fetched. Unlisted startup.",
+    "Technical problems: none evidenced. No annual report, concall, patent or regulatory document fetched; press releases state no technical difficulties. Atomgrid.in Hyderabad site lists cryogenic (-100C) Grignard/metal reactions but no problem is stated, so nothing inferred. Patent search not done.",
+    "Named people come from press coverage of company announcements (Global Agriculture 2026-04-21, CHEManager 2026-09-24), not an own-website team page or filing; atomgrid.in pages fetched name no individuals.",
+    "R&D headcount: 15 scientists (2026-04-21, target 25 in 12 months); YourStory 2026-07-01 says a 10,000-sq-ft Bengaluru centre with 20 scientists. Atomgrid.in says '5+ RnD centres' count only, no locations.",
+    "CIN, LEI, MCA details not found; DSIR: Dec 2017 directory has no match (company founded 2023, so uninformative); current DSIR list blocked per tools README.",
+    "Segment scope: company also serves pharma, personal care, flavour and fragrance via CDMO/sourcing (atomgrid.in) but current stated focus is agrochemicals only; other segments not evidenced as own R&D. Manufacturing is via partner CMOs (about 30 per YourStory), asset-light, so molecule chemistry is partly at partners.",
+    "Trusted nodes: only IIT-BHU alumni of founders; no NCL/ICT/IISc/IICT co-patents, MoUs or papers found."
+  ],
+  "sources_tried": [
+    "https://www.global-agriculture.com/crop-protection/atomgrid-opens-bengaluru-rd-centre-for-agrochemicals/",
+    "https://www.indianchemicalnews.com/rd/lite/atomgrid-bets-big-on-rd-as-global-chemicals-supply-chains-shift-away-from-china-30134",
+    "https://thebiostartups.com/news/7/887/merak-leads-rs-10-cr-seed-round-for-specialty-chemical-manufacturing-platform-atomgrid.html",
+    "https://yourstory.com/2026/06/why-atomgrid-is-betting-big-on-specialty-chemicals",
+    "https://chemanager-online.com/en/topics/building-india-039-s-global-agrochemicals-platform (paywalled after intro)",
+    "https://atomgrid.in",
+    "https://atomgrid.in/about-us",
+    "https://atomgrid.in/capabilities",
+    "https://india.entrepreneur.com/?p=92508",
+    "https://news.ventureintelligence.com/private-equity/specialty-chemicals-exports-enabler-atomgrid-raises-rs.10-cr",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 7,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Pratik Chowdhury is named as a third co-founder in the 2024 source but not in 2026 sources; not in named_people",
+      "Segment membership rests on 'works across the value chain' wording; no independent evidence of in-house AI manufacturing capacity",
+      "Trusted-node link is IIT-BHU alumnus only, no collaboration evidenced"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

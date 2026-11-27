@@ -1,0 +1,278 @@
+{
+  "company_id": "honour-lab",
+  "canonical_name": "Honour Lab Limited",
+  "legal_entity": "Honour Lab Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs (NCEs and generic)",
+        "pharmaceutical intermediates",
+        "small-molecule CDMO: route scouting, process development, custom synthesis",
+        "fluorination, flow chemistry, asymmetric synthesis, nucleosides, biocatalysis"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.honourlab.com/",
+          "quote": "API Manufacturing (NCEs & Generic APIs)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "honourlab.com lists 'API Manufacturing (NCEs & Generic APIs)' among its own CDMO offerings; company is a manufacturer (CARE: intermediates and APIs) not a distributor."
+          }
+        },
+        {
+          "url": "https://www.honourlab.com/research-and-development",
+          "quote": "Fluorination High-volume fluorination reactions using cutting-edge techniques",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "R&D page contains 'Fluorination High-volume fluorination reactions...', and also route scouting, flow chemistry, asymmetric synthesis, nucleosides and biocatalysis, matching the summary list."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "custom synthesis of OLED materials",
+        "specialty chemicals for semiconductors, conductive polymers, display technologies"
+      ],
+      "evidence": [
+        {
+          "url": "https://oled-info.com/honour",
+          "quote": "For the OLED industry, Honour primarily offers custom material synthesis and manufacturing solutions.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "oled-info.com/honour profile contains the quote verbatim (third-party, mostly paywalled; it cites 150+ scientists vs 300+ on company site, so it is dated in detail)."
+          }
+        },
+        {
+          "url": "https://www.honourlab.com/specialty",
+          "quote": "Our specialty chemicals support the production of semiconductors, conductive polymers, energy systems, and advanced display technologies, playing a key role in modern electronics",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "honourlab.com/specialty contains the quote verbatim; it is the company's own claim of specialty chemicals for electronics, but states no OLED-specific product beyond the OLED-Info profile."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2182.67,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.careratings.com/upload/CompanyFiles/PR/202610141025_Honour_Lab_Limited.pdf",
+      "quote": "total operating income (TOI) declining by 11.8% to ₹2,182.67 crore from ₹2,475.87 crore in FY25",
+      "as_of": "CareEdge Ratings press release 2026-10-01; FY ended 31 March 2026"
+    },
+    "note": "Total operating income, consolidated, per CareEdge Ratings (FY25 2,475.87). Company is unlisted. Mostly pharma intermediates/APIs; specialty/OLED share not disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "CARE press release (Oct 1, 2026) states TOI fell 11.8% to Rs 2,182.67 crore from 2,475.87 crore in FY25; financials table is headed Consolidated and analytical approach is consolidated; figure is total operating income, which is the revenue proxy."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Honour R&D Centre (75,000 sq ft; kilo lab and pilot plant)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": 300,
+      "evidence": {
+        "url": "https://www.honourlab.com/research-and-development",
+        "quote": "75,000 ft² Advanced R&D Facilities 300+ Scientists and Researchers On-Site Kilo Lab and Pilot Plant R&D Centre, Hyderabad",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page shows '75,000 ft2 Advanced R&D Facilities, 300+ Scientists and Researchers, On-Site Kilo Lab and Pilot Plant, R&D Centre, Hyderabad'; headcount is '300+' (record says 300) and 'scientists' not total R&D staff."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Honour Lab | Honour Labs",
+      "n_matches": 0,
+      "note": "0 rows in the local researcher snapshot; zero is not proof of absence."
+    },
+    "note": "No computational-chemistry job posting, paper or software mention found. OpenAlex API returned HTTP 429 (shared daily budget exhausted), so no OpenAlex count; WebSearch budget exhausted, one TinyFish search for comp-chem roles at Honour returned nothing relevant. Company pages describe wet-lab R&D, kilo lab, pilot plant and analytical (NMR, LC-MS/MS, HPLC) only."
+  },
+  "technical_problems": [
+    {
+      "problem": "Drug-substance stability must be demonstrated under harsh climatic conditions (ICH Q1, Zone IVB) as part of CDMO/API development; stability is a core deliverable",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.honourlab.com/research-and-development",
+        "quote": "Conducted per ICH Q1 guidelines, including challenging environments such as Zone IVB",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote is on the R&D page (stability studies per ICH Q1 incl. Zone IVB); it is a service capability, so the 'problem' is inferred from product, as the record itself labels it, and is a genuine stability-chemistry topic."
+      }
+    },
+    {
+      "problem": "Detection and assessment of genotoxic and nitrosamine impurities in APIs, which arise from reactive/decomposition pathways",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.honourlab.com/research-and-development",
+        "quote": "Expertise in GTI and Nitrosamine impurity detection and assessment",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page says 'Expertise in GTI and Nitrosamine impurity detection and assessment'; the problem framing is regulatory inference (impurities from reactive/decomposition pathways) and is labeled as such, chemistry-relevant."
+      }
+    },
+    {
+      "problem": "Scale-up of energetic, hazardous reactions (nitration) needs continuous-flow processes and process-safety assessment",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.honourlab.com/research-and-development",
+        "quote": "Dedicated teams developing continuous processes, including successful nitration on a 50kg scale",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page states 'Dedicated teams developing continuous processes, including successful nitration on a 50kg scale'; the energetic/hazard framing is inference, labeled inferred_from_product, and is a legitimate process-safety chemistry topic."
+      }
+    },
+    {
+      "problem": "Unit 3 received a USFDA Form 483 with observations in FY26; final regulatory outcome pending (quality/compliance issue, not specified as chemistry)",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.careratings.com/upload/CompanyFiles/PR/202610141025_Honour_Lab_Limited.pdf",
+        "quote": "In FY26, Unit 3 underwent a regulatory inspection and received a Form 483 with some observations, for which responses have already been submitted",
+        "as_of": "CareEdge Ratings press release 2026-10-01"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "CARE does state Unit 3 received a Form 483 in FY26 with approval pending, but this is a regulatory compliance/quality issue with no chemistry problem stated or implied, so it fails the technical-chemistry-problem test."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Rathnakar Reddy Kura",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.honourlab.com/about-us",
+        "quote": "Dr. Rathnakar Reddy Kura Managing Director",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "about-us page lists 'Dr. Rathnakar Reddy Kura Managing Director' under Board of Directors (page fetched 2026-11-03, current)."
+      }
+    },
+    {
+      "name": "Srinivasa Reddy Emani",
+      "role": "President and Head of CDMO",
+      "owns": "CDMO business",
+      "evidence": {
+        "url": "https://www.honourlab.com/about-us",
+        "quote": "Srinivasa Reddy Emani President and Head of CDMO",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "about-us page lists 'Srinivasa Reddy Emani President and Head of CDMO' under Key Management Personnel."
+      }
+    },
+    {
+      "name": "Narender Pottabathini, Ph.D.",
+      "role": "Sr. VP - Head Tech Ops, CDMO",
+      "owns": "CDMO technical operations",
+      "evidence": {
+        "url": "https://www.honourlab.com/about-us",
+        "quote": "Narender Pottabathini, Ph.D. Sr. VP - Head Tech Ops, CDMO",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "about-us page lists 'Narender Pottabathini, Ph.D. Sr. VP - Head Tech Ops, CDMO' under Key Management Personnel."
+      }
+    },
+    {
+      "name": "Subhas Chander K",
+      "role": "Whole-Time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.honourlab.com/about-us",
+        "quote": "Subhas Chander K Whole-Time Director",
+        "as_of": "web page fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "about-us page lists 'Subhas Chander K Whole-Time Director' under Board of Directors."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: unlisted company; no annual report or Technology Absorption annexure found; CARE rationale gives no R&D figure. Null.",
+    "Revenue is CareEdge consolidated total operating income (Honour plus subsidiaries), not split by segment; share from OLED/specialty (S1) vs pharma (S5) undisclosed. S5 dominates (CARE: 'primarily engaged in manufacturing intermediates and APIs'); S1 evidenced only by OLED-Info profile and the company's Specialty page.",
+    "Company is Hetero group (promoter Dr B Parthasaradhi Reddy per CARE); a large share of revenue is captive to Hetero group clients. Group A kept; parent field left null as Hetero is a promoter group, not a foreign parent.",
+    "CIN, LEI, exchange ids not taken from a fetched primary source; null. CARE says entity is unlisted.",
+    "DSIR: local dsir_lookup (Dec 2017 directory) matched 'Honour Lab Ltd' recognition TU/IV-RD/4270, R&D location Bonthapally Village, Gummadidala Mandal, Sangareddy District, Telangana, valid upto 31.03.2020; historical only, current status unknown (dsir.gov.in blocked). Not used as a site row because the directory PDF was not re-fetched this session.",
+    "Patents: Honour's own patents (polymorphs of bictegravir potassium, WO2022224120; WO2021019448; US20240294479) found via search snippets, but Google Patents and Justia blocked automated access (bot check / Cloudflare) and the patentimages PDFs are image-only with no text layer, so no patent Background quotes. Patent-inferred technical problems therefore not recorded.",
+    "No annual report, concall or MD&A exists for the unlisted company; technical problems are inferred from the company's own capability pages and the CARE document, not stated difficulties.",
+    "Named people: no head of R&D, analytical or computational role named on the website; only directors and CDMO management listed. Website headcount figures are inconsistent between pages (homepage 200+ scientists, About/R&D pages 300+); 300+ from the R&D page used.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, IICT, IIT): none evidenced in fetched sources.",
+    "OpenAlex API HTTP 429 (budget exhausted); Firecrawl out of credits; WebSearch budget exhausted midway. R&D site count: CARE (Jan 2023 rationale) lists operating units at Pune, Medak, Vizag, Sangareddy; those are manufacturing, not R&D. Honour's homepage claims 8 manufacturing facilities; CARE Oct 2026 says six operating units for the rated entity."
+  ],
+  "sources_tried": [
+    "https://www.honourlab.com/ (home, about-us, research-and-development, specialty, facilities)",
+    "https://oled-info.com/honour",
+    "https://www.careratings.com/upload/CompanyFiles/PR/202610141025_Honour_Lab_Limited.pdf",
+    "https://www.careratings.com/upload/CompanyFiles/PR/10012023072113_Honour_Lab_Limited.pdf",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "dsir_lookup.py",
+    "patents.google.com (blocked)",
+    "patents.justia.com (blocked, Cloudflare)",
+    "patentimages.storage.googleapis.com (image-only PDFs)",
+    "WebSearch, TinyFish search; Firecrawl (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 13,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue is total operating income (consolidated) FY26, down 11.8% YoY with PBILDT margin down to 13.63%",
+      "Form 483 at Unit 3 is a compliance issue, not a chemistry problem; refuted as technical problem",
+      "Technical problems are capability statements with inferred framing, not company-stated pain points",
+      "OLED-Info profile cites 150+ scientists vs 300+ on company site",
+      "Honour is part of Hetero group (CARE); OLED segment evidence is thin (custom synthesis only)"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

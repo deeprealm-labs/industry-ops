@@ -1,0 +1,305 @@
+{
+  "company_id": "bharat-rasayan",
+  "canonical_name": "Bharat Rasayan Limited",
+  "legal_entity": "Bharat Rasayan Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "590021",
+    "nse_symbol": "BHARATRAS",
+    "cin": "L24119DL1989PLC036264",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Synthetic pyrethroid technicals (cypermethrin, alpha-/zeta-cypermethrin, lambda-cyhalothrin, bifenthrin, permethrin, fenvalerate)",
+        "Other insecticide technicals (fipronil, imidacloprid, thiamethoxam, ethion, phenthoate, diafenthiuron)",
+        "Herbicide technicals (pendimethalin, metribuzin, clodinafop-propargyl)",
+        "Fungicide technicals (tebuconazole, difenoconazole)",
+        "Pyrethroid intermediates (MPBD, MPBA, PCBCN, CMA/CMAC cis/trans)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.bharatgroup.co.in/domestic-business/domestic-technical.php",
+          "quote": "LAMBDA CYHALOTHRIN (LIQUID) MIN. 85%-88% MIN. | 91465-08-6",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Bharat Rasayan E-Catalogue technical list page (headed 'Technical Manufacturing of Pesticides & Their Intermediates') lists lambda-cyhalothrin 91465-08-6 plus all the named pyrethroid, insecticide, herbicide, fungicide and intermediate technicals (MPBD, MPBA, PCBCN, CMA/CMAC); minor source typo is that ethion shows diafenthiuron's CAS."
+          }
+        },
+        {
+          "url": "https://www.bharatgroup.co.in/bharat-rasayan/brl-management.php",
+          "quote": "Bharat Rasayan Limited – a publicly listed technical manufacturing company",
+          "as_of": "website fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Management page text 'Bharat Rasayan Limited – a publicly listed technical manufacturing company' appears verbatim and supports manufacturing of agrochemical technicals."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1241.8423,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+      "quote": "Revenue From Operations 20 1,24,184.23 1,17,300.31",
+      "as_of": "FY2025-26 (year ended 31 March 2026), 37th Annual Report; statement is in INR Lakhs"
+    },
+    "note": "Revenue from operations 1,24,184.23 INR lakh = 1,241.84 INR crore (converted only by the lakh-to-crore unit change, same currency). Consolidated statement shows the identical figure. Directors' report quotes 'turnover of 1,283.06 crores', which equals Total Income (1,28,306.47 lakh) including other income of 4,122.24 lakh.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Standalone P&L in the 37th Annual Report (FY2025-26, INR lakh) shows Revenue From Operations 1,24,184.23 lakh = 1,241.8423 crore, and the consolidated P&L shows the identical figure."
+    }
+  },
+  "rd_spend": {
+    "value": 7.6759,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.62,
+    "evidence": {
+      "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+      "quote": "TOTAL 616.77 150.82 767.59 Total R&D expenditure (as % of total expenditure) : 5.24%",
+      "as_of": "FY2025-26, Board's Report Technology Absorption annexure (amounts in Lakhs)"
+    },
+    "note": "Total in-house R&D expenditure 767.59 INR lakh = 7.6759 INR crore, of which CAPITAL 303.67 lakh (Bahadurgarh only) and RECURRING 463.92 lakh (313.10 Bahadurgarh + 150.82 Dahej), so recurring revenue spend is 4.6392 INR crore. pct_of_revenue 0.62 = 7.6759/1241.84 computed by us; the company itself states 5.24% 'of total expenditure' (denominator unclear, not used). Company-wide standalone; BRSR separately gives R&D spend on environmental/social-improving technologies as 3.17% of total R&D+capex.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report R&D table (INR lakh) gives TOTAL 767.59 = 7.6759 crore and the quote and 0.62% (767.59/124184.23) check out, but the total includes CAPITAL 303.67 lakh; recurring R&D is only 463.92 lakh (4.64 crore, 0.37% of revenue)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "In-house R&D Unit-I, Bahadurgarh (DSIR-recognised R&D plant with pilot plant)",
+      "city": "Bahadurgarh",
+      "state": "Haryana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "We have dedicated R&D plant at Bahadurgarh, Haryana is certified by the Ministry of Science and Technology, Government of India with pilot plant having a qualified team.",
+        "as_of": "FY2025-26 annual report"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report text on the dedicated Bahadurgarh R&D plant with pilot plant appears verbatim, and the Board's Report says both in-house units are recognised by the Ministry of Science and Technology (DSIR sits under it), though DSIR is not named."
+      }
+    },
+    {
+      "site": "In-house R&D Unit-II, Dahej (NABL-certified research lab with pilot plant)",
+      "city": "Dahej (Bharuch)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/rnd/research-and-development.php",
+        "quote": "a fully equipped research and development centre that’s backed by a strong team of 25+ which includes PHDs and Masters in Organic chemistry",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website R&D Dahej page contains the quote (team of 25+ incl. PhDs and Masters in organic chemistry) and says the Dahej centre is DST-recognised; NABL and pilot plant come from the annual report; headcount cell is null although 25+ is stated."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "R&D efforts of the Company are directed towards quality assurance and improvement of existing products quality.",
+        "as_of": "FY2025-26 annual report; no modelling software or computational team mentioned in the report",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote is in the Board's Report R&D section and the report text has no mention of computational, modelling, DFT or simulation work; this is absence of evidence only (OpenAlex query was rate-limited and no job-board check was done)."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "not run: institution lookup returned HTTP 429 (shared daily budget exhausted)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Bharat+Rasayan"
+    },
+    "researcher_db": {
+      "pattern": "Bharat Rasayan",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot; zero is not evidence of absence"
+    },
+    "note": "R&D described as classical synthesis/process work (chlorination, bromination, cyanation, esterification; HPLC, GC, FTIR). No computational-chemistry role, software or job posting found in the annual report or company pages; career pages and job boards were not exhaustively searched (search budget exhausted), so treat as none_found, not proof of absence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Lambda-cyhalothrin technical: the company's three-step route merges cyhalothrin preparation and epimerization (isomer enrichment) and gives an impurity profile different from the reference manufacturer's, requiring equivalence data to FAO/WHO specification; epimerization selectivity is a barrier/stereo-stability question.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/acddf377-d36e-4432-beae-a53ec4c04fc7/content",
+        "quote": "The steps for preparation of cyhalothrin and epimerization have been merged in the process of the proposer.",
+        "as_of": "FAO/WHO specification evaluation for lambda-cyhalothrin (data package from Bharat Rasayan, 2020)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The 'steps for preparation of cyhalothrin and epimerization have been merged' sentence is in FAO evaluation 463/2021.4 (Jiangsu Yangnong/Youth Chemical, page 15-16), not Bharat's 463/2021.3, which says Bharat's route is similar to Syngenta's with unchanged pathway and a similar impurity profile with fewer impurities."
+      }
+    },
+    {
+      "problem": "Acid residue in lambda-cyhalothrin technical (last step uses controlled addition of mineral acid) must be limited because it can harm formulation stability and cause phytotoxicity.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/acddf377-d36e-4432-beae-a53ec4c04fc7/content",
+        "quote": "In order to avoid excessive amounts of acids present that could be detrimental for the stability of formulations and cause phytotoxicity, the acid clause was kept.",
+        "as_of": "FAO/WHO specification evaluation for lambda-cyhalothrin (generic to TC, relevant to Bharat Rasayan's product)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The acid-clause text is in the 2019 reference specification review based on Syngenta's process (last step controlled addition of mineral acid) and is a generic TC spec clause, with nothing in the source tying it to Bharat's process or showing it is a problem for Bharat."
+      }
+    },
+    {
+      "problem": "Process safety of hazardous reaction steps: company is developing microreactor and continuous-flow technology for specific products to improve safety, effluent and waste.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "Microreactors and Continuous flow reactor technology for some specific products is under development and study",
+        "as_of": "FY2025-26 BRSR (Principle 2)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "BRSR Principle-2 table in the annual report says microreactor and continuous-flow technology for some specific products is under development and study to improve safety along with effluent and waste; 'hazardous reaction steps' is a mild paraphrase."
+      }
+    },
+    {
+      "problem": "Core chemistry uses chlorination, bromination and cyanation of pyrethroid intermediates, which the company describes as complex and requiring safe handling of corrosive and hazardous materials.",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/rnd/research-and-development.php",
+        "quote": "Also, we develop advanced synthetic pyrethroids intermediates which require complex chemistry and engineering. Safe handling of corrosive and hazardous materials is also one of our core competencies.",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page quote about chlorination, bromination, cyanation, complex chemistry and safe handling of corrosive and hazardous materials is verbatim, but the company frames it as a core competency, so it is a capability statement rather than a stated stuck problem."
+      }
+    },
+    {
+      "problem": "Stereo-defined pyrethroid acid intermediates (high-cis and high-trans CMA/CMAC at 98-99% purity) imply isomer-selectivity and isomerisation/epimerisation control in the cypermethrin/cyhalothrin acid chain.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/domestic-business/domestic-technical.php",
+        "quote": "HIGH CIS CMA 99% MIN. | 59042-49-8 | HIGH CIS CMAC 99% MIN. | 52314-67-7 | HIGH TRANS CMA 98% MIN.",
+        "as_of": "website fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Product list does show high-cis/high-trans CMA and CMAC, but the source states no problem (pure inference from product specs), and CMA/CMAC is the cypermethrin dichlorovinyl acid, not part of the cyhalothrin acid chain, so the 'cypermethrin/cyhalothrin' wording is wrong."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Bhatt Nilay Dilip Kumar",
+      "role": "Head - R&D",
+      "owns": "R&D (in-house R&D units)",
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "Bhatt Nilay Head - R&D Ph.D with 20 45.72 GSP Crop Science Pvt.",
+        "as_of": "FY2025-26 Board's Report, particulars of employees table (name and role split across table columns; name as printed, surname order as in source)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report (dated May 2026) Top Ten Employees table lists Head - R&D, Ph.D with M.Sc. Organic Chemistry, previously AGM R&D at GSP Crop Science, name printed as 'Bhatt Nilay Dilip Kumar' (likely Nilay Dilip Kumar Bhatt); 'owns' is an inference from the title and he is a salaried employee, not a director."
+      }
+    },
+    {
+      "name": "Mahendra Pratap Singh",
+      "role": "Vice President – R&D (Operations)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "Mahendra Vice M.Sc., 35 50.66 Nissan Bharat Rasayan Private Limited",
+        "as_of": "FY2025-26 Board's Report, particulars of employees table (name and designation split across table rows)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Table (bbox-checked) gives designation 'Vice President – R&D' and '(Operations)' belongs to the qualification column (M.Sc., PGDBA (Operations)), so the role string 'Vice President – R&D (Operations)' is a mis-transcription; the person's existence with a VP-R&D role is supported."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "CSIR-IICT",
+      "relation": "CSR donation of INR 8,00,000 to CSIR-Indian Institute of Chemical Technology, Hyderabad (public funded university contribution); a funding link only, not a research collaboration",
+      "evidence": {
+        "url": "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+        "quote": "Contribution to CSIR Contribution No Telangana Hyderabad 12 8,00,000",
+        "as_of": "FY2025-26 CSR annexure"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY2025-26 CSR table row 5 shows 'Contribution to CSIR' of 8,00,000 (rupees) to CSIR - Indian Institute of Chemical Technology, Hyderabad, under 'Contribution to Public Funded Universities'; funding only, not a research collaboration, as the record states."
+      }
+    }
+  ],
+  "gaps": [
+    "Segment: only S3 (agrochemical actives) evidenced; no dye, photoinitiator, battery or pharma activity found.",
+    "Company revenue is INR 1,241.84 crore (standalone = consolidated in the statements); R&D spend is the company's total in-house figure incl. capex 3.0367 crore; no separate split by segment.",
+    "R&D: the 'Science & NewGen Research Centre' inaugurated 11 March 2026 has no location, headcount or spend stated; R&D Panoli listed as upcoming on website. Dahej team stated as '25+' (lower bound), so headcount left null; Bahadurgarh headcount not stated.",
+    "DSIR: dsir_lookup (Dec 2017 directory) matches 'Bharat Rasayan Ltd.' recognition TU/IV-RD/2649, Bahadurgarh, Haryana, valid upto 31.03.2018; this is a historic snapshot, current validity not verified. The FY2025-26 annual report states both in-house R&D units are recognised by the Ministry of Science and Technology/DSIR.",
+    "Computational capability: no job postings, papers, patents or software mentions found; web search budget (WebSearch) exhausted and Firecrawl out of credits, TinyFish search returned little; LinkedIn not used. OpenAlex lookup blocked with HTTP 429 (n_works_5y=0 is a placeholder, query not run).",
+    "Patents: no Bharat Rasayan patent Background sections retrieved (Lens.org/Google Patents not searched), so no inferred_from_patent problems and no patent-based named inventors.",
+    "Technical problems are mostly inferred from FAO/WHO specification documents and product list; the company does not state barrier/excited-state/stability problems itself. Dahej 2022 fire (Unit-II) cause not stated in the report, so not treated as a technical problem. Generic risks (China dumping, raw-material prices) excluded.",
+    "Named people: only two R&D-related names from the annual report staff table; no CTO, analytical head, digital/computational lead or site heads named. Trusted-node links: no co-patents, co-papers or MoUs with NCL/ICT/IISc/IITs found; leadership-bio alumni not stated.",
+    "Arihant Capital discovery page was not fetched in this session and is not used as evidence."
+  ],
+  "sources_tried": [
+    "https://www.bharatgroup.co.in/bharat-rasayan/investor-desk.php",
+    "https://www.bharatgroup.co.in/bharat-rasayan/images/Annual_Report_31_03_2026.pdf",
+    "https://www.bharatgroup.co.in/rnd/research-and-development.php",
+    "https://www.bharatgroup.co.in/rnd/rnd-bahadurgarh.php",
+    "https://www.bharatgroup.co.in/about-us/rnd-about.php",
+    "https://www.bharatgroup.co.in/bharat-rasayan/brl-management.php",
+    "https://www.bharatgroup.co.in/domestic-business/domestic-technical.php",
+    "https://www.bharatgroup.co.in/international/insecticides.php",
+    "https://www.bharatgroup.co.in/international/equivalency-in-europe.php",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/acddf377-d36e-4432-beae-a53ec4c04fc7/content",
+    "tools: researcher_db.py (0 rows), dsir_lookup.py (match, 2017), openalex_company.py (HTTP 429), annual_report.py",
+    "TinyFish search (2 queries); WebSearch budget exhausted; Firecrawl out of credits"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 11,
+      "refuted": 4,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "rd_spend 7.68 crore is TOTAL in-house R&D including 3.04 crore capex; recurring R&D is 4.64 crore (0.37% of revenue, not 0.62%)",
+      "technical_problems[0] and [1] are misattributed: the FAO text is about Jiangsu Yangnong's process and Syngenta's reference process, not Bharat Rasayan's",
+      "technical_problems[4] is pure inference and wrongly extends CMA/CMAC to the cyhalothrin chain",
+      "named_people[1] role has a mis-transcribed '(Operations)' suffix that is actually his qualification (PGDBA (Operations))",
+      "named_people[0] name order as printed in source; likely Nilay Dilip Kumar Bhatt",
+      "comp_chem none_found is absence of evidence only; OpenAlex lookup was rate-limited and job boards were not checked",
+      "The only unrefuted stated problems are process safety (microreactor/flow development) and a generic hazardous-chemistry capability statement; no clear computational-chemistry pain point is evidenced"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

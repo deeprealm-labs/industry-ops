@@ -1,0 +1,234 @@
+{
+ "segment": "S1",
+ "window": "2016-01-01/2026-11-03",
+ "method": "No counting performed. Probed ordinary, honestly identified plain HTTP requests (curl, UA 'DeepRealmLabs-research/1.0', 1-3 s pauses) against Google Patents, Espacenet, WIPO PATENTSCOPE, Lens public search page, Justia, FreePatentsOnline, EPO OPS and PatentsView. Every source with assignee search or patent-document text was blocked or required JS, CAPTCHA, login or a key, so per the access rules I stopped and made no further attempts. A Firecrawl search fallback also failed (out of credits). All counts are null and no patent quotes were recorded because no patent document could be opened.",
+ "blocked_sources": [
+  "patents.google.com (HTTP 503 'Sorry...' block page on search and on a single patent-document page, tested twice)",
+  "worldwide.espacenet.com (HTTP 403)",
+  "patentscope.wipo.int result.jsf (HTTP 403 Forbidden); search.jsf form page loads but results need a session/form flow",
+  "lens.org public search page (HTTP 200 but only a JS application shell with login and CAPTCHA strings; no result data in plain fetch; Lens API needs a token)",
+  "patents.justia.com (HTTP 403 Cloudflare 'Just a moment' challenge)",
+  "freepatentsonline.com (HTTP 403)",
+  "ops.epo.org (HTTP 403, needs registered key)",
+  "search.patentsview.org (no connection; USPTO PatentsView API requires a key)",
+  "Firecrawl MCP search (insufficient credits until 2026-11-04T11:16Z)"
+ ],
+ "companies": [
+  {
+   "company_id": "sudarshan-colorants-formerly-heubach-colorants-ear",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Sudarshan%20Colorants%20India%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Sudarshan Colorants India Limited",
+    "Heubach Colorants India Limited",
+    "Clariant Chemicals (India) Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "artience-japan",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=artience%20Co.%2C%20Ltd.&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "artience Co., Ltd.",
+    "Toyo Ink India Pvt. Ltd."
+   ],
+   "ambiguity": "Not resolved: artience Co., Ltd. was formerly Toyo Ink SC Holdings; earlier-name variants not queried.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "aragen-life-sciences",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Aragen%20Life%20Sciences%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Aragen Life Sciences Limited",
+    "Aragen Life Sciences Ltd.",
+    "GVK BIO"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "dyotechlife-lumora-brand",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Dyotechlife%20Pvt%20Ltd&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Dyotechlife Pvt Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "daikaffil-chemicals",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Daikaffil%20Chemicals%20India%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Daikaffil Chemicals India Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "ssk-biosciences",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=SSK%20Biosciences&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "SSK Biosciences"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "atul",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Atul%20Ltd&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Atul Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "syngene",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Syngene%20International%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Syngene International Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "meghmani-organics",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Meghmani%20Organics%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Meghmani Organics Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "kiri-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Kiri%20Industries%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Kiri Industries Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "bhageria-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Bhageria%20Industries%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Bhageria Industries Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "vipul-organics",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Vipul%20Organics%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Vipul Organics Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "aksharchem",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=AksharChem%20%28India%29%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "AksharChem (India) Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "asahi-songwon-colors",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Asahi%20Songwon%20Colors%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Asahi Songwon Colors Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "honour-lab",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Honour%20Lab%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Honour Lab Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "merck-kgaa-darmstadt-germany",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Merck%20KGaA&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Merck KGaA",
+    "Merck Patent GmbH"
+   ],
+   "ambiguity": "Name ambiguity not resolved because no query ran: Merck KGaA (Darmstadt) files mostly as 'Merck Patent GmbH'; unrelated Merck & Co. (MSD) is a different company.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "sudarshan-chemical-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Sudarshan%20Chemical%20Industries%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Sudarshan Chemical Industries Limited"
+   ],
+   "ambiguity": "Not resolved: may be the same entity as, or a corporate relative of, Sudarshan Colorants India Limited (formerly Heubach/Clariant India); not verified.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "bodal-chemicals",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Bodal%20Chemicals%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Bodal Chemicals Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  },
+  {
+   "company_id": "jaysynth-orgochem",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Jaysynth%20Orgochem%20Limited&after=filing:20160101&before=filing:20261103 (not retrievable: HTTP 503 block page)",
+   "assignee_variants": [
+    "Jaysynth Orgochem Limited",
+    "JD Orgochem Ltd"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate patent search sources blocked or gated (see blocked_sources). Left null rather than approximated. Suggested follow-up: run the assignee query manually in a logged-in Lens/Google Patents session, or use the Lens/EPO OPS API with a key the team obtains."
+  }
+ ]
+}

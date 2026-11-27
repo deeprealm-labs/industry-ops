@@ -1,0 +1,157 @@
+{
+ "companies": [
+  {
+   "name": "BASF",
+   "group": "B",
+   "legal_entity": "BASF India Limited (listed; CIN L33112MH1943FLC003972 per registerkaro.in company record, secondary). R&D held in BASF Chemicals India Private Limited (100% subsidiary of BASF SE)",
+   "parent": "BASF SE",
+   "cin": "L33112MH1943FLC003972",
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "radical and cationic UV photoinitiators (Irgacure, incl. cationic Irgacure 290)",
+    "benzotriazole UV absorbers (Tinuvin)",
+    "triazine UV absorbers (Tinuvin)",
+    "HALS (Tinuvin, Chimassorb)",
+    "UVA+HALS blends"
+   ],
+   "india_footprint": "Innovation Campus Asia Pacific (Mumbai/Navi Mumbai, opened 3 Mar 2017, up to 300 scientists, under BASF Chemicals India Pvt Ltd; synthesis, process development, molecular modelling, crop protection, specialty chemicals); R&D Center Mangalore (automotive coatings technical and product development support, since 2014); Agricultural Research Station Pune (since 2015). Source: https://www.basf.com/se/en/media/news-releases/2017/03/p-17-149 (dated 2017; current status not re-verified). Quote: 'The new innovation campus will expand the company’s existing R&D activities in India to include global and regional research on a wide range of specialty chemicals.' Whether the India campus works on photoinitiators/light stabilisers is not stated.",
+   "evidence_url": "https://www.basf.com/us/en/products/dispersions-resins-additives/products/irgacure",
+   "evidence_quote": "Irgacure photoinitiators are high-performance UV-curing additives designed to rapidly initiate polymerization in radiation-curable coatings, inks, adhesives, and specialty applications.",
+   "confidence": 3
+  },
+  {
+   "name": "Syensqo (Solvay spin-off)",
+   "group": "B",
+   "legal_entity": "Syensqo Specialties India Private Limited (SSIPL)",
+   "parent": "Syensqo SA (Belgium)",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "HALS (CYASORB UV-3853 series, UV-3808PP5, UV-3529, UV-3346)",
+    "UV absorbers / light absorbers (CYASORB UV-5411, UV-1164, UV-531, UV-9, UV-3638F)",
+    "UV stabiliser blends for polymers"
+   ],
+   "india_footprint": "Syensqo Research and Innovation Center, Savli, Vadodara, Gujarat (corporate R&D centre announced 2010, in operation since 2012); Panoli (Bharuch) manufacturing site run by SSIPL. Source: https://www.syensqo.com/en/india/ssipl (search-engine snippet only; page returned HTTP 406 to automated fetch). Quote: 'In 2010, Syensqo announced building of Syensqo Corporate R&D centre at Savli,  Vadodara which is in operation since  2012.' Which stabiliser chemistries the Savli centre works on is not stated.",
+   "evidence_url": "https://www.syensqo.com/en/brands/cyasorb",
+   "evidence_quote": "Series light stabilizers: a family of products based on hindered amine light stabilizer (HALS) chemistry, for general use in automotive applications",
+   "confidence": 2
+  },
+  {
+   "name": "Clariant",
+   "group": "B",
+   "legal_entity": "Clariant India Pvt Ltd (CIPL), 100% subsidiary of Clariant AG; HQ Navi Mumbai. Note: listed Clariant Chemicals (India) Ltd is now part of Heubach Group (pigments) and is not Clariant",
+   "parent": "Clariant AG",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "oxalanilide UV absorbers (Hostavin)",
+    "HALS (Hostavin)",
+    "UV absorber + HALS blends for coatings"
+   ],
+   "india_footprint": "Clariant India Pvt Ltd HQ Navi Mumbai; business areas Care Chemicals, Adsorbents & Additives; plants at Nandesari, Bonthapally, Kashipur, Edayar (https://www.clariant.com/India). Regional Innovation Center India in Navi Mumbai opened Oct 2014, ~100 technical staff expected, research focus 'Surfactants, Specialty Polymers and Functional Chemicals' (https://sicc.ch/?p=2349, 2014 secondary source; not stated to cover light stabilisers; current status not re-verified).",
+   "evidence_url": "https://www.clariant.com/en/Products/Hostavin-3212-LIQ",
+   "evidence_quote": "Hostavin 3212 liq is a 2:1 synergistic mixture of an oxalanilide based UV absorber with a low molecular weight HALS.",
+   "confidence": 2
+  },
+  {
+   "name": "allnex",
+   "group": "B",
+   "legal_entity": null,
+   "parent": "allnex GmbH (ownership by PTT Global Chemical/GC not stated on fetched pages)",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "UV/EB radiation-curable resins (EBECRYL, UCECOAT)",
+    "photoinitiators (hydrogen-abstraction type)",
+    "amine synergists"
+   ],
+   "india_footprint": "Office and innovation center in Mumbai (https://european-coatings.com/news/markets-companies/allnex-announces-the-acquisition-of-a-manufacturing-site-in-india, 17 Mar 2022; quote: 'In addition to the office and innovation center in Mumbai'); Mahad MIDC (Maharashtra) manufacturing site acquired from D.R. Coats 2022, new hub inaugurated July 2024 (https://pttgcgroup.com/en/newsroom/news/1377/gc-celebrates-allnex-s-new-manufacturing-hub-in-mahad-and-office-visit-in-mumbai). Initial Mahad production is liquid resins (alkyds, acrylics, aminos, polyesters), not named as UV-curing.",
+   "evidence_url": "https://allnex.com/getmedia/fea15b2a-84d1-4536-be5f-02bd71fa2cbd/730AL_248-Radcure-Americas-US-letter_low.pdf.aspx",
+   "evidence_quote": "Photoinitiators absorb UV light and start the polymerization.",
+   "confidence": 2
+  },
+  {
+   "name": "SONGWON",
+   "group": "B",
+   "legal_entity": null,
+   "parent": "SONGWON Industrial Co., Ltd. (Ulsan, South Korea)",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "UV absorbers incl. liquid triazine (SONGSORB)",
+    "hydroxybenzoates",
+    "HALS (used with UVAs)",
+    "phenolic antioxidants (SONGNOX)"
+   ],
+   "india_footprint": "Panoli, Gujarat site with local R&D team and pilot plant (onstream June 2017) supported by Technology Innovation Center in Maeam, Korea (https://www.fuelsandlubes.com/songwons-pilot-plant-in-india-goes-onstream/, 14 Jun 2017; current status not re-verified). Quote: 'the new pilot plant will be supported by the Songwon’s strong local R&D team in Panoli'. Indian entity name not verified.",
+   "evidence_url": "https://www.songwon.com/products/polymer-stabilizers",
+   "evidence_quote": "SONGSORB® UV absorbers (UVAs) and hydroxybenzoates convert harmful UV light rays into heat",
+   "confidence": 2
+  },
+  {
+   "name": "Arkema (Sartomer / Lambson photoinitiators)",
+   "group": "B",
+   "legal_entity": null,
+   "parent": "Arkema S.A. (France)",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "free-radical and cationic photoinitiators (Speedcure)",
+    "UV/LED/EB-curable acrylate resins (Sartomer)"
+   ],
+   "india_footprint": "Navi Mumbai polyester powder-resin plant (US$15 million) with a dedicated laboratory for application development and technical support (https://chemanager-online.com/en/news/arkema-opens-india-resin-plant, 2019). That lab is for powder coating resins, not UV chemistry; no India R&D centre for photoinitiators evidenced.",
+   "evidence_url": "https://www.arkema.com/global/en/products/product-finder/product-range/sartomer/photoinitiators/",
+   "evidence_quote": "A wide product offering of Speedcure photoinitiators for UV/LED free-radical and cationic curing of resins, varnishes, coatings and inks.",
+   "confidence": 1
+  },
+  {
+   "name": "Covestro",
+   "group": "B",
+   "legal_entity": "Covestro India (entity name not verified)",
+   "parent": "Covestro AG",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "UV-curing waterborne polyurethane(-acrylate) dispersions (Bayhydrol UV)"
+   ],
+   "india_footprint": "Strategic Market Development Centre launched 18 Dec 2018 in (Navi) Mumbai, aimed at localised products for the Indian market (https://www.covestro.com/en/company/covestro-worldwide/india/covestro-in-india/sites/navi-mumbai); not stated to be an R&D lab or to cover UV-curing. Color Competency and Design Center at Greater Noida (polycarbonates) per search summary, not fetched.",
+   "evidence_url": "https://solutions.covestro.com/en/products/bayhydrol/bayhydrol-uv-2282_05115922-00001444?SelectedCountry=AD",
+   "evidence_quote": "Waterborne, UV-curing Polyurethane Dispersion.",
+   "confidence": 1
+  },
+  {
+   "name": "SI Group",
+   "group": "B",
+   "legal_entity": null,
+   "parent": "SI Group, Inc. (USA)",
+   "cin": null,
+   "exchange": null,
+   "listing_code": null,
+   "product_chemistries": [
+    "hindered phenolic antioxidants for plastics/elastomers (ETHANOX)",
+    "polymer antioxidants / primary stabilisers"
+   ],
+   "india_footprint": "Innovation Center in Lote, India (https://kyodonewsprwire.jp/release/202510287928, 28 Oct 2025); owns manufacturing sites at Lote and Rasal; sold Navi Mumbai site to Ion Chemicals in Apr 2022 (https://www.prnewswire.com/in/news-releases/si-group-completes-sale-of-india-manufacturing-site-to-ion-chemicals-844065216.html). Focus of Lote centre not stated. Antioxidants only; no UV absorber/photoinitiator evidence, so weak fit to the excited-state wedge.",
+   "evidence_url": "https://siigroup.com/products/ethanox-330",
+   "evidence_quote": "ETHANOX™ 330 antioxidant is a highly-effective, non-coloring, odorless antioxidant for plastics, resins, elastomers, and waxes.",
+   "confidence": 2
+  }
+ ],
+ "gaps": [
+  "Not evidenced, dropped: Evonik (India Research Hub Thane found, but only TEGO Rad silicone-acrylate slip additives for radiation curing; no photoinitiator/UV absorber/HALS product found).",
+  "Not evidenced, dropped: IGM Resins (Omnirad photoinitiators; India appointed IDCC Global Chem as exclusive distributor from 1 Jan 2026, no India R&D or plant found). Lanxess (Thane India Application Development Center serves lubricant additives and material protection; no polymer light-stabiliser R&D found). ADEKA India (Mumbai entity appears to be sourcing/marketing only, from an undated Scribd document). Lubrizol (India technology centre found, no UV/antioxidant-for-polymer evidence). Sumitomo Chemical / Sumitomo Chemical India (Sumilizer antioxidants seen only on SpecialChem, which returned HTTP 403; no Sumisorb or India R&D page found; Firecrawl credits ran out before a second try). DIC/Sun Chemical (DIC South Asia coating-resin application lab at Badlapur found via search snippets; no UV-curable resin R&D page fetched). Henkel (Pune/Bengaluru/Thane centres found; UV-curing formulations only, no molecule-level evidence). Merck KGaA, Dow, DuPont, 3M, Shell, ExxonMobil, Unilever, P&G, pharma and agro MNCs, LG Chem, Samsung, Eastman, Huntsman: no segment product plus India R&D evidence found in this session.",
+  "Blocked or unfetchable: SpecialChem (HTTP 403), pcimag.com (403), plasticstoday.com (403), bseindia.com attachments (403), nsearchives.nseindia.com (no response), fibre2fashion (405), syensqo.com (HTTP 406 to direct fetch; Syensqo evidence is from search-engine snippets only). No attempt made to bypass.",
+  "BASF India Ltd: exchange and listing code not verified from a fetched source (BSE/NSE pages blocked); CIN taken from registerkaro.in, a secondary aggregator. Search summaries suggested BSE 500042 but this was not confirmed.",
+  "Indian legal entities, CINs and listing codes for allnex, Songwon, Arkema, Covestro, SI Group and Clariant India left null (unverified; Clariant India Pvt Ltd is unlisted). Parent ownership of allnex (PTT Global Chemical) not stated on any fetched page.",
+  "India R&D footprint dates are as of the cited articles (BASF 2017, Clariant 2014, Songwon 2017, Arkema 2019, allnex 2022, SI Group 2025); none re-confirmed for FY2025-26. No R&D spend, named people or patent data were collected in this pass.",
+  "Firecrawl hosted MCP ran out of credits mid-session; coverage of remaining candidates was therefore limited."
+ ],
+ "search_notes": "Enumerated group B (foreign-owned MNCs with India R&D/technology centres) for S2. Eight companies kept with fetched evidence: BASF confidence 3; Syensqo, Clariant, allnex, Songwon, SI Group confidence 2; Arkema and Covestro confidence 1 (weak India R&D link). Evidence fetched with curl using an honest UA, WebFetch and search snippets; quotes verified against saved page text except Syensqo (search snippet only). Many starting-list companies had no segment-specific molecule plus India R&D evidence and were dropped."
+}

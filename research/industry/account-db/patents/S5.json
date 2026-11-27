@@ -1,0 +1,213 @@
+{
+ "segment": "S5",
+ "window": "2016-01-01/2026-11-03",
+ "method": "Attempted plain, honestly identified HTTP GET (curl, User-Agent 'DeepRealmLabs-research/1.0') against Google Patents, Espacenet, WIPO PATENTSCOPE, Lens public search, PatentsView and FreePatentsOnline on 2026-11-03. No source returned a usable result list or patent document, so no counts and no patent samples were obtained. No workaround attempted (no browser spoofing, proxies, third-party fetch relays, undocumented endpoints, accounts or keys).",
+ "blocked_sources": [
+  "Google Patents (patents.google.com): HTTP 503 'Sorry...' block page for both the search URL and individual patent pages (US11111111B2, US11234567B2)",
+  "Espacenet (worldwide.espacenet.com/patent/search): HTTP 403 with empty body",
+  "WIPO PATENTSCOPE (patentscope.wipo.int): HTTP 302 then HTTP 403 Forbidden on the search result URL",
+  "Lens (lens.org) public search list: HTTP 200 but only a JavaScript application shell (no result rows server-side); page references login and CAPTCHA, and results require the app's own API, so not usable without login/undocumented endpoints",
+  "PatentsView (search.patentsview.org): host did not resolve from this environment; API also requires a key",
+  "FreePatentsOnline (freepatentsonline.com): connection reset by peer on search and document pages",
+  "EPO OPS, USPTO ODP: require registered account/API key, not used"
+ ],
+ "companies": [
+  {
+   "company_id": "dr-reddys-laboratories",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Dr.%20Reddy%27s%20Laboratories&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Dr. Reddy's Laboratories"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "aarti-pharmalabs",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Aarti%20Pharmalabs&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Aarti Pharmalabs"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "aurigene-pharmaceutical-services",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Aurigene%20Pharmaceutical%20Services&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Aurigene Pharmaceutical Services"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "alivus-life-sciences-formerly-glenmark-life-scienc",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Alivus%20Life%20Sciences%20%28formerly%20Glenmark%20Life%20Sciences%29&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Alivus Life Sciences (formerly Glenmark Life Sciences)"
+   ],
+   "ambiguity": "Formerly Glenmark Life Sciences; patents may sit under Glenmark Pharmaceuticals or Glenmark Life Sciences. Not resolved.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "sun-pharmaceutical-industries",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Sun%20Pharmaceutical%20Industries&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Sun Pharmaceutical Industries"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "natco-pharma",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Natco%20Pharma&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Natco Pharma"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "alembic-pharmaceuticals",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Alembic%20Pharmaceuticals&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Alembic Pharmaceuticals"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "ami-organics-now-acutaas-chemicals-per-search-snip",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Ami%20Organics%20%28now%20Acutaas%20Chemicals%20per%20search%20snippet%29&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Ami Organics (now Acutaas Chemicals per search snippet)"
+   ],
+   "ambiguity": "Company reportedly renamed (Acutaas Chemicals); patents may be filed under either name. Not resolved.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "lupin",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Lupin%20Limited&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Lupin Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "aragen-life-sciences",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Aragen%20Life%20Sciences%20Limited&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Aragen Life Sciences Limited",
+    "Aragen Life Sciences Ltd.",
+    "Aragen Life Sciences",
+    "Aragen Life Sciences (formerly GVK BIO)"
+   ],
+   "ambiguity": "Formerly GVK Biosciences; older filings may be under GVK Biosciences. Not resolved.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "zydus-lifesciences",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Zydus%20Lifesciences&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Zydus Lifesciences"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "syngene",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Syngene%20International%20Limited&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Syngene International Limited",
+    "Syngene International"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "hikal",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Hikal&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Hikal",
+    "Hikal Ltd",
+    "Hikal Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "honour-lab",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Honour%20Lab%20Limited&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Honour Lab Limited",
+    "Honour Lab"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "merck-kgaa-darmstadt-germany",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Merck%20KGaA%20%28Merck%20Group%2C%20Electronics%29&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Merck KGaA (Merck Group, Electronics)",
+    "Merck KGaA (Merck Life Science, SAFC/Sigma-Aldrich custom synthesis)"
+   ],
+   "ambiguity": "Name shared with unrelated Merck & Co. (MSD); assignee variants must be restricted to Merck KGaA / Merck Patent GmbH / Sigma-Aldrich. Not resolved because no source was reachable.",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "divis-laboratories",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Divi%27s%20Laboratories&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Divi's Laboratories",
+    "Divi's Laboratories Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  },
+  {
+   "company_id": "sai-life-sciences",
+   "n_publications": null,
+   "query_url": "https://patents.google.com/?assignee=Sai%20Life%20Sciences&after=publication:20160101&before=publication:20261103 (attempted; returned HTTP 503 block page)",
+   "assignee_variants": [
+    "Sai Life Sciences",
+    "Sai Life Sciences Limited"
+   ],
+   "ambiguity": "",
+   "sample_patents": [],
+   "notes": "Count not obtainable: all legitimate plain-fetch patent sources were blocked or login/key-gated on 2026-11-03 (see blocked_sources). No patents opened, so no problem quotes recorded. Left null rather than estimated."
+  }
+ ]
+}

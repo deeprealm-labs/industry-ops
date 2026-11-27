@@ -1,0 +1,350 @@
+{
+  "company_id": "syngene",
+  "canonical_name": "Syngene International Limited",
+  "legal_entity": "Syngene International Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "539268",
+    "nse_symbol": "SYNGENE",
+    "cin": "L85110KA1993PLC014937",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "small-molecule chemical development and CDMO (drug substance process development, scale-up, cGMP manufacturing)",
+        "specialty modalities: peptides, oligonucleotides, ADC payload-linkers, PROTACs",
+        "flow chemistry, photoredox, electrochemistry and biocatalysis screening"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.syngeneintl.com/solutions/development/chemical-development/",
+          "quote": "Syngene has a strong team of more than 900 experienced process chemists, process engineers, analytical scientists, safety professionals, and manufacturing experts with an unparalleled track record.",
+          "as_of": "Syngene website, fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Page quote verbatim (900+ process chemists, engineers etc.) on Syngene chemical-development page; Syngene itself provides CDMO development services, though quote alone is about team size."
+          }
+        },
+        {
+          "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+          "quote": "Additionally, we have added photoredox and electrochemistry screening facilities.",
+          "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "MD&A quote verbatim; same MD&A also lists peptides, ADCs, oligonucleotides, PROTACs, flow chemistry, biocatalysis, and photoredox/electrochemistry."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "OLED materials: dopants, emitters, transport materials, intermediates",
+        "OPV, OTFT and printed-electronics materials",
+        "transition-metal complexes, ligands, hetero- and polycyclic aromatics (Suzuki/Buchwald/Negishi coupling)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/organic-electronic-materials/",
+          "quote": "Syngene has forged collaborative partnerships with several prominent display and solid-state lighting (SSL) companies across Asia and Europe to deliver OLED materials that include dopants, emitters, transport materials, and intermediates.",
+          "as_of": "Syngene website, fetched 2026-11-03",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote verbatim on organic-electronic-materials page; note this is contract discovery-chemistry synthesis (grams to kilograms) for display/SSL partners, not bulk OLED manufacturing."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 3738.7,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://annualreport.syngeneintl.com/images/Consolidated%20Financial%20Statements.pdf",
+      "quote": "Revenue from operations 18 37,387 36,424",
+      "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+    },
+    "note": "Statement of profit and loss is in INR million: consolidated revenue from operations 37,387 Mn (FY25: 36,424 Mn) = INR 3,738.7 crore; total income 38,094 Mn incl. other income 707 Mn. Standalone revenue from operations is 34,238 Mn (INR 3,423.8 crore). This is whole-company revenue (CRDMO, mostly biology/discovery/biologics); the S1 and S5-chemistry share is not disclosed.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated P&L (Annual Report 2026) shows Revenue from operations 37,387 vs 36,424 in Rs Million for year ended 31 Mar 2026, i.e. 3,738.7 crore, consolidated."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Syngene Bengaluru campus (Biocon Park, Bommasandra)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "oligonucleotides at its Bangalore and Hyderabad campuses,",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A states investments at its Bangalore and Hyderabad campuses; Bengaluru site confirmed, Bommasandra/Biocon Park detail not in quote."
+      }
+    },
+    {
+      "site": "Syngene Hyderabad campus (chemistry reaction screening facility)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "expanded our capability in Hyderabad with establishment of reaction screening facility.",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A states 'expanded our capability in Hyderabad with establishment of reaction screening facility' (text split across columns)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/computational-chemistry/",
+        "quote": "Syngene provides computational chemistry services either as part of integrated drug discovery services or on a standalone basis. Our computational scientists collaborate closely with in-house medical chemists in drug discovery design, using advanced computer simulations and modeling techniques to deliver high-quality hits and optimized leads.",
+        "as_of": "Syngene website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote verbatim on computational-chemistry page; services are drug-discovery CADD/QSAR."
+        }
+      },
+      {
+        "kind": "software_mention",
+        "url": "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/computational-chemistry/",
+        "quote": "Apart from our proprietary platform SARchitect, the department is well equipped with toolkits such as KNIME, Canvas (Schrodinger), Datawarrior, and Stardrop.",
+        "as_of": "Syngene website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote verbatim: SARchitect proprietary platform plus KNIME, Canvas (Schrodinger), Datawarrior, Stardrop; these are cheminformatics tools, not quantum-chemistry software."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.syngeneintl.com/solutions/discovery/computational-and-data-sciences/",
+        "quote": "Our proprietary platform solutions available for drug discovery include Syn.AI TM (AI drug discovery and platform) and Sarchitect TM (QSAR modelling).",
+        "as_of": "Syngene website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote verbatim on computational-and-data-sciences page: Syn.AI and Sarchitect proprietary platforms for drug discovery."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "The establishment of a Digital and AI Center of Excellence and scaled adoption of AI tools, including enterprise copilots, enhanced productivity across functions.",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)",
+        "verification": {
+          "verdict": "refuted",
+          "note": "Quote is in the MD&A but concerns enterprise IT/data governance and AI copilots for productivity across functions; it says nothing about a computational chemistry team, so it does not support in-house comp chem."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 15,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210149349%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics"
+    },
+    "researcher_db": {
+      "pattern": "Syngene",
+      "n_matches": 3,
+      "note": "3 rows with affiliation 'Syngene International (India)', all synthetic/organometallic chemists; 0 with comp-chem topics. Snapshot 2026-06-04."
+    },
+    "note": "Status in_house rests on a named Computational Chemistry team and named software (Schrodinger Canvas, KNIME, SARchitect, Syn.AI) on first-party pages. The team is drug-discovery oriented (docking, pharmacophore, QSAR/QSPR, ADME, cheminformatics); no first-party evidence of quantum-chemical barrier or excited-state modelling for process chemistry or OLED materials. OpenAlex institution I4210149349 (Syngene International (India), 665 works total); only 15 works in 5 years match the comp-chem query, and sampled titles are synthesis papers with computational add-ons. No job postings found (careers page fetched, no comp-chem roles in static HTML; JS-rendered listings not accessed)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Crystallisation and process-robustness challenges in API process development; polymorph/form stability control is the likely computable core (mapping to stability is our inference from a generic statement).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "resolving complex process challenges, implementing successful crystallisation strategies, and delivering complex dosage forms for multiple clients.",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A quote verbatim, but it is an achievement statement ('resolving complex process challenges, implementing successful crystallisation strategies'); crystallisation as a process-development area is supported, polymorph-stability framing is inference."
+      }
+    },
+    {
+      "problem": "ADC linker design: linkers must release warheads precisely and reproducibly in tumor cells, i.e. a cleavage-barrier versus plasma-stability trade-off (mapping to barrier/stability is our inference).",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "We have improved the performance of linkers that release warheads precisely and reproducibly in tumor cells.",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A quote verbatim on improved linkers releasing warheads in tumor cells; barrier-versus-plasma-stability framing is the researcher's inference, not stated."
+      }
+    },
+    {
+      "problem": "Photoredox and electrochemistry route screening: new photochemical steps need excited-state and redox energetics to choose catalysts/conditions rather than empirical screening.",
+      "wedge_property": "excited_state",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://annualreport.syngeneintl.com/images/Management%20Discussion%20and%20Analysis.pdf",
+        "quote": "Additionally, we have added photoredox and electrochemistry screening facilities.",
+        "as_of": "FY2025-26 (year ended 31 March 2026; Annual Report 2026, Board's Report dated 29 April 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim, supports only that photoredox/electrochemistry screening facilities were added; the excited-state-energetics problem is correctly labelled inferred, not stated by Syngene."
+      }
+    },
+    {
+      "problem": "Scale-up process safety: dedicated process-safety laboratories imply thermal-decomposition and reaction-hazard barriers must be measured for each route (inferred from capability, not a stated difficulty).",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.syngeneintl.com/solutions/development/chemical-development/",
+        "quote": "Our state-of-the-art process engineering and process safety laboratories, help in making processes rich with scientific data for execution at every scale.",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim on chemical-development page about process safety laboratories; the thermal-hazard problem is correctly labelled as inferred from capability."
+      }
+    },
+    {
+      "problem": "OLED/organic-electronic materials: light- and air-sensitive emitters and dopants must be made at 99.8% purity with ppm-level halogen and metal removal, so photo-/oxidative stability of materials is a live handling constraint (inferred from product page).",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/organic-electronic-materials/",
+        "quote": "with well-defined protocols for the safe handling of light and air-sensitive materials.",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Organic-electronic-materials page states 99.8% purity, ppm halogen/heavy-metal removal and protocols for light and air-sensitive materials; stability concern is inference from this."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Jayashree Aiyar",
+      "role": "Chief Scientific Officer and Head of Discovery Services",
+      "owns": "scientific strategy and R&D innovation (Discovery Services, incl. chemistry and computational sciences)",
+      "evidence": {
+        "url": "https://www.syngeneintl.com/investors/corporate-governance/our-leadership/",
+        "quote": "Jayashree plays a pivotal role in driving our scientific strategy and innovation in R&D",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Dr. Jayashree Aiyar as Chief Scientific Officer and Head of Discovery Services, quote verbatim; page undated but live as of fetch today."
+      }
+    },
+    {
+      "name": "Dr. Rohtash Kumar",
+      "role": "Head of CDMO, Small and Large Molecule",
+      "owns": "CDMO small-molecule development and manufacturing (S5 process chemistry)",
+      "evidence": {
+        "url": "https://www.syngeneintl.com/investors/corporate-governance/our-leadership/",
+        "quote": "Rohtash is an established pharmaceutical operations leader with over two decades of experience in R&D, manufacturing, and executive leadership across global CDMO organizations.",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Dr. Rohtash Kumar as Head of CDMO, Small and Large Molecule; quote verbatim (bio sentence, title is the heading)."
+      }
+    },
+    {
+      "name": "Gaurav Kushwaha",
+      "role": "Chief Technology Officer",
+      "owns": "AI and digital transformation strategy",
+      "evidence": {
+        "url": "https://www.syngeneintl.com/investors/corporate-governance/our-leadership/",
+        "quote": "Gaurav leads the development and execution of our AI and digital transformation strategy, driving smarter, faster, and scalable operations across the entire value chain.",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Gaurav Kushwaha as Chief Technology Officer, quote verbatim; role is enterprise AI/digital, not chemistry."
+      }
+    },
+    {
+      "name": "Alok Mehrotra",
+      "role": "Chief Quality, Engineering and Safety Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.syngeneintl.com/investors/corporate-governance/our-leadership/",
+        "quote": "Alok holds an M. Tech in Chemical Technology (Food Technology) from Harcourt Butler Technological Institute.",
+        "as_of": "Syngene website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page lists Alok Mehrotra as Chief Quality, Engineering and Safety Officer; quote (M.Tech) verbatim though it only evidences education, title is from the heading."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "R&D spend: not disclosed. Item (iv) 'the expenditure incurred on Research and Development' in the Technology Absorption annexure of the FY2025-26 Board's Report (p.78 of AR) is blank (checked by rendering the page); notes to accounts show no R&D expense line (accounting policy only). rd_spend left null. Syngene is a services company so R&D is largely client-funded work, not own R&D.",
+    "Prior seed said '6,000+ scientists'; the FY26 report says 5,700+ scientists (MD&A) and 5,778 scientists of 8,373 employees. Prior revenue 3,739 cr confirmed as consolidated revenue from operations (37,387 Mn).",
+    "Segment fit is partial: S5 (chemical development, CDMO) is strongly evidenced; S1 (OLED/organic electronics) is evidenced only by a marketing page with no revenue, size or recent activity data. The company is predominantly biology/biologics/discovery CRDMO; most of the 5,700+ scientists are not chemists in our wedge.",
+    "Technical problems: Syngene is a contract service provider; no company-stated difficulty maps cleanly to barrier/excited-state/stability. Four of five problems are inferences from capabilities (flagged in problem_type or wording). Syngene's own patents were not reviewed (patent search tools were not available this session: WebSearch budget exhausted, Firecrawl credits exhausted), and no concall transcripts were read.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none found in the fetched annual report sections or leadership bios; co-patent/co-paper searches not run because search tools were unavailable. Left empty, not evidence of absence.",
+    "R&D site headcounts not disclosed per site (company total 8,373 employees incl. 5,778 scientists, FY26). Mangaluru is a manufacturing/analytical unit (ISO 50001 unit) and the Baltimore biologics site is in the US, so both are excluded from rd_sites_india.",
+    "DSIR: local dsir_lookup.py (Dec 2017 directory, not current) shows 'Syngene International Ltd.' recognition TU/IV-RD/3008, valid upto 31.03.2019, Biocon Park Bangalore plus Semicon Park location; current DSIR list is blocked (HTTP 403), so present recognition status is unverified.",
+    "EU R&D Scoreboard: lookup CSV not available (tool reports file not found); Syngene is not expected among the world's top R&D investors anyway.",
+    "Computational team size, leads and any job postings not found; named people for computational chemistry/process development heads below the executive committee are not on first-party pages fetched.",
+    "Board's Report PDF quotes were taken from pdftotext extraction of the company's per-section PDFs on annualreport.syngeneintl.com (multi-column text re-joined in reading order)."
+  ],
+  "sources_tried": [
+    "https://annualreport.syngeneintl.com/ (FY2025-26 Board's Report, MD&A, Consolidated and Standalone Financial Statements, Corporate Information PDFs, fetched with annual_report.py fetch-url)",
+    "https://www.syngeneintl.com/annual-reports/",
+    "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/organic-electronic-materials/",
+    "https://www.syngeneintl.com/solutions/development/chemical-development/",
+    "https://www.syngeneintl.com/solutions/discovery/discovery-chemistry/computational-chemistry/",
+    "https://www.syngeneintl.com/solutions/discovery/computational-and-data-sciences/",
+    "https://www.syngeneintl.com/investors/corporate-governance/our-leadership/",
+    "https://www.syngeneintl.com/careers/",
+    "researcher_db.py company Syngene",
+    "openalex_company.py institution/works I4210149349",
+    "dsir_lookup.py Syngene (2017 snapshot)",
+    "eu_scoreboard.py (CSV missing)",
+    "WebSearch (budget exhausted), Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": "{\"name\": \"Syngene International\", \"scrip\": null, \"rev_cr\": 3739, \"rev_basis\": \"consolidated\", \"rd_cr\": null, \"rd_pct\": null, \"fy\": \"FY2026\", \"note\": \"6,000+ scientists\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 18,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 3738.7 crore is consolidated FY2025-26 (Rs 37,387 Mn); no R&D spend claim was in the record to check",
+      "comp_chem.evidence[3] is enterprise AI/IT, not computational chemistry; refuted",
+      "In-house computational chemistry is drug-discovery CADD/QSAR (SARchitect, Schrodinger Canvas), not quantum-chemical barrier/excited-state work",
+      "OLED segment is contract discovery-chemistry synthesis (g to kg), not manufacturing at scale",
+      "technical_problems[0..4] are mostly inferred from capabilities or achievements, not stated company difficulties"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

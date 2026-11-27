@@ -1,0 +1,218 @@
+{
+  "company_id": "jaysynth-orgochem",
+  "canonical_name": "Jaysynth Orgochem Limited",
+  "legal_entity": "Jaysynth Orgochem Limited (formerly JD Orgochem Limited)",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE",
+    "bse_scrip": "524592",
+    "nse_symbol": null,
+    "cin": "L24100MH1973PLC016908",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Reactive textile dyes (Reactofix Supra)",
+        "Phthalocyanine, azo and high-performance organic pigments (Pigmeron)",
+        "Pigment dispersions (Pigmetex)",
+        "Aqueous acid digital inks for textile printing (DiGiTEX-A)",
+        "Textile auxiliaries"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jaysynth.com/pigment.html",
+          "quote": "Pigmeron Organic Pigments comprises vide range of Phthalocyanine, Azo and High Performance Pigments",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Page text matches; Jaysynth's own Pigmeron brand covers phthalocyanine, azo and high-performance pigments (emphasis is particle-size processing and surface treatment, synthesis not explicit on this page)."
+          }
+        },
+        {
+          "url": "https://www.screener.in/company/JDORGOCHEM/",
+          "quote": "It manufactures and trades dyestuffs, digital inks, textile auxiliaries, pigments and pigment dispersions at Taloja and Patalganga, Maharashtra",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Screener profile says it manufactures and trades dyestuffs, digital inks, auxiliaries, pigments and dispersions at Taloja and Patalganga; manufacturing is stated."
+          }
+        },
+        {
+          "url": "https://www.jaysynth.com/about.html",
+          "quote": "manufactures and dealers in Dyes, Dyes intermediates, Auxiliaries, Pigments, Pigments dispersion, Inks for Digital printing",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "About page states objective of business of 'manufactures and dealers in' dyes, intermediates, auxiliaries, pigments, dispersions, digital inks; objects-clause wording, but dyestuff.html confirms Reactofix Supra reactive dyes."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 259.68,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.indiainfoline.com/company/jaysynth-orgochem-ltd/reports/directors-report",
+      "quote": "During the year, revenue from operations was 25,967.61 Lakhs as against 22,802.85 Lakhs for the previous year, registering an increase of 13.88% compared to the previous year.",
+      "as_of": "FY2025-26 (year ended 31 March 2026), 52nd Annual Report (Board's Report), FY ended 31 March 2026, as mirrored by IIFL; fetched 2026-11-03"
+    },
+    "note": "Source states INR 25,967.61 lakh; restated as crore by dividing by 100 (unit restatement only). Standalone revenue from operations INR 25,537.02 lakh (= 255.37 crore), FY2024-25 standalone 22,964.08 lakh. Read from a third-party mirror (IIFL) of the company's Board's Report because the BSE annual-report PDF returned HTTP 403.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Directors' report FY2025-26 consolidated column shows revenue from operations 25,967.61 lakhs (=259.68 crore), +13.88% vs 22,802.85; standalone is 25,537.02 lakhs."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Jaysynth Orgochem' (HTTP 429 daily budget exhausted; not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Jaysynth+Orgochem&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Jaysynth | JD Orgochem",
+      "n_matches": 0,
+      "note": "Zero rows in the 2026-06-04 snapshot; snapshot is academic-biased so zero is not evidence of absence."
+    },
+    "note": "No computational chemist role, software or paper found. Company website has no careers or R&D page; web search budget was exhausted so job-posting search was not run. Low confidence. Company profile is a trading-heavy colourants business with no stated R&D function."
+  },
+  "technical_problems": [
+    {
+      "problem": "Pigment synthesis must avoid trace formation of prohibited by-products (PCB congeners, dioxins, benzofurans) in phthalocyanine/azo pigments; implies selectivity/by-product-pathway control in the pigment chemistry.",
+      "wedge_property": "barrier",
+      "segment": "S1",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.jaysynth.com/pigment.html",
+        "quote": "Pigmeron Pigments are regularly monitored and tested for the prohibited PCB (Poly Chlorinated Biphenyl) congeners, Heavy Metals, DIOXINS and BENZOFURANS.",
+        "as_of": "company website, fetched 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote exists but only says pigments are monitored/tested for PCB, heavy metals, dioxins and benzofurans for regulatory compliance; it states no synthesis by-product problem, so the selectivity/by-product-pathway problem is the verifier-side inference, not source content."
+      }
+    },
+    {
+      "problem": "Light fastness (photostability) of some acid-dye inks is low: Magenta and Red score about 3 on the ISO 105/B02 light-fastness rows versus 5-7 for Yellow, Black and Blue (table is flattened in the page text, so column reading is an inference).",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.jaysynth.com/digitex_a.html",
+        "quote": "Magenta 3 3 - 4 3-4 4 - 5 4 - 5 4 - 5 4 - 5 4 - 5 4 - 5 4 - 5 Yellow 6 7 6 4 - 5",
+        "as_of": "company website, fetched 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Fastness table text is present; under the LIGHT columns (Silk/PA/Wool) Magenta 3, 3-4, 3-4 and Red 3, 3-4, 3 are lower than Yellow 6/7/6, Black 5/7/6, Blue 5/7/5; Cyan PA reads 2 (also low) and the flattened columns are an inference, as the record admits."
+      }
+    },
+    {
+      "problem": "Physical (colloidal) stability of pigment dispersions at ~200 nm particle size in polar and non-polar media; not a molecular property, so only loosely in our wedge.",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.jaysynth.com/Dispersions.html",
+        "quote": "stable Particle reduction up to 200 nano meter in Polar and non Polar media",
+        "as_of": "company website, fetched 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote describes 200 nm particle reduction as a company capability ('stable Particle reduction'), not a problem; no stability difficulty is stated or implied, and it is colloidal/physical rather than molecular chemistry."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Parag Sharadchandra Kothari",
+      "role": "Executive Chairman and Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/jaysynth-orgochem-ltd/reports/directors-report",
+        "quote": "Parag Sharadchandra Kothari - Executive Chairman and Managing Director, Nikhil Sharadchandra Kothari - Joint Managing Director, Deven Parag Kothari – Executive Director",
+        "as_of": "52nd Annual Report (Board's Report), FY ended 31 March 2026, as mirrored by IIFL; fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Directors' report dated 05 Aug 2026 lists the board with this role (Parag Sharadchandra Kothari, Executive Chairman and MD); report is recent so role is current."
+      }
+    },
+    {
+      "name": "Nikhil Sharadchandra Kothari",
+      "role": "Joint Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/jaysynth-orgochem-ltd/reports/directors-report",
+        "quote": "Parag Sharadchandra Kothari - Executive Chairman and Managing Director, Nikhil Sharadchandra Kothari - Joint Managing Director, Deven Parag Kothari – Executive Director",
+        "as_of": "52nd Annual Report (Board's Report), FY ended 31 March 2026, as mirrored by IIFL; fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Directors' report dated 05 Aug 2026 lists the board with this role (Nikhil Sharadchandra Kothari, Joint MD)."
+      }
+    },
+    {
+      "name": "Deven Parag Kothari",
+      "role": "Executive Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.indiainfoline.com/company/jaysynth-orgochem-ltd/reports/directors-report",
+        "quote": "Parag Sharadchandra Kothari - Executive Chairman and Managing Director, Nikhil Sharadchandra Kothari - Joint Managing Director, Deven Parag Kothari – Executive Director",
+        "as_of": "52nd Annual Report (Board's Report), FY ended 31 March 2026, as mirrored by IIFL; fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Directors' report dated 05 Aug 2026 lists the board with this role (Deven Parag Kothari, Executive Director)."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "rd_spend null: the FY2025-26 Technology Absorption annexure (Annexure I) is referenced in the Board's Report but not included in the mirrored text; the BSE annual-report PDFs (bseindia.com/bseplus/AnnualReport/... and xml-data/corpfiling/AttachHis/...) returned HTTP 403 and were recorded as blocked, not worked around. The company's own site only hosts annual reports up to FY2015-16, and those belong to a different entity (Jaysynth Dyestuff (India) Ltd, CIN L24114MH1985PLC035564), so they were not used.",
+    "R&D function: no R&D expenditure figure, R&D centre, scientist headcount or DSIR recognition found (DSIR Dec 2017 directory has no confident match; absence from a 2017 list is not evidence of no recognition). Company profile reads as largely manufacturing/trading plus digital printer imports; treat R&D intensity as unknown.",
+    "rd_sites_india empty: Taloja and Patalganga (Maharashtra) are manufacturing sites per Screener; no source calls either an R&D centre.",
+    "Segments: only S1 evidenced. Screener also lists organic chemicals, resins, plasticizers and emulsions as a generic description; not evidenced from a primary page so not added as segments.",
+    "Technical problems are weak inferences from product pages and a regulatory-type statement; no concall transcripts or patent Background sections found (no concalls evidenced; patent search not run, web search budget exhausted). Light-fastness row reading is inferred from a flattened HTML table.",
+    "Named people: only board-level directors (from the Board's Report); no head of R&D, CTO, process-development, analytical or computational lead named in any fetched source. CFO and company secretary names from older reports not used as they may be stale.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none found in fetched sources.",
+    "Comp chem: OpenAlex API returned HTTP 429 (shared daily budget exhausted), so no OpenAlex count; recorded as 0 with the query noted as not run. Job-posting search not run (web search budget exhausted); no first-party careers page exists on jaysynth.com.",
+    "Screener.in and IIFL/Goodreturns are third-party aggregators; Screener's description of Taloja/Patalganga sites is used for segment evidence only."
+  ],
+  "sources_tried": [
+    "https://www.jaysynth.com/ (home, about, pigment, Dispersions, dyestuff, digitex_a, financial_results pages)",
+    "https://www.indiainfoline.com/company/jaysynth-orgochem-ltd/reports/directors-report",
+    "https://www.screener.in/company/JDORGOCHEM/",
+    "https://www.goodreturns.in/company/jaysynth-orgochem/director-report.html",
+    "BSE annual report PDFs (HTTP 403, blocked)",
+    "http://jaysynth.com/pdf/financial_results/JDIL_31st_Annual_Report_2015-16.pdf (different entity, not used)",
+    "tools/dsir_lookup.py (no match)",
+    "tools/researcher_db.py (0)",
+    "tools/openalex_company.py (HTTP 429)",
+    "WebSearch (2 queries, then budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 8,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 259.68 crore is consolidated FY2025-26 (standalone 255.37 crore).",
+      "Two of three technical problems (PCB/dioxin testing, 200 nm dispersion stability) are inferences not stated as problems in sources.",
+      "Named people are promoter-directors only; no R&D or technical owner identified; 'owns' field is None.",
+      "Company is small (about Rs 260 crore revenue, share price Rs 14.1); source pages are mostly marketing/profile text."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "company_id": "zydus-lifesciences",
+  "canonical_name": "Zydus Lifesciences Limited",
+  "legal_entity": "Zydus Lifesciences Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "532321",
+    "nse_symbol": "ZYDUSLIFE",
+    "cin": "L24230GJ1995PLC025878",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs (6 API manufacturing sites; Dabhasa, Ankleshwar, Jarod, Ambernath etc.)",
+        "specialty chemicals, fine chemicals, advanced intermediates, high-end bulk actives (Matoda SEZ plant)",
+        "small-molecule NCEs (saroglitazar) and complex generics (peptides, transdermals, DPI, depot injectables)",
+        "mesalamine API (synthesis)"
+      ],
+      "evidence": [
+        {
+          "url": "https://zyduslife.com/operations.html",
+          "quote": "The group has manufacturing capabilities across the value chain including formulations, APIs, vaccines, biosimilars, complex products (transdermals, topical etc.), animal health products as well as wellness products",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+          }
+        },
+        {
+          "url": "https://zyduslife.com/operations.html",
+          "quote": "Specialty chemicals, fine chemicals",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+          }
+        },
+        {
+          "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+          "quote": "Business Vertical Number of Manufacturing Sites Small Molecules 19 API 6",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 271484,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+      "quote": "Revenue from Operations: ` 2,71,484 Mn",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+    },
+    "note": "Group consolidated revenue (formulations, consumer wellness, API, biologics, etc.), not pharma process chemistry only. Equals INR 27,148.4 crore.",
+    "verification": {
+      "verdict": "unverifiable",
+      "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+    }
+  },
+  "rd_spend": {
+    "value": 22732,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 8.4,
+    "evidence": {
+      "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+      "quote": "In FY2025-26, total R&D investments reached `22,732 million, accounting for 8.4% of revenues, marking a 23% increase from `18,555 million in FY2024-25.",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+    },
+    "note": "Company-stated total R&D investments, consolidated, global group (NCE discovery, generics PTCs, biologics, vaccines; not API process chemistry alone). The source does not split revenue vs capex for this headline figure. Standalone Board's Report Annexure E states separately: 'expenditure including capital expenditure of ` 13,838 million ... towards research and development on a standalone basis' (INR million, includes capex).",
+    "verification": {
+      "verdict": "unverifiable",
+      "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Zydus Research Centre (ZRC)",
+      "city": "Ahmedabad (Moraiya)",
+      "state": "Gujarat",
+      "headcount": 500,
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "The Zydus Research Centre (ZRC) in Ahmedabad has been at the forefront of the Company’s innovation journey for over 25 years, driving drug discovery and early-stage clinical development. With a team of over 500 scientists, including 150+ focussed on biotech research",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "site": "Pharmaceutical Technology Centres (3 PTCs; Moraiya and Sanand)",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "The Company’s generic product development initiatives are driven by its three state-of-the-art Pharmaceutical Technology Centres (PTCs) in Ahmedabad",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "site": "Zydus Active Pharmaceutical Ingredients (API) Park (listed under R&D Centres)",
+      "city": "Vadodara (Tandalja)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "ZYDUS ACTIVE PHARMACEUTICAL INGREDIENTS (API) PARK Survey No. 233, 234/2, 236/1, 237/1, Tandalja, Behind Bright Day CBSE School, Vasna Bhayali Canal Road, Vadodara-390002",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "site": "Vaccine Technology Centre (VTC)",
+      "city": "Ahmedabad (Changodar, Sanand)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "VACCINE TECHNOLOGY CENTRE (VTC) Plot No. 23, 25/P, 37, 40/P, 42, Sarkhej-Bavla N.H. No. 8A,",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26 (Board's Report dated 19 May 2026)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution Zydus Lifesciences Limited (India) I4210132663, 5y)",
+      "n_works_5y": 18,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210132663%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Zydus | Cadila",
+      "n_matches": 0,
+      "note": "No rows in the local researcher snapshot (academic-biased); zero is not evidence of absence."
+    },
+    "note": "No in-house computational chemistry team, role or modelling software is named in the FY2025-26 Integrated Annual Report (searched for computational, modelling, cheminformatics, in silico, machine learning: none). The annual report mentions only generic 'digital and AI-enabled capabilities across research, manufacturing, and commercial functions' and AI in clinical research and manufacturing, which is not computational chemistry. OpenAlex 18 hits are clinical case-report/trial papers (sample titles are cardiology, stroke, spine), i.e. noise; institution has 1,540 works in total. Public job-posting search snippets (2026) showed only Medicinal Chemistry bench-scientist roles (Ahmedabad), no computational chemist posting found; the careers site was not browsable and no job board was scraped. Not evidence of absence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Amorphous dasatinib (a kinase-inhibitor API) with residual solvent converts to a crystalline form under stability conditions; Zydus (Cadila Healthcare) filed a process to make a stable amorphous form. Solid-form stability is a thermodynamic/kinetic stability question.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/US20140343073A1/en",
+        "quote": "amorphous dasatinib having higher residual solvents is subjected to stability conditions, it is observed that it converts to crystalline form",
+        "as_of": "US20140343073A1, published 2014 (Cadila Healthcare Limited, now Zydus Lifesciences)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Google Patents returned HTTP 503/captcha block and freepatentsonline returned 403, so the patent text could not be checked; not bypassed."
+      }
+    },
+    {
+      "problem": "Polymorph/amorphous form selection for apremilast: kinetically favoured crystalline forms convert to more stable forms on storage, motivating an amorphous form claimed by Zydus (originally Cadila Healthcare).",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/US9351957B2/en",
+        "quote": "tablets crumble on storage as a kinetically favored crystalline form converts to thermodynamically more stable crystalline form",
+        "as_of": "US9351957B2, priority 2014-04-04 (Original assignee Cadila Healthcare Ltd; current assignee Zydus Lifesciences Ltd)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Google Patents returned HTTP 503/captcha block and freepatentsonline returned 403, so the patent text could not be checked; not bypassed."
+      }
+    },
+    {
+      "problem": "Dasatinib process: very low solubility in water and organic solvents forces large solvent volumes, a process-scale difficulty cited in Zydus's own patent background.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "inferred_from_patent",
+      "evidence": {
+        "url": "https://patents.google.com/patent/US20140343073A1/en",
+        "quote": "Dasatinib is practically insoluble in water or organic solvents like methanol, ethanol, propanol, isopropanol, butanol and the like even in the condition of heating.",
+        "as_of": "US20140343073A1, published 2014"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Google Patents returned HTTP 503/captcha block and freepatentsonline returned 403, so the patent text could not be checked; not bypassed."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Pravin Iyer",
+      "role": "R&D-Medicinal Chemistry",
+      "owns": "R&D-Medicinal Chemistry (function stated in senior management table)",
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "Mr. Pravin Iyer R&D-Medicinal Chemistry",
+        "as_of": "Senior management as at 31 March 2026, Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "name": "Mr. M E Kannan",
+      "role": "R&D-Pharmaceutical Technology Centre",
+      "owns": "Pharmaceutical Technology Centre R&D (function stated in senior management table)",
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "Mr. M E Kannan R&D-Pharmaceutical Technology Centre",
+        "as_of": "Senior management as at 31 March 2026, Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "name": "Mr. Prashant Sharma",
+      "role": "Technical Operations (Formulations and API)",
+      "owns": "Technical Operations for formulations and API (function stated)",
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "Mr. Prashant Sharma Technical Operations (Formulations and API)",
+        "as_of": "Senior management as at 31 March 2026, Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    },
+    {
+      "name": "Mr. Vipul Doshi",
+      "role": "Quality and Regulatory Affairs",
+      "owns": "Quality and Regulatory Affairs (function stated)",
+      "evidence": {
+        "url": "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf",
+        "quote": "Mr. Vipul Doshi Quality and Regulatory Affairs",
+        "as_of": "Senior management as at 31 March 2026, Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "zyduslife.com TLS certificate chain failed verification (unable to get local issuer certificate) in curl and WebFetch, so the page/PDF could not be fetched; not bypassed."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Revenue and R&D are group-consolidated (formulations, consumer wellness, biologics, vaccines, API); no segment split for API or process chemistry exists in the sources read, so the S5-attributable spend is unknown.",
+    "R&D headline INR 22,732 million (8.4%) does not state revenue vs capex split; standalone figure INR 13,838 million includes capex (Annexure E). Standalone turnover pct not computed.",
+    "Technical problems are only inferred from Zydus/Cadila patent background sections (solid-form stability, solvent load). The annual report states no barrier, excited-state or degradation-chemistry problem in API process chemistry; no concall transcripts were read. Jarod injectable USFDA warning letter (resolved FY2025-26) is a manufacturing compliance matter, not mapped to the wedge.",
+    "No head of API process development, analytical or computational chemistry is named in the senior-management table (it lists R&D-Medicinal Chemistry, R&D-Pharmaceutical Technology Centre, Technical Operations (Formulations and API)). Zydus API Park head not found.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IITs): none evidenced in the annual report or in a web search; not searched via patent co-assignee data. Left empty.",
+    "Comp chem: no in-house evidence; careers site not browsable and LinkedIn not used; job-posting signal limited to search snippets showing medicinal chemistry roles only.",
+    "DSIR: tools/dsir_lookup.py (2017 directory snapshot) matches 'Cadila Health Care Ltd.' [TU/IV-RD/2415, R&D location VTC/PTC, Ahmedabad, Gujarat, valid upto 31.03.2021] and 'Zydus Healthcare Ltd' [TU/IV-RD/4200, PTC Ahmedabad, valid upto 31.03.2021]; this is a 2017 snapshot, current recognition not verified (dsir.gov.in 403-blocked).",
+    "zyduslife.com has an incomplete TLS certificate chain, so annual_report.py fetch-url and curl failed verification (not bypassed); the annual report and operations page text were obtained through the TinyFish fetch tool from the company's own URL. NSE-hosted copy of the BRSR timed out.",
+    "WebSearch and Firecrawl quota were exhausted; search done through TinyFish search. EU R&D Scoreboard not used (Group A; data file unavailable).",
+    "Segment scope: Zydus is a diversified pharma group; S5 relevance is its API business and fine-chemical (Matoda SEZ) plant, not a CRDMO or custom-synthesis offering. Zydus Biologics CDMO acquisition (Agenus sites) is biologics, outside the wedge."
+  ],
+  "sources_tried": [
+    "https://zyduslife.com/investor/admin/uploads/14/2/2025-2026.pdf (Integrated Annual Report 2025-26, via TinyFish fetch)",
+    "https://zyduslife.com/operations.html (via TinyFish fetch)",
+    "https://patents.google.com/patent/US20140343073A1/en",
+    "https://patents.google.com/patent/US9351957B2/en",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (I4210132663)",
+    "tools/dsir_lookup.py",
+    "TinyFish search (careers, patents, trusted nodes)",
+    "annual_report.py fetch-url (TLS failure on zyduslife.com)",
+    "NSE BRSR PDF (timed out)",
+    "eu_scoreboard.py (not applicable)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 0,
+      "refuted": 0,
+      "unverifiable": 16,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "No claim could be checked: zyduslife.com fails TLS verification and Google Patents blocks automated access.",
+      "Revenue (INR 271,484 Mn) and R&D (INR 22,732 Mn, 8.4%) for FY2025-26 are unconfirmed; 22,732/271,484 = 8.37% is internally consistent only.",
+      "Segment evidence cites a company-wide manufacturing quote; the specialty/fine chemicals quote should be confirmed by hand that Zydus makes them itself."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "companies": [
+    {
+      "name": "Archroma",
+      "group": "B",
+      "legal_entity": "Archroma India (entity form not verified)",
+      "parent": "Archroma, headquartered in Pratteln, Switzerland; member of the SK Capital Partners group",
+      "product_chemistries": ["textile dyes", "stilbene-based optical brighteners (OBA)", "plastic dyes and plastic optical brighteners (product-range menu entries)"],
+      "india_footprint": "Light Hall Innovation Center of Excellence, Mumbai: new research laboratories opened (Archroma release dated 29/10/2025). Sustainable Chemistry Laboratory and Centre of Excellence at MS University of Baroda inaugurated 25 May 2026 (release dated 09/06/2026). Archroma's About page says its Dec 2019 BASF stilbene-OBA acquisition included a production site in India.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://www.archroma.com/news/archroma-expands-its-global-innovation-center-of-excellence-in-mumbai",
+      "evidence_quote": "At the new laboratories, our research scientists are developing next-generation dyes and specialty chemicals that cover the entire textile processing spectrum: from fiber preparation and pre-treatment to dyeing, printing, and finishing.",
+      "confidence": 3
+    },
+    {
+      "name": "DIC Corporation (DIC India Ltd)",
+      "group": "B",
+      "legal_entity": "DIC India Ltd (formerly Coates of India)",
+      "parent": "DIC Corporation, Japan (via DIC Asia Pacific Pte Ltd); DIC also owns Sun Chemical and, since 30 June 2021, BASF's former global pigments business (BASF Colors & Effects)",
+      "product_chemistries": ["organic pigments (DIC group; production since 1925)", "colour-filter pigments (G58 green)", "printing inks (DIC India's own product line)", "liquid crystals (group)"],
+      "india_footprint": "DIC India Ltd history page: R&D centres in Kolkata, Ahmedabad, Bengaluru and Noida. Annual Report 2024 (calendar year 2024): R&D centres at Bengaluru and Noida; total R&D expenditure INR 702.24 lakh, 0.80% of turnover (standalone, year 2024). CAVEAT: DIC India's own products are printing inks and adhesives; the pigment production evidenced here is group-level (DIC Corp), and the India R&D is not shown to work on pigment molecules.",
+      "exchange": "NSE, BSE and Calcutta Stock Exchange (DIC India annual report 2024)",
+      "listing_code": null,
+      "cin": "L24223WB1947PLC015202",
+      "evidence_url": "https://dic.co.in/history",
+      "evidence_quote": "1925 Begins production of organic pigments 2010 Develops high brightness green pigment (G58) for use in color filters for LED televisions",
+      "confidence": 2
+    },
+    {
+      "name": "DyStar",
+      "group": "B",
+      "legal_entity": "DyStar India (Navi Mumbai; legal entity form and CIN not verified)",
+      "parent": "DyStar Singapore Pte Ltd / DyStar Colours Distribution GmbH, Singapore (per DyStar website footer and Textile World 2011)",
+      "product_chemistries": ["textile dyes", "leather dyes", "textile auxiliaries"],
+      "india_footprint": "Global Auxiliary Compliance Centre at DyStar India facilities in Navi Mumbai, with application machinery, testing and training facilities, plus a technical service facility and CSI Colour Studio (Textile World, 22 Feb 2011). Dated source: current status of this centre not verified. It is an application and technical centre, not shown to be a synthesis R&D lab.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://www.textileworld.com/textile-world/textile-news/2011/02/dystar-opens-global-auxiliary-compliance-centre/",
+      "evidence_quote": "Singapore-based DyStar Colours Distribution GmbH — a global provider of dyes, auxiliaries and services for the textile and leather processing industries — has opened a Global Auxiliary Compliance Centre at its DyStar India facilities in Navi Mumbai, India.",
+      "confidence": 2
+    },
+    {
+      "name": "Thermo Fisher Scientific",
+      "group": "B",
+      "legal_entity": "Thermo Fisher Scientific India Pvt Ltd (registered office Powai, Mumbai); also Invitrogen BioServices (India) Pvt Ltd, Bangalore",
+      "parent": "Thermo Fisher Scientific Inc., USA",
+      "product_chemistries": ["fluorescent dyes for bio-labelling (Alexa Fluor, SYTOX)", "fluorophores / labelling chemistry (Molecular Probes)"],
+      "india_footprint": "Thermo Fisher India newsroom About page (undated, refers to 2018 figures): headquartered in Mumbai with 'eight distribution centers, eight manufacturing facilities, five application labs and two R&D centers'. Separate search excerpts (not fetched) report an expanded R&D Centre of Excellence in Bengaluru focused on antibodies (Nov 2025). The India R&D is not shown to work on dye molecules. Niche fit: bio-imaging dyes rather than industrial colourants.",
+      "exchange": null,
+      "listing_code": null,
+      "cin": "U73100MH2000PTC126872",
+      "evidence_url": "https://www.thermofisher.com/molecularprobes",
+      "evidence_quote": "Trusted Molecular Probes product lines, including Alexa Fluor, SYTOX, and Click-iT, empower scientists working in cell biology, genetic analysis, protein biology, and cell engineering",
+      "confidence": 2
+    },
+    {
+      "name": "Merck KGaA (Merck Group, Electronics)",
+      "group": "B",
+      "legal_entity": null,
+      "parent": "Merck KGaA, Darmstadt, Germany",
+      "product_chemistries": ["OLED materials (high-purity sublimed emitters and other OLED materials)", "liquid crystals (not in scope)"],
+      "india_footprint": "Merck Global Capability Centre, Electronic City, Bengaluru, inaugurated June 2026, about 3,300 staff on data, digital and technology functions, supporting Life Science, Healthcare and Electronics (Indian Pharma Post, 30 Jun 2026). Jigani (Bengaluru) manufacturing site for life-science chemistry and biology materials (Indian Pharma Post, 17 Sep 2026). CAVEAT: none of the India sites is shown to do OLED or pigment R&D; OLED production is evidenced in Korea and China. Merck sold its Surface Solutions pigments business (closed 31 July 2025, per a search result not fetched).",
+      "exchange": null,
+      "listing_code": null,
+      "cin": null,
+      "evidence_url": "https://chemengonline.com/merck-invests-e20-million-to-expand-oled-capacity",
+      "evidence_quote": "Merck KGaA (Darmstadt, Germany) announced a €20-million expansion of its OLED (organic light-emitting diode) manufacturing capacity at its sites in Pyeongtaek, Korea and Shanghai, China.",
+      "confidence": 2
+    }
+  ],
+  "gaps": [
+    "BASF: dropped. BASF Innovation Campus Mumbai page (fetched) still lists 'Pigments & Dispersions', but BASF's global pigments business (BASF Colors & Effects) was acquired by DIC Corp, closed 30 June 2021 (Textile World, fetched). No current S1 product evidenced.",
+    "Heubach Colorants India (ex-Clariant Chemicals India): dropped. Sudarshan Chemical Industries (Indian) completed acquisition of Heubach Group in March 2025 (Entrepreneur India, fetched), so it is no longer foreign-owned (group B). Belongs in group A. Screener listing suggests a rename to Sudarshan Colorants India (Dec 2025), unverified.",
+    "Clariant: not included. Clariant's pigments business went to Heubach/SK Capital in 2022. No current S1 product and India footprint evidence found.",
+    "Sumitomo Chemical, LG Chem, Samsung (Display/SDI), DuPont, Dow, Evonik, Syensqo, Henkel, 3M, Corteva, Syngenta, Bayer, FMC, Shell, ExxonMobil, Unilever, P&G, Novartis, AstraZeneca, Pfizer, Sanofi, GSK, Lonza, Eli Lilly: no evidence found that they make or research S1 molecules with an India centre tied to it. Dropped. Sumitomo and Samsung have global OLED activity, but no India S1 evidence was located. Samsung R&D Institute Bengaluru is not an OLED-materials lab per the search result seen.",
+    "Sun Chemical (DIC group): no fetchable page evidencing an India pigment plant or lab. Only a Navi Mumbai job posting page (no usable text) and a PaintIndia 2026 exhibition notice. Folded into the DIC entry without India detail.",
+    "Toyo Ink / artience: 2013 azo-pigment JV at Ankleshwar was with Heubach. Supporting pages (inkworldmagazine, labelandnarrowweb) returned HTTP 403 (blocked, not circumvented). Current status unverified, so not listed.",
+    "Sensient: no evidence of an India plant or R&D centre (only sales and office job postings in Mumbai). Not listed.",
+    "Blocked sources, not circumvented: merckgroup.com and emdgroup.com (HTTP 403), biotecnika.org (403), inkworldmagazine.com (403), labelandnarrowweb.com (403). Merck OLED evidence therefore comes from a secondary trade page (Chemical Engineering, 29 Oct 2020).",
+    "Not pursued: inorganic and effect pigment makers (Lanxess, Eckart/Altana). Out of scope (organic focus), and S1 scope was not established for them.",
+    "Revenue, India R&D spend and named R&D owners were not collected for any entry. Only DIC India's R&D spend (INR 702.24 lakh, 2024) is captured. No in-house computational-chemistry team, patent counts or named people verified. Legal-entity CINs for Archroma India and DyStar India not verified. Listing codes not verified.",
+    "Yield is low (5 entries against a target of up to 25). The segment's India R&D presence by foreign-owned firms appears thin and mostly application or technical-service centres. Candidates not yet checked: CHT (BEMACID dyes), Huntsman-origin businesses now inside Archroma, Fujifilm, Nippon Kayaku, Sakata INX, Siegwerk, hubergroup, L'Oreal and Kao (hair or cosmetic dyes), Avient and Clariant masterbatch colourant R&D."
+  ],
+  "search_notes": "Searched web (WebSearch, Firecrawl search) and fetched pages with ordinary identified curl requests. Quotes were checked verbatim against fetched page text (whitespace-normalised). DIC India 2024 annual report PDF fetched for CIN, listing venues and R&D spend. Thermo Fisher CIN taken from thermofisher.com footer. WebSearch summaries were treated only as leads, not evidence. Merck and Thermo Fisher India sites were described from fetched news pages or search excerpts and are not tied to S1 R&D. Today's date 2026-11-03, with values as of the source dates noted per entry."
+}

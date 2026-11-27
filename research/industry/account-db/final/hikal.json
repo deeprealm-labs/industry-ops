@@ -1,0 +1,417 @@
+{
+  "company_id": "hikal",
+  "canonical_name": "Hikal Limited",
+  "legal_entity": "Hikal Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "524735",
+    "nse_symbol": "HIKAL",
+    "cin": "L24200MH1988PTC048028",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "crop protection actives and intermediates, mainly custom synthesis/manufacturing: insecticides, fungicides, herbicides, biocides, algaecide; Diuron mentioned"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+          "quote": "Our crop protection portfolio spans insecticides, fungicides, herbicides, biocides, and intermediates",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found on AR crop protection page; AR also describes Diuron and in-house synthesis/manufacture, so Hikal makes these, not just distributes."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "APIs and intermediates, CDMO/CRDMO, custom synthesis, HPAPI, animal health APIs, chiral chemistry"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+          "quote": "With strengths in chiral chemistry, custom synthesis, and contract research, we manufacture APIs and intermediates for global partners.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found in AR pharma/CDMO section; Hikal manufactures APIs and intermediates."
+          }
+        },
+        {
+          "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+          "quote": "we inaugurated a state-of-theart High Potency Active Pharmaceutical Ingredient (HPAPI) Laboratory at our Integrated Innovation Centre in Pune.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "HPAPI laboratory at Integrated Innovation Centre, Pune is stated in the AR (line split across columns)."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "second-generation UV filter active ingredients for skin and sun care (new Personal Care business, emerging; early commercialisation)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+          "quote": "Second-generation UV filter active ingredients for skin and sun care applications",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR Personal Care page lists second-generation UV filter active ingredients; it is an emerging business with prospective customers for product validation, so commercial scale is not yet shown."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 17126,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+      "quote": "Total Revenue 17,126 18,598",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026); MD&A abridged consolidated statement of profit and loss, INR in Million"
+    },
+    "note": "Source unit is INR million (= INR 1,712.6 crore; not converted). Consolidated statement of profit and loss shows Revenue from operations 17,126 (FY2024-25: 18,598); the standalone statement shows the identical 17,126. PAT was a loss of INR 487 million; EBITDA INR 2,328 million.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR FY26 abridged consolidated P&L shows Total Revenue 17,126 (INR m) vs 18,598; equals revenue from operations in both standalone and consolidated statements (total income incl. other income is 17,249)."
+    }
+  },
+  "rd_spend": {
+    "value": 1044,
+    "unit": "INR million",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 6.05,
+    "evidence": {
+      "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+      "quote": "Total R&D expenditure as a percentage of total turnover 6.05% in FY 25-26 and 4.42% in FY 24-25.",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026); Board's Report Annexure G, Technology Absorption, item d) Expenditure on R&D"
+    },
+    "note": "Annexure G table (INR million): Capital 98 (FY24-25: 47), Recurring 946 (775), Total 1,044 (822). The 1,044 figure is capex plus revenue spend; the revenue (recurring) spend alone is INR 946 million. Note 53 to the standalone financial statements gives the same 98 and 946 and states a unit is DSIR-recognised. Board-report company figure is treated as standalone (Hikal Limited); the consolidated statements show the same revenue. MD&A separately says the company 'consistently invests 4-5% of its annual revenues in Research & Technology'.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR Board's report Annexure (technology absorption) gives total R&D 1,044 INR m (capital 98 + recurring 946) and the 6.05% quote; Note 53 confirms 1,044 incl. capex 98 and 'not net of revenue'."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Pune R&T Campus / Integrated Innovation Centre (R&T centre, cGMP pilot plant 20 L to 2,000 L, HPAPI laboratory)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "We commissioned an enhanced cGMP-compliant Pilot Plant at our Pune Research & Technology (R&T) Campus",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states an enhanced cGMP-compliant pilot plant commissioned at the Pune R&T Campus, plus HPAPI lab and Kilo lab in Pune."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "software_mention",
+        "url": "https://www.hikal.com/page/research-technology",
+        "quote": "Available Software (Dynochem)",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated); page text refers to installations planned for 2020, so it may be stale",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "hikal.com/page/research-technology lists 'Available Software (Dynochem)' under process safety tools; this is process simulation, not molecular computation, and page is undated."
+        }
+      },
+      {
+        "kind": "website",
+        "url": "https://www.hikal.com/page/research-technology",
+        "quote": "Strong mechanistic understanding and use of process simulation tools render scaleup facile and efficient.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated); page text refers to installations planned for 2020, so it may be stale",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote present on the R&T page; refers to process simulation tools only, correctly classed as signals_only."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "This infrastructure enables precise evaluation of thermal profiles, including parameters such as MTSR, heat of reaction, and accumulation.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR quote present but describes Mettler Toledo RC1mx reaction calorimetry (experimental), so it is at best a weak signal for computation."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Hikal' (no OpenAlex institution exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Hikal&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Hikal",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence, snapshot is academic-biased."
+    },
+    "note": "Only process-level modelling (Dynochem process simulation, reaction calorimetry, DOE) is evidenced; no molecular or quantum-chemistry software, role or job posting found. The company careers page lists no openings (only 'View All Jobs'). Not evidence of a molecular computational chemistry team."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermally unstable product during solvent removal: conventional distillation degrades it, so an agitated thin-film evaporator was installed at Taloja (site hosts crop protection and pharma work)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "Installed in Taloja for effective solvent removal where product is thermally unstable at higher temperature in conventional Distillation Set up.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Taloja agitated thin film evaporator item appears verbatim in AR technology absorption list; thermal sensitivity of a product is stated."
+      }
+    },
+    {
+      "problem": "Moisture- and safety-sensitive products (low minimum ignition energy) handled in the wet-grinding/wet-milling route at Pune R&T",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "we will be able to develop sensitive products (with respect to either environmental conditions like moisture or involve safety concerns like low MIE)",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found in AR item 'Wet grinding technology Pune R&T'; it is a process-safety/handling problem (moisture, low MIE), more engineering than wedge chemistry."
+      }
+    },
+    {
+      "problem": "Safe scale-up of exothermic reactions: thermal profile, MTSR, heat of reaction and accumulation must be measured to de-risk process development",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "This infrastructure enables precise evaluation of thermal profiles, including parameters such as MTSR, heat of reaction, and accumulation.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (reaction calorimeter at R&T Centre for safe scale-up); the problem is implied rather than stated, and it is experimental calorimetry."
+      }
+    },
+    {
+      "problem": "Highly reactive chemistries needing cryogenic reactor conditions and sensitive or hazardous reagents in CDMO batches",
+      "wedge_property": "barrier",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "successful execution of multiple complex batches in specialised reactor systems, including cryogenic conditions for customer projects involving highly reactive chemistries.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR CDMO section states cryogenic batches for highly reactive chemistries and handling of sensitive/hazardous reagents."
+      }
+    },
+    {
+      "problem": "Solid-form control (polymorph screening, crystallisation) needed for API commercial readiness; polymorph stability is a standing development task",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "Focused on developing physical attributes for commercial readiness, with expertise in polymorph screening, particle size control, and crystallisation development.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Solid State Lab text (polymorph screening, particle size, crystallisation) is present; it shows a capability, so 'standing development task' is a mild inference, correctly labelled inferred_from_product."
+      }
+    },
+    {
+      "problem": "New UV-filter active ingredients (second-generation) for sun care: photostability and excited-state behaviour of UV absorbers are the design-critical properties (inferred from the product class, not stated by the company)",
+      "wedge_property": "excited_state",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "Second-generation UV filter active ingredients for skin and sun care applications",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote only shows the UV filter product; nothing in the source mentions photostability or excited-state behaviour, so the problem is the verifier-visible inference of the claimant, not source-stated or clearly implied."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Sameer Hiremath",
+      "role": "Chairman and Managing Director",
+      "owns": "Research & Technology (oversight)",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "He oversees the day-to-day operations of the Company, which includes Research & Technology",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "team-hikal page names Sameer Hiremath as Chairman and MD overseeing day-to-day operations including Research & Technology; AR 2026 consistent."
+      }
+    },
+    {
+      "name": "Dr. Raghavendar Rao Morthala",
+      "role": "Head – CDMO R&T Pharma & Animal Health BU",
+      "owns": "CDMO R&T for pharma and animal health process development",
+      "evidence": {
+        "url": "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+        "quote": "Dr. Raghavendar Rao Morthala Head – CDMO R&T Pharma & Animal Health BU",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026; Board's report dated 26 August 2026); corporate governance report, senior management list"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2026 senior management table lists Dr. Raghavendar Rao Morthala as Head - CDMO R&T Pharma & Animal Health BU (March 2026 data)."
+      }
+    },
+    {
+      "name": "Manoj Mehrotra",
+      "role": "President – Pharmaceuticals",
+      "owns": "Pharmaceuticals division (strategy, sales, operations)",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "Manoj Mehrotra is the President, Pharmaceuticals Business.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "team-hikal page: Manoj Mehrotra is President, Pharmaceuticals Business; AR 2026 lists him in management."
+      }
+    },
+    {
+      "name": "Ravi Khadabadi",
+      "role": "Business Head – Crop Protection & Specialty Chemicals",
+      "owns": "Crop protection and specialty chemicals (incl. Personal Care UV filters)",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "Ravi Khadabadi is Business Head – Crop Protection & Specialty Chemicals at Hikal.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote on team page ('Business Head'); AR 2026 shows Ravi Khadabadi as President - Crop Protection & Specialty Chemicals appointed w.e.f. May 27, 2026, so the title differs."
+      }
+    },
+    {
+      "name": "Anish Swadi",
+      "role": "CEO – Animal Health & Specialty Ingredients",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "Anish Swadi is the CEO – Animal Health & Specialty Ingredients.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote on team page as CEO - Animal Health & Specialty Ingredients; AR 2026 lists him as Senior President - Animal Health & Business Transformation, so title is inconsistent across sources."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "alumnus in leadership bio: President – Pharmaceuticals (Manoj Mehrotra), IIT-Kharagpur",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "He has a B.Tech (Hons) in chemical engineering from IIT-Kharagpur",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "team page bio of Manoj Mehrotra states B.Tech (Hons) chemical engineering from IIT-Kharagpur."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "alumnus in management bio: Sarangan Suresh (Senior Vice President – Operations), chemical technology graduate of UDCT/ICT Mumbai (page spells IICT Mumbai (UDCT))",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "A Graduate in Chemical technology from IICT Mumbai (UDCT), Postgraduate in Chemical Engineering from Indian Institute of Science Bangalore.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Team page quote is present for Sarangan Suresh (SVP Operations / Whole Time Director); 'IICT Mumbai (UDCT)' is the page's spelling and UDCT is ICT Mumbai's former name."
+      }
+    },
+    {
+      "node": "IISc",
+      "relation": "alumnus in management bio: Sarangan Suresh (Senior Vice President – Operations), postgraduate from IISc Bangalore",
+      "evidence": {
+        "url": "https://www.hikal.com/team/team-hikal",
+        "quote": "A Graduate in Chemical technology from IICT Mumbai (UDCT), Postgraduate in Chemical Engineering from Indian Institute of Science Bangalore.",
+        "as_of": "hikal.com page retrieved 2026-11-03 (undated)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same bio states postgraduate in chemical engineering from Indian Institute of Science Bangalore."
+      }
+    }
+  ],
+  "gaps": [
+    "Patents (Lens.org, Google Patents) were not searched: WebSearch budget was exhausted mid-task and patent sites are JavaScript-rendered; no inferred_from_patent problems recorded. Background sections of Hikal patents are the best next source.",
+    "Concall transcripts and registration documents were not read; all problems come from the FY2025-26 annual report, so none is a quoted failure of a method, only stated technical constraints.",
+    "R&D headcount at the Pune centre not stated as a single figure (annual report gives 253 personnel in 'R&T and technical services' for the Pharmaceuticals segment and 88 in technical services for Crop Protection, plus >250 post-graduates across process development labs), so headcount is null.",
+    "DSIR: the Dec 2017 directory (local snapshot, not a current source) lists Hikal Ltd, recognition TU/IV-RD/2722, R&D at Taloja and Hinjewadi Pune, valid upto 31.03.2019. Current recognition is stated in Note 53 to the FY2025-26 standalone statements: 'A unit of the Company has been recognized by DSIR as in-house Research and Development unit.' DSIR current list is blocked (HTTP 403) and was not used.",
+    "Consolidated and standalone revenue appear identical (17,126 INR million) in the annual report; Hikal's two subsidiaries (Acoris Research Limited, Hikal LLC USA) are small. R&D is given only for the company (Board's Report); no consolidated R&D figure.",
+    "NSE symbol HIKAL is from the discovery hint and exchange listing; the annual report text fetched confirms BSE scrip 524735 and CIN only. LEI not found.",
+    "Company website R&T page is undated and mentions 2020 installations; use only as a signal. No computational chemist job posting or molecular modelling software found; openalex has no Hikal institution; researcher snapshot has 0 rows.",
+    "Electronic and battery chemicals appear only as customer categories Hikal's specialty chemicals partners serve ('Who We Partner With'), not as Hikal products, so S4 was dropped. Scientific Advisory Board members are not named on the fetched page text.",
+    "FY2025-26 Jigani US FDA warning letter (OAI Feb 2025, warning letter Aug 2025) is a compliance event, not mapped to the barrier/excited-state/stability wedge; named people list excludes the R&T-specific head beyond Dr. Morthala (CDMO R&T) because no CTO or head of crop protection R&D is named."
+  ],
+  "sources_tried": [
+    "https://www.hikal.com/uploads/documents/HikalAnnualReport2026.pdf",
+    "https://www.hikal.com/team/team-hikal",
+    "https://www.hikal.com/page/research-technology",
+    "https://www.hikal.com/documents/annual-reports",
+    "https://www.hikal.com/page/career-opportunities-at-hikal",
+    "tools/researcher_db.py (Hikal)",
+    "tools/openalex_company.py (Hikal)",
+    "tools/dsir_lookup.py (Hikal)",
+    "WebSearch (annual report; R&T head) before budget exhaustion",
+    "Google Patents / Lens.org: not reached"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 23,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 1,044 INR m includes 98 capex; recurring (revenue) R&D is 946 (5.5% of revenue)",
+      "6.05% R&D intensity is computed on total income 17,249, not revenue from operations 17,126 (1,044/17,126 = 6.10%)",
+      "Revenue and R&D are standalone company figures; consolidated revenue from operations is identical (17,126)",
+      "technical_problems[5] (UV filter photostability) is an inference not supported by the source and was refuted",
+      "Computational chemistry evidence is process simulation/calorimetry only, no molecular modelling team evidenced",
+      "Role titles differ between website and AR for Anish Swadi and Ravi Khadabadi; team page is undated",
+      "Several problems (low MIE, thermal scale-up, cryogenic) are process-safety/engineering rather than wedge chemistry"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

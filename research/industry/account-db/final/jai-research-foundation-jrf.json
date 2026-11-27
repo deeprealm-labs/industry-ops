@@ -1,0 +1,159 @@
+{
+  "company_id": "jai-research-foundation-jrf",
+  "canonical_name": "Jai Research Foundation (JRF Global)",
+  "legal_entity": null,
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Contract GLP testing (environmental fate and metabolism, ecotoxicology, residue, product chemistry, toxicology) of sponsors' crop-protection actives; custom synthesis listed as a service. JRF does not make agrochemical products itself."
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jrfglobal.com/services/crop-care.aspx",
+          "quote": "Jai Research Foundation has experience of handling majority of crop protection chemicals like herbicides, fungicides, insecticides, biocides, Nematicides, Miticides, Repellents, Rodenticides etc.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote is on crop-care page; JRF is a CRO testing sponsors' crop protection chemicals, and the page lists Custom Synthesis as a service; the summary correctly says JRF does not make agrochemical products itself."
+          }
+        },
+        {
+          "url": "https://www.jrfglobal.com/",
+          "quote": "We offer fast, transparent, cost-effective and hassle-free services in Toxicology, Ecotoxicology, Chemistry, Environmental Fate and Metabolism, and other regulatory testing requirements.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Homepage quote found verbatim; supports contract testing services (toxicology, ecotox, chemistry, EFM) and the page mentions agrochemical and specialty chemical sponsors, not own-product manufacture."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "JRF India (Jai Research Foundation laboratory complex, 158,000+ sq ft)",
+      "city": "Valvada (Vapi area)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.jrfglobal.com/global-location/jrf-india.aspx",
+        "quote": "Jai Research Foundation, a pre-clinical Contract Research Organization located in Vapi, Gujarat, India with its enormous experience exceeding 39 years.",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote (Vapi, Gujarat, 39 years) found; the same page states 158,000 sq ft facility and Valvada, NH-48 address, so site details in the summary are supported."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "paper",
+        "url": "https://www.jrfglobal.com/imagehandler/image-handler.ashx?imagepath=news/pdfs/research-paper-on-plant-derived-phytochemicals-targeting-ebola-virus-vp24-intera-194.pdf",
+        "quote": "Jai Research Foundation, N.H. 48, next to Daman Ganga Bridge, Valvada, Gujarat, 396105, India",
+        "as_of": "2026-10-12",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "PDF is a 2026 In Silico Research in Biomedicine paper (Ebola VP24 virtual screening/docking) with JRF Valvada affiliation; quote is the affiliation line, supporting only a weak signals_only computational capability, biomedical rather than chemistry-stability focused."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics (institution search 'Jai Research Foundation')",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Jai+Research+Foundation&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Jai Research Foundation | JRF Global",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 snapshot; zero is not evidence of absence."
+    },
+    "note": "Only signal is a 2026 In Silico Research in Biomedicine paper by three JRF-affiliated authors (docking/virtual screening of phytochemicals vs Ebola VP24; docking-stage only, no MD or free-energy work). That is bioinformatics/docking, not barrier or excited-state computation, and is not proof of an in-house comp-chem team. Current job openings page (fetched 2026-11-03) lists ecotox, pathology, EFM and toxicology roles only; no computational chemist role. OpenAlex has no JRF institution record."
+  },
+  "technical_problems": [
+    {
+      "problem": "Hydrolysis and photolysis degradation of sponsors' active substances must be measured experimentally in GLP environmental-fate studies (hydrolysis, photolysis, soil metabolism). This is a stability/degradation workload JRF runs for clients, not a stated difficulty in JRF's own chemistry; it marks where predicted stability data would substitute for lab runs.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.jrfglobal.com/careers/current-jobs.aspx",
+        "quote": "end-to-end management of GLP-compliant EFM studies (hydrolysis, photolysis, adsorption–desorption, leaching, soil metabolism)",
+        "as_of": "2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Job-posting quote found verbatim on careers page and implies hydrolysis/photolysis GLP studies are a workload; as the record itself says, this is inferred from services and not a stated JRF technical difficulty."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Bharath BR",
+      "role": "Author, Jai Research Foundation, Valvada (job title not stated)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.jrfglobal.com/imagehandler/image-handler.ashx?imagepath=news/pdfs/research-paper-on-plant-derived-phytochemicals-targeting-ebola-virus-vp24-intera-194.pdf",
+        "quote": "Bharath BR * , Jahnavi S, Nadeem Khan",
+        "as_of": "2026-10-12"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Bharath BR is listed first author with JRF Valvada affiliation on a 2026 paper (email [email redacted]); no job title or problem ownership stated."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "JRF is a non-clinical contract research organisation (GLP testing for sponsors), not a molecule maker. Segment S3 is supported only as a service line (environmental fate of sponsors' agrochemical actives); JRF has no own agrochemical product chemistry, so it is better treated as a channel/partner than a direct buyer for barrier/excited-state/stability predictions.",
+    "Revenue: not found. No rating rationale located (TinyFish search 2026-11-03 returned none); WebSearch budget exhausted and Firecrawl credits exhausted, so no further search was possible. JRF appears privately held; no annual report is published.",
+    "R&D spend: undisclosed/null. Company is a CRO, so R&D spend is not a meaningful metric and no filing states one.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory) has no match for Jai Research Foundation; it lists Bench Bio Pvt. Ltd. at a Biotech Building c/o Jai Research Foundation, Valvada. jrfglobal.com/global-location/jrf-india.aspx states DST recognition in 1983 as a centre for advanced research in agrochemicals and biological sciences (12/11/1989-TU-V); current DSIR status not verified (dsir.gov.in blocked per README).",
+    "Headcount: site says 300+ employees across the globe; no India R&D headcount stated.",
+    "Named people: the website Our Team page displays 'There are records to display' (empty). The Scientific Advisory Board lists an external adviser (Exponent), not an owner of a JRF function. No CTO, head of R&D, EFM head or computational lead named on first-party pages. The only named people are paper authors; their titles are not stated.",
+    "Technical problems: no annual report, concall, or patent Background with JRF's own chemistry difficulties found; patents on Lens/Google Patents not searched (search budget). One problem is recorded only as inferred service demand.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, IICT, IIT): none found on first-party pages fetched.",
+    "Legal entity name, CIN, ownership (trust/private company) not found on fetched pages; ids left null.",
+    "Overseas sister entities mentioned (JRF International Ltd. UK 1998, JRF America USA 2008, locations in USA and Japan) were not profiled."
+  ],
+  "sources_tried": [
+    "https://www.jrfglobal.com/ (home, about-us, global-location/jrf-india, services/crop-care, services/specialty-chemicals-industrial-biotech, careers/current-jobs, our-systems/it-bssi, about/scientific-advisory-board, about/our-team)",
+    "JRF news item and PDF: In Silico Research in Biomedicine 2026 paper",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "TinyFish search for rating rationale",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)",
+    "jrfglobal.com/environmental-fate-metabolism and /chemistry returned HTTP 500"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 6,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "JRF is a pre-clinical CRO, not a manufacturer: it tests sponsors' molecules rather than selling chemistries, so it is a potential service partner/channel rather than a direct buyer of property prediction",
+      "technical_problems entry is inferred from a job posting about EFM studies, not a stated JRF difficulty",
+      "only named person is a paper author (Ebola docking study), no title or problem ownership; weak lead",
+      "comp_chem is a weak signal: one biomedical docking paper, no evidence of a computational chemistry team"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "company_id": "darshan-pharma-chem",
+  "canonical_name": "Darshan Pharmachem Private Limited",
+  "legal_entity": "Darshan Pharmachem Private Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "Benzophenone-3 (oxybenzone, CAS 131-57-7)",
+        "Benzophenone-4 (sulisobenzone)",
+        "Ethylhexyl Triazone",
+        "Diethylhexyl Butamido Triazone (iscotrizinol)"
+      ],
+      "evidence": [
+        {
+          "url": "https://darshanpharmachem.com/benzophenone-3/",
+          "quote": "We are one of the country’s leading manufacturers of Benzophenone-3, a widely used UV absorber (UV-B filter) in personal care and cosmetic formulations.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim on the BP-3 page (GIDC Ankleshwar plant, own manufacture, CAS 131-57-7); also in company product list PDF."
+          }
+        },
+        {
+          "url": "https://darshanpharmachem.com/cosmetic-ingredients/",
+          "quote": "Diethylhexyl Butamido Triazone DHBT 154702-15-5 Iscotrizinol UV-A & UV-B Filter",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Cosmetic-ingredients page lists BP-3, BP-4 (sulisobenzone), EHT and DHBT (iscotrizinol 154702-15-5) as the company's products; note DHBT is not in the 2023 product-list PDF, which lists only BP-3, BP-4, EHT."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "API intermediates (e.g. pregabalin, ketoconazole, itraconazole intermediates)",
+        "APIs (pregabalin, ketoconazole, meloxicam, itraconazole, fluconazole, minoxidil, ambroxol)"
+      ],
+      "evidence": [
+        {
+          "url": "https://darshanpharmachem.com/",
+          "quote": "We specialize in the manufacturing of API (Active Pharmaceutical Ingredient) intermediates.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Homepage says verbatim 'We specialize in the manufacturing of API (Active Pharmaceutical Ingredient) intermediates'; our-products and api-products pages list the intermediates and the 7 APIs named in the summary."
+          }
+        },
+        {
+          "url": "https://darshanpharmachem.com/about/",
+          "quote": "Our specialization in developing Advanced Intermediates through R&D using innovative technologies sets us apart.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "About page contains the quote verbatim; supports in-house intermediate process development."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": null,
+  "rd_spend": null,
+  "rd_sites_india": [],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Darshan Pharma | Darshan Pharmachem",
+      "n_matches": 0,
+      "note": "0 affiliation matches in local researcher snapshot (2026-06-04); zero rows is not evidence of absence."
+    },
+    "note": "OpenAlex API returned HTTP 429 (shared daily budget exhausted) so no works count; WebSearch budget exhausted so no job-posting check; company website has no careers or modelling mention."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Dr. Jitendra Dobaria",
+      "role": "CTO | Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://darshanpharmachem.com/about/",
+        "quote": "Our CTO, Dr Jitendra Dobaria, holds a Bachelor’s in Science (B.Sc Chemistry), a Master’s in Science (M.Sc Chemistry), and a Doctor of Philosophy (PhD).",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About page lists Dr. Jitendra Dobaria as 'CTO | Director' with 'Director since late 2011'; site shows 2026 copyright and was fetched today."
+      }
+    },
+    {
+      "name": "Mr. Kenil Dobariya",
+      "role": "CEO | Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://darshanpharmachem.com/about/",
+        "quote": "Our CEO, Kenil Dobariya joined in 2019, has bachelor’s and master’s degrees in Chemical Engineering from the Sardar Vallabhbhai National Institute of Technology Surat (SVNIT).",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About page lists Kenil Dobariya as 'CEO | Director', quote verbatim; product-list PDF also names Kenil Dobariya as contact."
+      }
+    },
+    {
+      "name": "Mr. Rasik Dobariya",
+      "role": "Founder | DIRECTOR",
+      "owns": null,
+      "evidence": {
+        "url": "https://darshanpharmachem.com/about/",
+        "quote": "Our Founder and Director Mr. Rasikbhai Dobariya, hold the degree of Bachelor’s in Commerce (B.Com), Master’s in Commerce (M.Com) and LLB.",
+        "as_of": "fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "About page lists Mr. Rasik Dobariya as 'Founder | DIRECTOR', quote verbatim (Rasikbhai); Director since late 2008."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Segment: S2 evidenced only by cosmetic UV filters (BP-3, BP-4, ethylhexyl triazone, iscotrizinol), a small part of a catalogue dominated by API intermediates and APIs (S5). Company is primarily a pharma-intermediates maker.",
+    "Revenue: null. Unlisted Private Limited; no rating-rationale document located (WebSearch budget exhausted, Firecrawl credits exhausted; no search possible). CIN not obtained.",
+    "R&D spend: null. No annual report or statutory disclosure found; the company website states no R&D figure.",
+    "R&D sites in India: none stated. Website says 'Lab to Pilot plant to Actual plant' scalability and a single GIDC Ankleshwar plant (Plot 3609); no named R&D centre or headcount.",
+    "Technical problems: none evidenced. Website is marketing copy with no stated difficulties; company patents not searched (no search tool available). Generic BP-3 product-function text (prevent photodegradation) is a product property, not a stated company problem, so not recorded.",
+    "Named people: all are family directors; no head of R&D, analytical or process development named. 'owns' left null since the source ties no one to a specific technical function.",
+    "Computational chemistry: no evidence either way. OpenAlex API rate-limited (HTTP 429); job postings not checkable (WebSearch budget exhausted). Status left unknown rather than none_found.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory) found no confident match (best 0.61, Vasudha Pharma Chem); absence from a 2017 list is not evidence of no recognition.",
+    "Trusted-node links: none found on company pages. CEO bio cites SVNIT Surat (an NIT, not a listed trusted node) and UMCP post-graduation study; not recorded.",
+    "Website says 'Seven companies' on the product page and 'Eight companies' on other pages under the Dobariya Group; group structure and any group-level R&D not investigated."
+  ],
+  "sources_tried": [
+    "https://darshanpharmachem.com/ (home, about, cosmetic-ingredients, our-products, api-products, faq, expo, certificates, contact, benzophenone-3)",
+    "https://darshanpharmachem.com/wp-content/uploads/2023/10/Darshan-Product-List.pdf",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "tools/dsir_lookup.py (no confident match)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 7,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Company self-describes as manufacturer; all claims come from its own website (no independent source)",
+      "DHBT/iscotrizinol appears on the website but not in the 2023 product-list PDF",
+      "Founding year inconsistent: website says Darshan Pharmachem founded 2008, PDF says 2011",
+      "Revenue and R&D spend are null; no technical problems recorded; named people have no 'owns' problem assigned"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

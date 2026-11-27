@@ -1,0 +1,136 @@
+{
+ "segment": "S2",
+ "window": "2016-01-01/2026-11-03",
+ "method": "Attempted plain, honestly identified fetches (curl with descriptive UA, WebFetch, WebSearch) of Google Patents, Espacenet, WIPO PATENTSCOPE, Lens (public page and API), Justia, FreePatentsOnline, PatentGuru, EPO publication server, USPTO Patent Public Search and PatentsView. None allowed assignee+segment counting or opening of patent documents without bypassing a block or obtaining a key/account, so no counts were produced.",
+ "blocked_sources": [
+  "Google Patents (patents.google.com search and patent pages): HTTP 503 'Sorry...' bot-check page via curl and via WebFetch",
+  "Espacenet (worldwide.espacenet.com): HTTP 403",
+  "WIPO PATENTSCOPE (patentscope.wipo.int): HTTP 403 Forbidden on result page",
+  "Lens.org: public search page is a JS shell with login/captcha elements and no results in plain fetch; api.lens.org returned HTTP 401 (needs token)",
+  "Justia Patents: HTTP 403 Cloudflare 'Just a moment' challenge",
+  "FreePatentsOnline: HTTP 403 'Request forbidden by administrative rules'",
+  "PatentGuru: HTTP 468 block page",
+  "PatentsView search API: needs API key (no response without Authorization)",
+  "EPO publication server and USPTO Patent Public Search: reachable only as JS app shells; no assignee/segment search without session or key, not used for counting",
+  "Firecrawl search connector: out of credits, not run"
+ ],
+ "companies": [
+  {
+   "company_id": "evonik-industries-germany",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Evonik",
+    "Evonik Industries AG",
+    "Evonik Operations GmbH (name variant to verify; not queried)"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "clean-science-technology",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Clean Science and Technology Limited",
+    "Clean Fino-Chem Limited"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "vinati-organics",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Vinati Organics Limited"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "nocil",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "NOCIL Limited"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "syensqo-belgium",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Syensqo",
+    "Syensqo Specialties India Private Limited"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "sarex-organics-sarex-overseas-division",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Sarex Organics Pvt. Ltd."
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "indira-ventures",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Indira Ventures"
+   ],
+   "ambiguity": "Name 'Indira Ventures' is generic and likely shared with unrelated entities; not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "darshan-pharma-chem",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Darshan Pharma Chem Pvt Ltd"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "tridev-resins-tridev",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "Tridev Resins (India) Pvt. Ltd."
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  },
+  {
+   "company_id": "basf",
+   "n_publications": null,
+   "query_url": "",
+   "assignee_variants": [
+    "BASF",
+    "BASF SE",
+    "BASF India Limited",
+    "BASF Chemicals India Private Limited"
+   ],
+   "ambiguity": "Not assessed because no query could be run.",
+   "sample_patents": [],
+   "notes": "Count not possible: every legitimate open patent-search source tried was blocked or needs a key/login (see blocked_sources). No sample patent could be opened, so no Background quote was read. Value left null; nothing estimated."
+  }
+ ]
+}

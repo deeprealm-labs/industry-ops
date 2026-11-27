@@ -1,0 +1,335 @@
+{
+  "company_id": "jubilant-ingrevia",
+  "canonical_name": "Jubilant Ingrevia Limited",
+  "legal_entity": "Jubilant Ingrevia Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "543271",
+    "nse_symbol": "JUBLINGREA",
+    "cin": "L24299UP2019PLC122657",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Halo pyridines",
+        "Amino pyridines",
+        "Diketene derivatives",
+        "Picoline and piperidine derivatives",
+        "Agrochemical CDMO (crop-protection intermediates and custom synthesis)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jubilantingrevia.com/agrochemicals",
+          "quote": "We have evolved from a trusted agro intermediate supplier to a strategic CDMO partner for next-generation crop protection molecules.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Jubilant agrochemicals page states it evolved from agro intermediate supplier to CDMO partner for crop-protection molecules; company manufactures, not distributes."
+          }
+        },
+        {
+          "url": "https://www.jubilantingrevia.com/agrochemicals",
+          "quote": "Halo Pyridines Amino Pyridines Diketene Derivatives Other Derivatives Picoline & Piperidine derivatives",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Product list on the agrochemicals page includes Halo Pyridines, Amino Pyridines, Diketene Derivatives, Other Derivatives, Picoline & Piperidine derivatives as written (headings only, no detail)."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "Pharma CDMO / custom synthesis (late-phase and launch-stage molecules, DMF-supporting validation batches)",
+        "Pyridine and diketene fine chemicals"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.jubilantingrevia.com/innovation-technology",
+          "quote": "reported active progress across fifteen pharmaceutical molecules and eight to ten semiconductor molecules",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Innovation page states progress across fifteen pharmaceutical molecules and eight to ten semiconductor molecules (CDMO programmes); supports pharma CDMO activity."
+          }
+        },
+        {
+          "url": "https://www.jubilantingrevia.com/innovation-technology",
+          "quote": "with validation batches already taken forward for DMF filings in regulated markets",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Innovation page says validation batches from the Bharuch GMP facility were taken forward for DMF filings in regulated markets, supporting late-phase CDMO work."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 4388.07,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+      "quote": "Revenue from operations 21 43,880.65 41,776.16",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026); consolidated Statement of Profit and Loss"
+    },
+    "note": "Source gives INR 43,880.65 million (FY2025-26) vs 41,776.16 million (FY2024-25), converted only by 10 million = 1 crore. Standalone revenue from operations is INR 41,384.88 million (4,138.49 crore). Matches prior seed 4,388 crore (consolidated). This is whole-company revenue; agrochemical and pharma CDMO are only parts of it.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated statement of P&L in the FY2025-26 annual report shows revenue from operations 43,880.65 INR million (= 4,388.07 crore; standalone is 41,384.88 million), matching the stated consolidated figure."
+    }
+  },
+  "rd_spend": {
+    "value": 36.58,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.88,
+    "evidence": {
+      "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+      "quote": "Expenditure incurred on Research and Development: (` in million) Particulars a. Capital b. Recurring Total C. 2025-26 44.62 321.20 365.82 2024-25 33.99 315.27 349.26",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026); Board's Report Annexure, Technology Absorption (iv)"
+    },
+    "note": "Statutory annexure, INR million: capital 44.62 + recurring 321.20 = total 365.82 million = 36.58 crore (FY2024-25: 33.99 + 315.27 = 349.26). Recurring (revenue) spend alone is 32.12 crore; capex 4.46 crore (lab equipment). Standalone company; percentage computed here as 365.82 / 41,384.88 standalone revenue (0.88%); recurring-only is 0.78%. Note 29.2 to the standalone financials shows the same 321.20 million recurring R&D expense (material 15.28, employee 224.92, other 81.00). The prior seed's 'R&D disclosed as Nil' is contradicted by the annexure.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report (standalone) gives R&D expenditure 365.82 INR million = 36.58 crore for 2025-26 (capital 44.62 + recurring 321.20); 0.88% equals 365.82/41,385 standalone revenue, not the consolidated revenue in the revenue cell."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Greater Noida R&D centre (newly DSIR-recognised facility)",
+      "city": "Greater Noida",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "The Company’s three state-of-the-art R&D centres located at Greater Noida, Bharuch, and Gajraula employ more than 150 scientists",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report lists three R&D centres at Greater Noida, Bharuch and Gajraula with more than 150 scientists; site detail checked: Greater Noida (annual report MD&A also says 'a newly DSIR-recognised facility at Greater Noida', 150 scientists)."
+      }
+    },
+    {
+      "site": "Gajraula R&D centre and pilot plant",
+      "city": "Gajraula",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "The Company’s three state-of-the-art R&D centres located at Greater Noida, Bharuch, and Gajraula employ more than 150 scientists",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report lists three R&D centres at Greater Noida, Bharuch and Gajraula with more than 150 scientists; site detail checked: Gajraula (innovation page confirms Gajraula pilot plant)."
+      }
+    },
+    {
+      "site": "Bharuch R&D centre (GMP facility for CDMO validation batches)",
+      "city": "Bharuch",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "The Company’s three state-of-the-art R&D centres located at Greater Noida, Bharuch, and Gajraula employ more than 150 scientists",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report lists three R&D centres at Greater Noida, Bharuch and Gajraula with more than 150 scientists; site detail checked: Bharuch (innovation page confirms Bharuch GMP facility used for validation transfer)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "software_mention",
+        "url": "https://www.jubilantingrevia.com/innovation-technology",
+        "quote": "The Company has implemented AI-based retrosynthesis tools for faster route design and impurity prediction",
+        "as_of": "Company website, fetched 2026-11-03",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Innovation page contains the quote verbatim; it is an AI retrosynthesis tool, so 'signals_only' (no in-house computational chemistry team) is the right level."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "Under our digital transformation Programme, SuperNova, we deployed 50+ Digital and AI initiatives across the organisation. Major initiatives include a GenAI-powered R&D tool to accelerate molecule discovery",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Annual report text on the SuperNova programme (50+ Digital and AI initiatives, GenAI-powered R&D tool to accelerate molecule discovery) is present across consecutive lines; it is a generic GenAI/digital signal, not computational chemistry."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 8,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210162011%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics"
+    },
+    "researcher_db": {
+      "pattern": "Jubilant Ingrevia | Jubilant Life Sciences | Jubilant Chemsys",
+      "n_matches": 3,
+      "note": "1 of 3 rows has comp-chem topics (a protein-structure/MD author under 'Jubilant Life Sciences (India)', the pre-demerger parent that also held the pharma business, so not attributable to Ingrevia). No row carries a 'Jubilant Ingrevia' affiliation."
+    },
+    "note": "Only AI retrosynthesis/impurity-prediction software and a GenAI R&D tool are mentioned; no named computational-chemistry team, role, QM/DFT/MD software or job posting was found. OpenAlex institution 'Jubilant Life Sciences (India)' (I4210162011) is the pre-demerger entity, so its 8 works (mostly DFT/docking add-ons to synthesis papers on pharma-type molecules) are a weak signal only."
+  },
+  "technical_problems": [
+    {
+      "problem": "First-time-right agrochemical process required overcoming intricate reaction pathways, stringent quality requirements and scalable-manufacturing constraints in highly complex chemistry (reaction-pathway selectivity and energetics are the barrier question).",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "The project involved overcoming multiple technical challenges, including intricate reaction pathways, stringent quality requirements, process optimization, and scalable manufacturing considerations.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026); Technology Absorption"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report R&D section quotes the first-time-right agrochemical project overcoming intricate reaction pathways, quality, optimisation and scale-up challenges; the 'barrier question' parenthetical is our inference, not stated."
+      }
+    },
+    {
+      "problem": "Impurity profiling, stability studies and control of critical quality attributes in fine chemicals / personal-care molecules to meet global regulatory requirements.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "The team also strengthened analytical and quality capabilities through enhanced impurity profiling, stability studies, and control of critical quality attributes to meet global regulatory requirements.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026); Technology Absorption"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report quote present; it describes strengthened analytical capability (impurity profiling, stability studies, CQA control) for regulatory compliance in the personal care context, i.e. a capability/compliance activity rather than an explicit unsolved problem."
+      }
+    },
+    {
+      "problem": "Route design and impurity (side-product) prediction for CDMO molecules, addressed with AI-based retrosynthesis tools rather than barrier-level calculation.",
+      "wedge_property": "other",
+      "segment": "S5",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/innovation-technology",
+        "quote": "The Company has implemented AI-based retrosynthesis tools for faster route design and impurity prediction",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Innovation page quote present; it states a tool adopted for route design and impurity prediction (implied need), not an explicitly stated unsolved problem."
+      }
+    },
+    {
+      "problem": "Scale-up uncertainty across wide pressure and temperature ranges, requiring hazard reviews before a process moves to manufacturing (thermal/process-safety hazard; the wedge link to decomposition barriers is our inference, not stated).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/innovation-technology",
+        "quote": "Jubilant Ingrevia’s R&D is designed to reduce scale-up uncertainty before a process reaches manufacturing.",
+        "as_of": "Company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Innovation page says R&D is designed to reduce scale-up uncertainty, with the Gajraula pilot plant testing wide pressure/temperature ranges and hazard reviews before transfer; link to decomposition barriers is inference, as the summary admits."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Deepak Jain",
+      "role": "CEO & Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "Mr Deepak Jain (CEO & Managing Director)",
+        "as_of": "Annual Report FY2025-26, Directors' / KMP note"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY2025-26 annual report (dated May 26, 2026) names Mr. Deepak Jain as CEO & Managing Director and KMP as of March 31, 2026."
+      }
+    },
+    {
+      "name": "Vijay Kumar Srivastava",
+      "role": "Chief of Operations & Whole-time Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "Mr. Vijay Kumar Srivastava (Chief of Operations &",
+        "as_of": "Annual Report FY2025-26, Directors' / KMP note"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report names Mr. Vijay Kumar Srivastava as Chief of Operations & Whole-time Director, appointed Nov 1, 2024 for 5 years; note the board report also calls him Chief Operations Officer & Whole-time Director."
+      }
+    },
+    {
+      "name": "Ambrish Dixit",
+      "role": "President-Speciality Chemicals",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+        "quote": "Mr. Ambrish Dixit, President-Speciality",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026; Board's Report dated 26 May 2026); Senior Management Personnel table"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Same annual report states Mr. Ambrish Dixit, President-Speciality Chemicals, ceased to be a Senior Management Personnel at close of business March 31, 2026 consequent to his resignation, so the role is not current."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Head of R&D, CTO, process-development, analytical or digital-R&D leads are not named in the annual report or on the fetched website pages; named people are only top management and the President of Speciality Chemicals (no source ties them to a specific technical problem, so owns is null).",
+    "Computational chemistry: no named team, role, QM/DFT/MD software or job posting found. The careers page (jubilantingrevia.com/careers) is JavaScript-rendered and returned no readable text to a plain request, so open roles were not checked. WebSearch budget was exhausted, so no search-snippet job-posting check was possible.",
+    "Patents: Background sections of Jubilant Ingrevia patents were not reviewed (no patent source fetched in this session), so no inferred_from_patent problems are recorded.",
+    "Concall transcripts and regulatory/registration documents were not reviewed; problems come only from the FY2025-26 annual report and the company website.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none evidenced in the annual report text or fetched pages; leadership bios and co-patents not checked.",
+    "DSIR: annual report says the new Greater Noida facility is DSIR-recognised; the local DSIR directory is the Dec 2017 snapshot and lists 'Jubilant Life Sciences Ltd.' (TU/IV-RD/2044, valid upto 31.03.2018, locations include Gajraula and Noida), the pre-demerger entity; current DSIR list is blocked (HTTP 403), so current recognition per unit is unverified.",
+    "R&D spend is standalone only; consolidated R&D (any subsidiary spend) is not separately stated. Per-site headcount not stated (150 scientists in total, incl. 30 PhDs, across three centres).",
+    "Segment fit: S3 evidence is agro intermediates and agro CDMO (halo/amino pyridines, diketene derivatives), not agrochemical actives; S5 evidence is pharma CDMO. Revenue is whole-company and not split by segment.",
+    "Prior seed discrepancies: scrip code 543209 in the seed vs 543271 in the annual report (543271 used); seed said R&D 'Nil' but the Technology Absorption annexure gives 365.82 million (capex + recurring)."
+  ],
+  "sources_tried": [
+    "https://www.jubilantingrevia.com/Uploads/pdf/annual-report-2025-26.pdf",
+    "https://www.jubilantingrevia.com/investors",
+    "https://www.jubilantingrevia.com/innovation-technology",
+    "https://www.jubilantingrevia.com/agrochemicals",
+    "https://www.jubilantingrevia.com/about-us",
+    "https://www.jubilantingrevia.com/careers (JS shell, no text)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (I4210162011)",
+    "tools/dsir_lookup.py (2017 directory only)",
+    "WebSearch (budget exhausted)",
+    "eu_scoreboard.py not applicable (Group A)"
+  ],
+  "prior_seed": "{\"name\": \"Jubilant Ingrevia\", \"scrip\": \"543209\", \"rev_cr\": 4388, \"rev_basis\": \"consolidated\", \"rd_cr\": null, \"rd_pct\": null, \"fy\": \"FY2026\", \"note\": \"R&D disclosed as Nil; 150 scientists at 3 R&D centres\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Ambrish Dixit (President-Speciality Chemicals) resigned effective 31 Mar 2026 per the same annual report; do not list as a current contact.",
+      "Revenue (4,388 crore) is consolidated but the 0.88% R&D intensity is computed on standalone revenue (41,385 million); against consolidated revenue it is about 0.83%.",
+      "R&D spend 36.58 crore is standalone and includes 4.46 crore capital expenditure (recurring revenue spend is 32.12 crore).",
+      "Comp-chem evidence is AI retrosynthesis / GenAI tooling only; no evidence of an in-house computational chemistry team.",
+      "Problems [1] and [2] are described capabilities or tool adoptions rather than explicit unsolved problems; barrier/decomposition links are our inference."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

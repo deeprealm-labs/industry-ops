@@ -1,0 +1,432 @@
+{
+ "companies": [
+  {
+   "name": "PI Industries",
+   "legal_entity": "PI Industries Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical herbicides, insecticides, fungicides (own page piindustries.com)",
+    "custom synthesis manufacturing (CSM) for agro innovators",
+    "Pioxaniliprole insecticide (Pioxazon)"
+   ],
+   "india_footprint": "Facilities in Gujarat (Screener, as of 2026-11-03)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 523642 / NSE PIIND",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/PIIND/consolidated/",
+   "evidence_quote": "PI Industries Ltd is a leading player in the agro-chemicals space having strong presence in both Domestic and Export markets. It has state-of-art facilities in Gujarat having integrated process development teams with in-house engineering capabilities.",
+   "confidence": 2
+  },
+  {
+   "name": "UPL",
+   "legal_entity": "UPL Limited",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "crop protection actives: herbicides, fungicides, insecticides, seed treatments (post-patent chemistries and new molecules)",
+    "technical-grade manufacture"
+   ],
+   "india_footprint": "Technical manufacturing facilities listed in West Bengal, Karnataka, Maharashtra and Gujarat (Ankleshwar); company states roots in Mumbai (upl-ltd.com/about-us)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 512070 / NSE UPL",
+   "cin": null,
+   "evidence_url": "https://www.upl-ltd.com/innovation/research-and-development",
+   "evidence_quote": "Manufacturing Facility - Technical West Bengal Manufacturing Facility - Technical Karnataka Manufacturing Facility - Technical Maharashtra Manufacturing Facility - Technical Gujarat Ankleshwar",
+   "confidence": 3
+  },
+  {
+   "name": "Anupam Rasayan India",
+   "legal_entity": "Anupam Rasayan India Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agro intermediates and agro active ingredients (insecticides, fungicides, herbicides)",
+    "custom manufacturing of specialty chemicals"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543275 / NSE ANURAS",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/ANURAS/consolidated/",
+   "evidence_quote": "Life Science Specialty Chemicals (91%): a. Agrochemicals (65%)- Manufactures agro intermediates and agro active ingredients (insecticides, fungicides, and herbicides) for the agrochemical industry.",
+   "confidence": 2
+  },
+  {
+   "name": "Heranba Industries",
+   "legal_entity": "Heranba Industries Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "synthetic pyrethroids and their intermediates (Screener)",
+    "technicals and intermediates (core manufacturing menu)",
+    "insecticides, herbicides, fungicides formulations"
+   ],
+   "india_footprint": "Indian manufacturer; Sarigam unit and Sarigam Phase II referenced on homepage news",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543266 / NSE HERANBA",
+   "cin": null,
+   "evidence_url": "https://www.heranba.co.in/",
+   "evidence_quote": "Founded in 1992 by industry pioneers Mr. Sadashiv K. Shetty and Mr. Raghuram K. Shetty, Heranba Industries Limited has grown into one of India's largest manufacturers of Crop Protection and Nutrition Solutions",
+   "confidence": 3
+  },
+  {
+   "name": "Insecticides (India)",
+   "legal_entity": "Insecticides (India) Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "15 technical products",
+    "100+ formulation products: insecticides, herbicides, fungicides, biologicals/PGR"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 532851 / NSE INSECTICID",
+   "cin": null,
+   "evidence_url": "https://www.insecticidesindia.com/",
+   "evidence_quote": "Today with more than 100 formulation products and 15 technical products, Insecticides (India) manufactures all types of insecticides, weedicides, fungicides.",
+   "confidence": 2
+  },
+  {
+   "name": "Meghmani Organics",
+   "legal_entity": "Meghmani Organics Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemicals / pesticides",
+    "phthalocyanine pigments (also relevant to S1)"
+   ],
+   "india_footprint": "6 manufacturing facilities in Gujarat (Screener)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543331 / NSE MOL",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/MOL/consolidated/",
+   "evidence_quote": "The company manufactures Pigments and Agrochemicals through its 6 manufacturing facilities located in Gujarat. The company is amongst the top 3 Phthalocyanine based pigment players in the world and amongst the top 10 producers of pesticides in India.",
+   "confidence": 2
+  },
+  {
+   "name": "India Pesticides",
+   "legal_entity": "India Pesticides Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical technicals: fungicides and herbicides (Folpet, thiocarbamate herbicide per Screener)",
+    "formulations",
+    "pharma APIs"
+   ],
+   "india_footprint": "Lucknow, Uttar Pradesh registered address on site footer",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543311 / NSE IPL",
+   "cin": null,
+   "evidence_url": "https://www.indiapesticideslimited.com/",
+   "evidence_quote": "India Pesticides Limited (IPL) is one of the fastest growing globally operating chemical manufactures in India.Set up in 1984, IPL has pioneered the manufacturing of both Technicals & Formulations in Agro-Chemicals and Active Pharma Ingredients for Pharma industry. We are among top five manufacturers globally for several Technicals both in Fungicides and Herbicides.",
+   "confidence": 3
+  },
+  {
+   "name": "Hikal",
+   "legal_entity": "Hikal Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "crop protection active ingredients and intermediates (custom manufacturing)",
+    "pharma APIs"
+   ],
+   "india_footprint": "Crop protection facilities at Taloja and Mahad (Maharashtra); R&T centre Pune per hikal.com/page/hikal-facilities",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 524735 / NSE HIKAL",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/HIKAL/consolidated/",
+   "evidence_quote": "The company is in the business of supplying research services, active ingredients and intermediates for its customers. Hikal's manufacturing facilities have been inspected and approved by leading multinational companies in the Crop protection and Pharmaceutical sectors. The Crop protection facilities are located at Taloja and Mahad",
+   "confidence": 2
+  },
+  {
+   "name": "Punjab Chemicals and Crop Protection",
+   "legal_entity": "Punjab Chemicals & Crop Protection Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemicals",
+    "pharma APIs and intermediates",
+    "contract manufacturing"
+   ],
+   "india_footprint": "Agro and Basic Chemicals unit at Derabassi (Punjab); other units at Lalru and Pune",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 506618 / NSE PUNJABCHEM",
+   "cin": null,
+   "evidence_url": "https://www.punjabchemicals.com/",
+   "evidence_quote": "Business Units Agro and Basic Chemicals – Derabassi Speciality and Other Chemicals – Lalru Industrial Chemicals – Pune International Trading – Mumbai Products Agrochemicals Pharma API’s Pharma Intermediates",
+   "confidence": 3
+  },
+  {
+   "name": "Atul",
+   "legal_entity": "Atul Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "crop protection bulk actives (own businesses page)",
+    "2,4-D acid and other crop care chemicals",
+    "dyes (also relevant to S1)"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 500027 / NSE ATUL",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/ATUL/consolidated/",
+   "evidence_quote": "Since its incorporation, the company has manufactured many products for the first time in India Dyes including Vat Dyes, crop care chemicals, Phosgene, Carbamite, 2,4-D Acid, para Cresol",
+   "confidence": 2
+  },
+  {
+   "name": "Aarti Industries",
+   "legal_entity": "Aarti Industries Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "advanced intermediates for agrochemicals (NCB/DCB-based specialty chemicals per Screener)"
+   ],
+   "india_footprint": "Facilities in Vapi, Jhagadia, Dahej, Kutch (Gujarat) and Tarapur (Maharashtra) per Screener",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 524208 / NSE AARTIIND",
+   "cin": null,
+   "evidence_url": "https://www.aarti-industries.com/",
+   "evidence_quote": "We combine process chemistry expertise with scale-up engineering to deliver advanced intermediates for a wide range of applications, including agrochemicals, pharmaceuticals, polymers, dyes, and more.",
+   "confidence": 2
+  },
+  {
+   "name": "Laxmi Organic Industries",
+   "legal_entity": "Laxmi Organic Industries Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "crop science intermediates and ingredients (acetyl derivatives)",
+    "pharma and pigment ingredients"
+   ],
+   "india_footprint": "Headquartered Mumbai; work locations Mahad, Satara, Kolhapur (laxmi.com)",
+   "exchange": null,
+   "listing_code": null,
+   "cin": null,
+   "evidence_url": "https://www.laxmi.com/",
+   "evidence_quote": "Our Vision is to be the growth partner of choice to Global Crop Science, Life Science and Pigment Customers Key areas of research include Life Science, Crop Sciences and Industrial Specialties",
+   "confidence": 2
+  },
+  {
+   "name": "Jubilant Ingrevia",
+   "legal_entity": "Jubilant Ingrevia Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical intermediates and actives",
+    "custom research and manufacturing for agrochemical customers"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543271 / NSE JUBLINGREA",
+   "cin": null,
+   "evidence_url": "https://www.jubilantingrevia.com/",
+   "evidence_quote": "Agrochemical High-performance intermediates and actives for global agriculture leaders.",
+   "confidence": 2
+  },
+  {
+   "name": "SRF",
+   "legal_entity": "SRF Limited",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical intermediates and actives (specialty chemicals business)",
+    "contract synthesis",
+    "fluorochemical and battery chemicals (relevant to other segments)"
+   ],
+   "india_footprint": "Bhiwadi (Rajasthan) and Dahej (Gujarat) specialty chemicals complexes",
+   "exchange": "NSE/BSE",
+   "listing_code": "NSE SRF / BSE 503806",
+   "cin": null,
+   "evidence_url": "https://www.srf.com/business-solutions/specialty-chemicals",
+   "evidence_quote": "Our expertise spans development, contract synthesis, and manufacturing of advanced intermediates-specifically tailored for Agro, Pharma, Electronics, Battery Chemicals, and Specialty Performance Applications. SRF’s Specialty Chemicals infrastructure spans over 20 advanced manufacturing units located across its integrated complexes in Bhiwadi (Rajasthan) and Dahej (Gujarat).",
+   "confidence": 3
+  },
+  {
+   "name": "Navin Fluorine International",
+   "legal_entity": "Navin Fluorine International Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "fluorinated agrochemical intermediates and active ingredients",
+    "CDMO (Navin Molecular)"
+   ],
+   "india_footprint": "Manufacturing complexes in Surat and Dahej (Gujarat)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 532504 / NSE NAVINFLUOR",
+   "cin": null,
+   "evidence_url": "https://www.nfil.in/businesses/specialty-chemicals",
+   "evidence_quote": "We manufacture advanced fluorinated intermediates and active ingredients used in niche agrochemical products and next-generation crop protection solutions. Our commercial manufacturing is supported by two integrated manufacturing complexes in Surat and Dahej",
+   "confidence": 3
+  },
+  {
+   "name": "Rallis India",
+   "legal_entity": "Rallis India Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "crop care: insecticides, herbicides, fungicides (technicals and formulations; Screener)",
+    "new molecules, generic molecules, formulations, pre-mixtures",
+    "contract manufacturing"
+   ],
+   "india_footprint": "Rallis Innovation Chemistry Hub, Peenya, Bengaluru (DSIR-recognised per same page); Ankleshwar plant per rallis.com crop-care page",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 500355 / NSE RALLIS",
+   "cin": null,
+   "evidence_url": "https://www.rallis.com/innovation/rich",
+   "evidence_quote": "RICH is a multi-storied state-of-the-art laboratory spread across a sprawling area of 30,000 square feet at Peenya Industrial Area, Bengaluru, Karnataka state, India. RICH boasts of qualified scientists who use the laboratory's ultra-modern facilities to conduct intensive research into various aspects of agriculture, especially crop care.",
+   "confidence": 3
+  },
+  {
+   "name": "Dhanuka Agritech",
+   "legal_entity": "Dhanuka Agritech Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical formulations: herbicides, insecticides, fungicides, PGRs"
+   ],
+   "india_footprint": "Plants at Sanand and Dahej (Gujarat), Keshwana (Rajasthan), Udhampur (J&K) per dhanuka.com nav; R&D centre at DART, Palwal",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 507717 / NSE DHANUKA",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/DHANUKA/consolidated/",
+   "evidence_quote": "Dhanuka Agritech manufactures a wide range of agro-chemicals like herbicides, insecticides, fungicides, plant growth regulators in various forms liquid, dust, powder and granules.",
+   "confidence": 2
+  },
+  {
+   "name": "Coromandel International",
+   "legal_entity": "Coromandel International Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical technicals (Malathion, Phenthoate per Screener) and formulations",
+    "bio-pesticides (azadirachtin)"
+   ],
+   "india_footprint": "India manufacturing and marketing (Screener)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 506395 / NSE COROMANDEL",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/COROMANDEL/consolidated/",
+   "evidence_quote": "The company manufactures and markets a range of insecticides, fungicides, herbicides, plant growth regulators, technicals and formulations in India and international markets. It is the country's 4th-largest agrochemical player by value, with the capability to manufacture 20 technicals and intermediates.",
+   "confidence": 2
+  },
+  {
+   "name": "Astec LifeSciences",
+   "legal_entity": "Astec LifeSciences Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "triazole-based fungicides (Tebuconazole, Propiconazole per Screener)",
+    "herbicide actives",
+    "agro and pharma intermediates, custom synthesis"
+   ],
+   "india_footprint": "Headquartered Mumbai; Mahad (Maharashtra) herbicide plant commissioned Aug 2021 (Business India, 22 Jul 2023)",
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 533138 / NSE ASTEC",
+   "cin": null,
+   "evidence_url": "https://businessindia.co/amp/story/magazine/corporate-report/astec-formulates-a-growth-strategy",
+   "evidence_quote": "Headquartered in Mumbai, the company manufactures intermediates, active ingredients, and formulations primarily for the agrochemical sector. It commissioned a greenfield herbicide manufacturing plant in Mahad, Maharashtra in August 2021",
+   "confidence": 2
+  },
+  {
+   "name": "Bharat Rasayan",
+   "legal_entity": "Bharat Rasayan Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "technical-grade pesticides: Fenvalerate, Cypermethrin, Isoproturon, Metaphenoxy Benzaldehyde",
+    "Lambda Cyhalothrin, Metribuzin, Thiamethoxam, Fipronil, Fluxametamide, Tolfenpyrad, Diuron (Screener)"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 590021 / NSE BHARATRAS",
+   "cin": null,
+   "evidence_url": "https://www.arihantcapital.com/company-information/about-company/2777",
+   "evidence_quote": "Bharat Rasayan Limited (BRL) was incorporated as Public Limited Company on May 15, 1989 for the business of manufacturing the Pesticides. The Company manufacture Technical Formulation and Intermediates. Promoted by S N Gupta and Bharat Insecticides, it manufacture own technical grade pesticides, including Metaphenoxy Benzaldehyde, Fenvalerate, Cypermethrin, Ethyl Ester and Isoproturon.",
+   "confidence": 2
+  },
+  {
+   "name": "Dharmaj Crop Guard",
+   "legal_entity": "Dharmaj Crop Guard Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical formulations",
+    "active ingredients (B2B)"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 543687 / NSE DHARMAJ",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/DHARMAJ/consolidated/",
+   "evidence_quote": "The company is in the business of agrochemical formulations & active ingredients and have the business segments as: a) Branded Formulations (B2C) b) Institutional Formulations (B2B) c) Active Ingredients (B2B)",
+   "confidence": 2
+  },
+  {
+   "name": "Best Agrolife",
+   "legal_entity": "Best Agrolife Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemical technicals, intermediates, formulations (insecticides, herbicides, fungicides, PGRs)"
+   ],
+   "india_footprint": null,
+   "exchange": "BSE/NSE",
+   "listing_code": "BSE 539660 / NSE BESTAGRO",
+   "cin": null,
+   "evidence_url": "https://www.screener.in/company/BESTAGRO/consolidated/",
+   "evidence_quote": "Best Agrolife (formerly known as Sahyog Multibase Limited) [1] is a leading agrochemicals manufacturer in India and is among the top 15 agrochemicals companies in the country. It is one of the fastest growing manufacturers of Technicals, Formulations, Intermediates and Public Health products.",
+   "confidence": 2
+  },
+  {
+   "name": "Shivalik Rasayan",
+   "legal_entity": "Shivalik Rasayan Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "Malathion Technical",
+    "Dimethoate Technical",
+    "organophosphorus insecticides"
+   ],
+   "india_footprint": "Dahej (Gujarat) and Dehradun facilities; New Delhi office (shivalikrasayan.com)",
+   "exchange": null,
+   "listing_code": null,
+   "cin": null,
+   "evidence_url": "https://www.shivalikrasayan.com/agrochemical/",
+   "evidence_quote": "SRL is the producer of international quality Malathion Technical and Dimethoate Technical. It also manufactures organophosphorus-based insecticides and chemicals.",
+   "confidence": 3
+  },
+  {
+   "name": "Crystal Crop Protection",
+   "legal_entity": "Crystal Crop Protection Ltd",
+   "group": "A",
+   "parent": null,
+   "product_chemistries": [
+    "agrochemicals: insecticides, herbicides, fungicides, PGRs, seed treatment",
+    "22 product patents filed per homepage"
+   ],
+   "india_footprint": "~5,000 distribution partners across India (homepage); unlisted",
+   "exchange": null,
+   "listing_code": null,
+   "cin": null,
+   "evidence_url": "https://www.crystalcropprotection.com/",
+   "evidence_quote": "Innovation We develop new molecules and formulations. Know More Manufacturing We are committed to provide high quality Agrochemicals, consistently.",
+   "confidence": 2
+  }
+ ],
+ "gaps": [
+  "Sharda Cropchem excluded: its own page says it is 'engaged in the marketing and distribution of a wide range of formulations and generic active ingredients' (distribution only, not manufacture/R&D).",
+  "Gharda Chemicals (unlisted, major agro technicals maker) not covered: gharda.com failed TLS verification (incomplete certificate chain) and no alternative fetched source was obtained; no workaround attempted.",
+  "Excel Crop Care, Sudarshan, Sabero Organics, Bhagiradha Chemicals, Kilpest India, Hindustan Insecticides Ltd, Willowood, Aimco/other unlisted agro technical makers not covered: sites returned empty/JS-only pages, DNS failures or redirects, or were not reached.",
+  "Deepak Nitrite excluded: homepage only lists 'Agrochemicals' as an industry served (heading-level mention), no evidence of agro-specific products or R&D.",
+  "CIN is null for all companies: no CIN was fetched from MCA or company pages in this session.",
+  "R&D spend, named R&D owners, patent counts and computational-chemistry capability not collected (out of scope for this discovery step).",
+  "Screener.in returned HTTP 429 on rapid parallel requests; it was re-queried sequentially with delays (no header spoofing). Laxmi Organic (screener 404), Shivalik Rasayan and Crystal Crop (unlisted) have null listing codes because no fetched source gave them.",
+  "Bharat Rasayan: own site bharatrasayan.com returned an empty shell (JS); evidence is from Arihant Capital company profile (secondary). Plant locations (Dahej, Medak) seen only in a search summary, not fetched, so india_footprint is null.",
+  "SRF and Navin Fluorine quotes were obtained via Firecrawl direct-quote extraction of the company pages (their servers fail local TLS verification), not from a locally saved copy, so they could not be string-matched locally.",
+  "Astec LifeSciences is a Godrej Agrovet subsidiary (64.77% as of 31 Dec 2022 per Business India); Rallis is a Tata Group company per Screener; both treated as Indian-owned. UPL Ltd roots in Mumbai per its site; ultimate holding structure not verified.",
+  "Dhanuka, Dharmaj and Best Agrolife are largely formulation-led; Coromandel and Aarti/Laxmi/Jubilant/Atul have agro as a minority of revenue. Include for scope fit review (formulation stability work counts; pure intermediate supply is weaker)."
+ ],
+ "search_notes": "Sources: company homepages/pages fetched with plain curl using an identified UA (quotes string-matched against saved page text), Screener.in company pages for exchange codes and business descriptions (secondary, as of 2026-11-03), Arihant Capital and Business India for Astec/Bharat Rasayan, Firecrawl page extraction for SRF and Navin Fluorine. Patent-class (A01N/C07D) and DSIR-list searches were not run in this pass. Supplementary supported facts not placed in fields: Anupam Rasayan HQ Surat with six manufacturing sites and DSIR-recognised R&D (anupamrasayan.com); Hikal five facilities (Taloja, Mahad, Panoli, Jigani) and Pune R&T centre; Rallis RICH is DSIR-recognised; Astec parent Godrej Agrovet. Most listed-company confidences are 2 because the evidence quote came from Screener or news rather than the company page stating both product and India footprint."
+}

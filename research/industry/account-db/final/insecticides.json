@@ -1,0 +1,331 @@
+{
+  "company_id": "insecticides",
+  "canonical_name": "Insecticides (India) Limited",
+  "legal_entity": "Insecticides (India) Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "532851",
+    "nse_symbol": "INSECTICID",
+    "cin": "L65991DL1996PLC083909",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Insecticides, herbicides, fungicides, biologicals and PGRs (130+ formulations, 20+ technicals)",
+        "Bispyribac Sodium 10% SC (herbicide)",
+        "Imidacloprid and Acetamiprid process patents (import-substitute technicals)",
+        "MNIO and PMIDA intermediates"
+      ],
+      "evidence": [
+        {
+          "url": "https://insecticidesindia.com/",
+          "quote": "Today with more than 100 formulation products and 15 technical products, Insecticides (India) manufactures all types of insecticides, weedicides, fungicides.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Homepage text contains the quote verbatim (company manufactures insecticides, weedicides, fungicides); 130+/20+ figures in the summary come from the annual report, not this page."
+          }
+        },
+        {
+          "url": "https://insecticidesindia.com/in-house-rd-centre/",
+          "quote": "Patent granted for import substitute products like Imidacloprid and Acetamiprid, MNIO and PMIDA",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "In-house R&D page lists 'Patent granted for import substitute products like Imidacloprid and Acetamiprid, MNIO and PMIDA', supporting own process development of these technicals/intermediates."
+          }
+        },
+        {
+          "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+          "quote": "R&D gave IIL its ﬁrst make in India product Green Label, Bispyribac Sodium 10% SC",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR p.39 states R&D gave IIL its first make-in-India product Green Label, Bispyribac Sodium 10% SC; wording appears (OCR ligature differences only)."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2144.14,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+      "quote": "With a revenue of `2,144.14 crore in FY2026",
+      "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+    },
+    "note": "Standalone revenue from operations INR 214,414.11 lakh (p.173 statement of profit and loss). Consolidated revenue from operations INR 214,000.98 lakh = 2,140.01 crore.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 Board's report table gives standalone revenue from operations 2144.14 crore for FY2026 (consolidated 2140.01), matching the quote and basis."
+    }
+  },
+  "rd_spend": {
+    "value": 13.383,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.62,
+    "evidence": {
+      "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+      "quote": "The expenditure incurred on Research and Development: Capital 284.79 Recurring 625.77 OAT &IIL Laboratories Private Limited 427.74 Total 1338.3 (`in Lacs)",
+      "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+    },
+    "note": "Annexure-4 (Technology Absorption) total INR 1,338.30 lakh = 13.383 crore, standalone, INCLUDES capex of 284.79 lakh and 427.74 lakh consultancy paid to the OAT & IIL JV. Revenue-account R&D expense in the P&L is 1,053.51 lakh (10.54 crore, note 29; consolidated 1,053.75 lakh). pct_of_revenue = 13.383/2144.14 = 0.62 percent, computed from the standalone total. FY2024-25 comparable total was 1,026.00 lakh.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's report R&D table (Rs lacs) totals 1338.3 = capital 284.79 + recurring 625.77 + OAT&IIL 427.74, i.e. 13.383 crore, standalone, 0.62% of 2144.14; note the total includes capex and the JV payment, recurring-only is 6.26 crore."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "GLP R&D Centre, Chopanki (DSIR-recognised, in-house R&D)",
+      "city": "Chopanki, Bhiwadi",
+      "state": "Rajasthan",
+      "headcount": null,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "DSIR-recognised and GLP certiﬁed R&D center at Chopanki, Rajasthan",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p.39 says DSIR-recognised and GLP certified R&D center at Chopanki, Rajasthan; timeline says first in-house R&D center at Chopanki is DSIR-recognised."
+      }
+    },
+    {
+      "site": "OAT & IIL India Laboratories (product discovery JV with OAT Agrio, Japan), Chopanki",
+      "city": "Chopanki, Bhiwadi",
+      "state": "Rajasthan",
+      "headcount": 40,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "A team of 40+ scientists works across synthesis, analytical and biological groups to invent new chemical entities.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p.38 says OAT & IIL India Laboratories JV (founded 2014, with OAT Agrio) has a team of 40+ scientists; the JV centre is at Chopanki per the timeline."
+      }
+    },
+    {
+      "site": "R&D Center, Dahej",
+      "city": "Dahej",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "R&D center at Dahej, Gujarat and Biological R&D Center at Shamli, Uttar Pradesh started operations.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR timeline states R&D center at Dahej, Gujarat started operations (2017); Dahej listed among centres on the R&D page."
+      }
+    },
+    {
+      "site": "Biological R&D Center, Shamli",
+      "city": "Shamli",
+      "state": "Uttar Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "R&D center at Dahej, Gujarat and Biological R&D Center at Shamli, Uttar Pradesh started operations.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR timeline states Biological R&D Center at Shamli, Uttar Pradesh started operations (2017)."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "Molecular design & target selection",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "grep of the full AR finds no computational/in silico/QSAR/docking/AI mention, supporting 'none_found'; the quote is only a generic 'Molecular design & target selection' discovery-process step, so absence is not proven, only unstated."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Insecticides (India) | Insecticides India",
+      "n_matches": 0,
+      "note": "0 affiliation rows and 0 comp-chem rows in the 2026-06-04 snapshot; zero is weak evidence."
+    },
+    "note": "No named computational chemistry/modelling team, role, software or job posting found. The R&D discovery pipeline lists 'Molecular design & target selection' as step 1 but no computational tooling is stated. The careers page (insecticidesindia.com/career/) showed no computational-chemist roles. OpenAlex query failed (HTTP 429, free daily budget exhausted) so no count recorded. Wet-lab analytical stack stated: NMR (AVANCE NEO-X), UPLC-MS, GC, HPLC, GC-MS."
+  },
+  "technical_problems": [
+    {
+      "problem": "Replacing toxic/organic solvents: R&D is developing water-based pesticide formulations to replace solvent-based ones (formulation physical/chemical stability is the inherent hurdle for water-based SC/EW-type systems).",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "The company has invested in R&D to develop water-based pesticide formulations aimed at reducing pollution caused by organic solvents",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board/BRSR text states R&D investment in water-based pesticide formulations to reduce organic-solvent pollution (31.96% of R&D); the stability hurdle is the entry's own inference, and it is correctly labelled inferred."
+      }
+    },
+    {
+      "problem": "Impurity and reference-standard characterisation for technical-grade actives (impurity identity/formation pathways underpin quality control); Dahej centre lists impurities synthesis and characterisation as a core activity.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "the R&D team developed over 125 reference standards for technical-grade active ingredients and impurities, ensuring stringent quality control.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "The AR sentence is an achievement (125 reference standards developed) and Dahej page lists impurity synthesis as an activity; neither states a problem, so the 'stated_by_company' label is not supported."
+      }
+    },
+    {
+      "problem": "Process optimisation of hazardous multistep syntheses (Grignard, diazotization, halogenation, phosgenation, hydrogenation) at lab and scale-up, with high-pressure reaction capability being added; reaction barrier/selectivity questions are implicit but not stated.",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://insecticidesindia.com/in-house-rd-centre/",
+        "quote": "Unit Process Grignard Friedel-Craft akn/acn Reduction (Using Pd/C, Rany Ni, Sodium borohydride) Pressure reaction (Hydrolysis, Hydrogenation) Telomerization / Cyclization Halogenation (Cl2n, Br2n, Fn) Phosgenation (Using Triphosgene) Diazotization",
+        "as_of": "website accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "R&D page lists Grignard, hydrogenation, halogenation, phosgenation, diazotization unit processes and AR mentions high-pressure facilities; the problem is inferred, as labelled, and weak."
+      }
+    },
+    {
+      "problem": "Process development for generic technicals facing price erosion: R&D projects to lower manufacturing cost and cut effluent from existing processes (process yield/selectivity and by-product formation; cost-driven, only partly our wedge).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "the R&D team executed specific projects to reduce manufacturing costs of generic molecules facing price erosion in regulated markets.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Board's report item e: R&D executed projects to reduce manufacturing costs of generic molecules facing price erosion in regulated markets; cost-driven, partially in wedge."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Mukesh Kumar (listed as Dr. Mukesh Kumar Aggarwal in senior management list)",
+      "role": "AVP- R&D",
+      "owns": "R&D function (senior management personnel)",
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "Dr. Mukesh Kumar AVP- R&D",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p.14 shows Dr. Mukesh Kumar, AVP- R&D and the senior management table (31 Mar 2026) lists Dr. Mukesh Kumar Aggarwal AVP-R&D, joined 2001; AR dated mid-2026."
+      }
+    },
+    {
+      "name": "Yukiteru Otani",
+      "role": "MD & CEO, OAT & IIL India Laboratories Pvt. Ltd.",
+      "owns": "Product-discovery R&D JV at Chopanki",
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "Yukiteru Otani MD & CEO OAT & IIL India Laboratories Pvt. Ltd.",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p.14 lists Yukiteru Otani, MD & CEO, OAT & IIL India Laboratories Pvt. Ltd.; this is a JV leadership role, not a Insecticides (India) officer."
+      }
+    },
+    {
+      "name": "Devendra Kumar Ray",
+      "role": "Chief Operating Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "Devendra Kumar Ray Chief Operating Oﬃcer",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR p.14 and senior management table list Devendra Kumar Ray as COO, joined 12/11/2025, so recent and current."
+      }
+    },
+    {
+      "name": "Rajesh Kumar Aggarwal",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+        "quote": "Rajesh Kumar Aggarwal Managing Director",
+        "as_of": "FY2025-26 annual report (Board report dated 28 May 2026; PDF published July 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Rajesh Kumar Aggarwal as Managing Director in multiple places (FY2026 report)."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "Technical problems: no CTO/R&D MD&A text names a barrier, excited-state or stability problem. Items listed are inferred from product/R&D descriptions and are weak matches to our wedge; none is a stated difficulty. Patent Background sections not obtained: WebSearch budget exhausted, Firecrawl credits exhausted, no patent numbers known (website only states grants for Imidacloprid, Acetamiprid, MNIO, PMIDA processes; AR states 27 granted patents).",
+    "Computational capability: OpenAlex institution search failed (HTTP 429 free-budget exhausted), so no works count. No job postings or modelling-software mentions found on company pages or in the annual report. Status none_found is absence of evidence only.",
+    "Named people: no CTO, head of analytical or computational/digital R&D identified; Dr. Mukesh Kumar (AVP-R&D) is the top R&D officer listed. AR p.142 prints his name as Dr. Mukesh Kumar Aggarwal; AR p.14 and the website print Dr. Mukesh Kumar.",
+    "R&D headcount per site: only group-level '100+ scientists' and '40+' for the OAT JV centre (the website says 45+). Dahej, Shamli and Chopanki GLP centre headcounts not stated.",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT): none found in the annual report, key-management/leadership/collaboration pages. Collaboration pages cite Nissan Chemical, OAT Agrio and Corteva only. Patent co-assignee search not possible (see above).",
+    "DSIR: the Dec 2017 directory (tools/dsir_lookup.py) lists Insecticides India Ltd. at Chopanki, recognition TU/IV-RD/2521, valid upto 31.03.2018 (historic only). Current recognition is stated in the FY2025-26 annual report ('DSIR-recognised and GLP certified R&D center at Chopanki').",
+    "R&D 13.383 crore is the Annexure-4 total including capex and JV consultancy; the JV is a related party so group economics differ. Consolidated R&D total was not separately read beyond the note 30 site totals (Chopanki 888.33 + Shamli 98.04 + Dahej 352.17 = 1,338.54 lakh).",
+    "Product chemistries: the company does not publish an active-ingredient list on the pages fetched; only the named items are recorded."
+  ],
+  "sources_tried": [
+    "https://insecticidesindia.com/wp-content/uploads/2026/07/Annual-Report-25-26.pdf",
+    "https://insecticidesindia.com/in-house-rd-centre/",
+    "https://insecticidesindia.com/key-management/",
+    "https://insecticidesindia.com/",
+    "https://insecticidesindia.com/investors-desk/",
+    "https://insecticidesindia.com/career/",
+    "https://insecticidesindia.com/collaboration-tieups/",
+    "tools/dsir_lookup.py",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py (HTTP 429)",
+    "WebSearch (aggregators only; budget then exhausted)",
+    "Firecrawl search (no credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D spend 13.383 crore is total incl. capex (2.85 cr) and a 4.28 cr payment to OAT&IIL JV; recurring in-house only 6.26 crore (0.29% of revenue)",
+      "technical_problems[1] is an activity/achievement, not a stated problem",
+      "Computational chemistry 'none_found' is absence of evidence; AR mentions molecular design know-how",
+      "Homepage insecticidesindia.com contains injected spam (casino) text; quote still present but site content is untrusted"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

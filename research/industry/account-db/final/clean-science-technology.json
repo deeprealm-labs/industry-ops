@@ -1,0 +1,281 @@
+{
+  "company_id": "clean-science-technology",
+  "canonical_name": "Clean Science and Technology Limited",
+  "legal_entity": "Clean Science and Technology Limited (HALS made via wholly owned subsidiary Clean Fino-Chem Limited)",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "543318",
+    "nse_symbol": "CLEAN",
+    "cin": "L24114PN2003PLC018532",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "HALS 770, 622, 944, 119, 783, 2020 (hindered amine light stabilisers)",
+        "4-Methoxy Acetophenone (UV blocker for sunscreens)",
+        "antioxidants (BHA, TBHQ, MEHQ)"
+      ],
+      "evidence": [
+        {
+          "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+          "quote": "Hindered Amine Light Stabilisers (HALS) (including HALS 770, 622, 944, 119, 783, 2020)",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Product table in the AR lists 'Hindered Amine Light Stabilisers (HALS) (including HALS 770, 622, 944, 119, 783, 2020)' as own products, and the AR says CSTL/CFCL are India's first manufacturers of the complete HALS series."
+          }
+        },
+        {
+          "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+          "quote": "Provides excellent light stability for thick sections, films, and fibres.",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in the HALS 944 product card ('Provides excellent light stability for thick sections, films, and fibres'); supports HALS as a light-stability product, though it describes only HALS 944."
+          }
+        },
+        {
+          "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+          "quote": "Critical UV Blocker in Sunscreens",
+          "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Product table lists 4-Methoxy Acetophenone (4-MAP) with application 'Critical UV Blocker in Sunscreens', rank No. 1 globally, as a company product; BHA, TBHQ and MEHQ also appear in the product table."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 956.55,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+      "quote": "Revenue from operations 24 9,565.47 9,666.44",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+    },
+    "note": "Source gives INR 9,565.47 million (consolidated, year ended 31 March 2026; INR 9,666.44 million in FY2024-25), converted only by the unit factor 10 million = 1 crore. Standalone revenue from operations is INR 8,153.35 million (815.34 crore). The prior seed's 957 crore matches.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report table (INR million) and consolidated P&L show consolidated revenue from operations 9,565.47 million = 956.55 crore; standalone is 8,153.35 million."
+    }
+  },
+  "rd_spend": {
+    "value": 2.41,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.3,
+    "evidence": {
+      "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+      "quote": "Revenue Expenditure 23.39 24.51 Total Expenditure 24.10 38.97 Total R&D expenditure as % of Total Turnover 0.30% 0.43%",
+      "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+    },
+    "note": "Board's Report Annexure III (D), unit INR million: total R&D expenditure 24.10 million (FY2025-26) = 2.41 crore, of which revenue expenditure 23.39 million and capital expenditure 0.71 million (FY2024-25: total 38.97, revenue 24.51, capex 14.46). Percentage 0.30% is of standalone turnover (24.10/8,153.35 = 0.296%). Statutory annexure appears to cover the standalone company only; subsidiary Clean Fino-Chem's R&D is not separately stated. Note to accounts shows R&D expenses booked in P&L of 5.66 million standalone / 5.86 million consolidated, a different (narrower) line.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure III(D), INR million: total R&D 24.10 (capex 0.71 + revenue 23.39) = 2.41 crore, 0.30% matches 24.10/8,153.35 standalone turnover; includes capex, revenue-only spend would be 2.34 crore."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "CSTL in-plant R&D laboratories (four labs, DSIR-approved per company website), with application lab and pilot facility",
+      "city": "Kurkumbh (Daund, Pune district)",
+      "state": "Maharashtra",
+      "headcount": 64,
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "of 64 scientists and engineers, including 5 PhD holders",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR MD&A says R&D team of 64 scientists and engineers incl. 5 PhDs; company website says four R&D labs within the plant approved by DSIR; AR itself says both 'four independent R&D laboratories' and 'three independent labs', and Kurkumbh location is inferred from in-plant statement."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Clean Science and Technology' (no company institution found; works count not run)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Clean+Science+and+Technology&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Clean Science and Technology; Clean Fino-Chem",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 researcher snapshot; zero is not evidence of absence."
+    },
+    "note": "Annual report describes experimental R&D only (catalytic chemistry, process engineering, pilot trials, application lab, GC/GCMS/HPLC/GPC/LC-MS analytics). No computational chemistry, modelling software, simulation team or computational job posting found. The first-party careers page (cleanscience.co.in/career) has only a generic CV form and no listed roles. Public job-board search could not be run (web search budget exhausted)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Scale-up bottlenecks in commercialising new HALS (770) and 4HT processes",
+      "wedge_property": "other",
+      "segment": "S2",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "Bottle necks observed in scaling up of 770 and 4HT were resolved in coordination with the project team to stream line the production.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annexure III states 'Bottle necks observed in scaling up of 770 and 4HT were resolved...' so it is a stated scale-up problem but already resolved in FY2025-26."
+      }
+    },
+    {
+      "problem": "Need to benchmark HALS performance and shorten qualification cycles under real-world (ageing/light exposure) conditions with customers, a stability question currently answered by experimental application-lab testing",
+      "wedge_property": "stability",
+      "segment": "S2",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "a dedicated application lab validates HALS products under real-world conditions, enabling performance benchmarking and co-innovation with global customers",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A states the application lab validates HALS under real-world conditions and shortens the qualification cycle; the problem wording is correctly labelled inferred_from_product, not a company-stated problem."
+      }
+    },
+    {
+      "problem": "Identifying unscalable chemistries early and improving yield and selectivity of catalytic processes (triphasic ring formation, hydrogenation, alkylation, vapour-phase methylation) before plant commitment",
+      "wedge_property": "barrier",
+      "segment": "S2",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "identifying unscalable chemistries early",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A says the pilot facility identifies 'unscalable chemistries early' and lists triphasic ring formation, hydrogenation, alkylation, vapour-phase methylation; this is a stated capability rather than an admitted problem, and the yield/selectivity wording is drawn from a separate Annexure III line on improving conversion and yields via catalysts."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Siddhartha Sikchi",
+      "role": "Whole Time Director (designation changed to Managing Director w.e.f. 01/04/2026)",
+      "owns": "R&D, new projects, quality systems and information technology",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "He is responsible for R&D, new projects, business development, quality systems and information technology.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Corporate Governance Report profile says Sikchi is 'responsible for R&D, new projects, business development, quality systems and information technology', designation WTD to MD w.e.f. 01/04/2026; website board page (fetched today) lists him as Managing Director."
+      }
+    },
+    {
+      "name": "Mr. Ashok Boob",
+      "role": "Managing Director (designation changed to Whole Time Director w.e.f. 01/04/2026)",
+      "owns": "engineering, production, finance and plant-scale commercialisation of R&D outputs",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "The success achieved in R&D labs is successfully commercialised to plant scale using his expertise in implementing innovative engineering solutions in manufacturing.",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR profile says Boob is responsible for engineering, production, finance and project implementation and that R&D success is commercialised to plant scale via his expertise, designation MD to WTD w.e.f. 01/04/2026; website lists him as Whole Time Director and Executive Vice Chairman."
+      }
+    },
+    {
+      "name": "Mr. Krishnakumar Satyanarain Saboo",
+      "role": "Group President (Operations) and Senior Management Personnel; proposed Whole-time Director",
+      "owns": "production planning, process improvement, piloting and project management",
+      "evidence": {
+        "url": "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+        "quote": "presently serving as Group President (Operations) and is one of the Senior Management Personnel of the Company",
+        "as_of": "Annual Report FY2025-26 (year ended 31 March 2026), published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AGM Notice says Saboo is 'presently serving as Group President (Operations)' and is Senior Management Personnel, proposed as WTD from 1 Aug 2026 subject to members' approval at the 12 Sept 2026 AGM; website board page now lists him as Whole-Time Director."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Alumnus in leadership bio: R&D-responsible Director Siddhartha Sikchi, B.Tech ICT Mumbai, Distinguished Alumnus award 2014",
+      "evidence": {
+        "url": "https://cleanscience.co.in/board-of-directors/",
+        "quote": "In 2014, Mr. Sikchi received the 'Distinguished Alumnus (Entrepreneur) Award' from the Institute of Chemical Technology, Mumbai.",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Company board page contains the 2014 'Distinguished Alumnus (Entrepreneur) Award' from ICT Mumbai quote and lists Sikchi's B.Tech from ICT Mumbai."
+      }
+    },
+    {
+      "node": "ICT Mumbai",
+      "relation": "Alumnus in leadership bio: Managing Director Ashok Boob, Bachelor's in Chemical Engineering from ICT Mumbai",
+      "evidence": {
+        "url": "https://cleanscience.co.in/board-of-directors/",
+        "quote": "Mr. Ashok Boob holds a Bachelor’s degree in Chemical Engineering from the Institute of Chemical Technology, Mumbai.",
+        "as_of": "company website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Company board page contains 'Mr. Ashok Boob holds a Bachelor's degree in Chemical Engineering from the Institute of Chemical Technology, Mumbai', also in AR profile."
+      }
+    }
+  ],
+  "gaps": [
+    "Patents: no company patent Backgrounds were retrieved (web search budget was exhausted and Google Patents/Lens were not fetched), so no inferred_from_patent problems and no patent-activity count in the wedge.",
+    "Concall transcripts and registration/regulatory documents were not reviewed; technical problems rest on the FY2025-26 annual report only.",
+    "A further stated R&D problem, quality bottlenecks in benzoquinone (BQ) now at pilot stage, was left out because BQ is not an S2 chemistry.",
+    "Segment S2 evidenced for HALS (UV/light stabilisers) and 4-MAP (UV blocker); the company's larger business (hydroquinone, catechol, MEHQ, guaiacol, anisole, pharma-agro intermediates, FMCG chemicals) is outside our five segments. S2 (HALS) is the only segment retained; HALS were commercialised only recently and HALS business reached EBITDA breakeven in FY2025-26.",
+    "Annual report inconsistencies on R&D headcount: MD&A says 64 scientists and engineers including 5 PhD holders across three independent labs; BRSR says 66 R&D professionals including 7 PhD holders across 4 R&D units; highlights say 64+ scientists across 4+ facilities. Headcount 64 used (company-wide, not per site). Lab city given as Kurkumbh because the company website says the labs operate within its plant and the report places its four plants in Kurkumbh; the Pune office is the registered/corporate office.",
+    "R&D spend is the statutory Annexure III figure and appears to be standalone only; consolidated R&D (including Clean Fino-Chem) is not disclosed. R&D intensity is 0.30% of turnover, very low for a company whose HALS push relies on application work.",
+    "DSIR: the company website says the R&D labs are DSIR-approved, but the DSIR recognised-unit directory snapshot (Dec 2017) has no matching entry (weak matches only), and the current DSIR directory is blocked (HTTP 403).",
+    "Computational capability: nothing found; job postings could not be searched (web search budget exhausted) and the first-party careers page lists no roles. OpenAlex has no company institution record for Clean Science and Technology; researcher_db has 0 matches.",
+    "India R&D sites: only Kurkumbh in-plant labs are evidenced; no separate named R&D centre, no per-lab headcount.",
+    "Trusted-node links: only ICT Mumbai alumni ties of directors; no CSIR-NCL, IISc, CSIR-IICT or IIT co-patents, papers or MoUs found in the annual report or website pages read.",
+    "EU R&D Scoreboard not applicable (Group A; scoreboard data file also unavailable). No senior R&D head below board level (CTO, head of analytical, head of process development) is named in the sources read."
+  ],
+  "sources_tried": [
+    "https://cleanscience.co.in/wp-content/uploads/2026/08/CSTL-AR-2025-26_final.pdf",
+    "https://cleanscience.co.in/board-of-directors/",
+    "https://cleanscience.co.in/infrastructure/",
+    "https://cleanscience.co.in/career/",
+    "https://cleanscience.co.in/r-and-d-capabilities/",
+    "annual_report.py fetch-url/rd/rev on the FY2025-26 annual report",
+    "researcher_db.py company 'Clean Science and Technology' 'Clean Fino-Chem'",
+    "openalex_company.py institution 'Clean Science and Technology'",
+    "dsir_lookup.py (Dec 2017 snapshot)",
+    "WebSearch for patents and job postings (budget exhausted, no results)"
+  ],
+  "prior_seed": "{\"name\": \"Clean Science and Technology\", \"scrip\": \"543318\", \"rev_cr\": 957, \"rev_basis\": \"consolidated\", \"rd_cr\": 2.41, \"rd_pct\": 0.3, \"fy\": \"FY2026\", \"note\": \"64+ scientists, 7 PhDs\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 14,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 956.55 crore is consolidated while R&D 2.41 crore (0.30%) is standalone-only against standalone turnover (815.34 crore); consolidated R&D not disclosed.",
+      "R&D 2.41 crore is total incl. capex 0.07 crore; revenue-only R&D is 2.34 crore; P&L-booked R&D note is far smaller (5.66 million standalone).",
+      "R&D intensity of 0.30% is very low and fell from 0.43%; R&D lab count is inconsistent in the AR (three vs four) and headcount 64 vs 66 in BRSR.",
+      "Saboo was only a proposed WTD in the AR (AGM 12 Sept 2026); website now lists him as Whole-Time Director, and Sikchi/Boob designations swapped (MD/WTD) from 1 Apr 2026.",
+      "Technical problem [0] is already resolved, [1] is inferred, [2] is a pilot-plant capability statement; none is an open admitted chemistry problem, and no patent or comp-chem evidence exists."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

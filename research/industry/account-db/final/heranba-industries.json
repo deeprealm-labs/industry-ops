@@ -1,0 +1,236 @@
+{
+  "company_id": "heranba-industries",
+  "canonical_name": "Heranba Industries Limited",
+  "legal_entity": "Heranba Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "543266",
+    "nse_symbol": "HERANBA",
+    "cin": "L24231GJ1992PLC017315",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "synthetic pyrethroid insecticides",
+        "herbicide, fungicide and insecticide technicals (active ingredients) and intermediates",
+        "crop protection formulations",
+        "crop nutrition and biologicals (biostimulants, biofertilizers, PGRs, WSFs)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+          "quote": "Our comprehensive portfolio spans Crop Protection, including insecticides, fungicides, herbicides, and plant growth regulators, and Crop Nutrition, comprising biostimulants, biofertilizers, PGRs, and water-soluble fertilizers (WSFs)",
+          "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in the AR (portfolio spans crop protection and crop nutrition); the report also describes in-house manufacturing of actives and intermediates, so the company makes rather than distributes."
+          }
+        },
+        {
+          "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+          "quote": "This comprehensive portfolio, together with our prominent position in synthetic Pyrethroids, places Heranba among India’s leading crop protection, crop nutrition & agrochemical manufacturers.",
+          "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in the AR: prominent position in synthetic pyrethroids, leading crop protection/agrochemical manufacturer."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 1755.55,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+      "quote": "Standalone Financial Performance Revenue from operations increased by 17.36% to ₹ 1,755.55 Crores in FY 2025-26 as compared to ₹ 1,495.90 Crores in the previous year",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+    },
+    "note": "Standalone revenue from operations. The consolidated statement of profit and loss in the same report shows total revenue from operations of INR 1,594.99 crore for FY2025-26 (INR 1,409.73 crore FY2024-25); consolidated is lower than standalone in this report, as printed, so both are stated and neither was adjusted.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 Board's report states standalone revenue from operations Rs 1,755.55 Crores (up 17.36% from 1,495.90) for FY2025-26; unit and basis match."
+    }
+  },
+  "rd_spend": {
+    "value": 7.2,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.41,
+    "evidence": {
+      "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+      "quote": "Recurring ` 7.20 Crores ` 6.5 Crores Total ` 7.20 Crores ` 6.5 Crores",
+      "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+    },
+    "note": "Annexure VIII (Rule 8(3) Technology Absorption), standalone. All recurring; capital R&D expenditure shown as nil. Prior year INR 6.5 crore. Note to accounts shows a different, narrower split: 'R & D Expenditure' line INR 1.91 crore plus employee benefits INR 1.53 crore = INR 3.44 crore standalone in FY2025-26 (INR 2.59 + 2.81 = INR 5.40 crore consolidated); the Board's Report annexure figure is used as the headline.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR 2025-26 R&D expenditure table shows Capital nil, Recurring and Total Rs 7.20 Crores for 31.03.2026 (6.5 prior), and states 0.41% of standalone turnover; 7.20/1755.55 = 0.41% checks out."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Pilot plant facility with bench-scale formulation testing (part of 3 R&D centres; R&D team strength 48 across all centres)",
+      "city": "Sarigam",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "During the year, Heranba commissioned a new pilot plant facility at Sarigam with the added capability of testing formulations at bench scale.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in AR; AR also states 3 R&D centres and R&D team strength 48 and DSIR recognition of the R&D centres; Sarigam is in Gujarat."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "These laboratories monitor the quality and consistency of raw materials, intermediates, and finished products, aided by advanced analytical instruments including High Performance Liquid Chromatography (HPLC), Gas Chromatography (GC), UV spectrophotometers, moisture analysers, particle size analysers, and electron microscopes.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote verbatim (HPLC, GC, UV, electron microscopes only); full-text search of the AR finds no mention of computational, molecular modelling, in silico, DFT or cheminformatics, so none_found is correct for this source only."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "Heranba",
+      "n_matches": 0,
+      "note": "0 rows in local researcher snapshot (2026-06-04); zero is not evidence of absence."
+    },
+    "note": "The annual report describes R&D equipment as analytical instruments and formulation equipment only; no modelling software, computational chemistry team or role is mentioned. Job postings and OpenAlex not checked (see gaps), so none_found reflects only the annual report, the local researcher snapshot and the company website pages fetched."
+  },
+  "technical_problems": [
+    {
+      "problem": "Developing cost-effective manufacturing routes for agrochemical technicals/intermediates while enhancing process safety (route-level reaction barrier and thermal-hazard questions are the likely wedge; the company states the goal, not a specific barrier problem)",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "Development of cost-effective manufacturing routes and enhancement of process safety.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in the AR's R&D initiatives list (cost-effective manufacturing routes and process safety); the summary's own caveat that the wedge link is inferred is fair."
+      }
+    },
+    {
+      "problem": "Detecting and quantifying impurities in actives, intermediates and finished products to meet export-market specifications (impurity profile relates to by-product formation and degradation; not explicitly stated as a stability issue)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "adherence to customer specifications, including the stringent requirements of export markets, with particular expertise in detecting and quantifying impurities.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote verbatim in AR R&D/quality section (impurity detection and quantification for export specifications); a legitimate analytical-chemistry need, though not stated as a stability issue."
+      }
+    },
+    {
+      "problem": "Technical equivalence and REACH conformity applications in Europe for first technicals (equivalence rests on matching impurity/composition profile to the reference source)",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "In Europe, technical equivalence applications, REACH conformity for our first products, and preparation of our first formulated product registration back healthy revenue visibility.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is verbatim but describes regulatory filing milestones supporting revenue visibility, not a technical chemistry problem; the impurity-profile equivalence problem is the verifier-side inference and not stated or clearly implied by the source."
+      }
+    },
+    {
+      "problem": "Tightening environmental and residue regulation on crop-protection products (environmental degradation and persistence of actives; stated at industry level in MD&A, not as a Heranba-specific failure)",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "Key constraints include the development of pest and weed resistance, tightening environmental and residue regulation, climate variability affecting seasonal demand, and labour availability in farming.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote is verbatim from industry-level MD&A (pest resistance, environmental and residue regulation, climate, labour) and is a generic sector constraint; it says nothing about degradation or persistence of Heranba's actives, so the stated technical problem is not supported."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Sadashiv K. Shetty",
+      "role": "Chairman & Executive Director",
+      "owns": "product development and R&D (as described in his board biography)",
+      "evidence": {
+        "url": "https://www.heranba.com/api/download?url=%2Fblob-images%2Fdocuments%2Finvestors%2Fdocs%2FAnnual%2520Report-2025-26.pdf&name=Annual%20Report-2025-26.pdf",
+        "quote": "Mr. Shetty has played a central role in product development, capacity enhancement, and capability building within Heranba.",
+        "as_of": "FY2025-26 Annual Report (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR 2025-26 lists Mr. Sadashiv K. Shetty as Chairman & Executive Director (reappointed 5 years w.e.f. 1 Nov 2023) and the biography quote is verbatim; he is a promoter-chairman, so R&D ownership is soft (central role in product development, not a named R&D head)."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "No named head of R&D / CTO / process development / analytical found: the annual report does not list senior management below the board; website /management page lists the Leadership Team only as a link heading in what was fetched (names beyond directors not visible). Board biography of the Chairman is the only R&D-linked name.",
+    "R&D centre locations: report says 3 R&D centres and independent QC labs at all 3 sites, but gives no city per centre or headcount per site; only the Sarigam pilot plant is explicitly located. Total R&D team strength 48 (all centres).",
+    "Patents (Lens.org / Google Patents) not searched: web search budget exhausted in this session, Firecrawl credits exhausted; so no patent-background technical problems and no co-patents with trusted nodes. Technical problems above are inferred from annual-report text and are generic.",
+    "Computational capability: job postings (careers page and search snippets) not checked; OpenAlex returned HTTP 429 (daily budget exhausted), so n_works_5y is null. researcher_db returned 0 rows.",
+    "DSIR: annual report states DSIR recognition continues for the company's R&D centres ('Recognition from the Department of Scientific and Industrial Research (DSIR), Ministry of Science and Technology, Government of India, continues for the Company's R&D centres'). dsir_lookup.py (Dec 2017 directory) gave no confident match, which is not evidence of absence.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT): none found in the annual report (searched for IIT, CSIR, ICT, MoU, institute names); directors' bios cite University of Mysore/Mumbai only.",
+    "Revenue anomaly: consolidated revenue from operations (INR 1,594.99 crore) is lower than standalone (INR 1,755.55 crore) as printed; not reconciled.",
+    "Group R&D vs revenue: R&D intensity is low (0.41% of standalone turnover), suggesting limited budget for outsourced prediction work; this is an observation from the figures, not a sourced fact.",
+    "heranba.co.in redirects to heranba.com; home page content was read through a summarising fetch tool, so no verbatim website quotes are used."
+  ],
+  "sources_tried": [
+    "https://www.heranba.com/ (WebFetch summary)",
+    "https://www.heranba.com/investors/annual-report (HTML, via curl)",
+    "https://www.heranba.com/management (HTML, via curl)",
+    "Annual Report 2025-26 PDF via annual_report.py fetch-url (255 pages)",
+    "researcher_db.py",
+    "openalex_company.py (HTTP 429)",
+    "dsir_lookup.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 9,
+      "refuted": 2,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue Rs 1,755.55 cr and R&D Rs 7.20 cr are both standalone; consolidated revenue is lower per the AR, so do not mix bases",
+      "R&D intensity only 0.41% of turnover; R&D is process/formulation/analytical, no computational chemistry mentioned anywhere in the AR",
+      "technical_problems[2] (REACH/technical equivalence) and [3] (industry-level regulation/resistance) are not company-stated technical chemistry problems",
+      "Only named person is the promoter-chairman, not an R&D head; no R&D lead identified"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

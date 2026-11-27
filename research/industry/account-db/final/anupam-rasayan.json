@@ -1,0 +1,317 @@
+{
+  "company_id": "anupam-rasayan",
+  "canonical_name": "Anupam Rasayan India Limited",
+  "legal_entity": "Anupam Rasayan India Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "543275",
+    "nse_symbol": "ANURAS",
+    "cin": "L24231GJ2003PLC042988",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "agro intermediates and agro active ingredients for insecticides, fungicides, herbicides"
+      ],
+      "evidence": [
+        {
+          "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+          "quote": "Agrochemicals (including crop protection): the Company manufactures agro intermediates and agro active ingredients used in the manufacture of insecticides, fungicides and herbicides, among others.",
+          "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR business overview: company manufactures agro intermediates and agro active ingredients (manufacturer, not distributor)."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "intermediates and key starting materials (KSMs) for APIs: cardiovascular, antidiabetic, antifungal"
+      ],
+      "evidence": [
+        {
+          "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+          "quote": "Pharmaceuticals: the Company develops intermediates and key starting materials for active pharmaceutical ingredients (APIs) used in therapeutic segments including cardiovascular, antidiabetic and antifungal.",
+          "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR: company develops intermediates and KSMs for APIs (cardiovascular, antidiabetic, antifungal); intermediates not APIs."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "battery chemicals (organic and inorganic fluoride-based)",
+        "LiPF6 electrolyte salt (LoI for up to 1,500 TPA, June 2025)"
+      ],
+      "evidence": [
+        {
+          "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+          "quote": "It also supplies materials for backend and frontend semiconductor processes, including battery chemicals (organic and inorganic fluoride).",
+          "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR electronic-chemicals bullet says the company supplies battery chemicals (organic and inorganic fluoride); this is generic fluoride battery chemicals, not specifically electrolytes or LiPF6."
+          }
+        },
+        {
+          "url": "https://www.indianchemicalnews.com/battery/lite/anupam-rasayan-signs-loi-with-e-lyte-innovations-and-fuchs-lubricants-germany-for-supply-of-electrolyte-salt-26477",
+          "quote": "The LoI envisions supply of a volume of up to 1,500 TPA of Lithium Hexafluorophosphate (LiPF6), based on market conditions.",
+          "as_of": "13 Jun 2025",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "ICN article dated 13 June 2025 contains the quote verbatim; it is only a non-binding LoI (supply of up to 1,500 TPA LiPF6, deliveries possibly from FY2026-27), not current production."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S2",
+      "product_chemistries": [
+        "ultraviolet-protection intermediates and ingredients (personal care)"
+      ],
+      "evidence": [
+        {
+          "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+          "quote": "Personal care: the Company manufactures antibacterial and ultraviolet-protection intermediates and ingredients.",
+          "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in AR (personal care: antibacterial and ultraviolet-protection intermediates and ingredients); these are sunscreen/personal-care UV-protection ingredients, not necessarily photoinitiators or industrial UV absorbers."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2365.46,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+      "quote": "Revenue from Operations 16755.67 8958.99 23654.55 14369.74",
+      "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+    },
+    "note": "Source states INR 23,654.55 million consolidated (INR 16,755.67 million standalone) for year ended 31 Mar 2026; divided by 10 to express in crore (unit rescale only). Standalone revenue mix per MD&A: agrochemicals 55%, pharmaceuticals 20%, performance materials 18%, personal care 7%. Consolidated includes Tanfac and Jayhawk.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR Board's Report Table 1 (INR million) gives consolidated FY2025-26 revenue from operations 23,654.55 million = 2,365.455 crore, matching 2365.46 crore (standalone is 16,755.67 million)."
+    }
+  },
+  "rd_spend": {
+    "value": 2.278,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.14,
+    "evidence": {
+      "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+      "quote": "Expenditure of R&D: Amount (₹ In Million) Capital 11.82 27.62 Recurring 10.96 4.40 Total 22.78 32.02 Total R&D Expenditure as a % of total turnover 0.14% 0.36%",
+      "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+    },
+    "note": "Board's Report Technology Absorption annexure (Rule 8(3)), INR 22.78 million = capital INR 11.82 million + recurring (revenue) INR 10.96 million; FY2024-25 was INR 32.02 million. Basis judged standalone because 22.78/16,755.67 = 0.14% (consolidated 23,654.55 would give 0.10%); the annexure does not label the basis. Disclosed amount looks small against 90+ scientists and likely under-represents total R&D cost (probably only DSIR-recognised unit spend); treat with caution.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report Annexure shows total R&D 22.78 INR million (capital 11.82 + recurring 10.96) = 2.278 crore, 0.14% of turnover for FY2025-26; value matches as reported but includes 1.182 crore capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D centre, Sachin (DSIR-recognised; one of 4 R&D centres)",
+      "city": "Sachin, Surat",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "4 R&D centres Sachin and Jhagadia (Gujarat), Tanfac and Jayhawk",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Key Highlights lists 4 R&D centres: Sachin and Jhagadia (Gujarat), Tanfac and Jayhawk, so Sachin R&D centre is supported; but the quote does not say Sachin is DSIR-recognised (AR says only '2 DSIR recognised R&D Centres' without naming them)."
+      }
+    },
+    {
+      "site": "R&D centre, Jhagadia (one of 4 R&D centres)",
+      "city": "Jhagadia, Bharuch",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "4 R&D centres Sachin and Jhagadia (Gujarat), Tanfac and Jayhawk",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR Key Highlights quote lists Jhagadia (Gujarat) among the 4 R&D centres."
+      }
+    },
+    {
+      "site": "R&D centre at Tanfac Industries (subsidiary)",
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "headcount": null,
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "Tanfac Industries Limited (CIN: L24117TN1972PLC006271) incorporated on December 20, 1972 at Cuddalore, Tamil Nadu",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Tanfac among the 4 R&D centres and Tanfac is a Cuddalore, Tamil Nadu subsidiary (25.8% stake per AR; consolidated with control), though the cited quote itself only gives incorporation at Cuddalore, not the R&D centre."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "signals_only",
+    "evidence": [
+      {
+        "kind": "website",
+        "url": "https://www.anupamrasayan.com/expertise/research-and-development",
+        "quote": "Utilizes time- and material-efficient flow screening platforms to develop advanced process technologies, including predictive reaction models and scale-up strategies.",
+        "as_of": "2026-11-03 (page fetched)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Website R&D page contains the quote verbatim; 'predictive reaction models' refers to flow-screening process development, so signals_only is appropriately weak."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "Application of reaction calorimetry and processsafety studies to establish safe operating conditions for scale-up.",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "AR Technology Absorption section says 'Application of reaction calorimetry and process-safety studies to establish safe operating conditions for scale-up' (line-break hyphen only); experimental process safety, not computational chemistry."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Anupam Rasayan' and 'Tanfac': 0 institutions in OpenAlex; works count not obtainable",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Anupam+Rasayan&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Anupam Rasayan",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot (2026-06-04); zero is not evidence of absence given academic bias"
+    },
+    "note": "Weak signal only: website mentions 'predictive reaction models' within flow-screening process development, not quantum-chemical/molecular modelling. No named computational chemistry team, role, software, or job posting found (career page fetched, no comp-chem openings visible; WebSearch budget exhausted so no job-snippet search was possible). R&D is experimental and process-engineering oriented (flow, photochemistry, reaction calorimetry, DSC)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Scaling photochemical steps (photo-chlorination, photo-bromination, photo-oxidation, [2+2] photochemical cycloaddition) in LED flow reactors where yield and selectivity depend on excited-state reactivity and wavelength choice; company lists these among its optimised chemistries but does not tie them to specific products.",
+      "wedge_property": "excited_state",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.anupamrasayan.com/expertise/research-and-development",
+        "quote": "Monochromatic LED light sources in Flow Photochemistry significantly increase yield and selectivity.",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Website quote is present and AR lists photo-chlorination/bromination/oxidation and [2+2] photocycloaddition among optimised chemistries; the 'problem' wording is the analyst's inference (honestly labelled inferred_from_product), not a stated company problem."
+      }
+    },
+    {
+      "problem": "Thermal hazard and runaway-type risk in highly exothermic chemistries (nitration, diazotization, Balz-Schiemann, halogenation) requires reaction calorimetry and process-safety studies to fix safe operating windows before scale-up; decomposition barriers of intermediates are the underlying property.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "Improved process safety and operational control, particularly for highly exothermic and hazardous chemistries.",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR states process-safety benefits 'particularly for highly exothermic and hazardous chemistries' and calorimetry studies for scale-up; the specific reaction list and 'decomposition barriers' framing are analyst gloss, so 'stated_by_company' slightly overstates."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Anuj Hemantbhai Thakar",
+      "role": "Whole-time Director and R&D (Process Development) Head",
+      "owns": "R&D / process development",
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "Anuj Hemantbhai Thakar Whole-time Director and R&D (Process Development) Head",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 (Board's Report dated May 2026) lists Dr. Anuj Hemantbhai Thakar as Whole-time Director and R&D (Process Development) Head."
+      }
+    },
+    {
+      "name": "Dr. Nilesh Madhusudan Naik",
+      "role": "Technical Head - Operations",
+      "owns": "technical operations (scale-up and plant technology)",
+      "evidence": {
+        "url": "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+        "quote": "Dr. Nilesh Madhusudan Naik Technical Head - Operations",
+        "as_of": "FY2025-26 Integrated Report (year ended 31 Mar 2026; Board's Report dated 23 May 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR FY2025-26 KMP table lists Dr. Nilesh Madhusudan Naik as Technical Head - Operations."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "WebSearch budget exhausted and Firecrawl credits out, so no patent search (Lens/Google Patents), no concall transcript search, no job-posting snippet search; technical problems therefore come only from the annual report and company website, none from patent Background sections or concalls.",
+    "No concall transcript link found on the company's results page (only presentations); not fetched.",
+    "Trusted-node links (CSIR-NCL, ICT Mumbai, IISc, CSIR-IICT, IIT) not evidenced: board and management bios on the company site and in the AR give no institution names; no co-patents or papers checked.",
+    "R&D headcount per centre not stated; only '90+ scientists' and '9 PhDs' company-wide (AR). Tanfac R&D centre city taken from Tanfac's registered location (Cuddalore), the AR does not give the R&D lab address.",
+    "R&D spend annexure does not label standalone vs consolidated; standalone is inferred from the 0.14% ratio. Disclosed INR 2.28 crore looks low relative to R&D scale; true R&D cost may be booked in other expense heads.",
+    "DSIR: company states 2 DSIR-recognised R&D centres (AR Board's Report and website); the local DSIR directory (Dec 2017) has no Anupam Rasayan entry and the current DSIR list is blocked (403), so recognition number and validity not verified.",
+    "S2 (UV-protection ingredients) and S1/OLED not evidenced beyond the single personal-care line; Elementium battery-chemical LOI (INR 3,000 million, Q4FY25) is in the investor presentation but its molecule is unspecified.",
+    "Revenue S3 share: standalone mix (agrochemicals 55%) per MD&A, not a consolidated segment figure, so pct_of_revenue left null."
+  ],
+  "sources_tried": [
+    "https://anupamcms.tinglabs.in/uploads/Annual_Report_FY_2025_26_3346a78c91.pdf",
+    "https://anupamcms.tinglabs.in/uploads/Investor_Presentation_Q4_FY_2025_26_0de4b108f2.pdf",
+    "https://www.anupamrasayan.com/expertise/research-and-development",
+    "https://www.anupamrasayan.com/investors/results-reports",
+    "https://www.anupamrasayan.com/company/leadership",
+    "https://www.anupamrasayan.com/career",
+    "https://www.indianchemicalnews.com/battery/lite/anupam-rasayan-signs-loi-with-e-lyte-innovations-and-fuchs-lubricants-germany-for-supply-of-electrolyte-salt-26477",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py (2017 snapshot, no hit)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (out of credits)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D % (0.14%) is computed on standalone turnover (22.78/16,755.67) while record revenue is consolidated 2,365 crore; vs consolidated revenue R&D is about 0.10%.",
+      "R&D 2.278 crore includes 1.182 crore capital expenditure; recurring (revenue) R&D is only 1.096 crore, and fell from 3.2 crore in FY2024-25; very small versus 90+ scientists, so likely understated.",
+      "Battery-electrolyte segment rests on a non-binding LoI for LiPF6 (June 2025, deliveries possibly FY2026-27); current battery chemicals are generic fluoride materials via Tanfac/electronic chemicals.",
+      "DSIR-recognised status of the Sachin centre is not supported by the cited quote; AR says 2 DSIR-recognised centres without naming them. The '4 R&D centres' also include Jayhawk (US), outside India.",
+      "No evidence of an in-house computational chemistry team; R&D is experimental/process engineering (flow, photochemistry, calorimetry).",
+      "Technical problems are inferences from product and process lists, not explicit statements of unsolved chemistry problems."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

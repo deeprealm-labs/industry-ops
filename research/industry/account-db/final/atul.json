@@ -1,0 +1,315 @@
+{
+  "company_id": "atul",
+  "canonical_name": "Atul Ltd",
+  "legal_entity": "Atul Ltd",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE and NSE",
+    "bse_scrip": "500027",
+    "nse_symbol": "ATUL",
+    "cin": "L99999GJ1975PLC002859",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "textile dyestuffs",
+        "high-performance organic pigments",
+        "dye intermediates",
+        "textile chemicals"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+          "quote": "Product groups: dyestuffs, pigments, dye intermediates, textile chemicals, others",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report Colors segment states 'Product groups: dyestuffs, pigments, dye intermediates, textile chemicals, others' with about 525 products; Atul is a manufacturer."
+          }
+        },
+        {
+          "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+          "quote": "Key product segments include textile dyes and high-performance pigments.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in Colors segment text (key product segments include textile dyes and high-performance pigments)."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "2,4-D",
+        "indoxacarb",
+        "sulfonylurea herbicides",
+        "fungicides",
+        "insecticides"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+          "quote": "2,4-D, Indoxacarb and Sulfonylurea herbicides are some of the key products.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crop Protection - Bulk Actives section: 2,4-D, Indoxacarb and Sulfonylurea herbicides named as key products; product groups herbicides, insecticides, fungicides."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "acyclovir",
+        "dapsone",
+        "desvenlafaxine",
+        "fluconazole",
+        "metoprolol",
+        "valacyclovir",
+        "venlafaxine"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+          "quote": "Acyclovir, Chlorobutanol, Dapsone, Desvenlafaxine, Fluconazole, Metoprolol, Valacyclovir and Venlafaxine are some of the active",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Pharmaceuticals and Aromatics section lists Acyclovir, Chlorobutanol, Dapsone, Desvenlafaxine, Fluconazole, Metoprolol, Valacyclovir, Venlafaxine as key APIs."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 6273.54,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+      "quote": "Revenue from operations 22 6,273.54 5,583.35",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+    },
+    "note": "Consolidated Statement of Profit and Loss, Rs crore. Standalone revenue from operations is 5,563.57 crore (FY2024-25: 5,074.69). Segment sales FY2025-26 (MD&A): Colors Rs 687 cr, Crop Protection Bulk Actives Rs 725 cr, Pharmaceuticals and intermediates Rs 595 cr.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Consolidated Statement of P&L FY2025-26 shows Revenue from operations 6,273.54 crore (5,583.35 prior); standalone is 5,563.57."
+    }
+  },
+  "rd_spend": {
+    "value": 40.45,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.73,
+    "evidence": {
+      "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+      "quote": "1.62 38.83 40.45 0.73%",
+      "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+    },
+    "note": "Directors' Report annexure, Technology absorption, R&D expenditure (Rs crore): capital 1.62, revenue 38.83, total 40.45; 0.73% of total revenue (standalone turnover 5,563.57 cr; 40.45/5563.57 = 0.727%). Company only; consolidated R&D not separately disclosed. The R&D chapter shows Rs 38 cr (revenue spend rounded).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report Annexure (standalone) states capital 1.62 + revenue 38.83 = total 40.45 crore, 0.73% of total revenue (matches standalone revenue 5,563.57; 0.64% of consolidated); figure includes capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Atul Ltd in-house R&D unit (DSIR-recognised in the Dec 2017 directory; recognition TU/IV-RD/321)",
+      "city": "Atul (Dist. Valsad)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://cdnbbsr.s3waas.gov.in/s3d860edd1dd83b36f02ce52bde626c653/uploads/2020/04/2020042455-1.pdf",
+        "quote": "P.O.Atul, Dist. Valsad,",
+        "as_of": "DSIR Directory of Recognised In-House R&D Units, December 2017 (valid upto 31.03.2020); not confirmed as current"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "DSIR Dec 2017 directory lists entry 183 TU/IV-RD/321 Atul Ltd, P.O. Atul, Dist. Valsad, Gujarat; but recognition validity shown as 31.03.2020 (expired per this directory), so current status is unconfirmed."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Electronic lab notebooks Captures data and knowledge",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Annual report digital-tools graphic lists Electronic lab notebooks capturing data and knowledge; this is a digitalisation tool, not computational chemistry, consistent with none_found."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "We continued to advance the digitalisation of our R&D and quality functions,",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote present on the R&D page; it describes digitalisation of R&D and quality, with no mention of computational chemistry/modelling, consistent with none_found."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "institution search 'Atul Ltd' / 'Atul Limited' / 'Atul' (no OpenAlex company institution exists, so no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Atul+Ltd&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Atul Ltd | Atul Limited",
+      "n_matches": 0,
+      "note": "Zero rows in the 2026-06-04 snapshot; snapshot is academic-biased so zero is not evidence of absence."
+    },
+    "note": "Annual report describes digital R&D tooling (document management, QMS, LogicMind, ELN) and process-safety calorimetry labs, but no modelling software, computational chemistry team or role. No job postings found: careers page content not retrievable and web search budget was exhausted. Treat as none_found, low confidence."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermal and reactive-hazard characterisation of new processes before scale-up (calorimetry, ARSST, DSC, TGA, HAZOP), a thermal-stability / decomposition-barrier question for exothermic chemistries",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Reaction calorimetry, advanced reactive system screening tool, differential scanning calorimetry, thermogravimetric analysis and hazard and operability study assessments before every scale-up",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report process-safety graphic lists reaction calorimetry, ARSST, DSC, TGA and HAZOP before every scale-up (text wraps across lines); it describes a practice, so the thermal-stability/decomposition-barrier framing is the researcher's inference, as labelled."
+      }
+    },
+    {
+      "problem": "Complex dye and pigment effluents requiring advanced treatment and degradation (collaboration with CSIR-CLRI); high effluent load is intrinsic to the dyes and pigments chemistry",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "high effluent treatment requirements in the Dyes and Pigments industry",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "MD&A states 'inherently high effluent treatment requirements in the Dyes and Pigments industry' and the environment section lists CSIR-CLRI collaboration for treatment of complex effluents; the link of CLRI work to dye effluent specifically is inferred, and the MD&A line is partly a compliance-cost statement."
+      }
+    },
+    {
+      "problem": "Replacing substances of very high concern and carcinogenic, mutagenic or reprotoxic inputs in synthesis routes (green chemistry / regulatory drive)",
+      "wedge_property": "other",
+      "segment": "S1",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "of carcinogenic, mutagenic and reprotoxic-free inputs",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Graphic states 'Elimination of substances of very high concern and use of carcinogenic, mutagenic and reprotoxic-free inputs' under Safe materials; goal stated, route-replacement chemistry is inference as labelled."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Sunil Lalbhai",
+      "role": "Managing Director since June 1984 and the Chairman of the Company since August 2007",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Mr Lalbhai holds a postgraduate degree in Chemistry from the University of Massachusetts",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "FY2025-26 AR board bio: Sunil Lalbhai Managing Director since June 1984 and Chairman since August 2007, postgraduate degree in Chemistry (quote is the degree line of the same bio); not an R&D-owner role, owns field None."
+      }
+    },
+    {
+      "name": "Vivek Gadre",
+      "role": "Whole-time Director and Occupier",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Vivek Gadre Whole-time Director and Occupier",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists Vivek Gadre as Whole-time Director and Occupier (Whole-time Director since Jan 2025, also President Corporate Strategy); current as of 2026 report."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Independent director Pradeep Banerjee holds a chemical engineering degree from IIT Delhi (alumnus in board bio; not an R&D link)",
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Mr Banerjee holds a graduate degree in Chemical Engineering from Indian Institute of Technology,",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Pradeep Banerjee bio states graduate degree in Chemical Engineering from IIT Delhi; he is a director since May 2022 (ex-HUL), an alumni link only, no R&D role, as the record already says."
+      }
+    },
+    {
+      "node": "other",
+      "relation": "R&D collaboration with CSIR-Central Leather Research Institute (CSIR-CLRI) for advanced effluent treatment",
+      "evidence": {
+        "url": "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+        "quote": "Collaboration with CSIR-CLRI for treatment of complex effluents",
+        "as_of": "FY2025-26 (year ended 31 March 2026), Integrated Annual Report 2025-26"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR lists 'Collaboration with CSIR-CLRI for treatment of complex effluents' and a CSIR-CLRI partnership for advanced effluent treatment."
+      }
+    }
+  ],
+  "gaps": [
+    "No head of R&D, CTO or computational/digital R&D lead is named in the 2025-26 annual report (senior management list gives names and grades only, not functions); named_people holds only the two executive directors, owns=null.",
+    "R&D site: report states 10 R&D laboratories and 233 R&D team members but not their locations; only the DSIR Dec 2017 directory (Atul, Dist. Valsad, Gujarat) was evidenced, valid upto 31.03.2020, so current recognition is unconfirmed. dsir.gov.in current list is blocked (HTTP 403 per tools README).",
+    "Technical problems: the annual report does not state molecule-level barrier/excited-state/stability difficulties. Patent Backgrounds (Atul patented products Mylonis, Sindica, Tikadis), concall transcripts and regulatory dossiers were not searched because the WebSearch budget was exhausted and Firecrawl credits ran out. The three problems recorded are weak signals.",
+    "Segments S2 (photoinitiators/UV absorbers), S4 (battery electrolytes) and OLED materials: no evidence found, dropped. S1 is textile dyes and pigments only (Vat/Sulphur Black per discovery page; not re-fetched).",
+    "R&D is standalone (Rs 40.45 cr) while revenue is consolidated (Rs 6,273.54 cr); consolidated R&D not disclosed, so pct_of_revenue 0.73 is the company's standalone ratio.",
+    "Computational capability: no job postings or Atul-affiliated computational papers checked beyond OpenAlex (no company institution) and researcher_db (0 rows).",
+    "Atul website R&D and careers pages returned no extractable text (JS-rendered); atul.co.in/technology returned 404."
+  ],
+  "sources_tried": [
+    "https://www.atul.co.in/Interactive-Annual-Reports/Atul-2025-26/files/Atul-IR-2025-26.pdf",
+    "https://www.atul.co.in/investors/annual-reports/",
+    "https://www.atul.co.in/research-and-development/",
+    "https://www.atul.co.in/careers/",
+    "DSIR Directory Dec 2017 (cdnbbsr.s3waas.gov.in)",
+    "OpenAlex institutions API",
+    "researcher_db.py",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"Atul\",\"scrip\":\"500027\",\"rev_cr\":6274,\"rev_basis\":\"consolidated\",\"rd_cr\":40.45,\"rd_pct\":0.73,\"fy\":\"FY2026\",\"note\":\"\"} (confirmed from the annual report: consolidated revenue 6,273.54; R&D 40.45 is standalone)",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 16,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue 6,273.54 cr is consolidated but R&D 40.45 cr (0.73%) is standalone (standalone revenue 5,563.57 cr); vs consolidated revenue R&D is ~0.64%",
+      "R&D 40.45 cr includes 1.62 cr capital expenditure plus 38.83 cr revenue spend",
+      "DSIR recognition in the Dec 2017 directory was valid only to 31.03.2020; current recognition unverified",
+      "No computational chemistry evidence found; comp_chem evidence quotes only show ELN/digitalisation, not absence proof",
+      "Technical problems 0-2 are inferences from process-safety, effluent and green-chemistry statements, not stated stuck problems"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

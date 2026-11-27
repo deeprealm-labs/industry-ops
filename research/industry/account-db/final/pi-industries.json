@@ -1,0 +1,327 @@
+{
+  "company_id": "pi-industries",
+  "canonical_name": "PI Industries Limited",
+  "legal_entity": "PI Industries Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE, NSE",
+    "bse_scrip": "523642",
+    "nse_symbol": "PIIND",
+    "cin": "L24211RJ1946PLC000469",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Pioxaniliprole (proprietary insecticide NCE)",
+        "custom synthesis of agrochemical active ingredients for global innovators",
+        "fluorination (incl. HF), vapor-phase and phosgenation chemistry",
+        "crop-protection formulations"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+          "quote": "Pioxaniliprole, PI’s proprietary New Chemical Entity (NCE) and the first insecticide molecule from an Indian company to receive ISO approval.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found; PI describes Pioxaniliprole as its proprietary NCE, so it makes the product."
+          }
+        },
+        {
+          "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+          "quote": "CSM operates through strategic partnerships with global AgChem innovators to develop and manufacture proprietary molecules.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found in Board report segment review; CSM manufactures proprietary molecules for global AgChem innovators."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "pharma CRDMO via PI Health Sciences (process chemistry, discovery CRO in Hyderabad, kilo-lab in Lodi Italy, Jaipur development site)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+          "quote": "PI Health Sciences (PIHS) extends PI’s process chemistry and regulatory capabilities into pharma, positioned as a CRDMO partner for global pharma and biotech innovators.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote found; PIHS CRDMO, Hyderabad CRO and Lodi kilo-lab (being commissioned) all appear in the same passage."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 6713.7,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+      "quote": "Long-term compounding: consolidated financial performance (` mn) Metric FY22 FY23 FY24 FY25 FY26 Revenue from Operations 52,995 64,920 76,658 79,778 67,137",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+    },
+    "note": "Source reports INR million 67,137 (consolidated revenue from operations FY26, down from 79,778 in FY25); converted to INR crore by dividing by 10 (same currency). Standalone revenue from operations FY26 is INR million 61,827. Matches the prior seed value 6714 (consolidated).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual report 5-yr table and Board report both give consolidated FY26 revenue from operations Rs 67,137 mn = 6,713.7 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 355.8,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 5.75,
+    "evidence": {
+      "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+      "quote": "C Total 3,558 2,792",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+    },
+    "note": "Technology Absorption annexure (Companies Rule 8(3)), item 4 Expenditure on R&D, INR million, standalone Company: capital expenditure 922 (includes intangibles and intangibles under development) + revenue expenditure incl. depreciation, net of income 2,634 = total 3,558 (FY2024-25: 2,792, 3.69%). Total R&D as 5.75% of revenue from operations (standalone: 3,558/61,827). Converted INR million to crore by dividing by 10. Includes capex, so the revenue-only part is INR 263.4 crore. The Intellectual Capital highlights page separately states INR 3,556 Mn R&D expenditure during the year (2 Mn lower, not reconciled). The prior seed value 220.1 crore / 2.91% does not match FY2025-26 and is not supported by this report. Consolidated R&D total not isolated in the group R&D note text.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board report Annexure item 4 gives total R&D Rs 3,558 mn (capex 922 + revenue 2,634) = 355.8 crore, 5.75% of standalone revenue (61,827 mn); figure includes R&D capex."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "AgChem R&D Centre, Udaipur",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "PI is building India’s innovation ecosystem through its state of the art, 14 acre AgChem R&D Centre in Udaipur, designed as an end-to-end discovery to scaleup platform.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (text column-interleaved in PDF); 14 acre AgChem R&D Centre in Udaipur."
+      }
+    },
+    {
+      "site": "PI Health Sciences CRO facility / R&D centre, Hyderabad",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "The CRO facility in Hyderabad strengthens its discovery and development capabilities",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; CRO facility in Hyderabad described as strengthening discovery and development, though it is a CRO facility rather than explicitly an R&D centre."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "in_house",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "Integrated molecular modelling, predictive toxicology and computational chemistry workflows further accelerate the early discovery cycle, guiding target identification, structure–activity optimization and candidate selection with higher precision.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found in text (column-interleaved): molecular modelling, predictive toxicology and computational chemistry workflows in early discovery."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "PI applies digital and computational capabilities to strengthen the quality, speed and precision of scientific discovery. Integrated molecular modelling, computational chemistry and simulation tools support early target identification and structure activity optimisation",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found in 'Digital and Computational Capabilities Supporting Discovery'; computational chemistry and simulation tools are stated; report cites 700+ scientists R&D platform."
+        }
+      },
+      {
+        "kind": "annual_report",
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "In research, a collaboration with IIT Madras has produced an AI application that predicts the thermal hazards of chemical compounds",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote found; IIT Madras AI thermal-hazard application is real but is ML safety prediction, weaker evidence of an in-house computational chemistry team than evidence 0 and 1."
+        }
+      }
+    ],
+    "openalex": null,
+    "researcher_db": {
+      "pattern": "PI Industries | P.I. Industries | P I Industries | PI Ind (whole word)",
+      "n_matches": 0,
+      "note": "0 rows in researcher snapshot 2026-06-04; zero is not evidence of absence (academic-biased snapshot)."
+    },
+    "note": "Status in_house rests on the company's own annual-report statement that molecular modelling and computational chemistry workflows run inside the Udaipur AgChem R&D centre (discovery stage 'Discovery Chemistry - Molecular Modelling'). No named team, headcount, role or software package is disclosed, so this is a stated capability aimed at agrochemical discovery (target ID, SAR, tox), not evidence of barrier/excited-state/DFT-type work. OpenAlex has no institution record for PI Industries (searches 'PI Industries', 'P I Industries', 'PI Industries Limited Udaipur' returned 0 institutions), so no works count could be made. PI careers page (piindustries.com/careers) fetched; no computational-chemistry posting text found in the static HTML (may be JS-rendered)."
+  },
+  "technical_problems": [
+    {
+      "problem": "Early prediction of thermal hazards of chemical compounds/intermediates (thermal decomposition and runaway risk) to avoid costly late-stage testing; PI built an AI tool with IIT Madras",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "In research, a collaboration with IIT Madras has produced an AI application that predicts the thermal hazards of chemical compounds, providing scientists with early-stage insights that reduce costly and time-consuming late-stage testing.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found nearly verbatim; PI states late-stage thermal hazard testing is costly and time-consuming, which implies the early-prediction problem."
+      }
+    },
+    {
+      "problem": "Safe scale-up of hazardous chemistries (fluorination incl. hydrogen fluoride, vapor-phase reactions, phosgenation) where reaction energetics and decomposition behaviour govern process safety",
+      "wedge_property": "barrier",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "PI’s chemists and engineers work across a broad process envelope that includes dedicated capability in continuous flow chemistry, vapor phase reactions and the handling of hazardous chemistries such as fluorination, including hydrogen fluoride (HF)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; source only says PI handles hazardous chemistries (HF fluorination, vapor phase), so the energetics/decomposition problem framing is an inference, not a stated problem."
+      }
+    },
+    {
+      "problem": "Formulation stability: ingredient interaction, stability and delivery performance across use conditions are managed by repeated experimentation and field validation",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "Knowledge related to ingredient interaction, stability, delivery performance and application conditions is accumulated through repeated experimentation and field validation.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found; source says formulation stability knowledge is built by repeated experimentation, so a stability concern is implied but not stated as an unsolved problem."
+      }
+    },
+    {
+      "problem": "Impurity control and yield in agrochemical manufacturing processes (impurity reduction by process change)",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "Yield improvement through mother liquor recycling, recovery of product from waste stream & impurity reduction by implementing differential condensation technology",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found ('Yield improvement through mother liquor recycling ... impurity reduction by implementing differential condensation technology'); describes a process improvement initiative, yield/impurity as technical focus."
+      }
+    },
+    {
+      "problem": "Stability studies and impurity profiling needed for regulatory registration of crop-protection products",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "PI provides analytical method development and validation, impurity profiling, stability studies and data generation for regulatory registration in GLP and NABL environments.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "Quote found, but it describes analytical/regulatory data services PI provides (quality section), not a technical problem PI is stuck on; the problem is inferred from regulation, not from the source."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mayank Singhal",
+      "role": "Vice Chairperson & Managing Director",
+      "owns": "R&D platform (company-level owner of R&D strategy)",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "Under his leadership, PI has strengthened its R&D platform, successfully implemented impactful policy changes and transformed operations and systems",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Mayank Singhal listed as Vice Chairperson & Managing Director in FY26 report (published July 2026); quote about strengthening the R&D platform is present."
+      }
+    },
+    {
+      "name": "Dr. Atul Kumar Gupta",
+      "role": "CEO - CSM AgChem (CEO-CSM PI AgSciences); appointed Executive Director w.e.f. 19 May 2026",
+      "owns": "Custom Synthesis & Manufacturing process development",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "As a visionary in the Custom Synthesis & Manufacturing (CSM) business, he has consistently spearheaded innovative process developments that have enhanced operational efficiency and competitive advantage.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Dr Atul Kumar Gupta, CEO-CSM PI AgSciences, appointed Executive Director (Whole Time Director) w.e.f. 19 May 2026 per report; CSM process-development quote present; current as of July 2026."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Research collaboration with IIT Madras producing an AI thermal hazard prediction tool for chemical compounds",
+      "evidence": {
+        "url": "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+        "quote": "In research, our collaboration with IIT Madras has produced a thermal hazard prediction tool that gives scientists early-stage safety insights while reducing the cost and time of late-stage testing.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report published July 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote found (column-interleaved): IIT Madras collaboration produced a thermal hazard prediction tool."
+      }
+    }
+  ],
+  "gaps": [
+    "No head of R&D, CTO or digital R&D / computational chemistry lead is named in the FY2025-26 Integrated Annual Report; the Senior Management Personnel table lists Atul Kumar Gupta, Arunabha Raychaudhuri (supply chain), Atanu Roy (Group CIO), Sanjay Agarwal (Group CFO). Company website and patent inventor lists not mined for R&D heads.",
+    "Patents (Google Patents / Lens) not queried in this session (no working search budget: WebSearch and Firecrawl exhausted); no patent-Background-derived problems. Annual report cites 250+ patents (stated figure, not verified individually).",
+    "Concall transcripts and regulatory/registration documents not read; technical problems come only from the annual report and are mostly capability statements, not explicit statements of unsolved difficulties.",
+    "DSIR directory (Dec 2017, via tools/dsir_lookup.py) lists PI Industries Ltd. recognition TU/IV-RD/362, R&D location Udaisagar Road, Udaipur, valid upto 31.03.2018; this shows historic recognition only, current status not verified (dsir.gov.in blocked).",
+    "EU R&D Scoreboard not used (Group A; scoreboard CSV unavailable).",
+    "R&D headcount per site not stated; company states 700+ scientists, 200+ doctorates across four R&D locations (not split by site). Prior seed figure 572 scientists / 212 patents is superseded by the FY2025-26 report (700+, 250+).",
+    "Consolidated R&D spend not isolated; reported figure is standalone Board's report annexure (includes capex). Standalone vs consolidated revenue differ (61,827 vs 67,137 INR million).",
+    "OpenAlex: no institution id for PI Industries, so no 5-year works count; careers page showed no computational-chemist posting in static HTML; LinkedIn not scraped per rules.",
+    "S4 (battery electrolytes / specialty & electronic chemicals) not evidenced beyond the annual report's mention of 'Specialty & Electronic Chemicals' as a capital-deployment area; segment dropped."
+  ],
+  "sources_tried": [
+    "https://www.piindustries.com/wp-content/uploads/2026/07/Integrated-Annual-Report-FY-2025-26-1.pdf",
+    "https://www.piindustries.com/investor/financial-performance/annual-reports/",
+    "https://www.piindustries.com/careers/",
+    "https://www.screener.in/company/PIIND/consolidated/ (discovery hint only, not fetched)",
+    "tools/dsir_lookup.py",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "WebSearch and Firecrawl search (budget/credits exhausted)"
+  ],
+  "prior_seed": "{\"name\":\"PI Industries\",\"scrip\":null,\"rev_cr\":6714,\"rev_basis\":\"consolidated\",\"rd_cr\":220.1,\"rd_pct\":2.91,\"fy\":\"FY2025 for R&D\",\"note\":\"572 scientists, 200 PhDs, 212 patents; R&D Udaipur and Hyderabad\"}",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 1,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue (6,713.7 cr) is consolidated, but R&D (355.8 cr) and its 5.75% ratio are standalone (denominator 61,827 mn = 6,182.7 cr); do not recompute % against consolidated revenue (would be ~5.3%).",
+      "R&D 355.8 crore includes R&D capex of 92.2 crore; revenue-expenditure only is 263.4 crore. The report's capital summary page separately says Rs 3,556 mn.",
+      "technical_problems[4] refuted: a regulatory data service PI sells, not a stuck technical problem; [1] and [2] are inferences from capability statements.",
+      "Computational chemistry is stated as in-house but no named team lead or headcount is given."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

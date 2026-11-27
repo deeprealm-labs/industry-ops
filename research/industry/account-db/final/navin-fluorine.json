@@ -1,0 +1,344 @@
+{
+  "company_id": "navin-fluorine",
+  "canonical_name": "Navin Fluorine International Limited",
+  "legal_entity": "Navin Fluorine International Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "BSE/NSE",
+    "bse_scrip": "532504",
+    "nse_symbol": "NAVINFLUOR",
+    "cin": "L24110MH1998PLC115499",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "fluorinated agrochemical intermediates",
+        "agrochemical active ingredients (CRO/CDO/CMO/CDMO)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nfil.in/businesses/specialty-chemicals",
+          "quote": "We manufacture advanced fluorinated intermediates and active ingredients used in niche agrochemical products and next-generation crop protection solutions.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "www.nfil.in fails TLS verification (unable to verify first certificate) and Firecrawl fallback had no credits; page could not be fetched without bypassing the block."
+          }
+        },
+        {
+          "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+          "quote": "commercialized various agrochemicals active ingredients various fluoro elastomers",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Board report states R&D Surat developed processes and commercialized various agrochemical active ingredients (Surat centre focuses on fluorinated agro/pharma intermediates and AIs)."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "fluorinated pharma building blocks and advanced intermediates (cGMP)",
+        "CDMO / Navin Molecular process development"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nfil.in/businesses/specialty-chemicals",
+          "quote": "We support global pharmaceutical and life science innovators with complex fluorinated building blocks and advanced intermediates.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "www.nfil.in fails TLS verification (unable to verify first certificate) and Firecrawl fallback had no credits; page could not be fetched without bypassing the block."
+          }
+        },
+        {
+          "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+          "quote": "Developed and manufactured pharmaceutical intermediates using in-house technologies",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Board report item c states company developed and manufactured pharmaceutical intermediates using in-house technologies for innovative global life science companies."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 3313.9,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+      "quote": "Consolidated Profit and Loss Statement Particulars (in ₹ crores) Year ended March 31, 2026 Year ended March 31, 2025 Revenue from operations 3,313.90 2,349.38",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+    },
+    "note": "Revenue from operations, consolidated (Integrated Annual Report 2025-26, MD&A p.112 of PDF; also Consolidated Statement of Profit and Loss). Standalone revenue from operations is 2,301.84 crore. Whole-company figure across all segments; the agrochemical and pharma share is not isolated here.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Consolidated P&L shows Revenue from operations 3,313.90 (FY26) vs 2,349.38 (FY25), Rs crore."
+    }
+  },
+  "rd_spend": {
+    "value": 48.71,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": 1.47,
+    "evidence": {
+      "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+      "quote": "D. Expenditure on R&D: Particulars (` in crores) Financial Year 2025-26 Financial Year 2024-25 Capital Expenditure 4.35 4.82 Revenue Expenditure 44.36 49.87 Total 48.71 54.69",
+      "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+    },
+    "note": "Total R&D 48.71 crore = capital expenditure 4.35 + revenue expenditure 44.36 (revenue part includes depreciation 12.44, salaries 19.02). The Board's report annexure and the consolidated note 52 both show 48.71 and the standalone note 57 shows the same 48.71, so no separate subsidiary R&D is visible (Manchester Organics UK is not broken out). pct_of_revenue 1.47 is computed by us as 48.71 / 3,313.90 consolidated (2.12 percent on standalone revenue 2,301.84); the company does not state it. FY2024-25 total was 54.69.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Board report item D and consolidated note 52 both show total R&D 48.71 crore (capex 4.35 + revenue 44.36); 48.71/3313.90 = 1.47%, but total includes capex, revenue-only R&D is 44.36 (1.34%)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Navin Fluorine R&D Centre, Bhestan (Navin Research and Innovation Centre)",
+      "city": "Surat",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "The Company has three state-of-the-art Research Centres located at Bhestan, Surat (Gujarat), Dewas (Madhya Pradesh) and Manchester Organics Limited (UK)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Board report lists research centres at Bhestan, Surat; AR also names the DSIR-approved Navin Research and Innovation Centre."
+      }
+    },
+    {
+      "site": "R&D Centre Dewas (Navin Molecular CDMO)",
+      "city": "Dewas",
+      "state": "Madhya Pradesh",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "The Company has three state-of-the-art Research Centres located at Bhestan, Surat (Gujarat), Dewas (Madhya Pradesh) and Manchester Organics Limited (UK)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Board report lists Dewas (MP) research centre focused on pharma intermediates; Navin Molecular CDMO brand integrates Dewas."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Navin Fluorine' / 'Navin Fluorine International' (no works query possible)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Navin+Fluorine+International&per-page=15"
+    },
+    "researcher_db": {
+      "pattern": "Navin Fluorine International | Navin Fluorine",
+      "n_matches": 0,
+      "note": "0 rows in researchers_latest.db snapshot (2026-06-04); zero is not proof of absence (academic-biased snapshot)"
+    },
+    "note": "No computational chemistry team, role, software or modelling job posting found. Searched: Integrated Annual Report 2025-26 text (no DFT/molecular modelling/cheminformatics/quantum-chemistry software mention), company careers page and R&D page (R&D is described as fluorination, process safety, analytical and scale-up; no computational capability listed), a search-engine query for computational chemist jobs (no NFIL posting). OpenAlex has no institution record for the company so no works count was possible. R&D culture is empirical and scale-up led: 'development-led, guided by the practical demands of industrial execution rather than scientific novelty alone'."
+  },
+  "technical_problems": [
+    {
+      "problem": "Thermal hazard and safe scale-up of high-energy functional groups and hazardous conversions; company is moving them from batch to continuous flow. Thermal stability and decomposition barriers of intermediates govern the batch hazard.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "the Company has ventured into new areas such as continuous flow reactions for high energy functional groups at lab scale. The same is an alternative to batch process, with an improved yield and lower cost.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Quote real: company ventured into continuous flow for high energy functional groups as batch alternative; source cites yield/cost, hazard is inferred from 'high energy' (labelled inferred_from_product)."
+      }
+    },
+    {
+      "problem": "Hazardous chemical conversion at the Dewas centre needed a dedicated flow-chemistry technology for an innovator customer; thermal risk of the reaction is the driver.",
+      "wedge_property": "stability",
+      "segment": "S5",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "established a flow chemistry technology for a hazardous chemical conversion for one of the",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. AR says Dewas established flow chemistry for a hazardous chemical conversion for one of the innovator companies, demonstrated at pilot scale for safe and scalable process."
+      }
+    },
+    {
+      "problem": "Thermal risk measurement and process-safety assessment is built into every development programme to scale complex and hazardous chemistries; this is an experimental (calorimetry) step where predicted decomposition energetics could replace or pre-screen lab work.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://www.nfil.in/research-development",
+        "quote": "Embedded thermal risk measurement and process safety assessment from day one of development, generating plant-scalable data to ensure the safe development and scale-up of complex and hazardous chemistries.",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "www.nfil.in fails TLS verification (unable to verify first certificate) and Firecrawl fallback had no credits; page could not be fetched without bypassing the block."
+      }
+    },
+    {
+      "problem": "Photochemical halogenation is a platform the company offers customers; scale-up of light-driven (excited-state) halogenation depends on selectivity and quantum-yield behaviour of substrates.",
+      "wedge_property": "excited_state",
+      "segment": "S3",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "cryogenic reactions, biocatalysis, flow chemistry, Ozonation, Photochemistry for halogenation, Electrochemical fluorination, high temp vapour phase reactions",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "refuted",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Quote is only a list of platform capabilities (photochemistry for halogenation); no problem is stated or implied, selectivity/quantum-yield issue is the researcher's speculation."
+      }
+    },
+    {
+      "problem": "Persistence of fluorinated molecules (PFAS) is attracting regulatory and reputational scrutiny, pushing the company toward safer, more degradable fluorinated products; environmental degradation of fluorinated agrochemical actives and intermediates is relevant.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "Rising scrutiny related to the health risks and persistence of Per- and Polyfluoroalkyl Substances (PFAS) could also pose regulatory and reputational challenges, necessitating focus on safer and eco-friendly solutions, causing operational bottlenecks.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. PFAS persistence quote is verbatim in the risk section, but it is a regulatory/reputational risk statement, so the degradation-chemistry framing is inference."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Vijay Kaiwar",
+      "role": "CEO of CDMO Business (Navin Molecular; Senior Management)",
+      "owns": "CDMO business, including Dewas CDMO R&D and process development for pharma intermediates",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "Dr. Kaiwar had been appointed w.e.f. August 25, 2025 and was designated as CEO Designate of CDMO Business. He assumed responsibilities as CEO of CDMO Business w.e.f. September 21, 2025.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. AR names Dr. Vijay Kaiwar CEO of CDMO Business effective 21 Sep 2025 and lists him in Senior Management; AR dated mid-2026."
+      }
+    },
+    {
+      "name": "Mr. Piyushkumar G. Vashi",
+      "role": "Senior Vice President – Technology & Design",
+      "owns": "Technology & Design (T&D) function, which supports the company's R&D scientists",
+      "evidence": {
+        "url": "https://www.nfil.in/careers",
+        "quote": "Piyushkumar G. Vashi Senior Vice President – Technology & Design",
+        "as_of": "2026-11-03 (page fetched)"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "www.nfil.in fails TLS verification (unable to verify first certificate) and Firecrawl fallback had no credits; page could not be fetched without bypassing the block. Vashi is not named in the annual report either."
+      }
+    },
+    {
+      "name": "Mr. Nitin G. Kulkarni",
+      "role": "Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "Mr. Nitin G. Kulkarni Managing Director (DIN: 03042587)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Mr. Nitin G. Kulkarni, Managing Director (DIN 03042587) appears in AR corporate information and board section."
+      }
+    },
+    {
+      "name": "Mr. Partha Roychowdhury",
+      "role": "CEO – HPP Business (High Performance Products)",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "Mr. Partha Roychowdhury CEO – HPP Business",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Senior Management list names Mr. Partha Roychowdhury as CEO - HPP Business."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Alumnus in leadership bio: non-executive director Mr. Sudhir R. Deo (retired MD of NOCIL, domain expertise includes manufacturing, technology, research) holds an M. Tech. in Chemical Engineering from IIT Kanpur. A board-level link only, not an R&D collaboration.",
+      "evidence": {
+        "url": "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+        "quote": "Mr. Deo, brings 45+ years of experience with the Arvind Mafatlal Group (AMG) and retired as Managing Director of NOCIL in July 2023. His domain expertise encompasses manufacturing, technology, research, strategy, marketing and supply chain, among others. As an ESG and Sustainability expert, he strives to implement ESG principles to enhance business value. He holds an M. Tech. in Chemical Engineering from IIT Kanpur.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); Integrated Annual Report 2025-26, Board report dated 29 April 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "TLS chain error on www.nfil.in prevented live fetch; checked against locally saved Integrated Annual Report 2025-26 PDF. Sudhir Deo bio (retired NOCIL MD, M.Tech Chemical Engineering IIT Kanpur) is verbatim; link is a board-level alumnus tie only, not an R&D collaboration."
+      }
+    }
+  ],
+  "gaps": [
+    "WebSearch session budget was exhausted and Firecrawl credits ran out; only TinyFish search/fetch, direct fetches and the primary PDFs were used. Patent Background sections (Google Patents / Lens), concall transcripts and registration documents were therefore NOT read, so technical problems rest on the annual report and company R&D page only; none is from a patent background.",
+    "Technical problems are inferred from the company's own hazardous-chemistry, flow, photochemistry and PFAS statements; the company does not state a barrier, excited-state or stability difficulty in those words. Treat as hypotheses to test in a conversation.",
+    "www.nfil.in serves an incomplete TLS chain, so annual_report.py fetch-url fails with TLS verification error. The same company PDF was fetched with curl after adding the public intermediate certificate (Sectigo Public Server Authentication CA DV R36, from the AIA URL in the server certificate) to the trust store; certificate verification stayed ON. annual_report.py itself was not used for the extraction (pdftotext used by hand).",
+    "No named head of R&D, head of process development, head of analytical or any computational-chemistry/digital R&D lead is named in the annual report, placement document or reachable web pages. Named people are business and function leaders (CDMO CEO, SVP Technology & Design, MD, HPP CEO); the 'CEO - Specialty Chemicals Business' (the owner of agro) is marked in the annual report but his name was not found on the pages read. Leadership page URL on nfil.in returned 404.",
+    "R&D headcount per site is not stated. The July 2025 Placement Document states a total of over 108 R&D employees (18 PhD, 67 MSc) as of 31 March 2025, company-wide including the UK centre (https://nsearchives.nseindia.com/content/equities/PD_NAVINFLUOR_100725.pdf).",
+    "DSIR: Navin Fluorine International Ltd. appears in the DSIR Directory of Recognised In-House R&D Units (Dec 2017), recognition TU/IV-RD/2410, R&D locations Surat and Dewas, valid upto 31.03.2019. This is a 2017 snapshot only; current recognition is not confirmed (current DSIR site blocked, HTTP 403).",
+    "EU Industrial R&D Scoreboard: lookup CSV not available (tool reports data file missing); not applicable to a Group A company in any case.",
+    "Trusted-node links: only an IIT Kanpur alumnus director found. No co-patents, co-authored papers or MoUs with CSIR-NCL, ICT Mumbai, IISc or CSIR-IICT were searched for in patent or paper databases (budget exhausted), so absence is not evidence.",
+    "Segment S3 revenue share is not disclosed; agrochemical business is inside the Specialty Chemicals segment. S5 evidence is the pharma-intermediate and CDMO activity. No evidence for S1, S2 or S4 (market commentary on fluorochemicals for batteries in the annual report is not a product claim).",
+    "Revenue and R&D are consolidated and for the year ended 31 March 2026. The standalone R&D note shows the same 48.71 crore, so consolidated R&D appears to equal standalone R&D; the UK subsidiary R&D is not separately disclosed."
+  ],
+  "sources_tried": [
+    "https://www.nfil.in/uploads/investor/financial/nfil-annual-report-2025-26.pdf",
+    "https://www.nfil.in/investors/financial-performance/annual-reports",
+    "https://www.nfil.in/businesses/specialty-chemicals",
+    "https://www.nfil.in/research-development",
+    "https://www.nfil.in/careers",
+    "https://nsearchives.nseindia.com/content/equities/PD_NAVINFLUOR_100725.pdf",
+    "TinyFish search (annual report, patents, comp-chem jobs)",
+    "WebSearch (budget exhausted after first query)",
+    "Firecrawl search (out of credits)",
+    "tools/researcher_db.py",
+    "tools/openalex_company.py",
+    "tools/dsir_lookup.py",
+    "tools/eu_scoreboard.py (data file missing)",
+    "https://www.nfil.in/about-us/leadership (404)",
+    "https://www.nfil.in/innovation/research-and-development (404)"
+  ],
+  "prior_seed": "{\"name\":\"Navin Fluorine\",\"scrip\":\"532504\",\"rev_cr\":3314,\"rev_basis\":\"consolidated\",\"rd_cr\":48.71,\"rd_pct\":1.47,\"fy\":\"FY2026\",\"note\":\"3 R&D centres (Surat, Dewas, UK)\"} -- confirmed against the Integrated Annual Report 2025-26 (revenue 3,313.90 consolidated; R&D 48.71 total incl. capex 4.35)",
+  "verification_summary": {
+    "counts": {
+      "confirmed": 13,
+      "refuted": 1,
+      "unverifiable": 4,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "www.nfil.in fails TLS verification; AR-based claims verified against researcher's local PDF copy, nfil.in web pages (3 claims + Vashi) unverifiable",
+      "R&D 48.71 crore includes 4.35 crore capex; revenue-only R&D is 44.36 crore (1.34% of consolidated revenue)",
+      "Photochemistry 'problem' is just a capability list, refuted; PFAS item is a regulatory risk, not a stated technical problem",
+      "Named person Vashi (SVP Technology & Design) not in annual report, unverified",
+      "IIT trusted-node link is a non-executive director's degree only, weak"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

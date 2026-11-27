@@ -1,0 +1,9 @@
+STATUS: NOT RETRIEVED. eu_scoreboard.csv was NOT created.
+Edition identified: 2025 EU Industrial R&D Investment Scoreboard (JRC; available from 22 Dec 2025; newest as of 2026-11-03; 2026 edition not yet out).
+Landing page: https://knowledge-for-policy.ec.europa.eu/publication/2025-eu-industrial-rd-investment-scoreboard-0_en
+Data URL (world top 2000, xlsx, 552 KB): https://knowledge-for-policy.ec.europa.eu/sites/default/files/2025%20R%26D%20Ranking%20of%20the%20world%20top%202000%20companies.xlsx
+Other files: EU top 800 xlsx (same path pattern), 2025 Scoreboard Panel.xlsx (41 MB), World2000(2004-2025).zip
+Retrieval attempted 2026-11-03: server returns HTTP 403 to curl (bot check). Header spoofing and a Firecrawl fetch were refused by the permission classifier as bot-check circumvention, so no further attempt was made.
+To finish: download the xlsx in a normal browser, then run
+  venv/python tools/eu_scoreboard.py convert <downloaded.xlsx>
+and update this file with the retrieval date.

@@ -1,0 +1,251 @@
+{
+  "company_id": "neogen-chemicals-incl-subsidiary-neogen-ionics",
+  "canonical_name": "Neogen Chemicals Limited (incl. subsidiary Neogen Ionics Limited)",
+  "legal_entity": "Neogen Chemicals Limited (battery materials via wholly owned subsidiary Neogen Ionics Limited)",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "542665",
+    "nse_symbol": "NEOGEN",
+    "cin": "L24200MH1989PLC050919",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S4",
+      "product_chemistries": [
+        "Lithium electrolyte salts (LiPF6) and additives",
+        "Lithium-ion battery electrolytes (30,000 MT plant with MUIS Japan technology, in trial run)"
+      ],
+      "evidence": [
+        {
+          "url": "https://neogenchem.com/neogen-ionics/",
+          "quote": "The main objects of Neogen Ionics Limited is to manufacture Lithium-Ion battery materials with an initial plan of manufacturing electrolytes and Lithium salts needed for electrolytes.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Neogen Ionics page states its main object is to manufacture Li-ion battery materials, initially electrolytes and lithium salts; it is a wholly owned subsidiary that makes (not distributes) these."
+          }
+        },
+        {
+          "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+          "quote": "Neogen Ionics, which manufactures high-purity electrolytes and lithium electrolyte salts (LiPF6) used in lithium-ion batteries.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Annual report states Neogen Ionics manufactures high-purity electrolytes and lithium electrolyte salts (LiPF6); chairman letter confirms 30,000 MT electrolyte plant with MUIS Japan in trial-run phase."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 861.96,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+      "quote": "(a) Revenue from operations 855.49 773.65 861.96 777.56",
+      "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+    },
+    "note": "Directors' Report financial summary columns: standalone FY26, standalone FY25, consolidated FY26, consolidated FY25. Standalone FY2025-26 revenue 855.49 crore. Battery chemicals (Neogen Ionics) contributed only Rs 36 crore (about 4 percent) in FY2025-26; most revenue is organic bromine compounds, lithium salts and other intermediates.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annual report FY2025-26 Board's Report summary shows consolidated revenue from operations 861.96 crore (standalone 855.49), matching value, unit, period and basis."
+    }
+  },
+  "rd_spend": {
+    "value": 14.06,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 1.64,
+    "evidence": {
+      "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+      "quote": "` 14.06 crore is revenue expenditure on R&D.",
+      "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+    },
+    "note": "Annexure 5 (Technology Absorption, Rule 8(3)), Board's Report: Rs 14.06 crore revenue expenditure plus Rs 0.40 crore capex on R&D (standalone, matches Note 45 total 14.46 incl. capex). Consolidated Note 48 total is Rs 17.25 crore including Rs 1.13 crore capex (so about Rs 16.12 crore consolidated revenue-side, derived). pct_of_revenue = 14.06 / 855.49 standalone revenue, computed by us.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Annexure on technology absorption states Rs 14.06 crore revenue expenditure on R&D (plus 0.40 crore capex, excluded); standalone company-level, and 14.06/855.49 = 1.64% uses the matching standalone denominator."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "R&D centre, Mahape",
+      "city": "Navi Mumbai (Mahape)",
+      "state": "Maharashtra",
+      "headcount": null,
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "The Company operates two R&D centres in Mahape and Vadodara, where it focusses on developing new processes and improving existing technologies.",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report MD&A says the company operates two R&D centres in Mahape and Vadodara; risk table gives Mahape, Navi Mumbai."
+      }
+    },
+    {
+      "site": "R&D centre, Karakhadi",
+      "city": "Vadodara (Karakhadi)",
+      "state": "Gujarat",
+      "headcount": null,
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "Mahape, Navi Mumbai, Maharashtra and Karakhadi, Vadodara,",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Risk table in annual report names R&D facilities in Mahape, Navi Mumbai and Karakhadi, Vadodara (line-wrapped quote), and MD&A confirms a Vadodara centre."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [],
+    "openalex": {
+      "query": "institution search 'Neogen Chemicals' (blocked: HTTP 429 free daily budget exhausted; works count not obtained)",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/institutions?search=Neogen+Chemicals&per-page=15&select=id%2Cdisplay_name%2Ccountry_code%2Ctype%2Cworks_count%2Cdisplay_name_alternatives"
+    },
+    "researcher_db": {
+      "pattern": "Neogen Chemicals; Neogen Ionics",
+      "n_matches": 0,
+      "note": "0 rows in the 2026-06-04 snapshot; zero is not evidence of absence."
+    },
+    "note": "FY2025-26 annual report describes experimental R&D only (process development, reactors at varied pressure/temperature, GC/HPLC/ICP analytics, 123 R&D staff incl. 11 PhDs). No modelling software, computational team or computational job found; first-party careers pages (neogenchem.com/careers and /careers-neogen-ionics-limited) are generic CV forms listing only departments (R&D among them). OpenAlex count not obtained (429); the zero is a placeholder, not a measurement."
+  },
+  "technical_problems": [
+    {
+      "problem": "New electrolyte plant (MUIS-licensed process) is in trial runs; the company states its focus is process stabilisation, ramp-up and customer qualification. Mapping to our stability wedge is our inference; no specific decomposition or stability difficulty is stated.",
+      "wedge_property": "stability",
+      "segment": "S4",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "Our focus will now be on process stabilisation, phased capacity ramp-up, and customer qualification.",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote appears verbatim in Chairman/MD review; it is a process-stabilisation statement for the new plant, and the record correctly labels the stability-wedge mapping as inference; borderline as chemistry problem (process scale-up), not a stated decomposition issue."
+      }
+    },
+    {
+      "problem": "Fire at the Dahej SEZ plant in March 2025 (cause not stated in the report); the replacement plant is being built as safer and fully automated. Process-safety/thermal-hazard link to wedge is our inference only.",
+      "wedge_property": "other",
+      "segment": "S4",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "we are committed to building a safer and fully automated plant",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote 'committed to building a safer and fully automated plant' appears verbatim in the Dahej fire update; cause is not stated, record labels the thermal-hazard link as inference; weak as a chemistry problem."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Dr. Harin Kanani",
+      "role": "Managing Director",
+      "owns": "research and development (among other divisions)",
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "He heads various business divisions of the Company including research and development, business development,",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Director profile in the annual report names Dr. Harin Kanani as Managing Director who heads divisions including research and development; leadership page and Ionics page list him as MD; FY2025-26 report is current."
+      }
+    },
+    {
+      "name": "Mr. Haridas Kanani",
+      "role": "Chairman Emeritus (founder; technical advisory role)",
+      "owns": null,
+      "evidence": {
+        "url": "https://neogenchem.com/leadership-team/",
+        "quote": "he is continuing in a technical advisory role",
+        "as_of": "Company website, accessed 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Leadership page and Ionics page state Haridas Kanani is Chairman Emeritus (non-board) from 1 Oct 2025 continuing in a technical advisory role; owns no problem, correctly recorded as None."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "IIT",
+      "relation": "Founder Chairman Emeritus is an IIT Bombay chemical engineering alumnus (leadership bio in annual report)",
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "Holds a bachelor’s degree in chemical engineering from IIT, Bombay",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report director profile for Chairman Emeritus Haridas Kanani says he holds a bachelor's in chemical engineering from IIT, Bombay."
+      }
+    },
+    {
+      "node": "IIT",
+      "relation": "An independent director served three decades as IIT Bombay chemical engineering professor (adjunct now); also sits on Neogen Ionics board",
+      "evidence": {
+        "url": "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+        "quote": "Served as a Professor in the Department of Chemical Engineering at IIT Bombay for over three decades",
+        "as_of": "Integrated Annual Report FY2025-26 (year ended 31 March 2026)"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Annual report profile of independent director (Prof. Ranjan Malik per Ionics board list) states he served as IIT Bombay chemical engineering professor over three decades, now adjunct, and is independent director of Neogen Ionics."
+      }
+    }
+  ],
+  "gaps": [
+    "Segment truth: only S4 (battery electrolytes/lithium salts) evidenced. The rest of the business (organo-bromine compounds, Grignard reagents, advance intermediates for pharma/agro/electronics) is not one of S1-S5 on the evidence found, so other segments were dropped. Battery revenue was only Rs 36 crore in FY2025-26; commercial electrolyte production expected H1 FY2026-27.",
+    "Revenue/R&D are Neogen Chemicals Limited (listed parent) figures; Neogen Ionics Limited standalone R&D is not separately disclosed. R&D spend: standalone Rs 14.06 crore is revenue spend, capex Rs 0.40 crore separate; consolidated figure only derivable from Note 48.",
+    "WebSearch budget exhausted; no concall transcripts, regulatory documents or patent Background sections were searched, so no inferred_from_patent problems. Technical problems are therefore few and weak; the report states no barrier, excited-state or decomposition difficulty.",
+    "The technology partner MUIS (Mitsubishi Chemical/UBE JV) supplies the electrolyte process, so deep chemistry R&D on electrolytes may sit with the partner; lithium salt technology is stated as in-house.",
+    "OpenAlex blocked (HTTP 429, free daily budget used up); n_works_5y=0 is a placeholder. Patents on Google Patents/Lens not checked. Job postings: no first-party posting found; search not run.",
+    "DSIR recognition: dsir_lookup.py not run; (and the 2017 snapshot is only indicative). Not verified.",
+    "Per-site R&D headcount not given (123 R&D members total, 11 PhDs). Patancheru (Hyderabad) plant also has R&D and analytical labs per the report but not added as a separate R&D site.",
+    "No CTO, head of analytical or computational/digital R&D named in filings or website; only the MD owns R&D per his bio. No CSIR-NCL/ICT Mumbai/IISc/IICT link found."
+  ],
+  "sources_tried": [
+    "https://neogenchem.com/neogen-ionics/",
+    "https://neogenchem.com/wp-content/uploads/Neogen-Chemicals_AR26_Final.pdf",
+    "https://neogenchem.com/reasearch/",
+    "https://neogenchem.com/leadership-team/",
+    "https://neogenchem.com/annual-reports-2/",
+    "https://neogenchem.com/careers/",
+    "https://neogenchem.com/careers-neogen-ionics-limited/",
+    "researcher_db.py",
+    "openalex_company.py (429)",
+    "WebSearch (budget exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 12,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue (861.96 cr) is consolidated while R&D spend (14.06 cr) and the 1.64% ratio are standalone; consolidated R&D is higher (about 16.1 cr revenue-side per record note).",
+      "Battery electrolyte plant is only in trial run; Neogen Ionics contributed about Rs 36 crore (about 4%) of revenue, so electrolyte segment is not yet commercial.",
+      "Both technical problems are generic process/plant issues (scale-up stabilisation, post-fire rebuild), not stated decomposition or stability chemistry problems; wedge mapping is the record's own inference.",
+      "R&D sits under the MD (Dr. Harin Kanani) among many divisions; no dedicated R&D head named."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

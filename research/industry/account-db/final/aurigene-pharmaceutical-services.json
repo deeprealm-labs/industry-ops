@@ -1,0 +1,189 @@
+{
+  "company_id": "aurigene-pharmaceutical-services",
+  "canonical_name": "Aurigene Pharmaceutical Services Limited",
+  "legal_entity": "Aurigene Pharmaceutical Services Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": null,
+    "bse_scrip": null,
+    "nse_symbol": null,
+    "cin": null,
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S5",
+      "product_chemistries": [
+        "small-molecule API process development and small-scale GMP manufacturing (CDMO)",
+        "medicinal chemistry / discovery services",
+        "biologics CDMO (outside wedge)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+          "quote": "APSL was formed to service the needs of innovator customers in the areas of medicinal chemistry and biology, as well as",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears verbatim in ICRA report and supports medicinal chemistry/biology plus CDMO services."
+          }
+        },
+        {
+          "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+          "quote": "It has three facilities with capabilities across discovery, R&D and small scale GMP6 manufacturing of small and",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Quote appears in ICRA report: three facilities across discovery, R&D and small scale GMP manufacturing of small and large molecules."
+          }
+        },
+        {
+          "url": "https://www.aurigeneservices.com/infrastructure/api-development",
+          "quote": "We provide custom API development services from our R and D center in Hyderabad. This facility handles process development and non-GMP supplies at a 0.5-kilogram to 2-kilogram scale and enables the technology transfer to GMP facilities for clinical supplies.",
+          "verification": {
+            "verdict": "unverifiable",
+            "note": "aurigeneservices.com returned a Cloudflare 'Just a moment' challenge to automated fetch; not bypassed, so quote could not be checked."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 569.9,
+    "unit": "INR crore",
+    "period": "FY2024-25",
+    "basis": "standalone",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+      "quote": "APSL’s scale of operations is moderate with revenues of Rs. 569.9 crore in FY2025 and Rs. 345.9 crore in H1 FY2026.",
+      "as_of": "FY2025 (year ended 31 Mar 2025); ICRA rationale 2026-01-07"
+    },
+    "note": "ICRA 'Operating income', standalone, audited (FY2024 442.7; H1 FY2026 provisional 345.9). FY2025-26 full-year figure not found. Entity is a step-down subsidiary of Dr. Reddy's Laboratories (via Aurigene Oncology Limited), so this is a subsidiary figure, not DRL's.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "ICRA report dated 7 Jan 2026 gives APSL standalone operating income Rs 569.9 crore for FY2025 (table lists Standalone; FY2024 was 442.7), matching quote, unit and period."
+    }
+  },
+  "rd_spend": null,
+  "rd_sites_india": [
+    {
+      "site": "Miyapur facility (R&D/discovery and small-scale GMP)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+        "quote": "renovation at APSL’s facility in Miyapur, Hyderabad, and construction of the facility in Genome Valley, Hyderabad, in addition to",
+        "as_of": "ICRA rationale dated 2026-01-07"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "ICRA quote exists and names APSL's Miyapur, Hyderabad facility; R&D/small-scale GMP role is consistent with ICRA's general facility description though not site-specific."
+      }
+    },
+    {
+      "site": "Genome Valley facility (new, biologics)",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+        "quote": "renovation at APSL’s facility in Miyapur, Hyderabad, and construction of the facility in Genome Valley, Hyderabad, in addition to",
+        "as_of": "ICRA rationale dated 2026-01-07"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "Quote confirms a Genome Valley, Hyderabad facility under construction, but the source does not say it is a biologics site, so the stated purpose could not be verified."
+      }
+    },
+    {
+      "site": "Bengaluru facility (discovery)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "headcount": null,
+      "evidence": {
+        "url": "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163",
+        "quote": "to some improvements at the facility in Bengaluru",
+        "as_of": "ICRA rationale dated 2026-01-07"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Quote exists and confirms an APSL facility in Bengaluru; 'discovery' label is not site-specific in the source but consistent with the discovery services division."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "unknown",
+    "evidence": [],
+    "openalex": {
+      "query": "density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics",
+      "n_works_5y": 2,
+      "url": "https://api.openalex.org/works?filter=authorships.institutions.id%3AI4210152788%2Cfrom_publication_date%3A2021-11-03&search=density+functional+theory+OR+molecular+dynamics+OR+quantum+chemistry+OR+cheminformatics&per-page=3&select=id%2Cdisplay_name%2Cpublication_year"
+    },
+    "researcher_db": {
+      "pattern": "Aurigene",
+      "n_matches": 6,
+      "note": "0 with spec comp-chem keywords (1 broad, drug_discovery_computational tag); rows mostly Aurigene Discovery Technologies / Aurigene Oncology affiliations, i.e. sibling oncology-discovery entities."
+    },
+    "note": "OpenAlex institution I4210152788 is Aurigene Discovery Technologies (India), a sibling entity, not APSL; its 2 hits are oncology biology papers. No first-party job postings or career page could be read (aurigeneservices.com is behind a Cloudflare challenge), so absence is not evidence of none."
+  },
+  "technical_problems": [],
+  "named_people": [
+    {
+      "name": "Akhil Ravi",
+      "role": "Chief Executive Officer",
+      "owns": null,
+      "evidence": {
+        "url": "https://www.aurigeneservices.com/about-us",
+        "quote": "Our Leadership Team. Akhil Ravi. Chief Executive Officer.",
+        "as_of": "search-engine snippet of company About Us page, seen 2026-11-03"
+      },
+      "verification": {
+        "verdict": "unverifiable",
+        "note": "about-us page blocked by a Cloudflare challenge for automated fetch; not bypassed, so Akhil Ravi as CEO could not be checked."
+      }
+    }
+  ],
+  "trusted_node_links": [],
+  "gaps": [
+    "aurigeneservices.com returns HTTP 403 with a Cloudflare 'Just a moment' challenge to honest plain requests (and WebFetch); per ACCESS RULE no workaround attempted. The API-development quote came from the discovery evidence supplied to me (not fetched by me), and the About Us leadership quote is a search-engine snippet; neither page was fetched in this session.",
+    "Segment: S5 supported (discovery services plus small-molecule API process development and CDMO). APSL's chemistry is customer-driven pharma intermediates/APIs; no S1-S4 evidence.",
+    "Revenue: only FY2025 (year to Mar 2025) standalone found (Rs 569.9 crore, ICRA 2026-01-07); FY2025-26 full-year not found. Third-party aggregators (Tracxn, Tofler, intuitionlabs) not used.",
+    "R&D spend: null. APSL is an unlisted DRL subsidiary and ICRA's 'R&D spend 8.4% in FY2025' refers to parent DRL, not APSL. APSL annual report/Board's report not located (FY25 annual return PDF exists on company site but site is blocked). annual_report.py not used.",
+    "Technical problems: none recorded. As a CRDMO its hard chemistry problems are customers' molecules; the only public items found are generic service claims (stability-indicating methods, forced degradation) that are not documented difficulties in its own chemistry. Patents (Google Patents/Lens) not searched; WebSearch budget exhausted and Firecrawl out of credits.",
+    "Named people: only the CEO verified (snippet). CTO / head of process development / analytical / computational chemistry not named in accessible sources; head of Discovery Services named only by third-party sites (not used). Aurigene Oncology Limited (www.aurigene.com/team) lists oncology-discovery staff; not fetched.",
+    "Comp chem: status unknown. Career page blocked; one job-posting search returned no relevant results. Aurigene's discovery services (medicinal chemistry, integrated drug discovery) probably use modelling tools but no first-party evidence was obtained.",
+    "R&D sites: headcount not stated in sources read. The Locations page snippet says two R&D facilities in India (Hyderabad and Bengaluru) but the page was not fetched.",
+    "DSIR: dsir_lookup.py (Dec 2017 directory) lists sibling 'Aurigene Discovery Technologies' [TU/IV-RD/3497], valid upto 31.03.2019, R&D at Electronic City Bengaluru and Miyapur Hyderabad; this is a different (predecessor-group) entity, so not recorded as APSL recognition. Current DSIR list blocked (403).",
+    "Trusted-node links (CSIR-NCL, ICT, IISc, CSIR-IICT, IIT): none evidenced. Not searched beyond the leadership query.",
+    "Group/parent: assigned group A (Indian company); ICRA says APSL is subsidiary of Aurigene Oncology Limited and step-down subsidiary of Dr. Reddy's Laboratories Limited (listed). Parent set null per format (not foreign). CIN and listing ids left null (unverified from a fetched primary page); unlisted status inferred only from being a subsidiary."
+  ],
+  "sources_tried": [
+    "https://www.aurigeneservices.com/ (403 Cloudflare challenge)",
+    "https://www.aurigeneservices.com/infrastructure/api-development (403)",
+    "WebFetch of same page (403)",
+    "ICRA rationale 2026-01-07 https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140163 (fetched via fetch_rating_doc.py)",
+    "TinyFish web search snippets",
+    "WebSearch (budget exhausted)",
+    "Firecrawl (credits exhausted)",
+    "researcher_db.py",
+    "openalex_company.py",
+    "dsir_lookup.py"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 5,
+      "refuted": 0,
+      "unverifiable": 3,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "Revenue Rs 569.9 crore is APSL standalone FY2025 (ICRA, Jan 2026); APSL is a subsidiary of Aurigene/Dr. Reddy's group",
+      "Aurigene website blocked by Cloudflare: CEO name and API development scale claims unchecked",
+      "Genome Valley 'biologics' purpose not supported by the ICRA source; segment also includes biologics CDMO, outside the wedge"
+    ],
+    "verified_on": "2026-11-03"
+  }
+}

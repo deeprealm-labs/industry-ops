@@ -1,0 +1,193 @@
+{
+ "companies": [
+  {
+   "name": "Teva API (TAPI), part of Teva Pharmaceutical Industries",
+   "group": "B",
+   "parent": "Teva Pharmaceutical Industries",
+   "legal_entity": "Teva API India Private Limited",
+   "product_chemistries": [
+    "active pharmaceutical ingredients (generic APIs)",
+    "API process R&D"
+   ],
+   "india_footprint": "Teva API India Pvt Ltd R&D centre at Greater Noida (Eco Tech II, Udyog Vihar); API manufacturing sites at Malanpur (est. 2008) and Gajraula (est. 1994, acquired by Teva api 2003); regional office Mumbai (Teva Pharmaceutical & Chemical Industries India Pvt Ltd). As of tapi.com page fetched 2026-11-03.",
+   "evidence_url": "https://www.tapi.com/about-us/",
+   "evidence_quote": "Teva API India Private Limited R&D Phone +91-120-4073300 Fax +91-120-4073275 Address 2-G, 2-H, 2-I Eco Tech – II, Udyog Vihar Greater Noida 201 306 (Uttar Pradesh) India Malanpur site Manufacturing",
+   "confidence": 3,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Curia",
+   "group": "B",
+   "parent": "Curia Global (Albany, NY, USA per Curia brochure site list)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "small-molecule APIs and intermediates",
+    "route scouting and process development",
+    "polymorph/crystallization screening",
+    "stability studies",
+    "impurity screening"
+   ],
+   "india_footprint": "Hyderabad (Genome Valley) site incl. Hyderabad Research Center for medicinal chemistry and chemical/analytical development, plus API development and manufacturing; Aurangabad site for contract manufacturing of APIs and intermediates; QC centre and Global Shared Services at these sites (2023 release).",
+   "evidence_url": "https://drug-dev.com/curia-recognized-on-india-pharma-outlooks-2023-list-of-top-10-cdmo-companies-in-india/",
+   "evidence_quote": "The Aurangabad facility provides contract manufacturing of active pharmaceutical ingredients (APIs) and intermediates, and the Hyderabad site includes the Hyderabad Research Center with expertise in medicinal chemistry and chemical and analytical development.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Fresenius Kabi (oncology and specialty API CDMO)",
+   "group": "B",
+   "parent": "Fresenius Kabi (Germany)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "oncology APIs (azacitidine, bendamustine, busulfan, cisplatin, decitabine, docetaxel, gemcitabine, irinotecan, oxaliplatin, paclitaxel, pemetrexed)",
+    "specialty APIs (levobupivacaine, bupivacaine, ropivacaine, sugammadex)",
+    "high-potency CDMO development and scale-up"
+   ],
+   "india_footprint": "Kalyani facility near Kolkata: oncology and specialty API manufacturing with integrated CDMO development and scale-up, analytical support and commercial supply (company CDMO page, fetched 2026-11-03). Separate Indian R&D centre not evidenced on this page.",
+   "evidence_url": "https://cmo.fresenius-kabi.com/api/oncology-specialty",
+   "evidence_quote": "Located near Kolkata, India, our Kalyani facility combines scientific expertise, advanced manufacturing technologies, and a strong regulatory track record in oncology and specialty APIs.",
+   "confidence": 3,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Axplora (PharmaZell)",
+   "group": "B",
+   "parent": "Axplora Group (Raubling, Germany)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "small-molecule generic APIs (anti-inflammatory, anti-hypertensive, diuretic, multiple sclerosis)",
+    "CDMO process development, pilot and commercial production",
+    "cGMP kilo laboratory"
+   ],
+   "india_footprint": "Vizag site (Visakhapatnam SEZ, Duvvada, Andhra Pradesh), est. 2007, 62,700 sqm, 250+ employees: process development, pilot and large-scale commercial production, generic APIs and CDMO, cGMP kilo lab.",
+   "evidence_url": "https://www.axplora.com/pharmazell/facilities/",
+   "evidence_quote": "Located in Vizag (South India, Andhra Pradesh), this site was established in 2007. This state-of-the-art facility with 62,700 sqm space is dedicated to developing and manufacturing services for small-molecule generic APIs.",
+   "confidence": 3,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Merck KGaA (Merck Life Science, SAFC/Sigma-Aldrich custom synthesis)",
+   "group": "B",
+   "parent": "Merck KGaA (Darmstadt, Germany)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "specialty and fine chemicals",
+    "custom synthesis",
+    "medicinal chemistry, process development and scale-up (2006 SAFC release)"
+   ],
+   "india_footprint": "Jigani, Bengaluru campus (40,460 sq m) with EUR 13 million expansion of biology and chemistry capabilities; established custom synthesis capability. 2006 SAFC release: Bangalore medicinal chemistry and cGMP facility with process development and scale-up. Current API-specific scope not confirmed.",
+   "evidence_url": "https://www.bioprocessintl.com/bioregions/merck-kgaa-expands-life-science-manufacturing-hub-in-bengaluru",
+   "evidence_quote": "The site already has established capabilities in specialty and fine chemicals, custom synthesis, and catalog product manufacturing.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Eli Lilly and Company",
+   "group": "B",
+   "parent": "Eli Lilly and Company (USA)",
+   "legal_entity": "Eli Lilly and Company India Pvt Ltd",
+   "product_chemistries": [
+    "small-molecule process development / synthetic chemistry",
+    "API starting materials and intermediates (contract manufactured in India)"
+   ],
+   "india_footprint": "Hyderabad: Manufacturing and Quality Technical Hub (stated >USD 1B investment) hiring process chemists and engineers; separate capability centres in Bengaluru and Hyderabad (IT/digital). Evidence is a Lilly job posting mirrored on apna.co (posting expired).",
+   "evidence_url": "https://apna.co/job/hyderabad/senior-advisor-director-synthetic-chemistry-proces-1800604135",
+   "evidence_quote": "This hub will oversee the significant investment in contract manufacturing of starting materials and intermediates for API manufacturing in India and the technical services responsible for managing the scientific agenda for manufacturing and quality.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Novartis",
+   "group": "B",
+   "parent": "Novartis (Switzerland)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "pharmaceutical development of new chemical entities (Technical R&D)"
+   ],
+   "india_footprint": "Development hub in Hyderabad (Novartis Corporate Center and Genome Valley) and Mumbai, ~2,400 employees in Development (data as of July 2024); Technical R&D in Genome Valley with 350+ scientists. API process chemistry specifically not stated on page.",
+   "evidence_url": "https://www.novartis.com/in-en/about/development.md",
+   "evidence_quote": "For the last 12+ years, Novartis Technical R&D has been increasing its footprint in Genome Valley, Hyderabad and currently 350+ scientists including Masters, PhDs and post doctorates are supporting to the pharmaceutical development of new chemical entities.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Pfizer",
+   "group": "B",
+   "parent": "Pfizer Inc. (USA)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "small-molecule APIs and finished dosage forms",
+    "next-generation API process technology (GT&E)"
+   ],
+   "india_footprint": "Global drug development centre at IIT Madras Research Park, Chennai (USD 20 million, 61,000 sq ft; opened May 2022) integrating PharmSci and Global Technology & Engineering (GT&E) functions, with API and FDF development.",
+   "evidence_url": "https://www.businesstoday.in/amp/latest/story/pfizer-sets-up-asias-first-global-drug-development-centre-in-chennai-332322-2022-05-04",
+   "evidence_quote": "GT&E pioneers next-generation API process and manufacturing technology to supply medicines to patients around the globe.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Apotex",
+   "group": "B",
+   "parent": "Apotex Inc. (Canada)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "APIs",
+    "API and formulation R&D",
+    "finished dose manufacturing"
+   ],
+   "india_footprint": "Bengaluru campus (Apotex Research and Apotex Pharmachem, est. 2004), 2,500+ employees as of 2017 article; API & formulation R&D and API manufacturing. Apotex's own India page returned HTTP 403, so current status is unverified.",
+   "evidence_url": "https://www.biospectrumindia.com/news/95/9329/apotex-plans-expansion-in-india.html",
+   "evidence_quote": "Operations include API & Formulation R&D, Clinical Research, API and Finished Dose Manufacturing.",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  },
+  {
+   "name": "Dai Nippon Printing (DNP)",
+   "group": "B",
+   "parent": "Dai Nippon Printing Co., Ltd. (Japan)",
+   "legal_entity": null,
+   "product_chemistries": [
+    "API synthesis route design and process development (via DNP Fine Chemicals Utsunomiya)"
+   ],
+   "india_footprint": "New R&D base in Telangana at IIT Hyderabad announced March 2026 to start April 2026; aims to make India a global API development base.",
+   "evidence_url": "https://www.biospectrumasia.com/news/30/27382/japans-dnp-establishes-second-overseas-rd-base-in-iit-hyderabad-india.html",
+   "evidence_quote": "Through joint research with IIT-H, DNP will advance the development of synthesis routes for active pharmaceutical ingredients (APIs).",
+   "confidence": 2,
+   "exchange": null,
+   "listing_code": null,
+   "cin": null
+  }
+ ],
+ "gaps": [
+  "Exchange, listing_code and CIN left null for all entries: not verified from a fetched page this session. Legal entities left null where no fetched page names the Indian entity.",
+  "Lonza: Hyderabad GCC announced March 2026 (operational/digital/scientific support) and a 2011 Genome Valley biosciences R&D facility; no fetched evidence of small-molecule API/process chemistry work in India. Dropped.",
+  "Thermo Fisher / Patheon: India activity found is Bioprocess Design Center and Customer Experience Center in Hyderabad and a Bengaluru R&D centre (biologics); no Patheon API site in India found. Dropped.",
+  "Sanofi (Hyderabad GCC; Goa plant), AstraZeneca (Bengaluru GMD centre and global hub; Chennai GITC), GSK, Sandoz (Hyderabad development centre, Mumbai API development centre reportedly shut), Viatris (Indian API business sold to IQuest, per search results): no fetched evidence of in-house API process chemistry R&D in India. Dropped.",
+  "BASF: Navi Mumbai pharma lab is a formulation application lab; Evonik: Mumbai R&D is pharma polymers/formulation (2007 release); no fetched evidence of API/intermediate work in India. Dropped.",
+  "Johnson Matthey (Mumbai engineering centre, no pharma API site found), Clariant, Syensqo, Dow, 3M, DuPont, Henkel, Corteva, Syngenta, Bayer, FMC, Sumitomo Chemical, LG Chem, Samsung, Shell, ExxonMobil, Unilever, P&G: not S5 API/CDMO players or not evidenced; not pursued.",
+  "Foreign-PE-controlled Indian CRDMOs (e.g., Cohance Lifesciences, Sai Life Sciences, Aragen) are ambiguous for group B (Indian-incorporated, not MNC parents); not enumerated here, flag for group A review.",
+  "Blocked or unreadable sources: apotex.com India page (HTTP 403), fiercepharma.com (HTTP 403), pfizer.com press release (HTTP 403), Teva India page on tevapharm staging host (password-restricted), Merck/Sigma-Aldrich custom-manufacturing brochure PDF (unreachable). Firecrawl connector out of credits. Not circumvented.",
+  "Teva: reports (search snippets only, not fetched) say TAPI has been held for sale since Dec 2024; ownership of the India entities may change.",
+  "Fresenius Kabi: Indian R&D centre and Fresenius Kabi Oncology Ltd legal entity not confirmed from a fetched page; Kalyani CDMO page used.",
+  "No R&D spend, patent or named-people data collected in this pass (out of scope of discovery)."
+ ],
+ "search_notes": "Enumerated S5 group B by web search then curl-fetched each evidence page and verified every quote verbatim against the fetched text (whitespace-normalised). Confidence 3 only where the company's own page states product and India site. Several large MNC India centres are IT/GCC or formulation focused and were dropped. Today 2026-11-03; evidence dates range from 2006 to 2026 and are stated per entry. Sources used: tapi.com, cmo.fresenius-kabi.com, axplora.com, novartis.com, trade press (bioprocessintl, biospectrumindia/asia, businesstoday, drug-dev) and a mirrored Lilly job posting."
+}

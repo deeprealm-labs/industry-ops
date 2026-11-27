@@ -1,0 +1,322 @@
+{
+  "company_id": "meghmani-organics",
+  "canonical_name": "Meghmani Organics Limited",
+  "legal_entity": "Meghmani Organics Limited",
+  "group": "A",
+  "parent": null,
+  "ids": {
+    "exchange": "NSE, BSE",
+    "bse_scrip": "543331",
+    "nse_symbol": "MOL",
+    "cin": "L24299GJ2019PLC110321",
+    "lei": null
+  },
+  "segments": [
+    {
+      "segment": "S1",
+      "product_chemistries": [
+        "Phthalocyanine-based pigments (CPC, Alpha Blue, Beta Blue, Pigment Green)",
+        "Azo pigments",
+        "High performance pigments (listed on website product range)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.meghmani.com/pigments",
+          "quote": "Largest manufacturers of Phthalocyanine-based pigments with 14% global market share & amongst top 3 (capacity wise) global pigments players.",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "meghmani.com/pigments page contains the quote verbatim and lists Phthalocyanine, Azo, High Performance pigments in product range; company is a manufacturer."
+          }
+        },
+        {
+          "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+          "quote": "Product Categories Alpha Blue, Beta Blue, Pigment Green, CPC",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR pigments table lists Product Categories Alpha Blue, Beta Blue, Pigment Green, CPC with Vatva/Panoli/Dahej manufacturing locations."
+          }
+        }
+      ]
+    },
+    {
+      "segment": "S3",
+      "product_chemistries": [
+        "Insecticide technicals and intermediates (e.g. fipronil, flubendiamide, chlorantraniliprole, acetamiprid, cypermethrin, deltamethrin)",
+        "Herbicides (triclopyr, 2,4-D)",
+        "Formulations of agrochemical actives"
+      ],
+      "evidence": [
+        {
+          "url": "https://meghmani.com/our-business/crop-protection/",
+          "quote": "Technical Ethiprole Technical Dinotefuran Technical Spiromesifen Technical Flubendiamide Technical Beta Cyfluthrin",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "Crop-protection page lists Technical Ethiprole, Dinotefuran, Spiromesifen, Flubendiamide, Beta Cyfluthrin and also fipronil, chlorantraniliprole, acetamiprid, cypermethrin, deltamethrin, plus herbicides Triclopyr and 2,4-D."
+          }
+        },
+        {
+          "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+          "quote": "Technical and formulation products for insecticides and herbicides",
+          "verification": {
+            "verdict": "confirmed",
+            "note": "AR agro segment table: 'Intermediates; Technical and formulation products for insecticides and herbicides' with Ankleshwar/Panoli/Dahej plants; own manufacture."
+          }
+        }
+      ]
+    }
+  ],
+  "revenue": {
+    "value": 2173.96,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "consolidated",
+    "pct_of_revenue": null,
+    "evidence": {
+      "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+      "quote": "Revenue From Operations 30 2,17,395.58 2,07,974.50",
+      "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+    },
+    "note": "Consolidated Statement of Profit and Loss, page 195 of the annual report: INR 2,17,395.58 lakh = INR 2,173.96 crore (lakh divided by 100); FY2024-25 comparative 2,07,974.50 lakh. Standalone revenue from operations was INR 2,09,181.33 lakh (INR 2,091.81 crore). Pigments segment FY26 revenue is shown on the annual report business-overview page as 461 crore (per the company; basis not stated in that graphic).",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "AR consolidated P&L (p.195) shows Revenue From Operations 2,17,395.58 lakh FY26 = 2,173.96 crore; quote found verbatim and unit conversion correct; standalone is 2,091.81 crore."
+    }
+  },
+  "rd_spend": {
+    "value": 6.96,
+    "unit": "INR crore",
+    "period": "FY2025-26",
+    "basis": "standalone",
+    "pct_of_revenue": 0.33,
+    "evidence": {
+      "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+      "quote": "Capital 0.72 32.15 Recurring 695.64 636.04 Total 696.36 668.19",
+      "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+    },
+    "note": "Board's Report Annexure A, Technology Absorption item (v), standalone company, INR lakh: capital 0.72 + recurring 695.64 = total 696.36 lakh = INR 6.96 crore (the annual report also states 'R&D expenditure ` 6.96 crore'). FY2024-25 total was 668.19 lakh. pct_of_revenue computed as 696.36 / 2,09,181.33 standalone revenue from operations = 0.33%. Includes capex (0.72 lakh, negligible). Consolidated R&D not disclosed separately.",
+    "verification": {
+      "verdict": "confirmed",
+      "note": "Board's Report Annexure Technology Absorption (v) standalone: total 696.36 lakh (capital 0.72 + recurring 695.64) = 6.96 crore; 0.33% matches standalone revenue 2,09,181.33 lakh (0.333%)."
+    }
+  },
+  "rd_sites_india": [
+    {
+      "site": "Meghmani Organics R&D Centre (GLP-accredited; Agro Division-I R&D)",
+      "city": "Sanand (Village Chharodi, Taluka Sanand, Ahmedabad district)",
+      "state": "Gujarat",
+      "headcount": 35,
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "supported by a team of around 35 qualified researchers and scientists",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Board's Report R&D section: Chharodi, Sanand, ~5,000 sq ft, 'around 35 qualified researchers and scientists', OECD-GLP accredited; GLP cert valid only to 17 Oct 2026 so renewal should be checked."
+      }
+    }
+  ],
+  "comp_chem": {
+    "status": "none_found",
+    "evidence": [
+      {
+        "kind": "annual_report",
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "Advanced analytical instrumentation drives continuous improvement in production efficiency",
+        "as_of": "FY2025-26 annual report",
+        "verification": {
+          "verdict": "confirmed",
+          "note": "Quote exists in AR but is only about analytical instruments; grep of the AR for computational/DFT/simulation/modelling finds nothing, so 'none_found' is consistent though absence is not proven."
+        }
+      }
+    ],
+    "openalex": {
+      "query": "raw_affiliation_strings.search:Meghmani AND (density functional theory OR molecular dynamics OR quantum chemistry OR cheminformatics), from 2021-11-03",
+      "n_works_5y": 0,
+      "url": "https://api.openalex.org/works?filter=raw_affiliation_strings.search:Meghmani,from_publication_date:2021-11-03&search=density%20functional%20theory%20OR%20molecular%20dynamics%20OR%20quantum%20chemistry%20OR%20cheminformatics&per-page=5&select=id,title"
+    },
+    "researcher_db": {
+      "pattern": "Meghmani",
+      "n_matches": 0,
+      "note": "0 rows with matching affiliation in the local researcher snapshot (2026-06-04); zero is not proof of absence."
+    },
+    "note": "OpenAlex has no company institution record for Meghmani. An affiliation-string search for Meghmani (any topic, since 2021-11-03) returned 4 works, none chemistry (education, pharma marketing, forensic accounting papers). No computational chemistry or modelling-software mention in the FY2025-26 annual report text, and the careers page lists only a Nov-2023 posting for Meghmani Crop Nutrition. R&D page describes experimental process work, analytical (IR, Mass, UV) and GLP studies only. No team, role or software evidence found; the quote cited shows only the analytical-instrument emphasis."
+  },
+  "technical_problems": [
+    {
+      "problem": "Agrochemical formulation shelf stability must be improved while keeping efficacy and lowering environmental impact (formulation of existing actives).",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "extended shelf stability, and reduced environmental impact",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR R&D section states refining formulations for 'superior efficacy, extended shelf stability, and reduced environmental impact'; this is an R&D aspiration (chemistry-relevant), not an explicit unsolved problem."
+      }
+    },
+    {
+      "problem": "Generation, isolation and characterisation of process-related impurities in agrochemical active ingredient manufacture, needed for registration and GLP studies (impurity formation pathways in the actives' synthesis).",
+      "wedge_property": "other",
+      "segment": "S3",
+      "problem_type": "stated_by_company",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "generation, isolation and characterization of process-related impurities using in-house GLP-compliant facilities",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR says R&D enabled 'generation, isolation and characterization of process-related impurities' with IR/Mass/UV and GLP standardization; it is a stated capability, the 'impurity formation pathways' framing is the extractor's inference."
+      }
+    },
+    {
+      "problem": "Thermal hazard and process-safety assessment of reactions during scale-up (thermal stability of intermediates and reaction mixtures), now being extended from agro plants to the Pigments business.",
+      "wedge_property": "stability",
+      "segment": "S3",
+      "problem_type": "inferred_from_regulation",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "thermal-hazard studies, dust- explosion assessments and other process-safety studies, wherever applicable, to support safe process design, scale-up and commercial operation",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR Process Safety section says thermal-hazard studies and dust-explosion assessments are used for scale-up and PSM is being extended across Pigments; labelled inferred_from_regulation, which is fair, but it is process safety rather than a stated molecular problem."
+      }
+    },
+    {
+      "problem": "Pigment performance depends on light and weather fastness and heat stability in coatings and plastics (photo- and thermal stability of phthalocyanine and azo colourants).",
+      "wedge_property": "stability",
+      "segment": "S1",
+      "problem_type": "inferred_from_product",
+      "evidence": {
+        "url": "https://www.meghmani.com/pigments",
+        "quote": "with lasting durability, light & weather fastness as well as good environmental performance",
+        "as_of": "website, fetched 2026-11-03"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Pigments page states 'lasting durability, light & weather fastness' and 'excellent heat stability'; product marketing claim, correctly labelled inferred_from_product."
+      }
+    }
+  ],
+  "named_people": [
+    {
+      "name": "Mr. Karana Patel",
+      "role": "Executive Director",
+      "owns": "Agrochemical business vertical (S3), including Agro Division R&D centre site",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "He continues to play an instrumental role in managing the agrochemical business vertical, driving innovation and ensuring sustainable growth.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR page 37 and executive-director table: Karana Patel, Executive Director from 14 Aug 2023 (5 years), manages agrochemical business vertical; AR FY26 is recent."
+      }
+    },
+    {
+      "name": "Mr. Darshan Patel",
+      "role": "Executive Director",
+      "owns": "Pigments business vertical (S1)",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "He continues to play an instrumental role in managing the pigments business vertical, contributing to its strategic growth and operational excellence.",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR page 37: Darshan Patel, Executive Director, manages pigments business vertical; tenure 5 years from 14 Aug 2023."
+      }
+    },
+    {
+      "name": "Mr. Ankit Patel",
+      "role": "Chairman & Managing Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "Mr. Ankit Patel Chairman & Managing Director 5 years from August 14, 2023",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR executive-director table: Ankit Patel, Chairman & Managing Director, 5 years from 14 Aug 2023."
+      }
+    },
+    {
+      "name": "Prof. (Dr.) Ganapati Yadav",
+      "role": "Independent Director",
+      "owns": null,
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "Prof. (Dr.) Ganapati Yadav, a Padmashri Awardee and former Vice Chancellor of the Institute of Chemical Technology (ICT)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "AR board profile: Prof. (Dr.) Ganapati Yadav, Independent Director, former ICT Vice Chancellor; confirmed verbatim, though an independent director is not an R&D owner."
+      }
+    }
+  ],
+  "trusted_node_links": [
+    {
+      "node": "ICT Mumbai",
+      "relation": "Independent Director Prof. (Dr.) Ganapati Yadav is a former Vice Chancellor of ICT (alumnus/leader link via board)",
+      "evidence": {
+        "url": "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+        "quote": "Prof. (Dr.) Ganapati Yadav, a Padmashri Awardee and former Vice Chancellor of the Institute of Chemical Technology (ICT)",
+        "as_of": "FY2025-26 (year ended 31 March 2026); annual report published Aug 2026"
+      },
+      "verification": {
+        "verdict": "confirmed",
+        "note": "Same AR board profile states he is a former Vice Chancellor of ICT; link is a board-level (non-alumnus) connection, as worded."
+      }
+    }
+  ],
+  "gaps": [
+    "No named head of R&D, CTO, analytical, process development or computational/digital R&D role found: the annual report omits the top-ten-employee annexure ('the Annual Report is being circulated to the Members excluding the said annexure') and the website has no leadership page for R&D. Karana Patel and Darshan Patel are business-vertical heads, not R&D heads.",
+    "Computational chemistry: none found. No job posting (careers page shows only a Nov-2023 Meghmani Crop Nutrition opening), no company-affiliated papers (OpenAlex has no Meghmani institution; researcher snapshot 0 rows), no modelling software mention. Status none_found is not proof of absence.",
+    "R&D spend is standalone only (INR 6.96 crore, about 0.33% of standalone revenue); consolidated R&D, and R&D at subsidiaries (Kilburn Chemicals TiO2, Meghmani Crop Nutrition) not disclosed. Agro segment revenue not extracted; only pigments (461 crore FY26) shown in a company graphic.",
+    "Pigments global market share is stated as 14% on the website but 8% in the FY2025-26 annual report; the segment conclusion does not depend on which is right.",
+    "Patents: Google Patents search (via search snippet) surfaced a nano-urea fertiliser patent (WO2024150243A1) but the fetched page did not show the applicant, so it was not attributed to Meghmani and not used. The annual report says the company holds five process patents from the Indian Patent Authority (Board's Report, R&D section) but no Background section was read, so no inferred_from_patent problems. Lens.org not attempted.",
+    "Concall transcripts, CIB/regulatory dossiers and product-quality incidents not searched: WebSearch budget exhausted and Firecrawl credits out during this run; the annual report and company website were the main sources.",
+    "DSIR: local Dec-2017 directory snapshot (dsir_lookup.py) shows Meghmani Organics Ltd., recognition no. TU/IV-RD/2943, R&D at Chharodi, Sanand, valid upto 31.03.2018 (a 2017 vintage, not current evidence); the company website currently states 'DSIR (Department of Science and Industrial research) approved Lab' and the website says the centre is registered by CSIR, New Delhi. Current DSIR directory is blocked (HTTP 403) per tools README.",
+    "No co-patent, co-paper or MoU found with CSIR-NCL, IISc, CSIR-IICT or IITs; the only trusted-node link is the ICT board connection. The annual report says it partners with 'international scientific experts and technology providers' unnamed.",
+    "EU Industrial R&D Scoreboard not applicable (Group A; CSV also unavailable per tools README)."
+  ],
+  "sources_tried": [
+    "https://www.meghmani.com/pigments",
+    "https://meghmani.com/our-business/crop-protection/",
+    "https://meghmani.com/about/research-development/",
+    "https://meghmani.com/about/manufacturing-sites-locations/",
+    "https://meghmani.com/careers/",
+    "https://meghmani.com/wp-content/uploads/2026/08/annual-report-2025-26-2.pdf",
+    "tools/researcher_db.py (pattern Meghmani)",
+    "tools/openalex_company.py institution search; OpenAlex works API with raw_affiliation_strings filter",
+    "tools/dsir_lookup.py (2017 snapshot)",
+    "patents.google.com via TinyFish search/fetch (WO2024150243A1)",
+    "WebSearch (budget exhausted)",
+    "Firecrawl search (credits exhausted)"
+  ],
+  "prior_seed": null,
+  "verification_summary": {
+    "counts": {
+      "confirmed": 17,
+      "refuted": 0,
+      "unverifiable": 0,
+      "corrected": 0,
+      "unchecked": 0
+    },
+    "headline_flags": [
+      "R&D 0.33% is computed on standalone revenue (2,091.81 cr) while the revenue field is consolidated (2,173.96 cr); vs consolidated it is about 0.32%. R&D 6.96 cr is total incl. 0.72 lakh capital (recurring 6.96 cr).",
+      "Company R&D is ~0.3% of revenue and is a single 35-person agro-focused centre in Sanand; no evidence of computational chemistry (absence not proven); no dedicated pigment R&D site listed.",
+      "GLP accreditation certificate valid only until 17 Oct 2026, so it may have lapsed or been renewed as of today.",
+      "Scheme of Amalgamation approved April 2026 (standalone entity may change); ICT link is via an independent director, not an R&D owner; no named head of R&D."
+    ],
+    "verified_on": "2026-11-03"
+  }
+}
