@@ -1,0 +1,11 @@
+{"_source":"https://api.frankfurter.dev/v1/<date>?base=USD&symbols=INR (ECB reference rates)","_fetched":"2026-12-11","rates":[
+{"amount":1.0,"base":"USD","date":"2024-03-28","rates":{"INR":83.38}}
+,
+{"amount":1.0,"base":"USD","date":"2025-03-31","rates":{"INR":85.44}}
+,
+{"amount":1.0,"base":"USD","date":"2026-07-16","rates":{"INR":96.35}}
+,
+{"amount":1.0,"base":"USD","date":"2026-10-14","rates":{"INR":95.16}}
+,
+{"amount":1.0,"base":"USD","date":"2026-12-10","rates":{"INR":92.78}}
+]}

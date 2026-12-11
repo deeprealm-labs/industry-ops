@@ -1,0 +1,186 @@
+{
+  "_source": "https://inc42.com/company/scimplify/financials/ (embedded __NEXT_DATA__)",
+  "_fetched": "2026-12-11",
+  "header_bar": {
+    "funding": {
+      "last_funding_amount": 78170000,
+      "last_funding_date": "2026-10-14T00:00:00+05:30",
+      "last_funding_type": "Undisclosed",
+      "last_funding_stage": "Growth Stage"
+    },
+    "financial": {
+      "total_revenue": 2042700000,
+      "total_revenue_percentage_change": 1018.67,
+      "total_revenue_with_string": "₹204.3 Cr+",
+      "total_revenue_with_year": "₹204.3 Cr+ (FY25)"
+    },
+    "investors": [
+      {
+        "name": "3one4 Capital",
+        "uuid": "C-13736",
+        "slug": "/company/3one4-capital",
+        "logo": "https://static-asset.inc42.com/logo/3one4-capital.png"
+      },
+      {
+        "name": "Henkel",
+        "uuid": "C-73622",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Teknor Apex",
+        "uuid": "C-333184",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Omnivore",
+        "uuid": "C-13740",
+        "slug": "/company/omnivore",
+        "logo": "https://static-asset.inc42.com/logo/omnivore.png"
+      },
+      {
+        "name": "Bertelsmann India Investments",
+        "uuid": "C-102880",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Accel",
+        "uuid": "C-272717",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Hitachi Ventures",
+        "uuid": "C-47223",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Bertelsmann",
+        "uuid": "C-42004",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "BEENEXT",
+        "uuid": "C-41399",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Universal Materials Incubator",
+        "uuid": "C-43029",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Bertelsmann Investments",
+        "uuid": "C-46296",
+        "slug": null,
+        "logo": null
+      },
+      {
+        "name": "Accel",
+        "uuid": "C-41146",
+        "slug": "/company/accel-india",
+        "logo": "https://static-asset.inc42.com/logo/accel-india.png"
+      }
+    ],
+    "employee": {
+      "3_month_change": 4.67,
+      "employee_count": 426
+    },
+    "traffic": {},
+    "investments": null,
+    "rating": null
+  },
+  "financialHighlights": {
+    "company_uuid": "C-12573",
+    "description": "Decoding financial health metrics of Scimplify",
+    "financial_year": 2024,
+    "heading": "Scimplify: Financial Breakdown",
+    "note": "Above mentioned stats are for FY24-25",
+    "overview": [
+      {
+        "increse": true,
+        "label": "Total Revenue",
+        "logo": "total_revenue",
+        "percent_change": 1018.6746987951807,
+        "value": "₹204.3 Cr"
+      },
+      {
+        "increse": true,
+        "label": "Total Expenses",
+        "logo": "total_expenses",
+        "percent_change": 1036.318654131618,
+        "value": "₹229.7 Cr"
+      },
+      {
+        "increse": false,
+        "label": "Profit After Tax",
+        "logo": "profit_after_tax",
+        "percent_change": -1201.5384615384614,
+        "value": "₹-25.4 Cr"
+      },
+      {
+        "increse": true,
+        "label": "Total Assets",
+        "logo": "total_assets",
+        "percent_change": 752.9624422574815,
+        "value": "₹424.7 Cr"
+      },
+      {
+        "increse": false,
+        "label": "Net Profit Margin",
+        "logo": "net_profit_margin",
+        "percent_change": -16.29213483146068,
+        "value": "-12.4%"
+      }
+    ],
+    "tabs": null
+  },
+  "captable_overview": {
+    "captable_details": [
+      {
+        "label": "Total Shareholders",
+        "value": "23",
+        "logo": "total_shareholders"
+      },
+      {
+        "label": "Latest Filing Date",
+        "value": "2026-07-17T00:00:00+05:30",
+        "logo": "latest_filing_date"
+      },
+      {
+        "label": "Funding Events",
+        "value": "14",
+        "logo": "funding_events"
+      }
+    ],
+    "heading": "Scimplify: Cap Table Highlights",
+    "description": "A snapshot of cap table and shareholder metrics"
+  },
+  "funding_overview": {
+    "funding_details": [
+      {
+        "label": "Total Funding",
+        "value": "78170000",
+        "logo": "total_funding"
+      },
+      {
+        "label": "Current Stage",
+        "value": "Growth Stage",
+        "logo": "current_stage"
+      },
+      {
+        "label": "Total Round(s)",
+        "value": "4",
+        "logo": "total_round"
+      }
+    ],
+    "heading": "Scimplify: Funding Highlights",
+    "description": "Funding highlights of Scimplify and a snapshot of its key metrics."
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "_source": "https://www.tofler.in/cocreate-global-technologies-private-limited/company/U21009KA2023PTC179006",
+ "_fetched": "2026-12-11",
+ "_note": "Tofler charge register (MCA-derived); amounts are charge amounts (sanctioned security), not outstanding debt",
+ "charges": [
+  {
+   "charge_amount": "45.0  cr",
+   "charge_date": "17 Sep, 2026",
+   "charge_holder": "Kotak Mahindra Bank Limited"
+  },
+  {
+   "charge_amount": "50.0  cr",
+   "charge_date": "24 Aug, 2026",
+   "charge_holder": "Standard Chartered Bank"
+  },
+  {
+   "charge_amount": "35.0  cr",
+   "charge_date": "19 Aug, 2026",
+   "charge_holder": "DBS BANK INDIA LIMITED"
+  },
+  {
+   "charge_amount": "75.0  cr",
+   "charge_date": "01 Jul, 2026",
+   "charge_holder": "IDFC First Bank Limited"
+  },
+  {
+   "charge_amount": "60.0  cr",
+   "charge_date": "30 Jun, 2026",
+   "charge_holder": "RBL Bank Limited"
+  },
+  {
+   "charge_amount": "50.0  cr",
+   "charge_date": "18 Jun, 2026",
+   "charge_holder": "UNITY SMALL FINANCE BANK LIMITED"
+  },
+  {
+   "charge_amount": "7.5  cr",
+   "charge_date": "04 May, 2026",
+   "charge_holder": "EQUENTIA FINANCIAL SERVICE PRIVATE LIMITED"
+  },
+  {
+   "charge_amount": "43.8  cr",
+   "charge_date": "20 Mar, 2026",
+   "charge_holder": "ICICI Bank Limited"
+  },
+  {
+   "charge_amount": "25.0  cr",
+   "charge_date": "11 Mar, 2026",
+   "charge_holder": "NORTHERN ARC CAPITAL LIMITED"
+  },
+  {
+   "charge_amount": "21.0  cr",
+   "charge_date": "19 Nov, 2025",
+   "charge_holder": "The Hongkong and Shanghai Banking Corporation Limited"
+  },
+  {
+   "charge_amount": "15.0  cr",
+   "charge_date": "16 Oct, 2025",
+   "charge_holder": "Innoven Capital India Private Limited"
+  },
+  {
+   "charge_amount": "30.0  cr",
+   "charge_date": "16 Oct, 2025",
+   "charge_holder": "Catalyst Trusteeship Limited"
+  },
+  {
+   "charge_amount": "20.0  cr",
+   "charge_date": "23 Sep, 2025",
+   "charge_holder": "Axis Bank Limited"
+  },
+  {
+   "charge_amount": "32.0  cr",
+   "charge_date": "24 Oct, 2024",
+   "charge_holder": "RBL Bank Limited"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "fetched": "2026-12-11",
+ "note": "openFDA queries for firm names; NOT_FOUND means zero matching records",
+ "results": {
+  "drug_enforcement_recalling_firm_scimplify": {
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recalling_firm:scimplify&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  },
+  "drug_enforcement_recalling_firm_cocreate": {
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recalling_firm:cocreate&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  },
+  "drug_enforcement_fulltext_scimplify": {
+   "url": "https://api.fda.gov/drug/enforcement.json?search=scimplify&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  },
+  "drug_shortages_scimplify": {
+   "url": "https://api.fda.gov/drug/shortages.json?search=scimplify&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  },
+  "drug_ndc_labeler_scimplify": {
+   "url": "https://api.fda.gov/drug/ndc.json?search=labeler_name:scimplify&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  },
+  "drug_ndc_labeler_cocreate": {
+   "url": "https://api.fda.gov/drug/ndc.json?search=labeler_name:cocreate&limit=5",
+   "http": 404,
+   "response": {
+    "error": {
+     "code": "NOT_FOUND",
+     "message": "No matches found!"
+    }
+   }
+  }
+ }
+}
